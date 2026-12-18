@@ -55,9 +55,12 @@ Volný text v Markdownu: podrobný postup, lhůty, tipy, otevřené otázky.
 pip install -r requirements.txt
 python skripty/generuj_diagram.py            # přegeneruje DIAGRAM.md
 python skripty/generuj_diagram.py --kontrola # jen kontrola dat
+python skripty/generuj_diagram.py --kontrola --prisne # i chybějící závislosti jsou chyba
 ```
 
-Skript kontroluje povinná pole, jedinečnost `id`, existenci závislostí a cykly.
+Skript kontroluje povinná pole, jedinečnost `id` a cykly. Odkaz na krok, který ještě
+neexistuje, je jen varování a v diagramu se zobrazí jako čárkovaný zástupný uzel
+(průvodce vzniká od konce). Přepínač `--prisne` z varování udělá chyby.
 Diagram se vykreslí přímo na GitHubu, protože GitHub umí bloky ```` ```mermaid ````.
 
 ## Postup tvorby

@@ -42,8 +42,11 @@ def nacti_kroky() -> list[dict]:
     return kroky
 
 
-def zkontroluj(kroky: list[dict]) -> list[str]:
+def zkontroluj(kroky: list[dict]) -> tuple[list[str], list[str]]:
+    """Vrátí (chyby, varování). Chybějící závislost je jen varování,
+    protože průvodce vzniká od konce a předchozí kroky ještě nemusí existovat."""
     chyby = []
+    varovani = []
     ids = {}
     for k in kroky:
         for pole in POVINNA_POLE:
@@ -58,7 +61,7 @@ def zkontroluj(kroky: list[dict]) -> list[str]:
     for k in kroky:
         for dep in k.get("zavisi_na") or []:
             if dep not in ids:
-                chyby.append(f"{k['_soubor']}: závislost '{dep}' neexistuje")
+                varovani.append(f"{k['_soubor']}: závislost '{dep}' zatím neexistuje (v diagramu jako zástupný uzel)")
     # Detekce cyklů (DFS)
     graf = {k["id"]: list(k.get("zavisi_na") or []) for k in kroky if k.get("id")}
     stav: dict[str, int] = {}
@@ -75,7 +78,7 @@ def zkontroluj(kroky: list[dict]) -> list[str]:
     for uzel in graf:
         if stav.get(uzel) is None:
             dfs(uzel, [])
-    return chyby
+    return chyby, varovani
 
 
 def mermaid_text(s: str) -> str:
@@ -99,6 +102,12 @@ def vygeneruj(kroky: list[dict]) -> str:
         for k in podle_faze[faze]:
             radky.append(f'    {uzel_id(k["id"])}["{mermaid_text(k["nazev"])}"]')
         radky.append("  end")
+    existujici = {k["id"] for k in kroky}
+    chybejici = sorted({d for k in kroky for d in (k.get("zavisi_na") or []) if d not in existujici})
+    for dep in chybejici:
+        radky.append(f'  {uzel_id(dep)}["{mermaid_text(dep)} (zatím chybí)"]:::chybi')
+    if chybejici:
+        radky.append("  classDef chybi stroke-dasharray: 5 5,fill:#f5f5f5,color:#888")
     for k in kroky:
         for dep in k.get("zavisi_na") or []:
             radky.append(f"  {uzel_id(dep)} --> {uzel_id(k['id'])}")
@@ -110,15 +119,20 @@ def vygeneruj(kroky: list[dict]) -> str:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--kontrola", action="store_true", help="jen zkontrolovat data")
+    parser.add_argument("--prisne", action="store_true", help="považovat varování za chyby")
     args = parser.parse_args()
 
     kroky = nacti_kroky()
-    chyby = zkontroluj(kroky)
+    chyby, varovani = zkontroluj(kroky)
+    if varovani:
+        print("Varování:", *varovani, sep="\n  - ", file=sys.stderr)
+        if args.prisne:
+            chyby += varovani
     if chyby:
         print("Nalezené chyby:", *chyby, sep="\n  - ", file=sys.stderr)
         return 1
     if args.kontrola:
-        print(f"OK: {len(kroky)} kroků bez chyb.")
+        print(f"OK: {len(kroky)} kroků bez chyb ({len(varovani)} varování).")
         return 0
     obsah = (
         "# Procesní diagram\n\n"
