@@ -14,7 +14,8 @@ pip install -q -r requirements.txt
 python skripty/generuj_diagram.py --kontrola
 python skripty/dalsi_krok.py --pocet 5
 ```
-Vyber první kandidát (případně i druhý, pokud je malý). Kandidáti se zámkem nebo nedávno změnění se nevypisují.
+Vyber první kandidát (případně i druhý, pokud je malý). Kandidáti se zámkem nebo nedávno změnění se nevypisují, nové kroky ve fázi, kterou někdo v posledních 12 h měnil, také ne.
+Před volbou nového kroku projdi `git log --since=12.hours --oneline`: když jiné vlákno ten krok nebo jeho fázi zmiňuje, vezmi jiného kandidáta. Ověřování existujících kroků má přednost před zakládáním nových.
 
 ## 2. Zámek (ochrana proti souběhu)
 ```bash

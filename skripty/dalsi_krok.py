@@ -25,6 +25,9 @@ Priorita (vyšší = dřív):
   * krok ve stavu overeno se nenabízí
 Krok upravený v gitu během posledních --klid hodin se přeskočí (může na něm
 pracovat jiné vlákno), stejně jako krok s platným zámkem.
+Nový krok se nenabízí, pokud se ve fázi kroků, které na něj odkazují, během
+posledních --klid-faze hodin cokoli měnilo: fázi nejspíš právě plní jiné vlákno,
+které zámky nezná. Přepínač --bez-novych nové kroky vypne úplně.
 """
 from __future__ import annotations
 
@@ -91,7 +94,8 @@ def platne_zamky(platnost_h: float) -> dict[str, dict]:
     return zamky
 
 
-def kandidati(klid_h: float, platnost_h: float) -> list[dict]:
+def kandidati(klid_h: float, platnost_h: float, klid_faze_h: float = 12.0,
+              bez_novych: bool = False) -> list[dict]:
     kroky = nacti_kroky()
     zamky = platne_zamky(platnost_h)
     ted = time.time()
@@ -103,8 +107,15 @@ def kandidati(klid_h: float, platnost_h: float) -> list[dict]:
         for dep in k.get("zavisi_na") or []:
             if dep not in kroky:
                 odkazy.setdefault(dep, []).append(kid)
+    zmeny = {kid: posledni_zmena(k["_soubor"]) for kid, k in kroky.items()}
+    aktivni_faze = {
+        k.get("faze") for kid, k in kroky.items()
+        if zmeny[kid] is not None and ted - zmeny[kid] < klid_faze_h * 3600
+    }
     for dep, odkud in odkazy.items():
-        if dep in zamky:
+        if bez_novych or dep in zamky:
+            continue
+        if any(kroky[o].get("faze") in aktivni_faze for o in odkud):
             continue
         vysledek.append({
             "id": dep,
@@ -118,7 +129,7 @@ def kandidati(klid_h: float, platnost_h: float) -> list[dict]:
     for kid, k in kroky.items():
         if k.get("stav") == "overeno" or kid in zamky:
             continue
-        zmena = posledni_zmena(k["_soubor"])
+        zmena = zmeny[kid]
         if zmena is not None and ted - zmena < klid_h * 3600:
             continue
         priorita = 40
@@ -177,6 +188,9 @@ def main() -> int:
                         help="přeskočit kroky změněné v posledních N hodinách (výchozí 2)")
     parser.add_argument("--platnost", type=float, default=3.0,
                         help="platnost zámku v hodinách (výchozí 3)")
+    parser.add_argument("--klid-faze", type=float, default=12.0,
+                        help="nenabízet nové kroky ve fázi změněné v posledních N hodinách (výchozí 12)")
+    parser.add_argument("--bez-novych", action="store_true", help="nenabízet vytvoření nových kroků")
     parser.add_argument("--zamknout", metavar="ID", help="založit zámek na krok")
     parser.add_argument("--odemknout", metavar="ID", help="smazat zámek kroku")
     parser.add_argument("--beh", default="nepojmenovany-beh", help="název běhu do zámku")
@@ -198,7 +212,7 @@ def main() -> int:
                 print("Žádné platné zámky.")
         return 0
 
-    seznam = kandidati(args.klid, args.platnost)[: args.pocet]
+    seznam = kandidati(args.klid, args.platnost, args.klid_faze, args.bez_novych)[: args.pocet]
     if args.json:
         print(json.dumps(seznam, ensure_ascii=False, indent=2))
         return 0
