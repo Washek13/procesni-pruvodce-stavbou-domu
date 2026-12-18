@@ -50,8 +50,8 @@ main { flex: 1; display: flex; min-height: 0; position: relative; }
 .stitek.ok { background: #e6f4ea; color: #1e6b30; border-color: #b6dfc0; }
 .stitek.vol { background: #fff7e6; color: #8a5a00; border-color: #f2d79b; }
 .stitek.zmena { background: #f1ecfb; color: #5f3dc4; border-color: #d4c7f2; }
-.kriticka-zap .uzel.kriticky { background: #fff8db; border-top-color: #e0b000; border-right-color: #e0b000; border-bottom-color: #e0b000; }
-.kriticka-zap path.hrana.kriticka { stroke: #d39e00; stroke-width: 2.4; opacity: .85; stroke-dasharray: none; }
+.kriticka-zap:not(.vyber) .uzel.kriticky { background: #fff8db; border-top-color: #e0b000; border-right-color: #e0b000; border-bottom-color: #e0b000; }
+.kriticka-zap:not(.vyber) path.hrana.kriticka { stroke: #d39e00; stroke-width: 2.4; opacity: .85; stroke-dasharray: none; }
 .uzel.chybi { background: #f3f4f6; color: #8b929e; border: 1.5px dashed #b7bec9; border-left: 5px dashed #b7bec9; cursor: default; }
 .uzel.ztlumeny { opacity: .22; }
 .uzel.odfiltrovany { opacity: .12; }
@@ -406,6 +406,7 @@ const normalizuj = (s) => String(s).toLowerCase().normalize("NFD").replace(/[\u0
 
 function zvyrazni() {
   const v = stavUI.vybrany;
+  document.body.classList.toggle("vyber", !!v);
   const anc = v ? predchudciVse(v, VIDITELNE) : new Set();
   const desc = v ? naslednciVse(v, VIDITELNE) : new Set();
   const primiP = new Set(v ? uzelDat(v).zavisi_na : []);
