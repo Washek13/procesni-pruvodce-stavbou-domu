@@ -13,7 +13,7 @@
 |---|---:|---:|
 | optimistický | 448 | 14,7 |
 | obvyklý | 1088 | 35,8 |
-| pesimistický | 2495 | 82,1 |
+| pesimistický | 2501 | 82,3 |
 
 Volitelné kroky (např. změna povolení, plynová přípojka, zkušební provoz) nejsou v základním odhadu započteny.
 Scénáře počítají s tím, že kroky bez vzájemné závislosti běží souběžně.
@@ -66,6 +66,8 @@ Kroky, jejichž zdržení posune dokončení celé stavby.
 
 V optimistickým scénáři vede kritická cesta jinudy: Ujasnění záměru, požadavků a rozpočtu → Vyhledání a předvýběr pozemku → Ověření přístupu a dostupnosti sítí → Kupní smlouva a úschova kupní ceny → Vklad do katastru – nabytí vlastnictví pozemku → Stavební záměr a zadání pro projektanta → Výběr projektanta a smlouva o projektových službách → Architektonická studie domu → Vyjádření vlastníků a správců technické infrastruktury → Dokumentace pro povolení stavby (DPP) → Dokumentace pro provádění stavby (DPS) → Výběr zhotovitele a způsobu realizace stavby → Smlouva o dílo se zhotovitelem stavby → Stavbyvedoucí, dozory a BOZP před nástupem na stavbu → Oznámení zahájení stavby a štítek na staveništi → Založení a vedení stavebního deníku → Předání a zařízení staveniště → Vytyčení prostorové polohy stavby → Provedení stavby (zemní práce, hrubá stavba, dokončovací práce) → Dokončení stavebních prací a převzetí díla → Zaměření stavby, geometrický plán a údaje do DTM → Dokumentace skutečného provedení / vyznačení odchylek → Podání žádosti o kolaudační rozhodnutí → Závěrečná kontrolní prohlídka → Vydání kolaudačního rozhodnutí → Zápis budovy do katastru a navazující povinnosti.
 
+V pesimistickým scénáři vede kritická cesta jinudy: Ujasnění záměru, požadavků a rozpočtu → Vyhledání a předvýběr pozemku → Ověření územního plánu a regulací → Orientační prověrka rizik a omezení pozemku → Kupní smlouva a úschova kupní ceny → Vklad do katastru – nabytí vlastnictví pozemku → Stavební záměr a zadání pro projektanta → Výběr projektanta a smlouva o projektových službách → Architektonická studie domu → Vyjádření vlastníků a správců technické infrastruktury → Dokumentace pro povolení stavby (DPP) → Dokumentace pro provádění stavby (DPS) → Výběr zhotovitele a způsobu realizace stavby → Smlouva o dílo se zhotovitelem stavby → Stavbyvedoucí, dozory a BOZP před nástupem na stavbu → Oznámení zahájení stavby a štítek na staveništi → Založení a vedení stavebního deníku → Předání a zařízení staveniště → Vytyčení prostorové polohy stavby → Provedení stavby (zemní práce, hrubá stavba, dokončovací práce) → Dokončení stavebních prací a převzetí díla → Revize, zkoušky a měření technických zařízení → Zásobování vodou a odpadní vody – dokončení a doklady → Podání žádosti o kolaudační rozhodnutí → Závěrečná kontrolní prohlídka → Vydání kolaudačního rozhodnutí → Zápis budovy do katastru a navazující povinnosti.
+
 ## Ganttův diagram (obvyklý scénář)
 
 Ilustrativní začátek 2027-01-01. Červeně kroky na kritické cestě; volitelné kroky a kroky s nulovou dobou nejsou zobrazeny.
@@ -81,7 +83,7 @@ gantt
   Prověření katastru a právních vad pozemku :overeni_katastru, 2027-05-31, 3d
   Ověření přístupu a dostupnosti sítí :crit, overeni_siti_a_pristupu, 2027-05-31, 21d
   Ověření územního plánu a regulací :overeni_uzemniho_planu, 2027-05-31, 7d
-  Orientační prověrka rizik a omezení pozemku :proverka_rizik_pozemku, 2027-06-03, 7d
+  Orientační prověrka rizik a omezení pozemku :proverka_rizik_pozemku, 2027-06-07, 7d
   Kupní smlouva a úschova kupní ceny :crit, kupni_smlouva, 2027-06-21, 21d
   Vklad do katastru – nabytí vlastnictví pozemku :crit, koupe_pozemku, 2027-07-12, 30d
   section 2. Příprava a projekt
@@ -136,9 +138,9 @@ gantt
 | [Prověření katastru a právních vad pozemku](../kroky/overeni-katastru.md) | 1. Pozemek | 1–3–14 |  | 0 Kč – 5 300 Kč | odhad čeká na vložení |
 | [Ověření přístupu a dostupnosti sítí](../kroky/overeni-siti-a-pristupu.md) | 1. Pozemek | 7–21–60 |  | 2 000 Kč – 15 000 Kč | kritická cesta, odhad čeká na vložení |
 | [Ověření územního plánu a regulací](../kroky/overeni-uzemniho-planu.md) | 1. Pozemek | 1–7–45 | Předběžná informace stavebního úřadu do 30 dnů (§ 174 stavebního zákona č. 283/2021 Sb.); od 2028 ji bude vydávat státní stavební správa (novela 215/2026 Sb.) | 0 Kč – 2 000 Kč | odhad čeká na vložení |
-| [Orientační prověrka rizik a omezení pozemku](../kroky/proverka-rizik-pozemku.md) | 1. Pozemek | 2–7–21 |  | 0 Kč – 308 000 Kč | odhad čeká na vložení |
 | [Rezervační smlouva nebo smlouva o smlouvě budoucí (volitelné)](../kroky/rezervacni-smlouva.md) | 1. Pozemek | 1–5–14 |  | 13 000 Kč – 110 000 Kč | volitelný, odhad čeká na vložení |
 | [Úvěrová a zástavní smlouva (při financování úvěrem)](../kroky/uverova-a-zastavni-smlouva.md) | 1. Pozemek | 14–30–60 |  | 2 000 Kč – 13 900 Kč | volitelný, odhad čeká na vložení |
+| [Orientační prověrka rizik a omezení pozemku](../kroky/proverka-rizik-pozemku.md) | 1. Pozemek | 2–7–21 |  | 0 Kč – 308 000 Kč | odhad čeká na vložení |
 | [Dělení nebo scelení pozemků (volitelné)](../kroky/deleni-sceleni-pozemku.md) | 1. Pozemek | 30–75–150 |  | 4 000 Kč – 22 000 Kč | volitelný, odhad čeká na vložení |
 | [Kupní smlouva a úschova kupní ceny](../kroky/kupni-smlouva.md) | 1. Pozemek | 7–21–60 |  | 710 100 Kč – 10 032 000 Kč | kritická cesta, odhad čeká na vložení |
 | [Vklad do katastru – nabytí vlastnictví pozemku](../kroky/koupe-pozemku.md) | 1. Pozemek | 20–30–60 | Katastrální úřad rozhoduje o vkladu do 20 dnů od podání návrhu (§ 17 katastrálního zákona 256/2013 Sb.; v praxi se lhůty u složitějších případů prodlužují); vlastnictví vzniká s účinky ke dni podání návrhu | 2 000 Kč – 6 000 Kč | kritická cesta, odhad čeká na vložení |
