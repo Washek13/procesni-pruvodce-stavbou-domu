@@ -30,6 +30,12 @@ flowchart TD
   end
   subgraph faze_realizace["4. Realizace"]
     dokonceni_stavby["Dokončení stavebních prací a převzetí díla"]
+    oznameni_zahajeni_stavby["Oznámení zahájení stavby a štítek na staveništi"]
+    stavbyvedouci_a_dozor["Stavbyvedoucí, stavební dozor a technický dozor stavebníka"]
+    stavebni_denik["Založení a vedení stavebního deníku"]
+    vytyceni_stavby["Vytyčení prostorové polohy stavby"]
+    zajisteni_zhotovitele["Zajištění zhotovitele a smlouva o dílo"]
+    zarizeni_staveniste["Předání a zařízení staveniště"]
   end
   subgraph faze_dokonceni["5. Dokončení a kolaudace"]
     dokumentace_skutecneho_provedeni["Dokumentace skutečného provedení / vyznačení odchylek"]
@@ -73,6 +79,8 @@ flowchart TD
   vyhledani_pozemku --> overeni_katastru
   vyhledani_pozemku --> overeni_siti_a_pristupu
   vyhledani_pozemku --> overeni_uzemniho_planu
+  povoleni_zameru --> oznameni_zahajeni_stavby
+  stavbyvedouci_a_dozor --> oznameni_zahajeni_stavby
   dokonceni_stavby --> penb
   dokumentace_pro_povoleni_stavby --> povoleni_nakladani_s_vodami
   povolovaci_rizeni --> povoleni_zameru
@@ -85,10 +93,13 @@ flowchart TD
   overeni_katastru --> rezervacni_smlouva
   dokumentace_pro_povoleni_stavby --> souhlasy_ucastniku_rizeni
   revize_a_zkousky --> stanoviska_a_souvisejici_povoleni
+  zajisteni_zhotovitele --> stavbyvedouci_a_dozor
+  oznameni_zahajeni_stavby --> stavebni_denik
   financovani_koupe --> uverova_a_zastavni_smlouva
   overeni_katastru --> uverova_a_zastavni_smlouva
   revize_a_zkousky --> voda_a_odpadni_vody
   zamer_a_pozadavky --> vyhledani_pozemku
+  zarizeni_staveniste --> vytyceni_stavby
   revize_a_zkousky --> zadost_o_kolaudaci
   penb --> zadost_o_kolaudaci
   zamereni_a_geometricky_plan --> zadost_o_kolaudaci
@@ -100,8 +111,10 @@ flowchart TD
   zavazna_stanoviska_dotcenych_organu --> zadost_o_povoleni_stavby
   souhlasy_ucastniku_rizeni --> zadost_o_povoleni_stavby
   povoleni_nakladani_s_vodami --> zadost_o_povoleni_stavby
+  povoleni_zameru --> zajisteni_zhotovitele
   dokonceni_stavby --> zamereni_a_geometricky_plan
   kolaudacni_rozhodnuti --> zapis_do_katastru
+  stavebni_denik --> zarizeni_staveniste
   dokumentace_pro_povoleni_stavby --> zavazna_stanoviska_dotcenych_organu
   zadost_o_kolaudaci --> zaverecna_kontrolni_prohlidka
   dokonceni_stavby --> zkusebni_provoz
@@ -117,6 +130,7 @@ flowchart TD
   click overeni_katastru "kroky/overeni-katastru.md"
   click overeni_siti_a_pristupu "kroky/overeni-siti-a-pristupu.md"
   click overeni_uzemniho_planu "kroky/overeni-uzemniho-planu.md"
+  click oznameni_zahajeni_stavby "kroky/oznameni-zahajeni-stavby.md"
   click penb "kroky/penb.md"
   click povoleni_nakladani_s_vodami "kroky/povoleni-nakladani-s-vodami.md"
   click povoleni_zameru "kroky/povoleni-zameru.md"
@@ -128,14 +142,19 @@ flowchart TD
   click rezervacni_smlouva "kroky/rezervacni-smlouva.md"
   click souhlasy_ucastniku_rizeni "kroky/souhlasy-ucastniku-rizeni.md"
   click stanoviska_a_souvisejici_povoleni "kroky/stanoviska-a-souvisejici-povoleni.md"
+  click stavbyvedouci_a_dozor "kroky/stavbyvedouci-a-dozor.md"
+  click stavebni_denik "kroky/stavebni-denik.md"
   click uverova_a_zastavni_smlouva "kroky/uverova-a-zastavni-smlouva.md"
   click voda_a_odpadni_vody "kroky/voda-a-odpadni-vody.md"
   click vyhledani_pozemku "kroky/vyhledani-pozemku.md"
+  click vytyceni_stavby "kroky/vytyceni-stavby.md"
   click zadost_o_kolaudaci "kroky/zadost-o-kolaudaci.md"
   click zadost_o_povoleni_stavby "kroky/zadost-o-povoleni-stavby.md"
+  click zajisteni_zhotovitele "kroky/zajisteni-zhotovitele.md"
   click zamer_a_pozadavky "kroky/zamer-a-pozadavky.md"
   click zamereni_a_geometricky_plan "kroky/zamereni-a-geometricky-plan.md"
   click zapis_do_katastru "kroky/zapis-do-katastru.md"
+  click zarizeni_staveniste "kroky/zarizeni-staveniste.md"
   click zavazna_stanoviska_dotcenych_organu "kroky/zavazna-stanoviska-dotcenych-organu.md"
   click zaverecna_kontrolni_prohlidka "kroky/zaverecna-kontrolni-prohlidka.md"
   click zkusebni_provoz "kroky/zkusebni-provoz.md"
