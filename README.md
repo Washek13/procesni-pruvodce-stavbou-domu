@@ -77,7 +77,6 @@ docs/kontrolni-seznam.md   vygenerované přehledy pro stavebníka (také regist
 skripty/generuj_diagram.py generátor diagramu a kontrola dat
 skripty/navaznosti.py      kontrola souladu vstupů, výstupů a závislostí
 skripty/kontrola_odkazu.py kontrola dostupnosti odkazů (URL), u e-Sbírky existence předpisu
-skripty/kontroly.sh        spustí všechny kontroly najednou
 skripty/generuj_web.py     generátor webové verze (šablona skripty/web_sablona.html)
 skripty/casova_osa.py      kritická cesta podle doby, celková doba a náklady -> docs/casova-osa.md
 skripty/generuj_seznamy.py přehledy pro stavebníka (kontrolní seznam, registr dokumentů, lhůty
@@ -233,7 +232,6 @@ python skripty/varianty.py --krok penb      # jak varianty mění jeden krok
 
 ```bash
 pip install -r requirements.txt
-skripty/kontroly.sh                           # všechny kontroly (--bez-site = bez odkazů)
 python skripty/generuj_diagram.py --kontrola  # formát, id, cykly + souhrn návazností
 python skripty/navaznosti.py                  # nesoulady vstupů/výstupů a nadbytečné hrany
 python skripty/navaznosti.py --podrobne       # i nerozpoznané položky a nevyužité výstupy

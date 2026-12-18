@@ -3,10 +3,12 @@
 #   1. validace kroků (generuj_diagram.py --kontrola --prisne),
 #   2. návaznosti vstupů a výstupů (navaznosti.py --prisne) a varianty (varianty.py --kontrola),
 #   3. testy skriptů (pytest),
-#   4. aktuálnost vygenerovaných souborů (DIAGRAM.md, docs/index.html, docs/casova-osa.md,
+#   4. dostupnost odkazů (kontrola_odkazu.py; selže jen na 404 / neexistujícím předpisu),
+#   5. aktuálnost vygenerovaných souborů (DIAGRAM.md, docs/index.html, docs/casova-osa.md,
 #      přehledy pro stavebníka z generuj_seznamy.py).
 # Použití: skripty/kontrola.sh            # vše
 #          skripty/kontrola.sh --bez-testu  # bez pytestu
+#          skripty/kontrola.sh --bez-odkazu # bez kontroly odkazů (offline)
 # Zastaralé vygenerované soubory opravíš: skripty/pushni.sh (přegeneruje a pushne).
 set -uo pipefail
 cd "$(git rev-parse --show-toplevel)"
@@ -21,9 +23,8 @@ krok() {
 krok "Validace kroků" python3 skripty/generuj_diagram.py --kontrola --prisne
 krok "Návaznosti" python3 skripty/navaznosti.py --prisne
 krok "Varianty" python3 skripty/varianty.py --kontrola
-if [ "${1:-}" != "--bez-testu" ]; then
-  krok "Testy skriptů" python3 -m pytest -q tests
-fi
+case " $* " in *" --bez-testu "*) ;; *) krok "Testy skriptů" python3 -m pytest -q tests ;; esac
+case " $* " in *" --bez-odkazu "*) ;; *) krok "Dostupnost odkazů" python3 skripty/kontrola_odkazu.py --cache 24 ;; esac
 
 echo "::group::Aktuálnost vygenerovaných souborů"
 GENEROVANE=(DIAGRAM.md docs/index.html docs/casova-osa.md docs/kontrolni-seznam.md

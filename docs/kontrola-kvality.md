@@ -46,7 +46,7 @@ jsou zapsané v sekci Nejistoty / Otevřené otázky jednotlivých kroků.
    před 30 dny § 196; předčasné užívání vlastní lhůtu nemá, od 2027 platí 30 dnů.
 
 ## Odkazy a skripty
-- Nový skript `skripty/kontrola_odkazu.py` (a `skripty/kontroly.sh`, který spouští všechny kontroly):
+- Nový skript `skripty/kontrola_odkazu.py` (zařazen do `skripty/kontrola.sh`, tedy i do kontroly na GitHubu):
   u e-Sbírky ověřuje přes API, že předpis s daným číslem existuje, ostatní URL stahuje.
   Výsledek první kontroly: 112 odkazů, 0 nefunkčních, 2 servery automatické klienty blokují
   (hzscr.gov.cz, sfzp.gov.cz – certifikát), v prohlížeči fungují.
