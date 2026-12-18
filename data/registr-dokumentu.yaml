@@ -1,0 +1,368 @@
+# Doplňující údaje k dokumentům ze slovníku dokumenty.yaml (kdo vydává, platnost).
+# Čte skripty/generuj_seznamy.py. Klíče musí odpovídat id v dokumenty.yaml.
+dokumenty:
+  pozadavky-na-pozemek:
+    vydava: "Stavebník sám (spolu s rodinou)"
+    platnost: "—"
+    zdroj: "krok zamer-a-pozadavky"
+  celkovy-rozpocet:
+    vydava: "Stavebník sám (rozpočet rozdělený na pozemek, přípojky, projekt, stavbu a rezervu)"
+    platnost: "—"
+    poznamka: "Rozpočet se průběžně upřesňuje; položkový rozpočet stavby vzniká až později (rozpocet-stavby)"
+    zdroj: "kroky zamer-a-pozadavky, rozpocet-stavby"
+  vyber-pozemku:
+    vydava: "Stavebník sám (podle nabídek realitních serverů, obcí, prodávajících)"
+    platnost: "—"
+    zdroj: "krok vyhledani-pozemku"
+  vypis-z-katastru:
+    vydava: "Katastrální úřad (nahlížení do katastru, dálkový přístup; správní poplatek za výpis podle položky 119 sazebníku)"
+    platnost: "Kroky pevnou dobu platnosti neuvádějí; stav v LV se mění (plomby, exekuce), proto ho před podpisem smlouvy i před vkladem zkontrolujte znovu"
+    poznamka: "Exekuce a omezení převodu hledejte v části D, zástavy a věcná břemena v části C"
+    zdroj: "kroky overeni-katastru, koupe-pozemku"
+  katastralni-mapa:
+    vydava: "Katastrální úřad (ČÚZK, nahlížení do katastru nemovitostí)"
+    platnost: "neuvedeno"
+    poznamka: "U nepřesné mapy může být třeba vytyčení hranic pozemků geodetem"
+    zdroj: "krok overeni-katastru"
+  vysledek-overeni-up:
+    vydava: "Stavebník sám z územního plánu (geoportál, web obce, pořizovatel); nejjistější je písemná předběžná informace stavebního úřadu nebo od 1. 1. 2027 pořizovatele ÚP (§ 174)"
+    platnost: "Odvozený podklad bez vlastní platnosti; vychází z platného ÚP, jehož změny je nutné sledovat"
+    zdroj: "krok overeni-uzemniho-planu"
+  vysledek-overeni-siti:
+    vydava: "Stavebník sám na základě informací vlastníků a provozovatelů sítí a vlastníka komunikace"
+    platnost: "neuvedeno"
+    poznamka: "Nejde o závazné vyjádření správců sítí pro žádost o povolení (to je vyjadreni-spravcu)"
+    zdroj: "krok overeni-siti-a-pristupu"
+  vysledek-proverky-rizik:
+    vydava: "Stavebník sám z veřejných map a podkladů (ZPF, záplavy, ochranná pásma, radon, příroda, les, archeologie)"
+    platnost: "—"
+    zdroj: "krok proverka-rizik-pozemku"
+  prislib-uveru-na-pozemek:
+    vydava: "Banka (poskytovatel úvěru)"
+    platnost: "neuvedeno"
+    poznamka: "Právně nezávazný předběžný souhlas; LTV se počítá z ocenění nemovitosti, ne z ceny; limity ČNB před podpisem znovu ověřte"
+    zdroj: "krok financovani-koupe"
+  uverova-smlouva-pozemek:
+    vydava: "Banka a stavebník (smluvní strany); zástavní smlouva k pozemku samostatně"
+    platnost: "Podle smlouvy; návrh smluvních podmínek úvěru na bydlení nesmí banka 14 dní změnit ani odvolat (§ 111 zák. 257/2016 Sb.)"
+    zdroj: "kroky uverova-a-zastavni-smlouva, financovani-koupe"
+  povoleni-deleni:
+    vydava: "Do 31. 12. 2026 stavební úřad (nestavební záměr, § 216–217 SZ); od 1. 1. 2027 se nevydává"
+    platnost: "Do 31. 12. 2026 platilo na dobu neurčitou (§ 217 odst. 4); od 2027 zrušeno"
+    poznamka: "Od 1. 1. 2027 dělení nepovoluje nikdo; pozemek se dělí geometrickým plánem a listinou zapsanou do katastru"
+    zdroj: "krok deleni-sceleni-pozemku"
+  gp-deleni:
+    vydava: "Zeměměřický inženýr (geodet) vyhotoví a ověří, katastrální úřad potvrdí (§ 85 vyhl. 357/2013 Sb.)"
+    platnost: "neuvedeno"
+    zdroj: "krok deleni-sceleni-pozemku"
+  rezervacni-smlouva:
+    vydava: "Kupující a prodávající (příp. realitní kancelář); smlouva o smlouvě budoucí s vlastníkem"
+    platnost: "Podle ujednání; smlouva o smlouvě budoucí v ujednané lhůtě, jinak do jednoho roku od vyzvání (§ 1785 OZ)"
+    poznamka: "Platba před uzavřením smlouvy je záloha; závdavek nebo odstupné ujednejte výslovně"
+    zdroj: "krok rezervacni-smlouva"
+  navrh-kupni-smlouvy:
+    vydava: "Prodávající, kupující, jejich advokát nebo realitní kancelář (případně vzor banky)"
+    platnost: "neuvedeno"
+    zdroj: "krok kupni-smlouva"
+  kupni-smlouva:
+    vydava: "Prodávající a kupující (smluvní strany), zpravidla s advokátem nebo notářem"
+    platnost: "Písemná forma na téže listině (§ 2128, § 560, § 561 OZ); vlastnictví vzniká až vkladem do katastru (§ 1105 OZ)"
+    poznamka: "Neověřené podpisy musí navrhovatel prokázat, jinak se řízení o vkladu do 30 dnů zastaví (§ 7 odst. 2 zák. 256/2013 Sb.)"
+    zdroj: "krok kupni-smlouva"
+  navrh-na-vklad:
+    vydava: "Kupující (účastník) podává katastrálnímu úřadu; poplatek 2 000 Kč (položka 120 sazebníku)"
+    platnost: "Právní účinky vkladu nastávají ke dni doručení návrhu katastru (§ 10); vklad nejdříve po 20 dnech od odeslání informace o zahájení řízení (§ 18 odst. 1)"
+    poznamka: "Zástavní právo banky je samostatný návrh se samostatným poplatkem"
+    zdroj: "kroky koupe-pozemku, kupni-smlouva"
+  vlastnictvi-pozemku:
+    vydava: "Katastrální úřad zápisem vkladu (listu vlastnictví)"
+    platnost: "neomezená (trvalý zápis vlastnického práva)"
+    zdroj: "krok koupe-pozemku"
+  volba-varianty-vody:
+    vydava: "Stavebník s projektantem (případně s hydrogeologem)"
+    platnost: "—"
+    poznamka: "Varianty: A vodovod, B studna; C kanalizace, D jímka, E/F domovní ČOV; srážkové vody vsak, akumulace, odvod"
+    zdroj: "kroky overeni-siti-a-pristupu, voda-a-odpadni-vody"
+  zadani-stavby:
+    vydava: "Stavebník sám (stavební program)"
+    platnost: "—"
+    zdroj: "krok zamer-a-zadani"
+  zpusob-realizace:
+    vydava: "Stavebník sám (generální dodavatel, dům na klíč, nebo svépomoc s dílčími dodavateli)"
+    platnost: "—"
+    poznamka: "I při svépomoci je nutný stavbyvedoucí (§ 159 odst. 2 SZ)"
+    zdroj: "kroky zamer-a-zadani, vyber-zhotovitele"
+  smlouva-s-projektantem:
+    vydava: "Stavebník a hlavní projektant (autorizovaná osoba podle zák. 360/1992 Sb.)"
+    platnost: "Podle smlouvy"
+    zdroj: "krok vyber-projektanta"
+  zamereni-pozemku:
+    vydava: "Geodet (odborně způsobilá osoba); jako geodetický podklad pro výstavbu ověřuje autorizovaný zeměměřický inženýr"
+    platnost: "neuvedeno"
+    zdroj: "krok zamereni-pozemku"
+  ig-pruzkum:
+    vydava: "Geolog / geotechnik (zpracovatel průzkumu)"
+    platnost: "neuvedeno"
+    zdroj: "krok geologicky-a-radonovy-pruzkum"
+  radonovy-index:
+    vydava: "Držitel povolení SÚJB ke stanovení radonového indexu pozemku"
+    platnost: "Doba platnosti není v zákoně ani vyhlášce stanovena; ověřte u projektanta nebo stavebního úřadu"
+    zdroj: "krok geologicky-a-radonovy-pruzkum"
+  hg-posudek:
+    vydava: "Hydrogeolog (osoba s odbornou způsobilostí podle zákona o geologických pracích)"
+    platnost: "neuvedeno"
+    poznamka: "Podklad pro projektanta a pro žádost o povolení k nakládání s vodami"
+    zdroj: "kroky hydrogeologicky-pruzkum, povoleni-nakladani-s-vodami"
+  studie:
+    vydava: "Projektant (autorizovaný architekt nebo inženýr)"
+    platnost: "—"
+    poznamka: "Stavební zákon studii nepředepisuje (není projektovou dokumentací podle § 157 SZ)"
+    zdroj: "krok architektonicka-studie"
+  energeticke-hodnoceni:
+    vydava: "Energetický specialista s oprávněním MPO (od 1. 1. 2027 Ministerstvo hospodářství)"
+    platnost: "Průkaz obecně 10 let od vyhotovení nebo do větší změny (§ 7a odst. 4 zák. 406/2000 Sb.); projektový PENB se později aktualizuje podle DPS a skutečného provedení"
+    poznamka: "Doklad splnění požadavků NZEB podle právního stavu ke dni právní moci povolení záměru"
+    zdroj: "kroky energeticke-hodnoceni-v-projektu, penb"
+  vyjadreni-spravcu:
+    vydava: "Vlastníci a správci technické a dopravní infrastruktury zapsaní v DTM (elektřina, plyn, voda, kanalizace, telekomunikace)"
+    platnost: "Zákon dobu platnosti neuvádí; platnost si správce stanoví ve vyjádření, hlídejte ji vůči podání žádosti. Lhůta pro vydání 30 dnů (do 31. 12. 2026 ve složitých případech 60), od 1. 1. 2027 30 dnů plus 15 u energetiky; nevydá-li se včas, považuje se za souhlasné bez podmínek"
+    poznamka: "Vyjádření je bezplatné (§ 168 písm. b)); bod 3.1 a 3.2 dokladové části DPP"
+    zdroj: "krok vyjadreni-spravcu-siti"
+  dtm:
+    vydava: "Digitální technická mapa kraje (správce DTM kraje); poskytnutí údajů projektantovi"
+    platnost: "neuvedeno"
+    poznamka: "Sítě nezapsané v DTM se od 1. 1. 2027 považují za neexistující (§ 193 odst. 4)"
+    zdroj: "krok vyjadreni-spravcu-siti"
+  dpp:
+    vydava: "Projektant (autorizovaná osoba) podle § 158 SZ a přílohy č. 1 vyhl. 131/2024 Sb.; vkládá se do EED přes Portál stavebníka"
+    platnost: "Dokumentaci zpracovanou podle dosavadních předpisů lze k žádosti přikládat do 3 let od účinnosti novely 215/2026 Sb. (čl. II bod 42)"
+    poznamka: "Vyhláška 131/2024 se k 1. 1. 2027 ruší, přechodně se podle ní dál postupuje (nejdéle do 31. 12. 2027)"
+    zdroj: "kroky dokumentace-pro-povoleni-stavby, zadost-o-povoleni-stavby"
+  rozpocet-stavby:
+    vydava: "Rozpočtář nebo projektant, případně zhotovitel (nabídkový rozpočet); stavebník ho schvaluje"
+    platnost: "neuvedeno"
+    poznamka: "Vždy zahrnout rezervu a náklady mimo dům (přípojky, studna, ČOV, oplocení, úpravy terénu)"
+    zdroj: "krok rozpocet-stavby"
+  dps:
+    vydava: "Projektant (vodítko příloha č. 9 vyhl. 131/2024 Sb.)"
+    platnost: "—"
+    poznamka: "U RD povinná jen při zahájení stavby do 31. 12. 2026; od 1. 1. 2027 nepovinná (novela 215/2026 Sb.), v praxi ale doporučená"
+    zdroj: "krok provadeci-dokumentace"
+  uverova-smlouva-stavba:
+    vydava: "Banka a stavebník (smluvní strany)"
+    platnost: "Schválení úvěru bývá časově omezené, hlídejte ho vůči termínu povolení; podmínky čerpání dle smlouvy"
+    poznamka: "Sjednat před podpisem smlouvy o dílo; banka potřebuje povolení záměru nejpozději k čerpání"
+    zdroj: "krok financovani-stavby"
+  nabidka-zhotovitele:
+    vydava: "Zhotovitel (stavební podnikatel s oprávněním ke stavební činnosti)"
+    platnost: "neuvedeno"
+    poznamka: "Nabídky srovnávejte nad stejným výkazem výměr"
+    zdroj: "krok vyber-zhotovitele"
+  smlouva-o-dilo:
+    vydava: "Stavebník a zhotovitel (smluvní strany), § 2586 a násl. a § 2623–2630 OZ"
+    platnost: "Podle smlouvy; skrytou vadu lze vytknout nejpozději do 5 let od převzetí stavby (§ 2629 odst. 1 OZ)"
+    zdroj: "kroky smlouva-o-dilo, provadeci-dokumentace"
+  smlouva-o-pripojeni:
+    vydava: "Distributor elektřiny (příp. plynu), provozovatel vodovodu a kanalizace; druhou stranou je stavebník"
+    platnost: "Podle smlouvy a podmínek distributora; doba platnosti smlouvy o připojení není v krocích ověřena. U elektřiny se návrh smlouvy přijímá do 30 dnů, jinak rezervace zaniká (§ 9 odst. 3)"
+    poznamka: "Není zákonnou přílohou žádosti o povolení stavby; záloha 50 % podílu na oprávněných nákladech (elektřina)"
+    zdroj: "kroky smlouvy-o-pripojeni, pripojka-elektro"
+  dotace:
+    vydava: "Stavebník sám ověřuje podle závazných pokynů SFŽP (žádosti posuzuje SFŽP)"
+    platnost: "Pokyny NZÚ RD platné od 28. 5. 2026; výstavba nových budov se nepodporuje (úzká výjimka jen pro nový dům na místě odstraněné stavby)"
+    zdroj: "krok dotace-nzu"
+  predbezna-informace:
+    vydava: "Stavební úřad, dotčený orgán, od 1. 1. 2027 i pořizovatel územního plánu (§ 174 SZ)"
+    platnost: "neuvedeno"
+    poznamka: "Poskytne se do 30 dnů"
+    zdroj: "kroky predbezna-informace, overeni-uzemniho-planu"
+  zavazna-stanoviska:
+    vydava: "Dotčené orgány (např. obecní úřad ORP – JES, HZS kraje, KHS, silniční správní úřad, památková péče)"
+    platnost: "Zákonná doba platnosti v krocích uvedena není; lhůta pro vydání 30 dnů, jinak fikce souhlasu bez podmínek (§ 178 odst. 1); souhlas s odnětím ze ZPF pozbývá platnosti po 3 letech, nestal-li se podkladem řízení (§ 10 odst. 7)"
+    poznamka: "Chybějící stanoviska si po podání žádosti může vyžádat stavební úřad sám, řízení se tím prodlouží; od 1. 1. 2028 vykonává pravomoc dotčených orgánů stavební úřad (§ 1b)"
+    zdroj: "kroky zavazna-stanoviska-dotcenych-organu, proverka-rizik-pozemku"
+  souhlasy-ucastniku:
+    vydava: "Účastníci řízení (vlastníci sousedních pozemků a staveb, obec, případně vlastník pozemku) – podepisují je sami"
+    platnost: "neuvedeno"
+    poznamka: "Souhlasy všech účastníků jsou podmínkou zrychleného řízení (povolení jako první úkon)"
+    zdroj: "krok souhlasy-ucastniku-rizeni"
+  povoleni-vody:
+    vydava: "Vodoprávní úřad obce s rozšířenou působností (§ 104 odst. 2 písm. c), § 106 VZ)"
+    platnost: "Povolení k nakládání pozbývá platnosti, nenabude-li do 3 let od jeho právní moci právní moci povolení záměru (§ 9 odst. 9 VZ); povolení k vypouštění z ČOV nejvýše 10 let (§ 9 odst. 2 VZ)"
+    poznamka: "ČOV do 50 EO s CE: od 1. 1. 2027 se vypouštění povoluje povolením záměru bez časového omezení a bez samostatného rozhodnutí"
+    zdroj: "kroky povoleni-nakladani-s-vodami, voda-a-odpadni-vody"
+  zadost-o-povoleni:
+    vydava: "Stavebník (nebo projektant na základě plné moci); podává se na formuláři, od 1. 1. 2027 elektronicky přes Portál stavebníka"
+    platnost: "—"
+    poznamka: "Správní poplatek 5 000 Kč za RD (položka 18 bod 1 písm. a)); bez dokumentace úřad žádost odloží"
+    zdroj: "krok zadost-o-povoleni-stavby"
+  podklady-rizeni:
+    vydava: "Stavební úřad (vyrozumění o zahájení řízení, vypořádání námitek); námitky podávají účastníci"
+    platnost: "—"
+    poznamka: "Námitky se uplatňují do 10 dnů od vyrozumění; po lhůtě se nepřihlíží (§ 190 odst. 1)"
+    zdroj: "krok povolovaci-rizeni"
+  povoleni-zameru:
+    vydava: "Stavební úřad (od 1. 1. 2028 územní pracoviště úřadu rozvoje území kraje)"
+    platnost: "2 roky od právní moci (úřad může stanovit až 7 let); zahájením stavby v době platnosti se prodlužuje na 10 let od právní moci; prodloužení lze žádat i opakovaně, vždy nejvýše o 2 roky (§ 198)"
+    poznamka: "Odvolání do 15 dnů; u jednoduché stavby úřad rozhoduje do 30 dnů; od 1. 1. 2027 při nečinnosti osvědčení o povolení uplynutím lhůty (§ 212a)"
+    zdroj: "kroky povoleni-zameru, oznameni-zahajeni-stavby"
+  overena-dpp:
+    vydava: "Stavební úřad (oznámení o ověření dokumentace po právní moci povolení, uložení v EED)"
+    platnost: "Navazuje na povolení záměru (2 roky, po zahájení stavby 10 let od právní moci); vlastník ji uchovává po celou dobu trvání stavby (§ 167)"
+    zdroj: "kroky povoleni-zameru, dokumentace-skutecneho-provedeni"
+  stitek:
+    vydava: "Stavební úřad (zasílá po právní moci spolu s oznámením o ověření dokumentace, § 197 odst. 3)"
+    platnost: "Vyvěšuje se u vstupu na staveniště do dokončení stavby, popř. do kolaudačního rozhodnutí"
+    poznamka: "Při prodloužení platnosti povolení dostane stavebník nový štítek (§ 199)"
+    zdroj: "kroky oznameni-zahajeni-stavby, povoleni-zameru"
+  zmena-povoleni:
+    vydava: "Úřad, který stavbu povolil (stavební úřad)"
+    platnost: "neuvedeno"
+    poznamka: "Změnu realizujte až po jejím povolení; nepodstatné odchylky se řeší až při kolaudaci"
+    zdroj: "krok zmena-povoleni"
+  stavbyvedouci:
+    vydava: "Autorizovaná osoba (ČKAIT nebo ČKA) – stavbyvedoucí; stavebník s ním uzavírá smlouvu, zejména při svépomoci"
+    platnost: "Po dobu provádění stavby (smluvně)"
+    poznamka: "Odborné vedení stavby je povinné i při svépomoci (§ 159 odst. 2 SZ)"
+    zdroj: "krok stavbyvedouci-a-dozor"
+  oznameni-zahajeni:
+    vydava: "Stavebník (podává stavebnímu úřadu)"
+    platnost: "Stavbu je nutné zahájit v době platnosti povolení (2 roky od právní moci)"
+    zdroj: "krok oznameni-zahajeni-stavby"
+  stavebni-denik:
+    vydava: "Zhotovitel vede od předání staveniště do dokončení stavby (v českém jazyce), poté předá originál stavebníkovi"
+    platnost: "Vlastník ho uchovává 10 let od právní moci kolaudačního rozhodnutí (§ 167)"
+    zdroj: "krok stavebni-denik"
+  predani-staveniste:
+    vydava: "Stavebník předává, zhotovitel přejímá (zápis ve stavebním deníku)"
+    platnost: "—"
+    zdroj: "krok zarizeni-staveniste"
+  vytyceni:
+    vydava: "Geodet; dokumentaci o vytyčení musí ověřit autorizovaný zeměměřický inženýr (zajišťuje zhotovitel)"
+    platnost: "neuvedeno"
+    zdroj: "krok vytyceni-stavby"
+  provedena-stavba:
+    vydava: "Zhotovitel (stavbyvedoucí) – provádí a zapisuje do stavebního deníku"
+    platnost: "—"
+    zdroj: "krok provedeni-stavby"
+  kontrolni-prohlidka:
+    vydava: "Stavební úřad (protokol o prohlídce)"
+    platnost: "—"
+    poznamka: "Jen pokud povolení kontrolní prohlídky stanoví; stavební úřad může kontrolovat i z vlastního podnětu (§ 292)"
+    zdroj: "krok kontrolni-prohlidky-stavby"
+  pripojka-elektro:
+    vydava: "Distributor elektřiny (přípojka NN, osazení elektroměru); přívod do domu a rozvaděč zajišťuje stavebník"
+    platnost: "Výchozí revize u PRE (formulář F3) platí 3 měsíce"
+    zdroj: "krok pripojka-elektro"
+  pripojka-plyn:
+    vydava: "Distributor plynu (smlouva o připojení, osazení plynoměru); přípojku staví odborná firma na náklady stavebníka"
+    platnost: "neuvedeno"
+    zdroj: "krok pripojka-plynu"
+  pripojka-voda:
+    vydava: "Provozovatel vodovodu (vodoměr); u studny vodoprávní úřad (povolení k odběru)"
+    platnost: "Povolení k odběru z vlastní studny: podle povolení; viz povoleni-vody"
+    zdroj: "kroky pripojky-vody-a-kanalizace, povoleni-nakladani-s-vodami"
+  pripojka-kanal:
+    vydava: "Provozovatel kanalizace (kontrola před zásypem); jímka nebo ČOV podle povolení vodoprávního úřadu a stavebního úřadu"
+    platnost: "Povolení k vypouštění z ČOV bez CE nebo nad 50 EO nejvýše 10 let; ČOV do 50 EO s CE bez časového omezení, ale technická revize do 6 měsíců a pak každé 2 roky (od 2027)"
+    zdroj: "kroky pripojky-vody-a-kanalizace, voda-a-odpadni-vody, povoleni-nakladani-s-vodami"
+  dokoncena-stavba:
+    vydava: "Zhotovitel dokončí a zapíše do stavebního deníku (u svépomoci stavebník)"
+    platnost: "—"
+    zdroj: "krok dokonceni-stavby"
+  predavaci-protokol:
+    vydava: "Zhotovitel a stavebník (smluvní dokument podle smlouvy o dílo)"
+    platnost: "—"
+    poznamka: "Obsahuje soupis vad a nedodělků; stavební zákon ho nepředepisuje. Záruční a vytýkací lhůty běží od převzetí (§ 2629 OZ)"
+    zdroj: "kroky dokonceni-stavby, smlouva-o-dilo"
+  seznam-odchylek:
+    vydava: "Zhotovitel a stavbyvedoucí vedou evidenci; stavebník předkládá; posoudí je stavební úřad až při kolaudaci"
+    platnost: "—"
+    zdroj: "krok dokonceni-stavby"
+  doklady-vyrobku:
+    vydava: "Výrobce (prohlášení o vlastnostech výrobků, certifikáty), předává je zhotovitel"
+    platnost: "neuvedeno"
+    zdroj: "kroky dokonceni-stavby, provedeni-stavby"
+  doklady-odpady:
+    vydava: "Oprávněná osoba přebírající odpad a zeminu (smlouva a evidence); původce je stavebník (i nepodnikající)"
+    platnost: "neuvedeno"
+    poznamka: "Smlouvu uzavřít před vznikem odpadu (zák. 541/2020 Sb.); není povinnou přílohou kolaudace, ale kontrolovanou povinností"
+    zdroj: "kroky zarizeni-staveniste, stanoviska-a-souvisejici-povoleni"
+  revize:
+    vydava: "Revizní technik s příslušným oprávněním (elektro, plyn, spalinová cesta), zhotovitel (tlakové zkoušky, vodotěsnost)"
+    platnost: "Elektro u PRE formulář F3 3 měsíce; technická revize ČOV do 50 EO s CE do 6 měsíců od zprovoznění a pak každé 2 roky; jinak neuvedeno"
+    poznamka: "Provedení a vyhodnocení zkoušek zajišťuje zhotovitel (§ 163 odst. 1 písm. f)"
+    zdroj: "kroky revize-a-zkousky, pripojka-elektro, voda-a-odpadni-vody"
+  penb:
+    vydava: "Energetický specialista s oprávněním MPO (od 1. 1. 2027 Ministerstvo hospodářství)"
+    platnost: "10 let od vyhotovení, nebo do větší změny či změny způsobu vytápění, chlazení, přípravy TV (§ 7a odst. 4 zák. 406/2000 Sb.)"
+    poznamka: "Zpracovává se podle skutečného provedení, dokládá se k žádosti o kolaudaci (§ 232 odst. 2 písm. h)"
+    zdroj: "kroky penb, energeticke-hodnoceni-v-projektu"
+  gp-budova:
+    vydava: "Autorizovaný zeměměřický inženýr vyhotoví, katastrální úřad potvrdí"
+    platnost: "neuvedeno"
+    poznamka: "Číslo GP se uvádí v žádosti o kolaudaci (§ 232 odst. 2 písm. c); přesná lhůta potvrzení katastrem není v předpisech"
+    zdroj: "kroky zamereni-a-geometricky-plan, zapis-do-katastru"
+  definicni-bod:
+    vydava: "Stavební úřad zapisuje údaje o stavbě do RÚIAN, adresní místo zapisuje obec; polohu určuje geodet"
+    platnost: "neomezená (údaj o poloze budovy)"
+    zdroj: "krok zamereni-a-geometricky-plan"
+  dtm-zaznam:
+    vydava: "Editor DTM kraje (vlastník nebo provozovatel sítě; u budovy stavebník podle § 4b odst. 9 zák. 200/1994 Sb.)"
+    platnost: "neomezená (trvalý záznam o zápisu změn)"
+    poznamka: "Není totéž co geometrický plán; od 1. 1. 2027 je podkladem dokumentace zaměření dokončené stavby"
+    zdroj: "krok zamereni-a-geometricky-plan"
+  dsps:
+    vydava: "Projektant a zhotovitel (vyznačení odchylek), zaměření dokončené stavby autorizovaný zeměměřický inženýr; stavebník předkládá"
+    platnost: "Vlastník stavby ji uchovává po celou dobu trvání stavby (§ 167 odst. 1 písm. d)"
+    poznamka: "Samostatná DSPS není podle SZ příloha kolaudace; dokládá se DPP s vyznačením nepodstatných odchylek (§ 232 odst. 2 písm. a), pasport stavby jen když se dokumentace nedochovala (§ 245)"
+    zdroj: "krok dokumentace-skutecneho-provedeni"
+  doklady-pripojeni:
+    vydava: "Distributoři a provozovatelé sítí, obec, příslušné úřady (podle podmínek povolení)"
+    platnost: "neuvedeno"
+    zdroj: "krok stanoviska-a-souvisejici-povoleni"
+  zkusebni-provoz:
+    vydava: "Stavební úřad nebo autorizovaný inspektor povolí či nařídí; vyhodnocení zpracovává stavebník, zhotovitel nebo odborná osoba"
+    platnost: "Doba trvání stanovená v rozhodnutí, nejvýše 3 roky (§ 238)"
+    poznamka: "U RD výjimečný (např. domovní ČOV, je-li podmínkou povolení)"
+    zdroj: "krok zkusebni-provoz"
+  smlouva-ai:
+    vydava: "Stavebník (nebo vlastník stavby) a autorizovaný inspektor, písemná smlouva o úplatě (§ 283 odst. 1)"
+    platnost: "Podle smlouvy"
+    poznamka: "Inspektor se nesmí podílet na přípravě ani provádění stavby (§ 283 odst. 4)"
+    zdroj: "krok kolaudace-autorizovanym-inspektorem"
+  posudek-ai:
+    vydava: "Autorizovaný inspektor (§ 284 odst. 1 a 2)"
+    platnost: "neuvedeno"
+    poznamka: "Úřad pak může upustit od prohlídky (§ 234 odst. 2); nelze vydat pro stavby vodních děl (§ 284 odst. 6)"
+    zdroj: "kroky kolaudace-autorizovanym-inspektorem, zadost-o-kolaudaci"
+  zadost-o-kolaudaci:
+    vydava: "Stavebník nebo vlastník stavby (podává stavebnímu úřadu nebo od 1. 12. 2026 autorizovanému inspektorovi)"
+    platnost: "—"
+    poznamka: "Poplatek 1 000 Kč (jednoduchá stavba) nebo 2 000 Kč; povinné součásti lze doložit nejpozději k závěrečné kontrolní prohlídce"
+    zdroj: "krok zadost-o-kolaudaci"
+  zaverecna-prohlidka:
+    vydava: "Stavební úřad nebo autorizovaný inspektor"
+    platnost: "—"
+    poznamka: "Provede se do 15 dnů od úplné žádosti, účastníci se vyrozumí nejméně 5 dnů předem (§ 234 odst. 1)"
+    zdroj: "krok zaverecna-kontrolni-prohlidka"
+  cislo-popisne:
+    vydava: "Obecní úřad přidělí na výzvu stavebního úřadu nebo autorizovaného inspektora (§ 31a zák. 128/2000 Sb., § 246 SZ)"
+    platnost: "neomezená"
+    poznamka: "Vlastník je povinen označit budovu přidělenými čísly na svůj náklad (§ 32); číslo musí být přiděleno před zápisem budovy do katastru"
+    zdroj: "kroky zamereni-a-geometricky-plan, zaverecna-kontrolni-prohlidka, zapis-do-katastru"
+  kolaudacni-rozhodnuti:
+    vydava: "Stavební úřad (od 1. 1. 2028 územní pracoviště úřadu rozvoje území kraje) nebo autorizovaný inspektor"
+    platnost: "neomezená (povoluje užívání stavby k určenému účelu); odvolání nemá odkladný účinek (§ 235 odst. 6)"
+    poznamka: "Lhůta: do 15 dnů od závěrečné prohlídky, bez prohlídky do 15 dnů od podání žádosti (§ 235)"
+    zdroj: "kroky kolaudacni-rozhodnuti, zadost-o-kolaudaci"
+  predcasne-uzivani:
+    vydava: "Stavební úřad nebo autorizovaný inspektor (rozhodnutí prvním úkonem v řízení)"
+    platnost: "Doba stanovená v rozhodnutí, nejdéle 3 roky, prodlužovat lze opakovaně, celkem nejvýše 3 roky (§ 238); po podání žádosti o kolaudaci trvá do vykonatelnosti kolaudačního rozhodnutí (§ 236 odst. 7)"
+    poznamka: "Poplatek 1 000 Kč (jednoduchá stavba) nebo 2 000 Kč, za prodloužení 2 000 Kč"
+    zdroj: "krok predcasne-uzivani"
+  zapis-budovy:
+    vydava: "Katastrální úřad (zápis jiných údajů na ohlášení vlastníka, § 28–32 zák. 256/2013 Sb.)"
+    platnost: "neomezená (trvalý zápis)"
+    poznamka: "Vlastník ohlásí do 30 dnů od vzniku změny, katastr zapíše do 30 dnů od doručení; správní poplatek se neplatí"
+    zdroj: "krok zapis-do-katastru"

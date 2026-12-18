@@ -1,0 +1,629 @@
+# Zákonné a smluvní lhůty, které stavebník hlídá. Čte skripty/generuj_seznamy.py.
+# Řazeno podle fází (pozemek, priprava, povoleni, realizace, dokonceni) a v nich podle postupu.
+# Zdroj: texty kroků v kroky/*.md a jejich uvedené zdroje; stav k 18. 12. 2026 (novela 215/2026 Sb.).
+lhuty:
+  # ===== pozemek =====
+  - co: "Výhrada zpětné koupě u nemovitosti bez ujednání lhůty (obec často klade podmínku lhůty k zahájení stavby)"
+    lhuta: "10 let"
+    kdo: "kupující / prodávající"
+    krok: vyhledani-pozemku
+    paragraf: "§ 2135, § 2137 OZ"
+    url: "https://e-sbirka.gov.cz/sb/2012/89"
+    poznamka: "Platí bez ujednání jiné lhůty; konkrétní podmínky obce (lhůta k zahájení stavby, předkupní právo) si ověřit ve smlouvě."
+
+  - co: "Smlouva o smlouvě budoucí – uzavření budoucí smlouvy po vyzvání"
+    lhuta: "v ujednané lhůtě, jinak do 1 roku"
+    kdo: "zavázaná strana; oprávněná strana musí vyzvat včas, jinak povinnost zaniká"
+    krok: rezervacni-smlouva
+    paragraf: "§ 1785, § 1788 OZ"
+    url: "https://e-sbirka.gov.cz/sb/2012/89"
+
+  - co: "Souhlas vlastníka komunikace k připojení pozemku (sjezd)"
+    lhuta: "30 dnů; nereaguje-li vlastník, platí, že s připojením souhlasí"
+    kdo: "vlastník komunikace"
+    krok: overeni-siti-a-pristupu
+    paragraf: "§ 10 odst. 4 a 5 zákona 13/1997 Sb."
+    url: "https://e-sbirka.gov.cz/sb/1997/13"
+
+  - co: "Písemné ověření (předběžná informace) k územnímu plánu a podmínkám území"
+    lhuta: "30 dnů od žádosti"
+    kdo: "stavební úřad / dotčený orgán"
+    krok: overeni-uzemniho-planu
+    paragraf: "§ 174 SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+    poznamka: "Od 1. 1. 2027 nové znění § 174 (konzultace a předběžné informace, novela 215/2026 Sb.); délka lhůty v textu kroku beze změny."
+
+  - co: "Vytknutí právní vady pozemku (práva z vadného plnění)"
+    lhuta: "bez zbytečného odkladu, nejpozději do 6 měsíců od převzetí"
+    kdo: "kupující"
+    krok: overeni-katastru
+    paragraf: "§ 1921 odst. 1 OZ"
+    url: "https://e-sbirka.gov.cz/sb/2012/89"
+
+  - co: "Doba na rozmyšlenou u úvěru na bydlení – banka nesmí návrh smluvních podmínek změnit ani odvolat"
+    lhuta: "14 dní (spotřebitel může návrh přijmout do 14 dnů)"
+    kdo: "banka / spotřebitel"
+    krok: uverova-a-zastavni-smlouva
+    paragraf: "§ 111 zákona 257/2016 Sb."
+    url: "https://e-sbirka.gov.cz/sb/2016/257"
+    poznamka: "Kroky financovani-koupe a financovani-stavby uvádějí totéž. Není to 7 dnů; právo odstoupit do 14 dnů (§ 118) se týká jen úvěrů jiných než na bydlení."
+
+  - co: "Podpisy na vkladové listině – prokázání pravosti, jinak se řízení zastaví"
+    lhuta: "30 dnů od podání návrhu na vklad"
+    kdo: "navrhovatel"
+    krok: kupni-smlouva
+    paragraf: "§ 7 odst. 2 zákona 256/2013 Sb."
+    url: "https://e-sbirka.gov.cz/sb/2013/256"
+    poznamka: "Prakticky ověřené podpisy nebo podpis před advokátem/notářem."
+
+  - co: "Povolení vkladu vlastnického práva do katastru"
+    lhuta: "nejdříve po uplynutí 20 dnů od odeslání informace o zahájení řízení"
+    kdo: "katastrální úřad"
+    krok: koupe-pozemku
+    paragraf: "§ 18 odst. 1 zákona 256/2013 Sb."
+    url: "https://e-sbirka.gov.cz/sb/2013/256"
+    poznamka: "Nejde o 20 dnů od podání. Pevná lhůta pro samotné rozhodnutí o vkladu v zákoně není; uváděných cca 30 dnů je praxe ČÚZK a nelze ji z právních předpisů ověřit. Na tuto lhůtu se váže čerpání úvěru (kroky kupni-smlouva, uverova-a-zastavni-smlouva)."
+
+  - co: "Žaloba proti zamítnutí návrhu na vklad"
+    lhuta: "30 dnů od doručení rozhodnutí"
+    kdo: "navrhovatel"
+    krok: koupe-pozemku
+    paragraf: "§ 18 odst. 5 zákona 256/2013 Sb."
+    url: "https://e-sbirka.gov.cz/sb/2013/256"
+
+  - co: "Přiznání k dani z nemovitých věcí po nabytí pozemku (vklad s právními účinky v roce X)"
+    lhuta: "do 31. 1. následujícího roku (X+1); nebylo-li do 31. 12. o vkladu rozhodnuto, do konce 3. měsíce po měsíci zápisu vkladu"
+    kdo: "vlastník (poplatník)"
+    krok: koupe-pozemku
+    paragraf: "§ 13a odst. 1 a 11 zákona 338/1992 Sb."
+    url: "https://e-sbirka.gov.cz/sb/1992/338"
+    poznamka: "Novému vlastníkovi vzniká daň od následujícího zdaňovacího období (§ 12c). Daň z nabytí nemovitých věcí se neplatí (zrušena zákonem 386/2020 Sb.), takže přiznání k ní se nepodává."
+
+  - co: "Zástavní právo a budoucí zástava pro banku – vklad zástavního práva a návaznost čerpání úvěru"
+    lhuta: "nejdříve po 20 dnech od odeslání informace o zahájení vkladového řízení"
+    kdo: "katastrální úřad / banka"
+    krok: uverova-a-zastavni-smlouva
+    paragraf: "§ 18 odst. 1 zákona 256/2013 Sb."
+    url: "https://e-sbirka.gov.cz/sb/2013/256"
+    poznamka: "Lhůty bank na čerpání bývají navázané na podání návrhu na vklad (interní podmínky banky, v textu neověřeno)."
+
+  - co: "Odvod za odnětí zemědělské půdy – doručení kopie povolení orgánu ochrany ZPF"
+    lhuta: "do 6 měsíců od právní moci povolení"
+    kdo: "stavebník"
+    krok: proverka-rizik-pozemku
+    paragraf: "§ 11 odst. 4 zákona 334/1992 Sb."
+    url: "https://e-sbirka.gov.cz/sb/1992/334"
+
+  - co: "Odvod za odnětí zemědělské půdy – oznámení zahájení realizace záměru"
+    lhuta: "nejpozději 15 dnů předem"
+    kdo: "stavebník"
+    krok: proverka-rizik-pozemku
+    paragraf: "§ 11 odst. 4 zákona 334/1992 Sb."
+    url: "https://e-sbirka.gov.cz/sb/1992/334"
+
+  - co: "Splatnost odvodu za trvalé odnětí zemědělské půdy"
+    lhuta: "30. den od právní moci rozhodnutí o odvodu"
+    kdo: "stavebník"
+    krok: proverka-rizik-pozemku
+    paragraf: "§ 12 odst. 1 zákona 334/1992 Sb."
+    url: "https://e-sbirka.gov.cz/sb/1992/334"
+    poznamka: "Odvod do 100 Kč se neplatí (§ 12 odst. 3)."
+
+  - co: "Platnost souhlasu s odnětím zemědělské půdy, nestal-li se podkladem řízení"
+    lhuta: "3 roky"
+    kdo: "stavebník"
+    krok: proverka-rizik-pozemku
+    paragraf: "§ 10 odst. 7 zákona 334/1992 Sb."
+    url: "https://e-sbirka.gov.cz/sb/1992/334"
+    poznamka: "Od 1. 1. 2027 souhlas vydává stavební úřad v rozhodnutí o povolení záměru (§ 9 odst. 9, § 17c)."
+
+  # ===== priprava =====
+  - co: "Předběžná informace o záměru (informace o podmínkách území a dotčených orgánech)"
+    lhuta: "30 dnů od žádosti"
+    kdo: "stavební úřad"
+    krok: zamer-a-zadani
+    paragraf: "§ 174 SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+    poznamka: "Totéž v krocích architektonicka-studie a overeni-uzemniho-planu; od 1. 1. 2027 nové znění § 174 (novela 215/2026 Sb.), délka lhůty v textu beze změny."
+
+  - co: "Vyjádření vlastníka technické a dopravní infrastruktury (správce sítí)"
+    lhuta: "do 31. 12. 2026: 30 dnů, ve zvlášť složitých případech 60 dnů od doručení úplné žádosti; od 1. 1. 2027: 30 dnů, u energetické infrastruktury prodloužitelné o 15 dnů; nevydá-li vyjádření včas, považuje se za souhlasné a bez podmínek"
+    kdo: "vlastník / správce infrastruktury"
+    krok: vyjadreni-spravcu-siti
+    paragraf: "§ 181 odst. 1 a 5 SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+    poznamka: "Znění podle novely 215/2026 Sb. (od 1. 1. 2027; lhůty podle § 181 odst. 5 začínají běžet nejdříve od 1. 1. 2027, již prodloužené lhůty platí dál). Při mlčení doložit doručení žádosti a uplynutí lhůty."
+
+  - co: "Platnost vyjádření správce sítě"
+    lhuta: "zákonem neurčena; řídí se obsahem vyjádření"
+    kdo: "stavebník (hlídá dobu uvedenou ve vyjádření)"
+    krok: vyjadreni-spravcu-siti
+    paragraf: "§ 180, § 181 SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+    poznamka: "Zákon dobu platnosti neuvádí, praktickou platnost si správci stanoví sami; ověřit v každém vyjádření."
+
+  - co: "Závazné stanovisko / vyjádření dotčeného orgánu – vytknutí vad žádosti"
+    lhuta: "10 dnů; po dobu odstraňování vad lhůta neběží, po odstranění začíná běžet nová"
+    kdo: "dotčený orgán"
+    krok: zavazna-stanoviska-dotcenych-organu
+    paragraf: "§ 177 odst. 2 a 3 SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+
+  - co: "Závazné stanovisko / vyjádření dotčeného orgánu"
+    lhuta: "30 dnů od doručení žádosti nebo od vyžádání stavebním úřadem; od 1. 1. 2027 nelze prodloužit; po marném uplynutí platí souhlasné stanovisko bez podmínek (fikce)"
+    kdo: "dotčený orgán"
+    krok: zavazna-stanoviska-dotcenych-organu
+    paragraf: "§ 178 odst. 1 a 3 SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+    poznamka: "Fikce neplatí u závazného stanoviska EIA (§ 178 odst. 4 písm. a)); v roce 2027 i pro JES vydané místo stanoviska EIA či vybraných úkonů ochrany přírody. Nadřízený orgán může vydat nové stanovisko jen do právní moci povolení (§ 179)."
+
+  - co: "Jednotné environmentální stanovisko (JES)"
+    lhuta: "60 dnů, prodloužitelná o 30 dnů"
+    kdo: "obecní úřad ORP / krajský úřad"
+    krok: zavazna-stanoviska-dotcenych-organu
+    paragraf: "§ 5 zákona 148/2023 Sb."
+    url: "https://e-sbirka.gov.cz/sb/2023/148"
+    poznamka: "Platí v roce 2027 do 31. 12. 2027 (stanoviska obstarává stavebník jako dosud). Vztah k 30denní lhůtě § 178 SZ primární text výslovně neřeší (otevřená otázka v kroku)."
+
+  - co: "Platnost jednotného environmentálního stanoviska (JES) a koordinovaného závazného stanoviska"
+    lhuta: "5 let"
+    kdo: "stavebník"
+    krok: zavazna-stanoviska-dotcenych-organu
+    paragraf: "zákon 148/2023 Sb.; § 176 SZ (dosavadní znění)"
+    url: "https://e-sbirka.gov.cz/sb/2023/148"
+
+  - co: "Žádost o připojení k elektrické síti – vyzvání k doplnění a předložení návrhu smlouvy o připojení (NN)"
+    lhuta: "výzva k doplnění do 15 dnů; návrh smlouvy do 15 pracovních dnů od podání úplné žádosti"
+    kdo: "provozovatel distribuční soustavy"
+    krok: smlouvy-o-pripojeni
+    paragraf: "§ 8 odst. 2, § 9 vyhl. 16/2016 Sb."
+    url: "https://e-sbirka.gov.cz/sb/2016/16"
+    poznamka: "Praxe distributorů (ČEZ, EG.D, PRE) uvádí u zcela nového odběru 5-19 měsíců celkem (krok pripojka-elektro); interní lhůty portálů nebyly ověřeny."
+
+  - co: "Přijetí návrhu smlouvy o připojení k elektřině"
+    lhuta: "30 dnů (NN) / 60 dnů (VN a výše) od předložení návrhu, jinak rezervace zaniká"
+    kdo: "žadatel (stavebník)"
+    krok: smlouvy-o-pripojeni
+    paragraf: "§ 9 odst. 2-3 vyhl. 16/2016 Sb."
+    url: "https://e-sbirka.gov.cz/sb/2016/16"
+
+  - co: "Záloha 50 % podílu na oprávněných nákladech připojení k elektřině"
+    lhuta: "do 15 dnů od uzavření smlouvy o připojení"
+    kdo: "žadatel (stavebník)"
+    krok: smlouvy-o-pripojeni
+    paragraf: "§ 12 odst. 6 vyhl. 16/2016 Sb."
+    url: "https://e-sbirka.gov.cz/sb/2016/16"
+    poznamka: "Poplatky se neřeší jinde než v odhadech; záloha uvedena jen kvůli lhůtě platby."
+
+  - co: "Rezervace příkonu – uzavření smlouvy o distribuci (službě)"
+    lhuta: "do 48 měsíců od sjednaného termínu připojení, jinak rezervace zaniká"
+    kdo: "žadatel (stavebník)"
+    krok: smlouvy-o-pripojeni
+    paragraf: "§ 10 odst. 1 vyhl. 16/2016 Sb."
+    url: "https://e-sbirka.gov.cz/sb/2016/16"
+
+  - co: "Žádost o připojení k plynu – výzva k doplnění a předložení návrhu smlouvy o připojení"
+    lhuta: "výzva k doplnění do 14 dnů; návrh smlouvy do 30 kalendářních dnů od úplné žádosti"
+    kdo: "provozovatel distribuční soustavy"
+    krok: pripojka-plynu
+    paragraf: "§ 5 odst. 2 a 3 vyhl. 62/2011 Sb."
+    url: "https://e-sbirka.gov.cz/sb/2011/62"
+
+  - co: "Závaznost návrhu smlouvy o připojení k plynu (kapacita vyhrazena)"
+    lhuta: "12 měsíců"
+    kdo: "žadatel (stavebník) – rozhodnout o přijetí; distributor drží kapacitu"
+    krok: pripojka-plynu
+    paragraf: "§ 5 odst. 3 a 7 vyhl. 62/2011 Sb."
+    url: "https://e-sbirka.gov.cz/sb/2011/62"
+    poznamka: "Totéž v kroku smlouvy-o-pripojeni."
+
+  - co: "Zjištění skrytých vad projektové dokumentace – vytknutí vad"
+    lhuta: "nejpozději do 5 let od převzetí"
+    kdo: "objednatel (stavebník)"
+    krok: vyber-projektanta
+    paragraf: "§ 2629 odst. 1 OZ"
+    url: "https://e-sbirka.gov.cz/sb/2012/89"
+
+  - co: "Přechodné použití dokumentace zpracované podle dosavadních předpisů k žádosti o povolení"
+    lhuta: "3 roky od účinnosti novely 215/2026 Sb. (přibližně do konce roku 2029)"
+    kdo: "stavebník"
+    krok: dokumentace-pro-povoleni-stavby
+    paragraf: "čl. II bod 42 zákona 215/2026 Sb."
+    url: "https://e-sbirka.gov.cz/sb/2026/215"
+    poznamka: "Počátek lhůty: čl. II nabyl účinnosti dříve než zbytek zákona, ale lhůta se počítá ode dne nabytí účinnosti zákona; krok to chápe jako 1. 1. 2027. Totéž ve krocích zadost-o-povoleni-stavby, smlouvy-o-pripojeni, vyjadreni-spravcu-siti."
+
+  - co: "Evidence geologických prací u České geologické služby (organizace, ne stavebník)"
+    lhuta: "nejméně 30 dnů před zahájením prací (a nejméně 15 dnů předem oznámení obci)"
+    kdo: "organizace provádějící průzkum"
+    krok: geologicky-a-radonovy-pruzkum
+    paragraf: "§ 7 odst. 1, § 9a odst. 3 zákona 62/1988 Sb."
+    url: "https://e-sbirka.gov.cz/sb/1988/62"
+    poznamka: "Stavebník jen hlídá, že to zhotovitel průzkumu udělal. Doba platnosti protokolu o radonovém indexu není stanovena."
+
+  - co: "Příspěvek na úvěr z programu NZÚ (RD26+) – uzavření smlouvy o úvěru s bankou"
+    lhuta: "do 12 měsíců od Rozhodnutí ministra"
+    kdo: "žadatel"
+    krok: dotace-nzu
+    paragraf: "čl. 2.3 písm. n) pokynů RD26+"
+    url: "https://sfzp.gov.cz/files/documents/storage/2026/05/29/1780055187_2026-05-27_NZÚ-RD26+.pdf"
+    poznamka: "Pro novostavbu na zelené louce program nepodporuje (jen renovace) – lhůta je zde uvedena kvůli úplnosti."
+
+  - co: "Odpočet úroků z hypotéky u výstavby – zahájení výstavby po nabytí pozemku"
+    lhuta: "výstavba musí být zahájena do 4 let od nabytí pozemku, jinak nárok zaniká a dosud uplatněné odpočty se doplatí"
+    kdo: "stavebník (poplatník daně z příjmů)"
+    krok: financovani-stavby
+    paragraf: "§ 15 odst. 4 zákona 586/1992 Sb."
+    url: "https://e-sbirka.gov.cz/sb/1992/586"
+
+  - co: "Stavební spoření – vyplacení záloh státní podpory / čekací doba na úvěr"
+    lhuta: "zálohy: 6 let bez nakládání s uspořenou částkou, nebo do 6 let uzavřít úvěr; čekací doba na úvěr min. 24 měsíců od počátku spoření"
+    kdo: "účastník stavebního spoření"
+    krok: financovani-stavby
+    paragraf: "§ 12 odst. 2, § 5 odst. 4 zákona 96/1993 Sb."
+    url: "https://e-sbirka.gov.cz/sb/1993/96"
+    poznamka: "Změna podpory pro 2027 v primárních zdrojích nenalezena (text kroku)."
+
+  - co: "Odstoupení od smlouvy o dílo uzavřené mimo obchodní prostory nebo na dálku (spotřebitel)"
+    lhuta: "14 dnů"
+    kdo: "stavebník (spotřebitel)"
+    krok: smlouva-o-dilo
+    paragraf: "§ 1829 odst. 1 OZ"
+    url: "https://e-sbirka.gov.cz/sb/2012/89"
+    poznamka: "Při jednání v kanceláři zhotovitele toto zákonné právo nevzniká; použití u smlouvy o dílo na dům zvažte individuálně (text kroku)."
+
+  - co: "Vytknutí skryté vady stavby po převzetí"
+    lhuta: "nejpozději do 5 let od převzetí; u spotřebitele se vada projevená do 2 let od převzetí presumuje; smluvní záruka (např. 60 měsíců) běží od předání"
+    kdo: "objednatel (stavebník)"
+    krok: smlouva-o-dilo
+    paragraf: "§ 2629 odst. 1 a 3, § 2619 OZ"
+    url: "https://e-sbirka.gov.cz/sb/2012/89"
+    poznamka: "Nebezpečí škody nese zhotovitel do předání (§ 2624)."
+
+  # ===== povoleni =====
+  - co: "Vydání rozhodnutí o povolení záměru (RD, jednoduchá stavba)"
+    lhuta: "30 dnů od zahájení řízení; usnesením prodloužitelná až o 30 dnů (zvlášť složité případy, ústní jednání) nebo až o 60 dnů (velký počet účastníků, veřejná vyhláška, doručování do ciziny)"
+    kdo: "stavební úřad"
+    krok: povolovaci-rizeni
+    paragraf: "§ 196 odst. 1 písm. a), odst. 2 SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+    poznamka: "Texty kroků (povolovaci-rizeni, povoleni-zameru, zadost-o-povoleni-stavby, zmena-povoleni) uvádějí shodně 30 dnů, nikoli 60 dnů. Lhůta se staví při vyžádání chybějícího stanoviska (§ 184 odst. 4), po odstranění vad běží znovu (§ 196 odst. 4) a neběží od výzvy k zaplacení poplatku do jeho zaplacení."
+
+  - co: "Výzva stavebního úřadu k odstranění vad žádosti o povolení"
+    lhuta: "do 10 dnů od zahájení řízení"
+    kdo: "stavební úřad"
+    krok: zadost-o-povoleni-stavby
+    paragraf: "§ 185 odst. 2 SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+
+  - co: "Zaplacení správního poplatku po výzvě (jinak se řízení zastaví)"
+    lhuta: "15 dnů od výzvy"
+    kdo: "žadatel (stavebník)"
+    krok: zadost-o-povoleni-stavby
+    paragraf: "§ 5 odst. 2, 4 a 5 zákona 634/2004 Sb."
+    url: "https://e-sbirka.gov.cz/sb/2004/634"
+    poznamka: "Po dobu od výzvy do zaplacení neběží lhůta pro rozhodnutí. Výše poplatku se neřeší."
+
+  - co: "Vyrozumění účastníků řízení a dotčených orgánů s výzvou k námitkám"
+    lhuta: "do 10 dnů od zahájení řízení (nebo od odstranění vad žádosti)"
+    kdo: "stavební úřad"
+    krok: povolovaci-rizeni
+    paragraf: "§ 188 odst. 1 SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+    poznamka: "Zkrácené lhůty v § 188 a § 189 platí už od 1. 12. 2026 (čl. I body 427-433 novely 215/2026 Sb.)."
+
+  - co: "Podání námitek účastníky řízení"
+    lhuta: "10 dnů od doručení výzvy, nebo nejpozději při ústním jednání"
+    kdo: "účastníci řízení (sousedé, obec, vlastník pozemku)"
+    krok: povolovaci-rizeni
+    paragraf: "§ 188 odst. 1, § 190 odst. 1 SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+    poznamka: "K opožděným a nepřípustným námitkám se nepřihlíží."
+
+  - co: "Oznámení ústního jednání"
+    lhuta: "nejméně 10 dnů předem; veřejné ústní jednání (obec bez ÚP) veřejnou vyhláškou nejdříve 15 dnů od doručení"
+    kdo: "stavební úřad"
+    krok: povolovaci-rizeni
+    paragraf: "§ 189 odst. 1 a 2 SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+
+  - co: "Námitka podjatosti úředníka"
+    lhuta: "do 1 týdne od zjištění důvodu"
+    kdo: "účastník řízení"
+    krok: povolovaci-rizeni
+    paragraf: "§ 190a SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+
+  - co: "Sdělení dotčeného orgánu k námitkám účastníků"
+    lhuta: "do 5 dnů od vyžádání"
+    kdo: "dotčený orgán"
+    krok: povolovaci-rizeni
+    paragraf: "§ 193 odst. 3 SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+
+  - co: "Rozhodnutí o povolení záměru ve zrychleném řízení (první úkon)"
+    lhuta: "30 dnů (§ 196); po marném uplynutí od 1. 1. 2027 se záměr považuje za povolený dnem uplynutí lhůty"
+    kdo: "stavební úřad"
+    krok: souhlasy-ucastniku-rizeni
+    paragraf: "§ 196, § 212, § 212a SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+    poznamka: "Zrychlené řízení vyžaduje souhlasy všech účastníků, obec s územním plánem, ne záměr EIA. Povolení uplynutím lhůty je novinka od 1. 1. 2027 (novela 215/2026 Sb., čl. I bod 473)."
+
+  - co: "Osvědčení o povolení záměru uplynutím lhůty – vydání a zveřejnění na úřední desce"
+    lhuta: "vydání do 15 dnů; zveřejnění na 15 dnů"
+    kdo: "stavební úřad"
+    krok: povoleni-zameru
+    paragraf: "§ 212a SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+    poznamka: "Od 1. 1. 2027 (čl. I bod 473 novely 215/2026 Sb.)."
+
+  - co: "Podnět účastníka po zveřejnění osvědčení o povolení uplynutím lhůty"
+    lhuta: "15 dnů od zveřejnění"
+    kdo: "účastník řízení"
+    krok: povoleni-zameru
+    paragraf: "§ 212a SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+
+  - co: "Přezkumné řízení nadřízeného úřadu u povolení uplynutím lhůty (rozhodnutí, že záměr povolen není)"
+    lhuta: "do 3 měsíců od zveřejnění osvědčení"
+    kdo: "nadřízený úřad"
+    krok: povoleni-zameru
+    paragraf: "§ 212a SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+
+  - co: "Odvolání proti rozhodnutí o povolení záměru (běžné řízení); po uplynutí lhůty nabývá rozhodnutí právní moci"
+    lhuta: "15 dnů od oznámení rozhodnutí (včasné odvolání má odkladný účinek)"
+    kdo: "účastník řízení"
+    krok: povoleni-zameru
+    paragraf: "§ 83 odst. 1, § 85 odst. 1 správního řádu"
+    url: "https://e-sbirka.gov.cz/sb/2004/500"
+    poznamka: "Ve zrychleném řízení odvolání není přípustné a právní moc nastává doručením stavebníkovi (§ 311 odst. 4 a 5 SZ). V roce 2027 o odvolání rozhoduje krajský úřad, od 2028 úřad rozvoje území kraje."
+
+  - co: "Žaloba ke krajskému soudu proti rozhodnutí o povolení"
+    lhuta: "1 měsíc od oznámení rozhodnutí"
+    kdo: "účastník řízení"
+    krok: povoleni-zameru
+    paragraf: "§ 306 SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+    poznamka: "Odkladný účinek lze navrhnout jen spolu se žalobou (§ 308 odst. 1)."
+
+  - co: "Přezkumné řízení a obnova řízení o povolení záměru"
+    lhuta: "nejpozději do 3 měsíců od právní moci (§ 195a, § 195b); ve zrychleném řízení přezkum do 2 měsíců od právní moci (§ 311 odst. 4)"
+    kdo: "nadřízený úřad / účastník (žádost o obnovu)"
+    krok: povoleni-zameru
+    paragraf: "§ 195a, § 195b, § 311 odst. 4 SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+    poznamka: "Lhůta 3 měsíce podle novely 215/2026 Sb. (použije se až od 31. dne účinnosti, čl. II bod 40); 2 měsíce u zrychleného řízení uvádí text kroku odděleně, rozpor mezi nimi se v kroku nevysvětluje."
+
+  - co: "Platnost povolení záměru"
+    lhuta: "2 roky od právní moci; úřad může v odůvodněných případech stanovit delší dobu, nejvýše 7 let; zahájením stavby v době platnosti se platnost prodlužuje na 10 let od právní moci"
+    kdo: "stavebník (hlídá)"
+    krok: povoleni-zameru
+    paragraf: "§ 198 odst. 1 SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+    poznamka: "Stejně v kroku oznameni-zahajeni-stavby."
+
+  - co: "Prodloužení platnosti povolení záměru"
+    lhuta: "žádost před uplynutím platnosti; vždy nejvýše o 2 roky, opakovaně; platnost nezanikne, dokud o žádosti není pravomocně rozhodnuto"
+    kdo: "stavebník / stavební úřad"
+    krok: povoleni-zameru
+    paragraf: "§ 198 odst. 4 SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+
+  - co: "Povolení k nakládání s vodami – zánik platnosti, nenabude-li právní moci povolení záměru"
+    lhuta: "3 roky od právní moci povolení k nakládání"
+    kdo: "stavebník"
+    krok: povoleni-nakladani-s-vodami
+    paragraf: "§ 9 odst. 9 VZ"
+    url: "https://e-sbirka.gov.cz/sb/2001/254"
+    poznamka: "Pořadí: nejdřív (nebo souběžně) žádost u vodoprávního úřadu, pak povolení záměru."
+
+  - co: "Rozhodnutí vodoprávního úřadu o povolení k nakládání s vodami"
+    lhuta: "v jednoduchých věcech bezodkladně, jinak do 60 dnů; ve zvlášť složitých případech do 3 měsíců"
+    kdo: "vodoprávní úřad"
+    krok: povoleni-nakladani-s-vodami
+    paragraf: "§ 115 odst. 9 VZ"
+    url: "https://e-sbirka.gov.cz/sb/2001/254"
+    poznamka: "Délka lhůty je jiná než u povolení záměru (30 dnů); jde o samostatné řízení u vodoprávního úřadu. Od 1. 1. 2027 domovní ČOV do 50 EO s CE se vypouštění povoluje povolením záměru."
+
+  - co: "Povolení k vypouštění odpadních vod z ČOV nad 50 EO nebo bez CE – doba platnosti"
+    lhuta: "nejvýše 10 let"
+    kdo: "vodoprávní úřad / vlastník (hlídá obnovu)"
+    krok: povoleni-nakladani-s-vodami
+    paragraf: "§ 8 odst. 1 písm. c) VZ"
+    url: "https://e-sbirka.gov.cz/sb/2001/254"
+    poznamka: "Pro domovní ČOV do 50 EO s CE od 1. 1. 2027 desetiletý limit neplatí."
+
+  - co: "Oznámení převodu povolení k nakládání s vodami novým vlastníkem domu"
+    lhuta: "do 2 měsíců"
+    kdo: "nový vlastník"
+    krok: povoleni-nakladani-s-vodami
+    paragraf: "§ 11 odst. 1 VZ"
+    url: "https://e-sbirka.gov.cz/sb/2001/254"
+
+  - co: "Čerpací pokusy při hydrogeologickém průzkumu bez povolení k nakládání s vodami"
+    lhuta: "méně než 14 dní, nejvýše 1 l/s"
+    kdo: "organizace provádějící průzkum"
+    krok: hydrogeologicky-pruzkum
+    paragraf: "§ 8 odst. 3 písm. a) VZ"
+    url: "https://e-sbirka.gov.cz/sb/2001/254"
+
+  - co: "Změna povolení před dokončením – rozhodnutí o změně"
+    lhuta: "30 dnů (u jednoduché stavby), přiměřeně podle povolení záměru"
+    kdo: "stavební úřad"
+    krok: zmena-povoleni
+    paragraf: "§ 196, § 200 odst. 4, § 224 odst. 2 SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+
+  # ===== realizace =====
+  - co: "Oznámení termínu zahájení stavby stavebnímu úřadu (a změn údajů o zhotoviteli)"
+    lhuta: "předem; zákon formu ani lhůtu 'předem' neurčuje; změny neprodleně"
+    kdo: "stavebník"
+    krok: oznameni-zahajeni-stavby
+    paragraf: "§ 160 odst. 2 písm. c) SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+    poznamka: "Doporučeno oznámit s předstihem; podat lze datovou schránkou, poštou nebo přes Portál stavebníka. Štítek 'stavba povolena' vyvěsit u vstupu na staveniště až do dokončení, popřípadě do kolaudačního rozhodnutí (§ 160 odst. 2 písm. d)."
+
+  - co: "Zahájení stavby v době platnosti povolení (prodloužení platnosti na 10 let)"
+    lhuta: "do 2 let od právní moci povolení (nebo delší doby stanovené úřadem, nejvýše 7 let)"
+    kdo: "stavebník"
+    krok: oznameni-zahajeni-stavby
+    paragraf: "§ 198 odst. 1 SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+
+  - co: "Oznámení o zahájení prací inspektorátu práce (stavby nad 500 člověkodnů nebo nad 30 pracovních dnů s více než 20 osobami současně)"
+    lhuta: "nejpozději 8 dnů před předáním staveniště"
+    kdo: "stavebník (zadavatel) / zhotovitel"
+    krok: stavbyvedouci-a-dozor
+    paragraf: "§ 15 odst. 1 zákona 309/2006 Sb."
+    url: "https://e-sbirka.gov.cz/sb/2006/309"
+    poznamka: "Totéž v kroku oznameni-zahajeni-stavby (stejnopis vyvěsit u vstupu na staveniště)."
+
+  - co: "Dokumentace pro provádění stavby RD"
+    lhuta: "do 31. 12. 2026 povinná; od 1. 1. 2027 ji stavební zákon u RD nevyžaduje"
+    kdo: "stavebník"
+    krok: oznameni-zahajeni-stavby
+    paragraf: "§ 160 odst. 2 písm. a) SZ (znění do 31. 12. 2026)"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+    poznamka: "Zhotovitelé ji prakticky obvykle potřebují i po 1. 1. 2027."
+
+  - co: "Pozvání dalších osob ke kontrolní prohlídce stavby"
+    lhuta: "písemná výzva doručená nejméně 5 dnů předem"
+    kdo: "stavební úřad"
+    krok: kontrolni-prohlidky-stavby
+    paragraf: "§ 227 odst. 2, § 292 odst. 3 SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+    poznamka: "Ohlášení dokončené fáze pro kontrolní prohlídku: forma ani lhůta nejsou v zákoně předepsány, doporučeno s předstihem. Fáze určuje povolení."
+
+  - co: "Odstranění nedostatků zjištěných při kontrolní prohlídce"
+    lhuta: "v přiměřené lhůtě stanovené úřadem (zapíše se do protokolu)"
+    kdo: "stavebník / zhotovitel"
+    krok: kontrolni-prohlidky-stavby
+    paragraf: "§ 292 odst. 4 SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+
+  - co: "Žádost o připojení elektřiny a vlastní realizace přípojky – závaznost návrhu"
+    lhuta: "viz krok smlouvy-o-pripojeni (30/60 dnů na přijetí návrhu, záloha do 15 dnů)"
+    kdo: "stavebník"
+    krok: pripojka-elektro
+    paragraf: "§ 9 odst. 3, § 12 odst. 6 vyhl. 16/2016 Sb."
+    url: "https://e-sbirka.gov.cz/sb/2016/16"
+    poznamka: "Doba vyřízení nového odběru může trvat měsíce (ČEZ i EG.D uvádějí 5-19 měsíců); formulář F3 od revizního technika u PRE platí 3 měsíce."
+
+  - co: "Zkouška plynového zařízení po dokončení montáže – platnost zkoušky"
+    lhuta: "6 měsíců"
+    kdo: "firma, která montáž provedla"
+    krok: revize-a-zkousky
+    paragraf: "§ 17 odst. 7 NV 191/2022 Sb."
+    url: "https://e-sbirka.gov.cz/sb/2022/191"
+    poznamka: "U RD se provozní kontroly a periodické revize nevztahují na vlastníka v užívání (§ 19 odst. 2); lhůty periodických revizí elektro nebyly ověřeny."
+
+  - co: "Uchování stavebního deníku vlastníkem stavby; u elektronického deníku zajištění přístupu"
+    lhuta: "10 let od právní moci kolaudačního rozhodnutí; přístup k elektronickému deníku zajistí zhotovitel na 10 let"
+    kdo: "vlastník stavby / zhotovitel"
+    krok: stavebni-denik
+    paragraf: "§ 166 odst. 3, § 167 SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+    poznamka: "Od 1. 1. 2027 se § 167 člení na odstavce (§ 167 odst. 1 písm. c), obsah beze změny). Stejně v kroku dokonceni-stavby."
+
+  # ===== dokonceni =====
+  - co: "Provedení závěrečné kontrolní prohlídky"
+    lhuta: "do 15 dnů od podání úplné žádosti o kolaudační rozhodnutí (nebo od doplnění / odstranění vad); účastníci vyrozuměni nejméně 5 dnů předem, nedohodnou-li se jinak"
+    kdo: "stavební úřad / autorizovaný inspektor"
+    krok: zaverecna-kontrolni-prohlidka
+    paragraf: "§ 234 odst. 1 SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+    poznamka: "Zkráceno z 30 na 15 dnů a z 10 na 5 dnů novelou 215/2026 Sb. (čl. I bod 504), účinné od 1. 12. 2026. Prohlídka se koná jen je-li nezbytná."
+
+  - co: "Vydání kolaudačního rozhodnutí"
+    lhuta: "do 15 dnů od závěrečné kontrolní prohlídky; nekoná-li se prohlídka, jako první úkon do 15 dnů od podání žádosti"
+    kdo: "stavební úřad / autorizovaný inspektor"
+    krok: kolaudacni-rozhodnuti
+    paragraf: "§ 235 odst. 1 a 4 SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+    poznamka: "Prohlídka do 15 dnů od úplné žádosti (§ 234), celkem tedy zhruba do 30 dnů od úplné žádosti. Zda se od 1. 1. 2027 uplatní obecná lhůta § 196 (30 dnů), text výslovně neřeší; pro osvobození od poplatku je pravděpodobně rozhodná lhůta § 234/§ 235, metodika MMR/ÚRÚ nenalezena."
+
+  - co: "Užívání RD po vydání kolaudačního rozhodnutí – odvolání nemá odkladný účinek"
+    lhuta: "užívat lze od oznámení rozhodnutí, není nutné čekat na právní moc"
+    kdo: "stavebník / vlastník"
+    krok: kolaudacni-rozhodnuti
+    paragraf: "§ 235 odst. 6 SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+    poznamka: "Délku lhůty pro odvolání krok neuvádí; použije se obecně 15 dnů podle správního řádu (viz povoleni-zameru) - výslovně pro kolaudaci v textu kroku neověřeno."
+
+  - co: "Podání žádosti o kolaudační rozhodnutí před koncem zkušebního provozu / předčasného užívání"
+    lhuta: "před uplynutím doby zkušebního provozu nebo předčasného užívání; podáním se užívání prodlužuje do vykonatelnosti kolaudačního rozhodnutí"
+    kdo: "stavebník"
+    krok: predcasne-uzivani
+    paragraf: "§ 236 odst. 7 SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+
+  - co: "Doba předčasného užívání stavby"
+    lhuta: "stanoví rozhodnutí, nejdéle 3 roky včetně prodloužení; žádost o prodloužení před uplynutím doby"
+    kdo: "stavebník / stavební úřad"
+    krok: predcasne-uzivani
+    paragraf: "§ 238 odst. 2 a 3 SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+    poznamka: "Od 1. 12. 2026 zrušen limit 1 rok. Otevřená otázka: zda pro rozhodnutí o předčasném užívání platí lhůta 30 dnů podle § 196 odst. 1 písm. a) (odkaz § 246 od 1. 1. 2027 zrušen)."
+
+  - co: "Zkušební provoz stavby"
+    lhuta: "doba stanovená v rozhodnutí, nejvýše 3 roky včetně prodloužení (dříve 1 rok); žádost o prodloužení před uplynutím"
+    kdo: "stavební úřad / autorizovaný inspektor"
+    krok: zkusebni-provoz
+    paragraf: "§ 211 odst. 3, § 238 odst. 3 SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+    poznamka: "U RD výjimečný (např. domovní ČOV, je-li to podmínkou povolení)."
+
+  - co: "Technická revize domovní ČOV do 50 EO s CE (od 1. 1. 2027)"
+    lhuta: "poprvé do 6 měsíců od zprovoznění, poté jednou za 2 roky; výsledek vodoprávnímu úřadu do 30 pracovních dnů; závady odstranit do 60 dnů"
+    kdo: "vlastník (revize osobou pověřenou MŽP)"
+    krok: voda-a-odpadni-vody
+    paragraf: "§ 59 odst. 1 písm. l) VZ"
+    url: "https://e-sbirka.gov.cz/sb/2001/254"
+    poznamka: "Totéž v kroku povoleni-nakladani-s-vodami."
+
+  - co: "Platnost průkazu energetické náročnosti budovy (PENB)"
+    lhuta: "10 let od vyhotovení, nebo do větší změny / změny způsobu vytápění, chlazení, přípravy TV"
+    kdo: "vlastník"
+    krok: penb
+    paragraf: "§ 7a odst. 4 zákona 406/2000 Sb."
+    url: "https://e-sbirka.gov.cz/sb/2000/406"
+    poznamka: "EPBD IV (směrnice 2024/1275): lhůta transpozice uplynula 29. 5. 2026, k 18. 12. 2026 žádná transpozice není, nové třídy PENB tedy zatím neplatí. Platnost PENB je uvedena i v krocích energeticke-hodnoceni-v-projektu."
+
+  - co: "Ohlášení změny údajů katastru (nová budova) katastrálnímu úřadu"
+    lhuta: "do 30 dnů ode dne vzniku změny"
+    kdo: "vlastník"
+    krok: zapis-do-katastru
+    paragraf: "§ 37 odst. 1 písm. d) zákona 256/2013 Sb."
+    url: "https://e-sbirka.gov.cz/sb/2013/256"
+    poznamka: "Stavební úřad katastru kolaudační rozhodnutí automaticky neposílá; vlastník doloží kolaudační rozhodnutí a potvrzený geometrický plán. Poplatek za tento zápis se neplatí."
+
+  - co: "Provedení zápisu jiného údaje (nové budovy) v katastru"
+    lhuta: "do 30 dnů od doručení listiny způsobilé k zápisu"
+    kdo: "katastrální úřad"
+    krok: zapis-do-katastru
+    paragraf: "§ 33 písm. d) zákona 256/2013 Sb."
+    url: "https://e-sbirka.gov.cz/sb/2013/256"
+    poznamka: "Při vadách katastr vyzve k doplnění (min. 30 dnů, § 37 odst. 1 písm. c), f)). Praktické lhůty u zápisu budovy s novými údaji z kolaudace od 2028 jsou otevřená otázka."
+
+  - co: "Přiznání k dani z nemovitých věcí po dokončení nebo užívání stavby"
+    lhuta: "do 31. 1. zdaňovacího období (stavba dokončená/užívaná v roce 2027 - přiznání do 31. 1. 2028); změnu ostatních údajů oznámit do 30 dnů"
+    kdo: "vlastník (poplatník)"
+    krok: zapis-do-katastru
+    paragraf: "§ 13a odst. 1 a 10 zákona 338/1992 Sb."
+    url: "https://e-sbirka.gov.cz/sb/1992/338"
+    poznamka: "Daň se stanoví podle stavu k 1. 1. zdaňovacího období (§ 13b odst. 1); povinnost vzniká dokončením nebo užíváním i bez zápisu do katastru."
+
+  - co: "Potvrzení geometrického plánu katastrálním úřadem (podmínka žádosti o kolaudaci)"
+    lhuta: "zákonem ani vyhláškou není stanovena (v praxi dny až týdny); potvrzení časově omezenou platnost nemá"
+    kdo: "katastrální úřad"
+    krok: zamereni-a-geometricky-plan
+    paragraf: "§ 85-86 vyhl. 357/2013 Sb."
+    url: "https://e-sbirka.gov.cz/sb/2013/357"
+    poznamka: "Praxe: objednat zeměměřiče s předstihem před závěrečnou kontrolní prohlídkou; k žádosti o kolaudaci musí být GP už potvrzen."
+
+  - co: "Uchování dokumentace skutečného provedení, rozhodnutí a dokladů ke stavbě"
+    lhuta: "po celou dobu trvání stavby (vlastník stavby); stavebník předá doklady vlastníkovi nejpozději po dokončení nebo kolaudaci"
+    kdo: "vlastník stavby / stavebník"
+    krok: dokumentace-skutecneho-provedeni
+    paragraf: "§ 161 odst. 1, § 167 odst. 1 písm. d) SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"

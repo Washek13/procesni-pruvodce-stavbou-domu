@@ -1,0 +1,208 @@
+# Časté chyby a pasti pro stavebníka. Čte skripty/generuj_seznamy.py.
+# Řazeno podle fází (pozemek, priprava, povoleni, realizace, dokonceni) a v rámci fáze podle postupu.
+pozor_na:
+  # ---- pozemek
+  - text: "Inzerát „stavební pozemek“ nic nezaručuje. Rozhoduje územní plán: rodinný dům lze postavit jen v zastavitelné ploše, v nezastavitelném území ne. Zkontroluj plochu před jakoukoli platbou."
+    krok: vyhledani-pozemku
+    dusledek: "koupě pozemku, na kterém nelze dům povolit"
+    zdroj: "§ 122 SZ"
+  - text: "Obec při prodeji pozemku často klade podmínky (lhůta k zahájení stavby, zpětná koupě, předkupní právo). Přečti je před podpisem – bez ujednání platí u nemovitosti pro zpětnou koupi lhůta 10 let."
+    krok: vyhledani-pozemku
+    dusledek: "ztráta pozemku zpětnou koupí nebo smluvní pokuta při nedodržení lhůty"
+    zdroj: "§ 2135, § 2137 OZ"
+  - text: "Hypotéka pokryje jen část hodnoty zajištění (LTV 80 %, do 36 let 90 %), počítané z ocenění, ne z ceny. Zbytek, tedy aspoň 10–20 %, musíš mít z vlastních zdrojů. Limity ČNB ověř u banky před podpisem."
+    krok: financovani-koupe
+    dusledek: "banka zamítne nebo zkrátí úvěr, chybějící vlastní zdroje"
+    zdroj: "zákon 6/1993 Sb., § 45a–45b"
+  - text: "Platba před uzavřením kupní smlouvy je jen záloha. Pokud chceš mít jistotu, kdy se vrací a kdy propadá, ujednej to výslovně (závdavek propadá tomu, kdo ho dal a smlouvu nesplní). Sjednej odkládací podmínky: zastavitelnost podle ÚP, schválení úvěru, výmaz zástav."
+    krok: rezervacni-smlouva
+    dusledek: "ztráta zaplacené částky nebo spor o její vrácení"
+    zdroj: "§ 1807–1809 OZ"
+  - text: "Do LV se nestačí podívat jednou. Zkontroluj část C a D (zástavy, věcná břemena, exekuce, poznámky spornosti), plomby a prodávajícího v insolvenčním rejstříku a v centrální evidenci exekucí. Před podpisem i před vkladem LV zkontroluj znovu."
+    krok: overeni-katastru
+    dusledek: "převzetí zatíženého pozemku (zástava, exekuce, sporné vlastnictví)"
+    zdroj: "§ 1917, § 1920 OZ; § 24 zák. 256/2013 Sb."
+  - text: "Přístup k pozemku musí být kapacitně vyhovující a veřejně přístupný, nebo zajištěný věcným právem. Polní cesta v soukromém vlastnictví bez služebnosti zapsané v katastru je velké riziko."
+    krok: overeni-siti-a-pristupu
+    dusledek: "nelze povolit stavbu nebo se k domu nedostaneš"
+    zdroj: "§ 140 odst. 2 SZ"
+  - text: "Podmínku zastavitelnosti rodinným domem dej do rezervační nebo kupní smlouvy. Před koupí ověř platný ÚP i rozpracované změny a stavební uzávěru; u nejasností požádej o předběžnou informaci."
+    krok: overeni-uzemniho-planu
+    dusledek: "pozemek, na kterém nelze povolit dům, bez možnosti vrátit kupní cenu"
+    zdroj: "§ 174, § 123–124 SZ"
+  - text: "Odnětí ze ZPF: souhlas pozbývá platnosti po 3 letech, nestal-li se podkladem řízení. Odvod platíš ty jako stavebník; kopii povolení musíš doručit do 6 měsíců od právní moci a zahájení realizace oznámit 15 dnů předem. Stavba bez povolení = odvod krát 20."
+    krok: proverka-rizik-pozemku
+    dusledek: "dvacetinásobný odvod, zánik souhlasu s odnětím"
+    zdroj: "zákon 334/1992 Sb., § 10 odst. 7, § 11 odst. 4, § 11a odst. 2"
+  - text: "Les: orgán státní správy lesů se vyjadřuje už při dotčení pozemků do 30 m od okraje lesa (dříve 50 m, od 1. 1. 2024 je to 30 m). Stavba blízko lesa se prodlouží o další stanovisko."
+    krok: proverka-rizik-pozemku
+    dusledek: "další závazné stanovisko, zdržení nebo zamítnutí"
+    zdroj: "§ 14 odst. 2 zák. 289/1995 Sb."
+  - text: "Kupní smlouva na nemovitost musí být písemná, projevy obou stran na téže listině. Neověřené podpisy musíš na katastru prokázat, jinak se řízení do 30 dnů od podání zastaví. Nech podpisy ověřit nebo podepiš před advokátem či notářem."
+    krok: kupni-smlouva
+    dusledek: "zastavení řízení o vkladu, ztráta času"
+    zdroj: "§ 560, § 561, § 2128 OZ; § 7 odst. 2 zák. 256/2013 Sb."
+  - text: "Kupní cenu platí až přes úschovu (notář, advokát, banka) a uvolňuj ji po vkladu vlastnického práva. Vlastníkem se stáváš až zápisem do katastru, ne podpisem smlouvy. Zástavy prodávajícího se vyplácejí z úschovy."
+    krok: kupni-smlouva
+    dusledek: "zaplacená cena bez vlastnického práva, zástava přechází na tebe"
+    zdroj: "§ 1105 OZ"
+  - text: "Dělení pozemku: od 2027 ho stavební úřad předem neprověří. Pokud nový pozemek nesplní § 139–140 SZ (přístup, umístění domu, voda), zjistí se to až v řízení o povolení domu. Před podpisem zvaž předběžnou informaci."
+    krok: deleni-sceleni-pozemku
+    dusledek: "koupený pozemek, na kterém nelze dům povolit"
+    zdroj: "§ 139, § 140, § 174 SZ"
+  # ---- priprava
+  - text: "Ověř autorizaci projektanta v seznamech ČKA nebo ČKAIT. Dokumentaci pro povolení rodinného domu smí zpracovat jen autorizovaná osoba. Od 2027 stavební úřad technické požadavky nekontroluje, odpovídá za ně projektant – vyžaduj jeho prohlášení o souladu a doklad o pojištění."
+    krok: vyber-projektanta
+    dusledek: "nepoužitelný projekt, chybný projekt bez pojistného krytí"
+    zdroj: "§ 155, § 156 SZ; § 193 odst. 1 písm. c) SZ"
+  - text: "Zaměření pro projekt musí ověřit autorizovaný zeměměřický inženýr, má-li sloužit jako geodetický podklad pro výstavbu. Pokud nejsou na místě mezníky nebo nemáš jistotu o hranicích, objednej i vytyčení hranic. Rozpor hranic v katastru se řeší měsíce."
+    krok: zamereni-pozemku
+    dusledek: "stavba blízko hranice na špatném místě, spor se sousedem, zdržení"
+    zdroj: "§ 12 odst. 2 zák. 200/1994 Sb."
+  - text: "Radonový index smí stanovit jen držitel povolení SÚJB a musí ho zajistit ten, kdo žádá o povolení. Pokud ho nemáš, ani nenavrhneš protiradonové opatření odpovídající pozemku. Mapa ČGS je jen orientační."
+    krok: geologicky-a-radonovy-pruzkum
+    dusledek: "nesprávně navržená izolace, pokuta až 500 000 Kč projektantovi/firmě"
+    zdroj: "§ 98 zák. 263/2016 Sb.; § 193 odst. 4"
+  - text: "Studna a domovní ČOV jsou vodní díla. Nespoléhej na to, že studnu vykopeš bez povolení: odběr podzemní vody vždy vyžaduje povolení k nakládání s vodami a podkladem je vyjádření hydrogeologa. Dodrž vzdálenosti od žumpy, ČOV a komunikace (12 m / 30 m)."
+    krok: hydrogeologicky-pruzkum
+    dusledek: "zamítnutí povolení, nelegální studna, sankce"
+    zdroj: "§ 8 odst. 1, § 9 vodního zákona; příloha č. 8 vyhl. 146/2024 Sb."
+  - text: "Vyjádření správců sítí si žádej včas a doložením úplných podkladů; sdělení s dovětkem „nelze použít pro povolení“ není vyjádření. Od 2027 platí fikce souhlasu po 30 dnech, doklad o doručení žádosti si uschovej."
+    krok: vyjadreni-spravcu-siti
+    dusledek: "odložení žádosti o povolení, nutnost opakovat vyjádření"
+    zdroj: "§ 180, § 181 SZ"
+  - text: "Dokumentace pro povolení musí odpovídat ÚP a požadavkům na výstavbu (odstup 2 m od hranice, parkování, napojení). Rozpracovanou dokumentaci před 1. 7. 2026 posuzuj podle znění vyhlášky před novelou. Nechybí-li dokumentace, úřad žádost neprojedná a odloží ji."
+    krok: dokumentace-pro-povoleni-stavby
+    dusledek: "odložení žádosti, vracení dokumentace k přepracování"
+    zdroj: "§ 185 odst. 3 SZ; vyhl. 146/2024 Sb. § 7, 10–12"
+  - text: "Požadavky na energetickou náročnost se posuzují podle stavu k právní moci povolení. Zapoj energetika už do studie (tvar, okna, zdroj tepla). Zpřísnění požadavků po právní moci se na tebe nevztahuje, ale zdržení povolení ano."
+    krok: energeticke-hodnoceni-v-projektu
+    dusledek: "drahé dodatečné úpravy domu kvůli splnění NZEB"
+    zdroj: "§ 7 odst. 1 zák. 406/2000 Sb."
+  - text: "Na novostavbu na zelené louce NZÚ nárok není (podporuje se jen nový dům po odstranění původního, do 350 m²). Do rozpočtu s dotací nepočítej."
+    krok: dotace-nzu
+    dusledek: "chybějící část rozpočtu"
+    zdroj: "pokyny NZÚ RD26+, čl. 2.2 písm. b), d)"
+  - text: "Odpočet úroků z hypotéky platí jen když zahájíš stavbu do 4 let od nabytí pozemku. Jinak nárok zaniká a dosud uplatněné odpočty se doplatí. Limit je 150 000 Kč ročně za domácnost."
+    krok: financovani-stavby
+    dusledek: "doměření daně za uplatněné odpočty"
+    zdroj: "§ 15 odst. 3 a 4 zák. 586/1992 Sb."
+  - text: "Snížená sazba DPH 12 % platí jen na stavební a montážní práce u domu do 350 m² podlahové plochy. Materiál nakoupený sám nebo služby mimo stavební práce mohou mít 21 %. Rozděl položky v rozpočtu a ověř u zhotovitele nebo daňového poradce."
+    krok: rozpocet-stavby
+    dusledek: "doplatek DPH a vyšší cena stavby"
+    zdroj: "§ 48a, § 49 zák. 235/2004 Sb."
+  - text: "Od 2027 nemusíš mít pro rodinný dům dokumentaci pro provádění stavby. Bez ní ale nesrovnáš nabídky zhotovitelů, nesjednáš pevnou cenu a nezkontroluješ provedení. Objednej ji nebo aspoň výkaz výměr."
+    krok: provadeci-dokumentace
+    dusledek: "nesrovnatelné nabídky, vícepráce, vady provedení"
+    zdroj: "§ 160 odst. 2 písm. a) SZ"
+  - text: "Při svépomoci musíš zajistit stavbyvedoucího s oprávněním. U staveb pro bydlení nestačí stavební dozor. Někteří dodavatelé a weby tvrdí opak, text zákona to u rodinného domu nepřipouští."
+    krok: vyber-zhotovitele
+    dusledek: "kontrolní zjištění stavebního úřadu, pokuta"
+    zdroj: "§ 159 odst. 2 SZ"
+  - text: "Pevná cena platí jen v případě, že ji smlouva skutečně tak definuje. Vyhni se „ceně odhadem“ a rozpočtu bez záruky úplnosti: zhotovitel může žádat navýšení. Změny a vícepráce jen písemným dodatkem před provedením."
+    krok: smlouva-o-dilo
+    dusledek: "nárůst ceny o vícepráce"
+    zdroj: "§ 2611, § 2620–2622 OZ"
+  - text: "Zálohy ve smlouvě o dílo omezuj a vázej na provedené části. Neujednáš-li je, může zhotovitel žádat přiměřenou část odměny podle nákladů. Sjednej zádržné, smluvní pokuty za prodlení a pojištění zhotovitele."
+    krok: smlouva-o-dilo
+    dusledek: "zaplacené práce, které nejsou hotové; ztráta zálohy"
+    zdroj: "§ 2610, § 2611 OZ"
+  - text: "Žádost o připojení k elektřině podej co nejdříve, realizace u distributora trvá měsíce (u zcela nového odběru udávají 5–19 měsíců). Návrh smlouvy o připojení musíš přijmout do 30 dnů, jinak rezervace příkonu zaniká."
+    krok: smlouvy-o-pripojeni
+    dusledek: "dům je hotový, ale bez elektřiny; propadlá rezervace příkonu"
+    zdroj: "§ 9 vyhl. 16/2016 Sb."
+  # ---- povoleni
+  - text: "Poplatek za povolení rodinného domu je 5 000 Kč (s výjimkou z požadavků na výstavbu +5 000 Kč). Nezaplatíš-li ani na výzvu do 15 dnů, úřad řízení zastaví. Po dobu od výzvy do zaplacení neběží lhůta pro rozhodnutí."
+    krok: zadost-o-povoleni-stavby
+    dusledek: "zastavení řízení, zdržení rozhodnutí"
+    zdroj: "položka 18 zák. 634/2004 Sb.; § 5"
+  - text: "Úřad vyzve k odstranění vad nejpozději do 10 dnů od zahájení. Po odstranění vad běží lhůta pro rozhodnutí znovu. Podej žádost úplnou, ať se nezdržuje. Chybějící stanoviska si úřad vyžádá sám, ale lhůta se po tu dobu staví."
+    krok: zadost-o-povoleni-stavby
+    dusledek: "prodloužení povolovacího řízení o desítky dnů"
+    zdroj: "§ 184, § 185 odst. 2, § 196 odst. 4 SZ"
+  - text: "Ke zrychlenému řízení potřebuješ souhlasy všech účastníků. Chybí-li jediný, úřad pokračuje běžným řízením a sousedé se mohou odvolat. Obec musí mít územní plán."
+    krok: souhlasy-ucastniku-rizeni
+    dusledek: "běžné řízení místo zrychleného, odvolání"
+    zdroj: "§ 212, § 182 odst. 1 písm. d) SZ"
+  - text: "Závazná stanoviska dotčených orgánů mají lhůtu 30 dnů a od 2027 ji nelze prodloužit. Vady vytkne orgán do 10 dnů a po odstranění lhůta běží znovu. Výjimkou z fikce souhlasu jsou stanoviska EIA, kde mlčení souhlas neznamená."
+    krok: zavazna-stanoviska-dotcenych-organu
+    dusledek: "zdržení řízení, nutnost doplňovat podklady"
+    zdroj: "§ 177, § 178 SZ"
+  - text: "Studna a ČOV: povolení k nakládání s vodami pozbývá platnosti, pokud do 3 let nenabude právní moci povolení záměru. Pořadí je: nejdřív žádost u vodoprávního úřadu (nebo souběžně), pak povolení záměru. Podání je povinně na formuláři."
+    krok: povoleni-nakladani-s-vodami
+    dusledek: "propadlé povolení k nakládání s vodami, nutnost opakovat řízení"
+    zdroj: "§ 9 odst. 9, § 115b vodního zákona"
+  - text: "Povolení stavby platí 2 roky od právní moci. Zahájením stavby v době platnosti se platnost prodlužuje na 10 let. Prodloužení žádej před uplynutím platnosti, vždy nejvýše o 2 roky. Po uplynutí platnosti povolení zanikne."
+    krok: povoleni-zameru
+    dusledek: "zánik povolení a nové řízení"
+    zdroj: "§ 198 SZ"
+  - text: "Jakoukoli změnu oproti povolení (půdorys, výška, účel, požární bezpečnost) musíš nechat schválit před jejím provedením. Nepodstatné odchylky se projednají až při kolaudaci. Posouzení předem získáš předběžnou informací."
+    krok: zmena-povoleni
+    dusledek: "řízení o dodatečném povolení, odepření kolaudace, pokuta"
+    zdroj: "§ 224 SZ"
+  # ---- realizace
+  - text: "Před zahájením oznam stavebnímu úřadu termín zahájení, název a sídlo stavebního podnikatele (u svépomoci jméno stavbyvedoucího) a vyvěs štítek stavby. Štítek musí viset až do dokončení stavby. Povolení platí jen 2 roky, pokud stavbu v době platnosti nezahájíš."
+    krok: oznameni-zahajeni-stavby
+    dusledek: "kontrolní zjištění, zánik povolení při nezahájení"
+    zdroj: "§ 160 odst. 2 písm. c), d), § 198 SZ"
+  - text: "Staveniště před výkopy nech vytyčit a ověřit autorizovaným zeměměřickým inženýrem a zapiš do deníku. Nech vytyčit i trasy stávajících sítí u jejich správců. Rozmístění domu o pár desítek centimetrů se těžko opravuje."
+    krok: vytyceni-stavby
+    dusledek: "stavba na špatném místě, porušení odstupů, poškození sítí"
+    zdroj: "§ 12 odst. 2 zák. 200/1994 Sb.; § 13 vyhl. 31/1995 Sb."
+  - text: "Podzemní vedení a přípojky se zaměřují vždy před zakrytím. Po zásypu už zaměření nejde zpětně a chybějící zaměření brzdí kolaudaci a zápis do DTM."
+    krok: vytyceni-stavby
+    dusledek: "nelze zaměřit, zdržení kolaudace, vykopávání přípojky"
+    zdroj: "§ 13 odst. 3 vyhl. 31/1995 Sb."
+  - text: "Stavební odpad musíš mít předaný na základě písemné smlouvy sjednané předem (i jako nepodnikající stavebník), pokud ho nezpracuješ sám. Zvláštní užívání komunikace (kontejner, výkop) vyžaduje povolení silničního správního úřadu."
+    krok: zarizeni-staveniste
+    dusledek: "pokuta za nakládání s odpady, pokuta za užívání komunikace bez povolení"
+    zdroj: "§ 15 zák. 541/2020 Sb.; § 25 zák. 13/1997 Sb."
+  - text: "Stavbyvedoucí musí být oprávněná osoba (autorizace ČKAIT/ČKA). Stavební dozor u domu nestačí. Zhotovitel i stavebník (u svépomoci) musí jmenovat osobu dopředu a nahlásit změny. Koordinátor BOZP je povinný, pokud působí více zhotovitelů."
+    krok: stavbyvedouci-a-dozor
+    dusledek: "pokuta, zastavení prací"
+    zdroj: "§ 159, § 164 SZ; § 14 zák. 309/2006 Sb."
+  - text: "Zápisy do stavebního deníku se dělají týž den, nejpozději následující pracovní den. Vždy si nech zapsat souhlas se zakrytím konstrukcí (základová spára, výztuž, podzemní vedení) a schvalování změn a víceprací."
+    krok: stavebni-denik
+    dusledek: "nedoložitelné změny, spor o vícepráce, výtka při kontrole"
+    zdroj: "příloha č. 12 vyhl. 131/2024 Sb."
+  - text: "Základy a spodní stavbu nech převzít odborníkem před zakrytím (základová spára, protiradonová izolace podle radonového indexu, zemnič v základech, prostupy pro přípojky). Chyby ve spodní stavbě se opravují nejdráž."
+    krok: provedeni-stavby
+    dusledek: "drahé dodatečné opravy, radon v domě"
+    zdroj: "§ 22 odst. 2 vyhl. 146/2024 Sb."
+  - text: "Kontrolní prohlídky stanovené v povolení (typicky po základech a po hrubé stavbě) musíš včas ohlásit stavebnímu úřadu. Sleduj fáze v povolení a nepokračuj v zakrývání konstrukcí, dokud prohlídka neproběhla."
+    krok: kontrolni-prohlidky-stavby
+    dusledek: "výtka při kontrole, nutnost odkrýt konstrukce"
+    zdroj: "§ 227, § 292 SZ"
+  - text: "Plynová přípojka a domácí plynovod smí montovat jen firma s oprávněním. Před uvedením do provozu musí být výchozí zkouška a revize. Bez nich plynoměr neosadí."
+    krok: pripojka-plynu
+    dusledek: "nelze zapnout plyn, pokuta za provoz bez revize"
+    zdroj: "NV 191/2022 Sb., § 17, § 18"
+  # ---- dokonceni
+  - text: "Výchozí revizi elektro (a hromosvodu), plynu a spalinové cesty musíš mít před uvedením do provozu. Zprávy od dodavatele si převezmi s dokumentací. Bez nich se nezapne provoz a chybí doklad ke kolaudaci."
+    krok: revize-a-zkousky
+    dusledek: "nelze zapnout zařízení, zamítnutí kolaudace pro chybějící doklady"
+    zdroj: "NV 190/2022 Sb., § 6; NV 191/2022 Sb., § 18; vyhl. 34/2016 Sb., § 3"
+  - text: "Průkaz energetické náročnosti (PENB) podle skutečného provedení musí zpracovat energetický specialista s oprávněním MPO. Bez PENB je žádost o kolaudaci neúplná. Nesplnění povinnosti při výstavbě nové budovy: pokuta až 5 000 000 Kč."
+    krok: penb
+    dusledek: "neúplná žádost o kolaudaci, pokuta až 5 mil. Kč"
+    zdroj: "§ 7, § 7a, § 12 zák. 406/2000 Sb."
+  - text: "Zaměření dokončené stavby a geometrický plán pro zápis do katastru nech udělat až po dokončení obvodových konstrukcí, ale číslo potvrzeného geometrického plánu potřebuješ už k žádosti o kolaudaci. Plán potvrzuje katastr, počítej s časem."
+    krok: zamereni-a-geometricky-plan
+    dusledek: "neúplná žádost o kolaudaci, zdržení"
+    zdroj: "§ 232 odst. 2 písm. c) SZ; § 85 vyhl. 357/2013 Sb."
+  - text: "Kolaudační žádost nepodávej neúplnou: chybí-li geometrický plán, PENB, revize, vyjádření dotčených orgánů nebo vyhodnocení zkoušek, úřad vyzve k doplnění a lhůta běží znovu."
+    krok: zadost-o-kolaudaci
+    dusledek: "zdržení kolaudace"
+    zdroj: "§ 230–232 SZ"
+  - text: "Studna a ČOV do 50 EO jsou jednoduché stavby, které kolaudační rozhodnutí nevyžadují, ale dokončení musíš neprodleně oznámit stavebnímu úřadu. Voda z nové studny musí mít rozbor před pitím."
+    krok: voda-a-odpadni-vody
+    dusledek: "užívání vodního díla bez oznámení, pitná voda bez rozboru"
+    zdroj: "§ 230 odst. 2 a 3 SZ"
+  - text: "Autorizovaný inspektor nesmí vydat odborný posudek pro vodní díla (studna, domovní ČOV). Pokud chceš kolaudovat u inspektora a dům má vodní dílo, ověř předem, zda ho vezme. Úplatu a pojištění odpovědnosti sjednej písemně."
+    krok: kolaudace-autorizovanym-inspektorem
+    dusledek: "nutnost vrátit se ke stavebnímu úřadu, zdržení"
+    zdroj: "§ 283, § 284 odst. 6 SZ"
+  - text: "Změnu údajů v katastru (nová budova) musíš ohlásit do 30 dnů od vzniku změny, stavební úřad ti to automaticky nepošle. Číslo popisné musí být přiděleno před zápisem. Daň z nemovitých věcí se platí podle stavu k 1. 1."
+    krok: zapis-do-katastru
+    dusledek: "pokuta za neohlášení změny, zdržení zápisu, daň z nové stavby bez přiznání"
+    zdroj: "§ 31, § 33 zák. 256/2013 Sb.; § 13a zák. 338/1992 Sb."
