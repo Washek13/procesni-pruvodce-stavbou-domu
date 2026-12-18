@@ -25,9 +25,9 @@ Scénáře počítají s tím, že kroky bez vzájemné závislosti běží soub
 | Cena pozemku | 700 000 Kč | 10 000 000 Kč | 0 Kč | 0 Kč |
 | Stavba (zhotovitel) | 4 575 000 Kč | 7 110 000 Kč | 150 000 Kč | 620 000 Kč |
 | Služby (projekce, geodet, právník, revize…) | 199 500 Kč | 803 500 Kč | 320 000 Kč | 1 182 900 Kč |
-| Správní a jiné poplatky | 23 850 Kč | 46 940 Kč | 11 500 Kč | 347 500 Kč |
+| Správní a jiné poplatky | 23 850 Kč | 46 940 Kč | 12 500 Kč | 347 500 Kč |
 | Ostatní | 0 Kč | 194 500 Kč | 10 000 Kč | 103 000 Kč |
-| **Celkem** | **5 498 350 Kč** | **18 154 940 Kč** | **491 500 Kč** | **2 253 400 Kč** |
+| **Celkem** | **5 498 350 Kč** | **18 154 940 Kč** | **492 500 Kč** | **2 253 400 Kč** |
 
 Vedlejší náklady bez ceny pozemku a stavby (základ): **223 350 Kč až 1 044 940 Kč**.
 
@@ -158,7 +158,7 @@ gantt
 | [Výběr zhotovitele a způsobu realizace stavby](../kroky/vyber-zhotovitele.md) | 2. Příprava a projekt | 30–60–120 |  | – | kritická cesta, odhad čeká na vložení |
 | [Financování stavby (hypotéka, stavební spoření, vlastní zdroje)](../kroky/financovani-stavby.md) | 2. Příprava a projekt | 21–45–90 |  | 0 Kč – 30 000 Kč | kritická cesta, odhad čeká na vložení |
 | [Smlouva o dílo se zhotovitelem stavby](../kroky/smlouva-o-dilo.md) | 2. Příprava a projekt | 7–21–45 |  | 3 000 Kč – 20 000 Kč | kritická cesta, odhad čeká na vložení |
-| [Předběžná informace stavebního úřadu a dotčených orgánů (volitelné)](../kroky/predbezna-informace.md) | 3. Povolení stavby | 7–20–30 | 30 dnů (§ 174 stavebního zákona; ověřit přesné znění po novele 215/2026 Sb.) | 0 Kč – 1 000 Kč | volitelný |
+| [Předběžná informace stavebního úřadu a dotčených orgánů (volitelné)](../kroky/predbezna-informace.md) | 3. Povolení stavby | 7–20–30 | 30 dnů od požádání (§ 174 odst. 1 a 2 stavebního zákona; od 1. 1. 2027 § 174 odst. 2 a 3, lhůta beze změny) | 1 000 Kč – 1 000 Kč | volitelný |
 | [Povolení vodního díla a nakládání s vodami (volitelné – studna, ČOV, vsak)](../kroky/povoleni-nakladani-s-vodami.md) | 3. Povolení stavby | 30–60–120 | Dle správního řádu 30 dnů, ve složitých případech 60 dnů (§ 71 zákona 500/2004 Sb.); ověřit ve vodním zákoně po novele 215/2026 Sb. | 18 000 Kč – 55 000 Kč | volitelný, odhad čeká na vložení |
 | [Souhlasy sousedů a dalších účastníků pro zrychlené řízení (volitelné)](../kroky/souhlasy-ucastniku-rizeni.md) | 3. Povolení stavby | 7–21–60 |  | 0 Kč – 3 000 Kč | volitelný |
 | [Závazná stanoviska a vyjádření dotčených orgánů](../kroky/zavazna-stanoviska-dotcenych-organu.md) | 3. Povolení stavby | 30–45–90 | 30 dnů pro dotčený orgán; marným uplynutím vzniká fikce souhlasného stanoviska bez podmínek (§ 175-179a stavebního zákona; po novele 215/2026 Sb. nelze lhůtu prodloužit) | 5 000 Kč – 30 000 Kč | odhad čeká na vložení |
