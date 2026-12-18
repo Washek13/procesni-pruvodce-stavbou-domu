@@ -112,8 +112,6 @@ flowchart TD
   zaverecna_kontrolni_prohlidka --> kolaudacni_rozhodnuti
   oznameni_zahajeni_stavby -.-> kontrolni_prohlidky_stavby
   kupni_smlouva --> koupe_pozemku
-  overeni_uzemniho_planu --> kupni_smlouva
-  overeni_katastru --> kupni_smlouva
   overeni_siti_a_pristupu --> kupni_smlouva
   proverka_rizik_pozemku --> kupni_smlouva
   financovani_koupe --> kupni_smlouva
@@ -141,10 +139,9 @@ flowchart TD
   dokumentace_pro_povoleni_stavby --> provadeci_dokumentace
   vytyceni_stavby --> provedeni_stavby
   stavebni_denik --> provedeni_stavby
-  vyhledani_pozemku --> proverka_rizik_pozemku
   overeni_katastru --> proverka_rizik_pozemku
+  overeni_uzemniho_planu --> proverka_rizik_pozemku
   dokonceni_stavby --> revize_a_zkousky
-  vyhledani_pozemku -.-> rezervacni_smlouva
   overeni_katastru -.-> rezervacni_smlouva
   dokumentace_pro_povoleni_stavby --> rozpocet_stavby
   vyber_zhotovitele --> smlouva_o_dilo
@@ -188,7 +185,7 @@ flowchart TD
   class zamer_a_pozadavky,vyhledani_pozemku,overeni_katastru,proverka_rizik_pozemku,kupni_smlouva,koupe_pozemku,zamer_a_zadani,vyber_projektanta,architektonicka_studie,vyjadreni_spravcu_siti,dokumentace_pro_povoleni_stavby,zavazna_stanoviska_dotcenych_organu,zadost_o_povoleni_stavby,povolovaci_rizeni,povoleni_zameru,stavbyvedouci_a_dozor,oznameni_zahajeni_stavby,stavebni_denik,zarizeni_staveniste,vytyceni_stavby,provedeni_stavby,dokonceni_stavby,zamereni_a_geometricky_plan,dokumentace_skutecneho_provedeni,zadost_o_kolaudaci,zaverecna_kontrolni_prohlidka,kolaudacni_rozhodnuti,zapis_do_katastru kriticka
   classDef volitelny fill:#f8f9fa,stroke:#999,stroke-dasharray: 3 3
   class deleni_sceleni_pozemku,dotace_nzu,hydrogeologicky_pruzkum,kolaudace_autorizovanym_inspektorem,kontrolni_prohlidky_stavby,povoleni_nakladani_s_vodami,predbezna_informace,predcasne_uzivani,pripojka_plynu,rezervacni_smlouva,souhlasy_ucastniku_rizeni,zkusebni_provoz,zmena_povoleni volitelny
-  linkStyle 0,4,13,17,31,33,37,40,45,48,49,61,64,75,76,80,83,84,85,89,94,97,98,100,101,102,103 stroke:#d39e00,stroke-width:3px
+  linkStyle 0,4,13,17,31,33,35,38,43,46,47,59,61,72,73,77,80,81,82,86,91,94,95,97,98,99,100 stroke:#d39e00,stroke-width:3px
   click architektonicka_studie "kroky/architektonicka-studie.md"
   click deleni_sceleni_pozemku "kroky/deleni-sceleni-pozemku.md"
   click dokonceni_stavby "kroky/dokonceni-stavby.md"

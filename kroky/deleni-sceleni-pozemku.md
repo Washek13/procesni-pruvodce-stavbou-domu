@@ -13,7 +13,7 @@ vstupy:
   - Souhlas vlastníka (vlastníků) dělených nebo scelovaných pozemků; kupující jen s jeho součinností
   - Návrh nových hranic ověřený proti územnímu plánu (minimální výměra, plocha, uliční čára) a § 140 SZ
   - Zajištěný přístup každého nového pozemku z veřejně přístupné pozemní komunikace nebo věcným právem (služebnost)
-  - Objednávka geodeta (úředně oprávněný zeměměřický inženýr) na geometrický plán
+  - Dohoda s úředně oprávněným zeměměřickým inženýrem o vyhotovení plánu dělení
 vystupy:
   - Geometrický plán pro rozdělení (scelení) pozemku, ověřený a potvrzený katastrálním úřadem
   - Listina o rozdělení/převodu (kupní smlouva nebo prohlášení vlastníka) s odkazem na geometrický plán

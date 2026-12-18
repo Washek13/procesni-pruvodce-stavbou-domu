@@ -16,8 +16,8 @@ vystupy:
   - Odhad odvodu za odnětí půdy ze ZPF (u orné půdy, TTP, zahrady)
   - Doporučení, které průzkumy objednat po koupi
 zavisi_na:
-  - vyhledani-pozemku
   - overeni-katastru
+  - overeni-uzemniho-planu
 zdroje:
   - nazev: "Zákon č. 334/1992 Sb., o ochraně zemědělského půdního fondu – souhlas s odnětím (RD: odst. 4)"
     url: https://e-sbirka.gov.cz/sb/1992/334

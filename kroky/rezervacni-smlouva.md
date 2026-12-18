@@ -9,12 +9,11 @@ popis: >
   lze odstoupit a dostat zálohu zpět (např. nevhodný územní plán, zamítnutý úvěr).
 vstupy:
   - Vybraný pozemek a ověřený vlastník z katastru
-  - Výsledky dosavadních prověrek
+  - Případně výsledky dosavadních prověrek (územní plán, sítě, rizika)
 vystupy:
   - Podepsaná rezervační smlouva nebo smlouva o smlouvě budoucí kupní
   - Zaplacená rezervační záloha (ideálně do úschovy)
 zavisi_na:
-  - vyhledani-pozemku
   - overeni-katastru
 zdroje:
   - nazev: Zákon č. 89/2012 Sb., občanský zákoník – smlouva o smlouvě budoucí

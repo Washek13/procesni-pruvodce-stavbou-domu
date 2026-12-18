@@ -9,15 +9,13 @@ popis: >
   kupujícího do katastru. Smlouva řeší i výmaz zástav prodávajícího, předání pozemku a vady.
 vstupy:
   - Výsledky prověrek (územní plán, katastr, sítě a přístup, rizika)
-  - Zajištěné financování (vlastní zdroje nebo úvěrová smlouva)
-  - Případně geometrický plán a povolení dělení pozemku
+  - Zajištěné financování: vlastní zdroje, nebo úvěrová a zástavní smlouva (uverova-a-zastavni-smlouva)
+  - Případně geometrický plán pro rozdělení pozemku (deleni-sceleni-pozemku); povolení dělení od 1. 1. 2027 nevydává stavební úřad
 vystupy:
   - Podepsaná kupní smlouva s ověřenými podpisy
   - Smlouva o úschově a složená kupní cena
   - Podepsaný návrh na vklad vlastnického práva
 zavisi_na:
-  - overeni-uzemniho-planu
-  - overeni-katastru
   - overeni-siti-a-pristupu
   - proverka-rizik-pozemku
   - financovani-koupe
