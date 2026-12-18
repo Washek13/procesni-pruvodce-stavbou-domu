@@ -11,9 +11,9 @@
 
 | Scénář | Dní | Měsíců |
 |---|---:|---:|
-| optimistický | 447 | 14,7 |
-| obvyklý | 1097 | 36,1 |
-| pesimistický | 2524 | 83,0 |
+| optimistický | 450 | 14,8 |
+| obvyklý | 1099 | 36,2 |
+| pesimistický | 2530 | 83,2 |
 
 Volitelné kroky (např. změna povolení, plynová přípojka, zkušební provoz) nejsou v základním odhadu započteny.
 Scénáře počítají s tím, že kroky bez vzájemné závislosti běží souběžně.
@@ -59,14 +59,13 @@ Kroky, jejichž zdržení posune dokončení celé stavby.
 | 20 | [Vytyčení prostorové polohy stavby](../kroky/vytyceni-stavby.md) | 4. Realizace | 5 | 19,8 | 19,9 |
 | 21 | [Provedení stavby (zemní práce, hrubá stavba, dokončovací práce)](../kroky/provedeni-stavby.md) | 4. Realizace | 365 | 19,9 | 31,9 |
 | 22 | [Dokončení stavebních prací a převzetí díla](../kroky/dokonceni-stavby.md) | 4. Realizace | 21 | 31,9 | 32,6 |
-| 23 | [Revize, zkoušky a měření technických zařízení](../kroky/revize-a-zkousky.md) | 5. Dokončení a kolaudace | 21 | 32,6 | 33,3 |
-| 24 | [Zásobování vodou a odpadní vody – dokončení a doklady](../kroky/voda-a-odpadni-vody.md) | 5. Dokončení a kolaudace | 21 | 33,3 | 34,0 |
-| 25 | [Podání žádosti o kolaudační rozhodnutí](../kroky/zadost-o-kolaudaci.md) | 5. Dokončení a kolaudace | 3 | 34,0 | 34,1 |
-| 26 | [Závěrečná kontrolní prohlídka](../kroky/zaverecna-kontrolni-prohlidka.md) | 5. Dokončení a kolaudace | 15 | 34,1 | 34,6 |
-| 27 | [Vydání kolaudačního rozhodnutí](../kroky/kolaudacni-rozhodnuti.md) | 5. Dokončení a kolaudace | 15 | 34,6 | 35,1 |
-| 28 | [Zápis budovy do katastru a navazující povinnosti](../kroky/zapis-do-katastru.md) | 5. Dokončení a kolaudace | 30 | 35,1 | 36,1 |
-
-V optimistickým scénáři vede kritická cesta jinudy: Ujasnění záměru, požadavků a rozpočtu → Vyhledání a předvýběr pozemku → Prověření katastru a právních vad pozemku → Ověření přístupu a dostupnosti sítí → Kupní smlouva a úschova kupní ceny → Vklad do katastru – nabytí vlastnictví pozemku → Stavební záměr a zadání pro projektanta → Výběr projektanta a smlouva o projektových službách → Architektonická studie domu → Vyjádření vlastníků a správců technické infrastruktury → Dokumentace pro povolení stavby (DPP) → Rozpočet stavby → Výběr zhotovitele a způsobu realizace stavby → Financování stavby (hypotéka, stavební spoření, vlastní zdroje) → Smlouva o dílo se zhotovitelem stavby → Stavbyvedoucí, dozory a BOZP před nástupem na stavbu → Oznámení zahájení stavby a štítek na staveništi → Založení a vedení stavebního deníku → Předání a zařízení staveniště → Vytyčení prostorové polohy stavby → Provedení stavby (zemní práce, hrubá stavba, dokončovací práce) → Dokončení stavebních prací a převzetí díla → Zaměření stavby, geometrický plán a údaje do DTM → Dokumentace skutečného provedení / vyznačení odchylek → Podání žádosti o kolaudační rozhodnutí → Závěrečná kontrolní prohlídka → Vydání kolaudačního rozhodnutí → Zápis budovy do katastru a navazující povinnosti.
+| 23 | [Zaměření stavby, geometrický plán a údaje do DTM](../kroky/zamereni-a-geometricky-plan.md) | 5. Dokončení a kolaudace | 30 | 32,6 | 33,6 |
+| 24 | [Dokumentace skutečného provedení / vyznačení odchylek](../kroky/dokumentace-skutecneho-provedeni.md) | 5. Dokončení a kolaudace | 7 | 33,6 | 33,8 |
+| 25 | [Průkaz energetické náročnosti budovy (PENB)](../kroky/penb.md) | 5. Dokončení a kolaudace | 7 | 33,8 | 34,1 |
+| 26 | [Podání žádosti o kolaudační rozhodnutí](../kroky/zadost-o-kolaudaci.md) | 5. Dokončení a kolaudace | 3 | 34,1 | 34,2 |
+| 27 | [Závěrečná kontrolní prohlídka](../kroky/zaverecna-kontrolni-prohlidka.md) | 5. Dokončení a kolaudace | 15 | 34,2 | 34,7 |
+| 28 | [Vydání kolaudačního rozhodnutí](../kroky/kolaudacni-rozhodnuti.md) | 5. Dokončení a kolaudace | 15 | 34,7 | 35,2 |
+| 29 | [Zápis budovy do katastru a navazující povinnosti](../kroky/zapis-do-katastru.md) | 5. Dokončení a kolaudace | 30 | 35,2 | 36,2 |
 
 ## Ganttův diagram (obvyklý scénář)
 
@@ -116,15 +115,15 @@ gantt
   Provedení stavby (zemní práce, hrubá stavba, dokončovací práce) :crit, provedeni_stavby, 2028-08-29, 365d
   Dokončení stavebních prací a převzetí díla :crit, dokonceni_stavby, 2029-08-29, 21d
   section 5. Dokončení a kolaudace
-  Průkaz energetické náročnosti budovy (PENB) :penb, 2029-09-19, 7d
-  Revize, zkoušky a měření technických zařízení :crit, revize_a_zkousky, 2029-09-19, 21d
-  Zaměření stavby, geometrický plán a údaje do DTM :zamereni_a_geometricky_plan, 2029-09-19, 30d
-  Zásobování vodou a odpadní vody – dokončení a doklady :crit, voda_a_odpadni_vody, 2029-10-10, 21d
-  Dokumentace skutečného provedení / vyznačení odchylek :dokumentace_skutecneho_provedeni, 2029-10-19, 7d
-  Podání žádosti o kolaudační rozhodnutí :crit, zadost_o_kolaudaci, 2029-10-31, 3d
-  Závěrečná kontrolní prohlídka :crit, zaverecna_kontrolni_prohlidka, 2029-11-03, 15d
-  Vydání kolaudačního rozhodnutí :crit, kolaudacni_rozhodnuti, 2029-11-18, 15d
-  Zápis budovy do katastru a navazující povinnosti :crit, zapis_do_katastru, 2029-12-03, 30d
+  Revize, zkoušky a měření technických zařízení :revize_a_zkousky, 2029-09-19, 21d
+  Zaměření stavby, geometrický plán a údaje do DTM :crit, zamereni_a_geometricky_plan, 2029-09-19, 30d
+  Zásobování vodou a odpadní vody – dokončení a doklady :voda_a_odpadni_vody, 2029-10-10, 21d
+  Dokumentace skutečného provedení / vyznačení odchylek :crit, dokumentace_skutecneho_provedeni, 2029-10-19, 7d
+  Průkaz energetické náročnosti budovy (PENB) :crit, penb, 2029-10-26, 7d
+  Podání žádosti o kolaudační rozhodnutí :crit, zadost_o_kolaudaci, 2029-11-02, 3d
+  Závěrečná kontrolní prohlídka :crit, zaverecna_kontrolni_prohlidka, 2029-11-05, 15d
+  Vydání kolaudačního rozhodnutí :crit, kolaudacni_rozhodnuti, 2029-11-20, 15d
+  Zápis budovy do katastru a navazující povinnosti :crit, zapis_do_katastru, 2029-12-05, 30d
 ```
 
 ## Přehled kroků
@@ -169,8 +168,8 @@ gantt
 | [Změna povolení (změna stavby před dokončením, volitelné)](../kroky/zmena-povoleni.md) | 3. Povolení stavby | 14–30–60 | 30 dnů u jednoduché stavby, ve složitějších případech až 60 dnů (§ 196 stavebního zákona; ověřit znění po novele 215/2026 Sb.) | 7 500 Kč – 42 500 Kč | volitelný, odhad čeká na vložení |
 | [Stavbyvedoucí, dozory a BOZP před nástupem na stavbu](../kroky/stavbyvedouci-a-dozor.md) | 4. Realizace | 7–14–45 |  | 135 000 Kč – 425 000 Kč | kritická cesta, odhad čeká na vložení |
 | [Oznámení zahájení stavby a štítek na staveništi](../kroky/oznameni-zahajeni-stavby.md) | 4. Realizace | 1–3–14 |  | 0 Kč – 0 Kč | kritická cesta, odhad čeká na vložení |
-| [Kontrolní prohlídky stavby během výstavby (volitelné)](../kroky/kontrolni-prohlidky-stavby.md) | 4. Realizace | 1–3–14 |  | 0 Kč – 0 Kč | volitelný, odhad čeká na vložení |
 | [Založení a vedení stavebního deníku](../kroky/stavebni-denik.md) | 4. Realizace | 1–1–3 |  | 0 Kč – 1 500 Kč | kritická cesta, odhad čeká na vložení |
+| [Kontrolní prohlídky stavby během výstavby (volitelné)](../kroky/kontrolni-prohlidky-stavby.md) | 4. Realizace | 1–3–14 |  | 0 Kč – 0 Kč | volitelný, odhad čeká na vložení |
 | [Předání a zařízení staveniště](../kroky/zarizeni-staveniste.md) | 4. Realizace | 3–10–30 |  | 15 000 Kč – 100 000 Kč | kritická cesta, odhad čeká na vložení |
 | [Připojení k distribuční soustavě elektřiny](../kroky/pripojka-elektro.md) | 4. Realizace | 30–120–540 |  | 33 750 Kč – 92 640 Kč | odhad čeká na vložení |
 | [Připojení k plynárenské distribuční soustavě (volitelné)](../kroky/pripojka-plynu.md) | 4. Realizace | 30–60–180 |  | 33 000 Kč – 108 000 Kč | volitelný, odhad čeká na vložení |
@@ -178,14 +177,14 @@ gantt
 | [Vytyčení prostorové polohy stavby](../kroky/vytyceni-stavby.md) | 4. Realizace | 1–5–14 |  | 8 000 Kč – 25 000 Kč | kritická cesta, odhad čeká na vložení |
 | [Provedení stavby (zemní práce, hrubá stavba, dokončovací práce)](../kroky/provedeni-stavby.md) | 4. Realizace | 180–365–720 |  | 4 560 000 Kč – 7 050 000 Kč | kritická cesta, odhad čeká na vložení |
 | [Dokončení stavebních prací a převzetí díla](../kroky/dokonceni-stavby.md) | 4. Realizace | 7–21–60 |  | 0 Kč – 50 000 Kč | kritická cesta, odhad čeká na vložení |
-| [Průkaz energetické náročnosti budovy (PENB)](../kroky/penb.md) | 5. Dokončení a kolaudace | 3–7–21 |  | 4 000 Kč – 15 000 Kč | odhad čeká na vložení |
-| [Revize, zkoušky a měření technických zařízení](../kroky/revize-a-zkousky.md) | 5. Dokončení a kolaudace | 7–21–45 |  | 7 000 Kč – 26 500 Kč | kritická cesta, odhad čeká na vložení |
-| [Zaměření stavby, geometrický plán a údaje do DTM](../kroky/zamereni-a-geometricky-plan.md) | 5. Dokončení a kolaudace | 14–30–60 |  | 3 000 Kč – 14 000 Kč | odhad čeká na vložení |
+| [Revize, zkoušky a měření technických zařízení](../kroky/revize-a-zkousky.md) | 5. Dokončení a kolaudace | 7–21–45 |  | 7 000 Kč – 26 500 Kč | odhad čeká na vložení |
+| [Zaměření stavby, geometrický plán a údaje do DTM](../kroky/zamereni-a-geometricky-plan.md) | 5. Dokončení a kolaudace | 14–30–60 |  | 3 000 Kč – 14 000 Kč | kritická cesta, odhad čeká na vložení |
 | [Zkušební provoz (jen je-li nařízen nebo potřeba)](../kroky/zkusebni-provoz.md) | 5. Dokončení a kolaudace | 30–180–365 |  | 1 000 Kč – 2 000 Kč | volitelný, odhad čeká na vložení |
 | [Povolení předčasného užívání (volitelné)](../kroky/predcasne-uzivani.md) | 5. Dokončení a kolaudace | 15–30–45 |  | 1 000 Kč – 2 000 Kč | volitelný, odhad čeká na vložení |
 | [Stanoviska dotčených orgánů a splnění podmínek povolení](../kroky/stanoviska-a-souvisejici-povoleni.md) | 5. Dokončení a kolaudace | 0–7–30 |  | 0 Kč – 5 000 Kč | volitelný, odhad čeká na vložení |
-| [Zásobování vodou a odpadní vody – dokončení a doklady](../kroky/voda-a-odpadni-vody.md) | 5. Dokončení a kolaudace | 7–21–60 |  | 2 000 Kč – 16 000 Kč | kritická cesta, odhad čeká na vložení |
-| [Dokumentace skutečného provedení / vyznačení odchylek](../kroky/dokumentace-skutecneho-provedeni.md) | 5. Dokončení a kolaudace | 3–7–30 |  | 15 000 Kč – 75 000 Kč | odhad čeká na vložení |
+| [Zásobování vodou a odpadní vody – dokončení a doklady](../kroky/voda-a-odpadni-vody.md) | 5. Dokončení a kolaudace | 7–21–60 |  | 2 000 Kč – 16 000 Kč | odhad čeká na vložení |
+| [Dokumentace skutečného provedení / vyznačení odchylek](../kroky/dokumentace-skutecneho-provedeni.md) | 5. Dokončení a kolaudace | 3–7–30 |  | 15 000 Kč – 75 000 Kč | kritická cesta, odhad čeká na vložení |
+| [Průkaz energetické náročnosti budovy (PENB)](../kroky/penb.md) | 5. Dokončení a kolaudace | 3–7–21 |  | 4 000 Kč – 15 000 Kč | kritická cesta, odhad čeká na vložení |
 | [Kolaudace u autorizovaného inspektora (alternativa)](../kroky/kolaudace-autorizovanym-inspektorem.md) | 5. Dokončení a kolaudace | 15–30–60 |  | 15 000 Kč – 60 000 Kč | volitelný, odhad čeká na vložení |
 | [Podání žádosti o kolaudační rozhodnutí](../kroky/zadost-o-kolaudaci.md) | 5. Dokončení a kolaudace | 1–3–14 |  | 1 000 Kč – 2 000 Kč | kritická cesta, odhad čeká na vložení |
 | [Závěrečná kontrolní prohlídka](../kroky/zaverecna-kontrolni-prohlidka.md) | 5. Dokončení a kolaudace | 7–15–30 | prohlídka do 15 dnů od úplné žádosti, vyrozumění 5 dnů předem (§ 234 SZ po novele 215/2026 Sb. - dle sekundárních zdrojů) | – | kritická cesta, odhad čeká na vložení |
