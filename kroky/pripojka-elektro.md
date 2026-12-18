@@ -4,63 +4,86 @@ nazev: Připojení k distribuční soustavě elektřiny
 faze: realizace
 popis: >
   Distributor elektřiny (ČEZ Distribuce, EG.D nebo PREdistribuce podle území) připojí dům
-  na základě smlouvy o připojení. Přípojku NN končící přípojkovou skříní obvykle staví
-  distributor, elektroměrový rozvaděč na hranici pozemku a přívod do domu staví stavebník.
-  Po výchozí revizi a uzavření smlouvy s obchodníkem distributor osadí elektroměr.
+  na základě smlouvy o připojení. Přípojku NN končící hlavní domovní pojistkovou nebo kabelovou
+  skříní obvykle staví distributor, elektroměrový rozvaděč na veřejně přístupném místě (pilíř na
+  hranici pozemku) a přívod do domu staví stavebník. Po výchozí revizi a uzavření smlouvy
+  s obchodníkem distributor osadí elektroměr.
 vstupy:
-  - Žádost o připojení podaná elektronicky distributorovi (situace, rezervovaný příkon, např. hlavní jistič 3×25 A, charakter odběru – tepelné čerpadlo, nabíječka EV)
-  - Smlouva o připojení a uhrazená záloha 50 % podílu na oprávněných nákladech (pokud je uzavřena už v přípravě, jen se převezme)
-  - Technické podmínky distributora a projekt elektroinstalace
+  - Smlouva o připojení a uhrazená záloha 50 % podílu na oprávněných nákladech (smlouvy-o-pripojeni)
+  - Technické podmínky distributora (připojovací podmínky NN) a projekt elektroinstalace
+  - Předané staveniště (zarizeni-staveniste)
 vystupy:
-  - Přípojka NN s přípojkovou skříní a elektroměrový rozvaděč
-  - Zpráva o výchozí revizi elektroměrového rozvaděče, přívodu a elektroinstalace
+  - Přípojka NN s hlavní domovní pojistkovou / kabelovou skříní a elektroměrový rozvaděč
+  - Zpráva o výchozí revizi elektroměrového rozvaděče a přívodu (u PRE formulář F3 „Podklady pro uzavření smlouvy“)
   - Smlouva o sdružených službách dodávky elektřiny s obchodníkem
   - Osazený elektroměr, odběrné místo pod napětím
 zavisi_na:
   - smlouvy-o-pripojeni
-  - povoleni-zameru
   - zarizeni-staveniste
 zdroje:
-  - nazev: Zákon č. 458/2000 Sb., energetický zákon – přípojka elektřiny, kdo ji zřizuje a vlastní
+  - nazev: Zákon č. 458/2000 Sb., energetický zákon – elektrická přípojka (kdo zřizuje, vlastnictví, kde končí)
     url: https://e-sbirka.gov.cz/sb/2000/458
-    paragraf: "§ 45"
+    paragraf: "§ 45 odst. 2, 4, 6 a 8"
   - nazev: Zákon č. 458/2000 Sb. – smlouva o připojení, smlouva o zajištění služby distribuční soustavy
     url: https://e-sbirka.gov.cz/sb/2000/458
     paragraf: "§ 50 odst. 4 a 7"
   - nazev: Vyhláška č. 16/2016 Sb., o podmínkách připojení k elektrizační soustavě – žádost, lhůty, podíl na nákladech
     url: https://e-sbirka.gov.cz/sb/2016/16
-    paragraf: "§ 4, § 8, § 9, § 12, příloha č. 2"
-  - nazev: ČEZ Distribuce – Připojovací podmínky NN
+    paragraf: "§ 4, § 8 odst. 2 a 4, § 9 odst. 2 a 3, § 12 odst. 1 a 6, příloha č. 2"
+  - nazev: Nařízení vlády č. 190/2022 Sb., o vyhrazených elektrických technických zařízeních – výchozí revize, předání zprávy
+    url: https://e-sbirka.gov.cz/sb/2022/190
+    paragraf: "§ 6 odst. 2 písm. d) a odst. 3"
+  - nazev: ČEZ Distribuce – Připojovací podmínky NN (umístění elektroměrového rozvaděče)
     url: https://www.cezdistribuce.cz/file/edee/distribuce/ppnn/2026/pripojovaci_podminky_nn.pdf
-    paragraf: "čl. 3.2, 3.3"
-  - nazev: ČEZ – Co všechno obnáší připojení elektřiny do novostavby
-    url: https://www.cez.cz/cs/clanky/co-vsechno-obnasi-pripojeni-elektriny-do-novostavby-182486
+    paragraf: "kap. 3.1"
+  - nazev: ČEZ Distribuce – Informace pro stavebníky (žádost přes Distribuční portál, revize, poplatky)
+    url: https://www.cezdistribuce.cz/file/edee/distribuce/pro-zakazniky/a3_info_stavari.pdf
     paragraf: ""
-  - nazev: Zákon č. 283/2021 Sb. – elektrická přípojka NN jako drobná stavba
+  - nazev: PREdistribuce – Nové připojení NN (žádost F2, lhůty, podklady F3)
+    url: https://www.predistribuce.cz/cs/potrebuji-zaridit/zakaznici/pripojeni-k-distribucni-soustave/nove-pripojeni-nn/
+    paragraf: ""
+  - nazev: PREdistribuce – podniková norma MM 501 (elektroměrové rozvaděče)
+    url: https://www.predistribuce.cz/cs/potrebuji-zaridit/spolupracujici-firmy/podnikove-normy/podnikove-normy/mereni/mm501/
+    paragraf: ""
+  - nazev: Zákon č. 283/2021 Sb. – elektrická přípojka NN zřizovaná distributorem jako drobná stavba
     url: https://e-sbirka.gov.cz/sb/2021/283
-    paragraf: "příloha č. 1"
-stav: rozpracovano
+    paragraf: "příloha č. 1 odst. 1 písm. a) bod 30; příloha č. 2 odst. 1 písm. g)"
+stav: overeno
 ---
 
 ## Postup a lhůty (vyhl. 16/2016 Sb.)
-1. Žádost o připojení podat co nejdřív, ideálně už v přípravě: realizace u distributora může trvat
-   měsíce (ČEZ uvádí u rozšíření sítě 5–19 měsíců). Distributor musí umožnit elektronické podání.
-2. Distributor může do 15 dnů vyzvat k doplnění (§ 8 odst. 2) a návrh smlouvy o připojení zašle do
-   15 pracovních dnů od úplné žádosti (§ 8 odst. 4). Návrh je třeba přijmout do 30 dnů, jinak
-   rezervace příkonu zaniká (§ 9).
+1. Žádost o připojení podat co nejdřív, ideálně už v přípravě (krok smlouvy-o-pripojeni): realizace u distributora
+   může trvat měsíce (ČEZ i EG.D uvádějí u zcela nového odběru 5–19 měsíců). Žádost lze podat listinně
+   i elektronicky (§ 4 odst. 4).
+   - **ČEZ Distribuce**: online přes Distribuční portál (dip.cezdistribuce.cz); počet fází a hlavní jistič, druh
+     odběru, spotřebiče, katastrální mapa se zákresem stavby.
+   - **PREdistribuce**: formulář F2 se situací 1:500 nebo 1:1000, podání na zákaznickém centru PRE.
+   - **EG.D**: online formulář se zákresem do mapy (ověřeno jen sekundárně, web EG.D blokuje automatický přístup).
+2. Distributor může do 15 dnů vyzvat k doplnění (§ 8 odst. 2) a návrh smlouvy o připojení na NN předloží do
+   15 pracovních dnů od úplné žádosti (§ 8 odst. 4). Od předložení návrhu je příkon rezervován (§ 9 odst. 2).
+   Návrh je třeba přijmout do 30 dnů, jinak rezervace zaniká (§ 9 odst. 3).
 3. Do 15 dnů od uzavření smlouvy zaplatit zálohu 50 % podílu na oprávněných nákladech (§ 12 odst. 6).
-   Podíl pro NN, 3 fáze, je 800 Kč za ampér hlavního jističe (příloha č. 2): pro 3×25 A tedy 20 000 Kč.
-4. Přípojku NN zřizuje na své náklady distributor v zastavěném území a mimo něj do 50 m; nad 50 m
-   mimo zastavěné území ji zřizuje žadatel (§ 45 odst. 2 energetického zákona). Vlastníkem je ten,
-   kdo ji uhradil (§ 45 odst. 4). Přípojka končí přípojkovou (pojistkovou) skříní (§ 45 odst. 8).
-5. Stavebník nechá postavit elektroměrový rozvaděč na veřejně přístupném místě (obvykle pilíř na
-   hranici pozemku, podle připojovacích podmínek distributora) a přívod do domu.
-6. Výchozí revize (revizní technik) a doložení revizní zprávy distributorovi.
-7. Smlouva s obchodníkem s elektřinou, který zajistí i distribuci; distributor osadí elektroměr.
+   Podíl je paušální částka: měrný podíl × rezervovaný příkon (§ 12 odst. 1). Pro NN je 800 Kč/A u třífázového
+   a 320 Kč/A u jednofázového připojení (příloha č. 2), pro 3×25 A tedy 20 000 Kč.
+4. Přípojku NN zřizuje na své náklady distributor v zastavěném území a mimo ně do 50 m; mimo zastavěné území nad
+   50 m ji zřizuje žadatel (§ 45 odst. 2 energetického zákona). Vlastníkem je ten, kdo ji uhradil (§ 45 odst. 4);
+   vlastník může písemně požádat distributora, aby ji za úplatu provozoval (§ 45 odst. 6). Přípojka končí hlavní
+   domovní pojistkovou skříní (venkovní vedení) nebo kabelovou skříní (kabel), které jsou její součástí a umisťují
+   se na objektu, na hranici nebo v blízkosti hranice nemovitosti (§ 45 odst. 8).
+5. Stavebník nechá na svůj náklad postavit elektroměrový rozvaděč a přívod do domu. U RD ho distributoři chtějí
+   na veřejně přístupném místě, tj. na hranici pozemku (obvykle pilíř v oplocení), s dvířky otevíratelnými zvenku
+   (ČEZ PPNN kap. 3.1; PRE MM 501: těsně u přípojkové skříně, neuzamykatelné místo).
+6. Výchozí revize: elektroinstalace i rozvaděč jsou vyhrazené elektrické zařízení a před uvedením do provozu musí
+   mít výchozí revizi; zprávu předá dodavatel montáže odběrateli (§ 6 NV 190/2022 Sb.). U ČEZ se revizní zpráva
+   spolu se smlouvou o připojení předkládá obchodníkovi; PRE chce formulář F3 od revizního technika (platnost 3 měsíce).
+7. Smlouva s obchodníkem s elektřinou (smlouva o sdružených službách), který zajistí i distribuci; distributor
+   pak osadí elektroměr.
 
 Staveništní odběr viz krok zarizeni-staveniste (krátkodobé připojení, § 15 vyhl. 16/2016 Sb.).
 
 ## Otevřené otázky
-- Pozemek „na zelené louce“ v zastavitelné ploše nemusí být v zastavěném území, což mění, kdo platí přípojku nad 50 m (§ 45 odst. 2). Ověřit výklad u distributora.
-- Zda se podíl na oprávněných nákladech uvádí s DPH; postupy EG.D a PRE (pilíře, formuláře) neověřeny.
-- Připojovací podmínky a výsledky ČEZ ověřeny jen sekundárně (web ČEZ), text zákona a vyhlášky v e-Sbírce (18. 12. 2026).
+- Pozemek „na zelené louce“ v zastavitelné ploše nemusí být v zastavěném území, což mění, kdo platí přípojku nad
+  50 m (§ 45 odst. 2). Ověřit výklad u distributora.
+- Zda se podíl na oprávněných nákladech fakturuje s DPH, žádný z přečtených primárních zdrojů neuvádí.
+- Postup EG.D (portál, podmínky pilíře, připojovací podmínky) ověřit ručně v prohlížeči; ČEZ a PRE ověřeny z jejich
+  dokumentů (18. 12. 2026), zákon a vyhláška v e-Sbírce.
