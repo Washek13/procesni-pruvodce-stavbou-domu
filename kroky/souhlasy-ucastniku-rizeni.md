@@ -31,6 +31,24 @@ planovane_zmeny:
       stavbě (RD) do 30 dnů, považuje se záměr za povolený a úřad vydá osvědčení (§ 212a).
     ucinnost: "2027-01-01"
     zdroj: https://www.zakonyprolidi.cz/cs/2026-215
+doba:
+  min: 7
+  obvykle: 21
+  max: 60
+  volitelne: true
+  poznamka: Závisí na počtu sousedů a jejich ochotě; obvykle obchůzka a podpisy v řádu týdnů. Zákon lhůtu
+    nestanoví. Chybí-li byť jediný souhlas, řízení běží běžně.
+  zdroj: https://www.zakonyprolidi.cz/cs/2021-283
+naklady:
+  - polozka: Náklady na získání souhlasů (tisk výkresů, výpisy z katastru, cestovné, případně ověření
+      podpisů)
+    typ: jine
+    min: 0
+    max: 3000
+    volitelne: true
+    poznamka: Orientační odhad bez odborného zdroje; výpis z katastru z dálkového přístupu je zpoplatněn
+      symbolicky (sazebník 634/2004 Sb.). Ověření podpisů na Czech POINTu cca 30 Kč za podpis.
+    zdroj: https://www.zakonyprolidi.cz/cs/2004-634
 stav: overeno
 ---
 

@@ -24,6 +24,24 @@ planovane_zmeny:
       poskytuje územní pracoviště úřadu rozvoje území kraje (sídlí v obcích s rozšířenou působností).
     ucinnost: "2028-01-01"
     zdroj: https://www.zakonyprolidi.cz/cs/2026-215
+doba:
+  min: 7
+  obvykle: 20
+  max: 30
+  zakonna_lhuta: 30 dnů (§ 174 stavebního zákona; ověřit přesné znění po novele 215/2026 Sb.)
+  volitelne: true
+  poznamka: Lhůta 30 dnů pro stavební úřad; dotčené orgány odpovídají samostatně. Doba závisí na zátěži
+    úřadu a na úplnosti dotazů.
+  zdroj: https://www.zakonyprolidi.cz/cs/2021-283
+naklady:
+  - polozka: Správní poplatek za předběžnou informaci stavebního úřadu
+    typ: poplatek
+    min: 0
+    max: 1000
+    volitelne: true
+    poznamka: Sekundární zdroje uvádějí 1 000 Kč; skutečnou sazbu a případné osvobození ověřit v sazebníku
+      zákona 634/2004 Sb. (https://www.zakonyprolidi.cz/cs/2004-634).
+    zdroj: https://www.kolikstojivasenervy.cz/jake-jsou-poplatky-za-stavebni-a-dalsi-povoleni/
 stav: overeno
 ---
 

@@ -30,6 +30,7 @@ Pokud push neprojde: `git pull --rebase origin main`, znovu spusť `dalsi_krok.p
 - **doplnit**: řeš důvody, které vypsal skript: primární zdroj (e-Sbírka `https://e-sbirka.gov.cz/sb/<rok>/<cislo>`, zakonyprolidi.cz), ověření plánovaných změn (zejména novela 215/2026 Sb.) v primárním textu, podrobnější postup, lhůty, poplatky.
 - Každé tvrzení podlož odkazem s paragrafem. Používej web; nic nevymýšlej. Co nejde ověřit, napiš do těla jako „Otevřená otázka“.
 - `stav: overeno` nastav jen tehdy, když je každý zdroj i každá plánovaná změna ověřená v primárním zdroji.
+- Odhad doby a nákladů: pokud krok nemá pole `doba` a `naklady` (formát v README) a čeká na něj odhad v `data/odhady-cekajici/`, vlož ho `python skripty/dopln_odhady.py --beh "$BEH" --jen <id> data/odhady-cekajici/*.yaml` a ověř ho (poplatky v sazebníku zákona 634/2004 Sb., lhůty v primárním textu). Nový krok rovnou doplň o orientační `doba` a `naklady` se zdroji.
 - Respektuj volitelné varianty (např. studna × vodovod, ČOV × žumpa × kanalizace) jako samostatné větve.
 
 ## 4. Kontrola a push
@@ -38,7 +39,8 @@ python skripty/dalsi_krok.py --odemknout <id>
 python skripty/generuj_diagram.py --kontrola
 python skripty/generuj_diagram.py
 python skripty/generuj_web.py
-git add -A kroky DIAGRAM.md docs/index.html .vcelky
+python skripty/casova_osa.py
+git add -A kroky DIAGRAM.md docs/index.html docs/casova-osa.md .vcelky
 git commit -m "Doplnit krok <id>: <co se změnilo>"
 git pull --rebase origin main && git push origin main
 ```

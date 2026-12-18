@@ -26,6 +26,58 @@ VYSTUP = KOREN / "DIAGRAM.md"
 
 POVINNA_POLE = ["id", "nazev", "faze", "popis", "vstupy", "vystupy", "zavisi_na", "zdroje"]
 
+# Nepovinná pole s orientačními odhady (viz README, „Doba a náklady“).
+TYPY_NAKLADU = {"poplatek", "sluzba", "stavba", "pozemek", "jine"}
+KLICE_DOBY = {"min", "max", "obvykle", "zakonna_lhuta", "poznamka", "zdroj", "volitelne"}
+KLICE_NAKLADU = {"polozka", "typ", "min", "max", "zdroj", "poznamka", "volitelne"}
+
+
+def zkontroluj_odhady(k: dict) -> list[str]:
+    """Zkontroluje nepovinná pole doba a naklady jednoho kroku. Vrátí seznam chyb."""
+    chyby = []
+    s = k.get("_soubor", k.get("id"))
+
+    def je_cislo(x) -> bool:
+        return isinstance(x, int) and not isinstance(x, bool) and x >= 0
+
+    doba = k.get("doba")
+    if doba is not None:
+        if not isinstance(doba, dict):
+            chyby.append(f"{s}: 'doba' má být slovník (min, max, obvykle, ...)")
+        else:
+            for klic in set(doba) - KLICE_DOBY:
+                chyby.append(f"{s}: neznámý klíč 'doba.{klic}'")
+            for klic in ("min", "max"):
+                if not je_cislo(doba.get(klic)):
+                    chyby.append(f"{s}: 'doba.{klic}' má být nezáporné celé číslo (dny)")
+            if "obvykle" in doba and not je_cislo(doba["obvykle"]):
+                chyby.append(f"{s}: 'doba.obvykle' má být nezáporné celé číslo (dny)")
+            hodnoty = [doba.get("min"), doba.get("obvykle", doba.get("min")), doba.get("max")]
+            if all(je_cislo(h) for h in hodnoty) and not hodnoty[0] <= hodnoty[1] <= hodnoty[2]:
+                chyby.append(f"{s}: má platit doba.min <= doba.obvykle <= doba.max")
+    naklady = k.get("naklady")
+    if naklady is not None:
+        if not isinstance(naklady, list):
+            chyby.append(f"{s}: 'naklady' má být seznam položek")
+        else:
+            for i, n in enumerate(naklady):
+                kde = f"{s}: naklady[{i}]"
+                if not isinstance(n, dict):
+                    chyby.append(f"{kde} má být slovník")
+                    continue
+                for klic in set(n) - KLICE_NAKLADU:
+                    chyby.append(f"{kde}: neznámý klíč '{klic}'")
+                for klic in ("polozka", "zdroj"):
+                    if not n.get(klic):
+                        chyby.append(f"{kde}: chybí '{klic}'")
+                if n.get("typ") not in TYPY_NAKLADU:
+                    chyby.append(f"{kde}: 'typ' má být jedno z {sorted(TYPY_NAKLADU)}")
+                if not (je_cislo(n.get("min")) and je_cislo(n.get("max"))):
+                    chyby.append(f"{kde}: 'min' a 'max' mají být nezáporná celá čísla (Kč)")
+                elif n["min"] > n["max"]:
+                    chyby.append(f"{kde}: 'min' je větší než 'max'")
+    return chyby
+
 # Pořadí a popisky fází (podgrafy v diagramu). Neznámá fáze se přidá na konec.
 FAZE = {
     "pozemek": "1. Pozemek",
@@ -63,6 +115,7 @@ def zkontroluj(kroky: list[dict]) -> tuple[list[str], list[str]]:
         if kid in ids:
             chyby.append(f"{k['_soubor']}: duplicitní id '{kid}' (také v {ids[kid]})")
         ids[kid] = k["_soubor"]
+        chyby += zkontroluj_odhady(k)
         if kid and k["_soubor"] != f"{kid}.md":
             chyby.append(f"{k['_soubor']}: název souboru má odpovídat id ('{kid}.md')")
     for k in kroky:

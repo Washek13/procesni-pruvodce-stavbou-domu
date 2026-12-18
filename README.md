@@ -7,6 +7,7 @@ a odkazy na zdroje.
 
 ➡️ **[Interaktivní webová verze](docs/index.html)** (stáhnout a otevřít v prohlížeči, nebo přes GitHub Pages – viz níže)
 · **[Procesní diagram v Mermaidu](DIAGRAM.md)**
+· **[Časová osa a orientační náklady](docs/casova-osa.md)**
 
 ## Struktura repozitáře
 
@@ -14,6 +15,9 @@ a odkazy na zdroje.
 kroky/                   jeden soubor = jeden krok procesu (Markdown s YAML hlavičkou)
 skripty/generuj_diagram.py   generátor diagramu a kontrola dat
 skripty/dalsi_krok.py    výběr dalšího kroku k doplnění a zámky proti souběhu
+skripty/casova_osa.py    kritická cesta, celková doba a náklady -> docs/casova-osa.md
+skripty/dopln_odhady.py  vloží odhady doby a nákladů z YAML souboru do kroků
+data/odhady-cekajici/    odhady doby a nákladů, které ještě čekají na vložení do kroků
 .vcelky/zamky/           zámky kroků, na kterých právě pracuje automatický běh
 skripty/generuj_web.py   generátor webové verze (šablona skripty/web_sablona.html)
 DIAGRAM.md               vygenerovaný Mermaid diagram (needitovat ručně)
@@ -53,6 +57,44 @@ Volný text v Markdownu: podrobný postup, lhůty, tipy, otevřené otázky.
 ```
 
 Šipka v diagramu vede od předchozího kroku k následujícímu (`zavisi_na` → krok).
+
+### Doba a náklady (nepovinná pole)
+
+Orientační odhady pro časovou osu a rozpočet. Patří do hlavičky před `stav:`.
+Vždy jde o **orientační** hodnoty; u každé položky uveď zdroj.
+
+```yaml
+doba:                         # doba trvání samotného kroku v kalendářních dnech,
+  min: 15                     # počítáno od dokončení kroků v zavisi_na
+  obvykle: 30                 # nepovinné, typická praxe (jinak průměr min a max)
+  max: 90
+  zakonna_lhuta: "30 dnů od zahájení řízení (§ … SZ)"   # nepovinné, text
+  volitelne: true             # nepovinné: krok se dělá jen v některých případech
+  poznamka: ...               # nepovinné: z čeho odhad vychází, na čem závisí
+  zdroj: https://...          # nepovinné
+naklady:                      # seznam položek v Kč vč. DPH, cenová úroveň 2026; [] = nic nestojí
+  - polozka: Správní poplatek za povolení stavby RD
+    typ: poplatek             # poplatek | sluzba | stavba | pozemek | jine
+    min: 5000
+    max: 5000
+    volitelne: true           # nepovinné: položka jen pro některé varianty
+    poznamka: ...             # nepovinné
+    zdroj: https://...        # povinné
+```
+
+Kontrolu polí dělá `generuj_diagram.py --kontrola` (celá čísla, min ≤ obvykle ≤ max,
+známý typ, zdroj u každé položky).
+
+```bash
+python skripty/casova_osa.py              # kritická cesta a souhrn -> docs/casova-osa.md
+python skripty/casova_osa.py --vypis      # jen souhrn na výstup
+python skripty/dopln_odhady.py data/odhady-cekajici/*.yaml   # vloží čekající odhady (respektuje zámky)
+```
+
+`casova_osa.py` počítá tři scénáře (min, obvykle, max) metodou kritické cesty:
+krok začne, až skončí všechny jeho závislosti; nezávislé kroky běží souběžně.
+Volitelné kroky mají v základním odhadu nulovou dobu (`--s-volitelnymi` je započte).
+Kroky, které pole ještě nemají, vezme z `data/odhady-cekajici/` a v přehledu je označí.
 
 ## Generování diagramu
 

@@ -1,0 +1,143 @@
+zamer-a-zadani:
+  doba: {min: 7, max: 60, obvykle: 21, poznamka: "Vlastní rozhodování stavebníka; delší, pokud se žádá o předběžnou informaci stavebního úřadu a řeší se rozpočet a dispozice."}
+  naklady: []
+vyber-projektanta:
+  doba: {min: 14, max: 60, obvykle: 30, poznamka: "Oslovení a srovnání více projektantů, schůzky, podpis smlouvy o dílo. Záleží na vytížení projektantů."}
+  naklady: []
+zamereni-pozemku:
+  doba: {min: 7, max: 45, obvykle: 21, poznamka: "Objednávka a terénní práce trvají dny, zpracování a případné ověření ÚOZI až týdny; závisí na vytížení geodeta a ročním období."}
+  naklady:
+    - polozka: "Geodetické zaměření pozemku (polohopis a výškopis)"
+      typ: sluzba
+      min: 5000
+      max: 25000
+      zdroj: https://www.nejremeslnici.cz/t/5358-polohopis/praha
+      poznamka: "Inzeráty z poptávkového portálu uvádějí cca 2 200 až 8 700 Kč a část cen je bez DPH; horní mez zahrnuje větší pozemek, svah a ověření. Nejde o ceník 2026, vyžádejte více nabídek."
+    - polozka: "Vytyčení hranic pozemku"
+      typ: sluzba
+      min: 4000
+      max: 20000
+      zdroj: https://www.nejremeslnici.cz/t/5358-polohopis/praha
+      poznamka: "Odhad bez přesného zdroje; závisí na počtu lomových bodů a kvalitě katastrální mapy."
+      volitelne: true
+architektonicka-studie:
+  doba: {min: 21, max: 120, obvykle: 45, poznamka: "Několik kol konzultací a úprav s projektantem; závisí na rozhodnosti stavebníka a vytížení ateliéru."}
+  naklady:
+    - polozka: "Architektonická studie domu"
+      typ: sluzba
+      min: 30000
+      max: 150000
+      zdroj: https://www.estav.cz/cz/6392.projektova-dokumentace-na-rodinny-dum-jak-dlouho-trva-jake-jsou-faze-a-celkova-cena
+      poznamka: "Zdroj uvádí jen celkově zhruba 10 % stavebních nákladů za veškerou projekci; podíl studie je odhad. Závisí na velikosti domu a renomé architekta."
+geologicky-a-radonovy-pruzkum:
+  doba: {min: 7, max: 45, obvykle: 21, poznamka: "Terénní práce (sondy, měření plynopropustnosti) trvají dny, protokol dodá firma obvykle do několika týdnů."}
+  naklady:
+    - polozka: "Radonový index pozemku"
+      typ: sluzba
+      min: 2000
+      max: 8000
+      zdroj: https://www.estav.cz/cz/7304.jake-pruzkumy-pozemku-si-zajistit-pred-stavbou-rodinneho-domu
+      poznamka: "Zdroj (nedatovaný) uvádí 2 až 4 tis. Kč; rozpětí rozšířeno o inflaci do 2026 a dopravu."
+    - polozka: "Inženýrskogeologický průzkum (základové poměry)"
+      typ: sluzba
+      min: 6000
+      max: 30000
+      zdroj: https://www.estav.cz/cz/7304.jake-pruzkumy-pozemku-si-zajistit-pred-stavbou-rodinneho-domu
+      poznamka: "Zdroj uvádí 6 až 9 tis. Kč; horní mez pro náročné podloží a více vrtů."
+hydrogeologicky-pruzkum:
+  doba: {min: 14, max: 60, obvykle: 30, poznamka: "Závisí na tom, zda jde o posudek vsakování, nebo o zkoušku vydatnosti studny s rozborem vody.", volitelne: true}
+  naklady:
+    - polozka: "Hydrogeologický posudek (vsakování, studna, ČOV)"
+      typ: sluzba
+      min: 3000
+      max: 30000
+      zdroj: https://www.nejremeslnici.cz/t/3361-hydrogeologicky-pruzkum/praha/celakovice
+      poznamka: "Jediná nalezená cena je 3 000 Kč za jednoduchý průzkum; horní mez je odhad pro studnu s čerpací zkouškou."
+      volitelne: true
+    - polozka: "Rozbor vody ze studny"
+      typ: sluzba
+      min: 1500
+      max: 5000
+      zdroj: https://www.estav.cz/cz/10798.zdrazovani-vody-zvysuje-v-poslednich-letech-zajem-o-domaci-studny
+      poznamka: "Odhad; zdroj uvádí rozbor jen jako součást nákladů studny (celkem 100 až 300 tis. Kč)."
+      volitelne: true
+energeticke-hodnoceni-v-projektu:
+  doba: {min: 7, max: 30, obvykle: 14, poznamka: "Zpracovává energetický specialista nad studií a dokumentací; opakované úpravy při změnách návrhu."}
+  naklady:
+    - polozka: "Projektový PENB a energetické posouzení"
+      typ: sluzba
+      min: 5000
+      max: 20000
+      zdroj: https://www.ceskestavby.cz/clanky/penb-vam-zajisti-usporne-bydleni-v-novem-33481.html
+      poznamka: "Konkrétní ceník jsem nenašel, jde o odhad; často je součástí ceny projektu. Závisí na složitosti domu a technice."
+dotace-nzu:
+  doba: {min: 1, max: 14, obvykle: 3, poznamka: "Jen ověření podmínek; od 28. 5. 2026 se nové budovy téměř nepodporují.", volitelne: true}
+  naklady: []
+vyjadreni-spravcu-siti:
+  doba: {min: 14, max: 60, obvykle: 30, poznamka: "Správci sítí odpovídají v řádu týdnů, lhůty se liší podle správce; ověřte v ceníku konkrétního správce."}
+  naklady:
+    - polozka: "Vyjádření správců sítí (zpravidla bez poplatku, případně administrativní poplatek)"
+      typ: poplatek
+      min: 0
+      max: 5000
+      zdroj: https://www.estav.cz/cz/1731.kolik-penez-stoji-postavit-rodinny-dum
+      poznamka: "Přesný ceník správců jsem nenalezl; odhad. Často zdarma, podle správce a počtu sítí."
+dokumentace-pro-povoleni-stavby:
+  doba: {min: 30, max: 150, obvykle: 75, poznamka: "Zpracování DPP včetně profesí (statika, TZB, požárně bezpečnostní řešení); závisí na vytížení projektantů a složitosti domu."}
+  naklady:
+    - polozka: "Dokumentace pro povolení stavby vč. profesí"
+      typ: sluzba
+      min: 100000
+      max: 350000
+      zdroj: https://www.estav.cz/cz/6392.projektova-dokumentace-na-rodinny-dum-jak-dlouho-trva-jake-jsou-faze-a-celkova-cena
+      poznamka: "Zdroj: celková projekce zhruba 10 % stavebních nákladů (např. 500 tis. Kč u domu za 5 mil. Kč); DPP tvoří jen část. Závisí na ceně domu a individuálním řešení."
+smlouvy-o-pripojeni:
+  doba: {min: 14, max: 120, obvykle: 45, poznamka: "Žádosti k jednotlivým správcům běží souběžně; nejdéle trvá obvykle elektřina nebo plyn."}
+  naklady:
+    - polozka: "Podíl na nákladech na připojení / poplatky správců"
+      typ: jine
+      min: 0
+      max: 100000
+      zdroj: https://www.estav.cz/cz/1731.kolik-penez-stoji-postavit-rodinny-dum
+      poznamka: "Přesný ceník jsem nenašel. Závisí na jističi, vzdálenosti sítě a správci; vlastní přípojky jsou ve fázi provádění."
+provadeci-dokumentace:
+  doba: {min: 30, max: 120, obvykle: 60, poznamka: "Rozpracování detailů, TZB a výkazu výměr; od 1. 1. 2027 pro RD nepovinná."}
+  naklady:
+    - polozka: "Dokumentace pro provádění stavby"
+      typ: sluzba
+      min: 100000
+      max: 300000
+      zdroj: https://www.estav.cz/cz/6392.projektova-dokumentace-na-rodinny-dum-jak-dlouho-trva-jake-jsou-faze-a-celkova-cena
+      poznamka: "Odhad z podílu projekce cca 10 % stavebních nákladů; závisí na detailnosti a rozsahu profesí."
+rozpocet-stavby:
+  doba: {min: 7, max: 45, obvykle: 21, poznamka: "Položkový rozpočet z DPP; delší při poptávkách více dodavatelů."}
+  naklady:
+    - polozka: "Položkový rozpočet / rozpočtář"
+      typ: sluzba
+      min: 0
+      max: 50000
+      zdroj: https://www.estav.cz/cz/1731.kolik-penez-stoji-postavit-rodinny-dum
+      poznamka: "Odhad bez zdroje ceníku; často je součástí projektu nebo nabídky zhotovitele."
+      volitelne: true
+financovani-stavby:
+  doba: {min: 21, max: 90, obvykle: 45, poznamka: "Žádost o hypotéku, posouzení banky a oceňování; závisí na bance a úplnosti podkladů."}
+  naklady:
+    - polozka: "Poplatky za úvěr (zpracování, odhad, správa)"
+      typ: jine
+      min: 0
+      max: 30000
+      zdroj: https://www.estav.cz/cz/1731.kolik-penez-stoji-postavit-rodinny-dum
+      poznamka: "Odhad bez ceníku; poplatky se u bank liší, někdy jsou nulové."
+vyber-zhotovitele:
+  doba: {min: 30, max: 120, obvykle: 60, poznamka: "Poptávka, nabídky, srovnání a reference; závisí na počtu oslovených firem a vytížení trhu."}
+  naklady: []
+smlouva-o-dilo:
+  doba: {min: 7, max: 45, obvykle: 21, poznamka: "Vyjednávání podmínek, případně právní kontrola smlouvy."}
+  naklady:
+    - polozka: "Právní kontrola smlouvy o dílo"
+      typ: sluzba
+      min: 3000
+      max: 20000
+      zdroj: https://www.estav.cz/cz/1731.kolik-penez-stoji-postavit-rodinny-dum
+      poznamka: "Odhad bez ceníku; závisí na advokátovi a složitosti smlouvy."
+      volitelne: true

@@ -1,0 +1,242 @@
+vytyceni-stavby:
+  doba:
+    min: 1
+    max: 14
+    obvykle: 5
+    poznamka: "Samotné vytyčení trvá hodiny až 1–2 dny v terénu; zbytek je objednání geodeta a vyhotovení a ověření dokumentace o vytyčení. Závisí na vytíženosti geodetů."
+    zdroj: https://e-sbirka.gov.cz/sb/2021/283
+  naklady:
+    - polozka: "Geodetické vytyčení polohy a výšky RD včetně dokumentace o vytyčení (ověření ÚOZI)"
+      typ: sluzba
+      min: 8000
+      max: 25000
+      zdroj: https://www.nejremeslnici.cz/t/137-geodet/usti-nad-labem/bilina
+      poznamka: "Odhad; přesný ceník 2026 jsem nenašel (jen jednotlivé nabídky kolem 10 000 Kč za vytyčení pozemku). Závisí na složitosti stavby, regionu a rozsahu (vytyčení os, výškových bodů, sítí)."
+
+stavebni-denik:
+  doba:
+    min: 1
+    max: 3
+    obvykle: 1
+    poznamka: "Samotné založení deníku trvá hodiny až dny; vedení probíhá souběžně s celou výstavbou (hrubá doba stavby je v kroku provedeni-stavby)."
+    zdroj: https://e-sbirka.gov.cz/sb/2021/283
+  naklady:
+    - polozka: "Stavební deník (listinný, popř. elektronický)"
+      typ: jine
+      min: 0
+      max: 1500
+      zdroj: https://e-sbirka.gov.cz/sb/2021/283
+      poznamka: "Zákonem (§ 166) předepsaný obsah; běžně ho vede a hradí zhotovitel jako součást ceny díla. Listinný deník lze koupit v řádu stovek Kč; elektronické aplikace jsou často zdarma nebo za pár stovek měsíčně."
+
+stavbyvedouci-a-dozor:
+  doba:
+    min: 7
+    max: 45
+    obvykle: 14
+    poznamka: "Výběr stavbyvedoucího bývá součástí smlouvy o dílo; samostatně zabere týdny hledání a podpis smluv (TDS, pojištění stavby). Závisí na tom, zda stavbyvedoucího dodává zhotovitel."
+    zdroj: https://e-sbirka.gov.cz/sb/2021/283
+  naklady:
+    - polozka: "Stavbyvedoucí při dodavatelské stavbě (součást ceny zhotovitele)"
+      typ: sluzba
+      min: 0
+      max: 0
+      zdroj: https://e-sbirka.gov.cz/sb/2021/283
+      poznamka: "Podle § 159 odst. 1 a § 163 ho zajišťuje zhotovitel, obvykle je zahrnut v ceně díla."
+    - polozka: "Stavbyvedoucí při svépomoci (autorizovaná osoba, smlouva)"
+      typ: sluzba
+      min: 80000
+      max: 250000
+      zdroj: https://dostupnyadvokat.cz/blog/stavebni-dozor
+      poznamka: "Odhad za celou stavbu podle rozsahu návštěv; zdroj uvádí 75–150 tis. Kč za dozor u RD za cca 5 mil. Kč, stavbyvedoucí při svépomoci bývá dražší. Vysoká nejistota."
+      volitelne: true
+    - polozka: "Technický dozor stavebníka (volitelný, doporučený)"
+      typ: sluzba
+      min: 50000
+      max: 150000
+      zdroj: https://dostupnyadvokat.cz/blog/stavebni-dozor
+      poznamka: "Zdroj uvádí cca 75–150 tis. Kč za novostavbu RD kolem 5 mil. Kč (neověřeno jinde); závisí na četnosti kontrol a regionu."
+      volitelne: true
+    - polozka: "Stavebně-montážní pojištění (CAR) a pojištění odpovědnosti"
+      typ: sluzba
+      min: 5000
+      max: 25000
+      zdroj: https://e-sbirka.gov.cz/sb/2021/283
+      poznamka: "Pouze hrubý odhad (cca desetiny procenta hodnoty stavby), bez ověřeného zdroje; závisí na hodnotě stavby a pojišťovně."
+      volitelne: true
+
+oznameni-zahajeni-stavby:
+  doba:
+    min: 1
+    max: 14
+    obvykle: 3
+    poznamka: "Oznámení se podává předem (forma ani lhůta není předepsána, doporučeno s předstihem); samotné vyhotovení a vyvěšení štítku zabere dny. Čeká se jen na splnění podmínek povolení."
+    zdroj: https://e-sbirka.gov.cz/sb/2021/283
+  naklady:
+    - polozka: "Oznámení zahájení stavby stavebnímu úřadu (správní poplatek)"
+      typ: poplatek
+      min: 0
+      max: 0
+      zdroj: https://e-sbirka.gov.cz/sb/2021/283
+      poznamka: "Za oznámení se poplatek nevybírá. Štítek na staveniště dostává stavebník s povolením."
+
+zarizeni-staveniste:
+  doba:
+    min: 3
+    max: 30
+    obvykle: 10
+    poznamka: "Předání staveniště, oplocení a vytyčení sítí trvá dny; krátkodobé připojení elektřiny a vody a případné povolení zvláštního užívání komunikace mohou přidat týdny."
+    zdroj: https://e-sbirka.gov.cz/sb/2016/16
+  naklady:
+    - polozka: "Staveništní rozvaděč a krátkodobé připojení elektřiny (skutečné náklady připojení)"
+      typ: sluzba
+      min: 5000
+      max: 30000
+      zdroj: https://e-sbirka.gov.cz/sb/2016/16
+      poznamka: "Podle § 15 vyhl. 16/2016 Sb. se hradí skutečné náklady; částka je odhad. Často se používá trvalý pilíř (viz pripojka-elektro)."
+    - polozka: "Oplocení, mobilní WC, kontejnery na odpad, skládka zeminy"
+      typ: sluzba
+      min: 10000
+      max: 60000
+      zdroj: https://www.nejremeslnici.cz/blog/kolik-stoji-stavba-domu-cena-za-jednotlive-casti-stavby/
+      poznamka: "Odhad; u dodavatelské stavby je často v ceně zhotovitele. Závisí na délce stavby a likvidaci odpadu."
+    - polozka: "Místní poplatek za užívání veřejného prostranství (zábor)"
+      typ: poplatek
+      min: 0
+      max: 10000
+      zdroj: https://www.pruvodcepodnikanim.cz/clanek/jak-na-zabor-verejneho-prostranstvi/
+      poznamka: "Zákon č. 565/1990 Sb. umožňuje obci až 10 Kč/m²/den; skutečná sazba je v obecní vyhlášce, často nižší nebo paušál."
+      volitelne: true
+
+pripojka-elektro:
+  doba:
+    min: 30
+    max: 540
+    obvykle: 120
+    poznamka: "Samotná realizace u distributora: od týdnů u běžné přípojky po 5–19 měsíců, pokud je nutné rozšíření sítě (ČEZ). Závisí na distributorovi a vzdálenosti sítě."
+    zdroj: https://www.cez.cz/cs/clanky/co-vsechno-obnasi-pripojeni-elektriny-do-novostavby-182486
+  naklady:
+    - polozka: "Podíl na oprávněných nákladech distributora (hlavní jistič 3×25 A až 3×32 A)"
+      typ: poplatek
+      min: 15750
+      max: 24640
+      zdroj: https://www.usetreno.cz/clanky/elektricka-pripojka/
+      poznamka: "Hodnoty ČEZ Distribuce k 8/2025 vč. DPH (3×25 A cca 15 750 Kč, 3×32 A cca 24 640 Kč); vyhl. 16/2016 Sb. uvádí 800 Kč/A bez DPH. Jiní distributoři a vyšší jističe jsou dražší."
+    - polozka: "Elektroměrový rozvaděč/pilíř, přívod do domu, zemní práce"
+      typ: stavba
+      min: 15000
+      max: 60000
+      zdroj: https://www.usetreno.cz/clanky/elektricka-pripojka/
+      poznamka: "Odhad; závisí na délce přívodu a zemních pracích. U přípojky nad 50 m mimo zastavěné území hradí přípojku žadatel (§ 45 energetického zákona), tedy výrazně více."
+    - polozka: "Výchozí revize elektroinstalace"
+      typ: sluzba
+      min: 3000
+      max: 8000
+      zdroj: https://www.cez.cz/cs/clanky/co-vsechno-obnasi-pripojeni-elektriny-do-novostavby-182486
+      poznamka: "Odhad podle rozsahu instalace; cenu revizního technika si ověřte nabídkou."
+
+pripojka-plynu:
+  doba:
+    min: 30
+    max: 180
+    obvykle: 60
+    poznamka: "Smlouva do 30 dnů od úplné žádosti, pak výstavba přípojky, tlaková zkouška, revize a osazení plynoměru; závisí na vzdálenosti plynovodu a vytížení firem."
+    zdroj: https://e-sbirka.gov.cz/sb/2011/62
+    volitelne: true
+  naklady:
+    - polozka: "Plynovodní přípojka vč. výkopu a dokumentace"
+      typ: stavba
+      min: 30000
+      max: 100000
+      zdroj: https://www.cez.cz/cs/clanky/plyn/plynova-pripojka.-jak-ji-zapojit-a-kolik-stoji-174057
+      poznamka: "ČEZ uvádí cca 30 000 Kč (spodní hranice) podle délky; horní hranice je odhad pro delší přípojky a povrchy."
+      volitelne: true
+    - polozka: "Tlaková zkouška a výchozí revize plynového zařízení"
+      typ: sluzba
+      min: 3000
+      max: 8000
+      zdroj: https://www.cez.cz/cs/clanky/plyn/plynova-pripojka.-jak-ji-zapojit-a-kolik-stoji-174057
+      poznamka: "Odhad; revize je podmínkou osazení plynoměru."
+      volitelne: true
+
+pripojky-vody-a-kanalizace:
+  doba:
+    min: 14
+    max: 90
+    obvykle: 30
+    poznamka: "Samotné provedení přípojek trvá dny až týdny; u studny, jímky či ČOV a při čekání na provozovatele (kontrola před zásypem, vodoměr) déle. Závisí na délce, terénu a vytížení firem."
+    zdroj: https://e-sbirka.gov.cz/sb/2001/274
+  naklady:
+    - polozka: "Vodovodní přípojka (do 10–15 m, vč. vodoměrné šachty)"
+      typ: stavba
+      min: 30000
+      max: 100000
+      zdroj: https://www.nejremeslnici.cz/blog/kolik-stoji-stavba-domu-cena-za-jednotlive-casti-stavby/
+      poznamka: "Hrubý odhad podle délky a typu povrchu; přesný ceník 2026 jsem nenašel. Odbočení na řadu hradí vlastník vodovodu (§ 8 odst. 5 zák. 274/2001 Sb.)."
+      volitelne: true
+    - polozka: "Kanalizační přípojka (do 10–15 m, vč. revizní šachty)"
+      typ: stavba
+      min: 30000
+      max: 120000
+      zdroj: https://www.nejremeslnici.cz/blog/kolik-stoji-stavba-domu-cena-za-jednotlive-casti-stavby/
+      poznamka: "Hrubý odhad; závisí na hloubce, délce a povrchu."
+      volitelne: true
+    - polozka: "Studna, bezodtoková jímka nebo domovní ČOV (alternativa k síti)"
+      typ: stavba
+      min: 60000
+      max: 300000
+      zdroj: https://www.nejremeslnici.cz/blog/kolik-stoji-stavba-domu-cena-za-jednotlive-casti-stavby/
+      poznamka: "Velmi hrubé rozpětí bez ověřeného ceníku; závisí na hloubce vrtu, typu ČOV a geologii."
+      volitelne: true
+    - polozka: "Geodetické zaměření přípojek před zásypem"
+      typ: sluzba
+      min: 3000
+      max: 10000
+      zdroj: https://www.nejremeslnici.cz/t/137-geodet/usti-nad-labem/bilina
+      poznamka: "Odhad, často společně se zaměřením stavby."
+
+provedeni-stavby:
+  doba:
+    min: 180
+    max: 720
+    obvykle: 365
+    poznamka: "Hrubá stavba cca 3–6 měsíců, dokončení dalších 4–10 měsíců podle technologie (zděná vs. dřevostavba) a financování. Závisí na zhotoviteli, počasí a dodávkách."
+    zdroj: https://www.nejremeslnici.cz/blog/kolik-stoji-stavba-domu-cena-za-jednotlive-casti-stavby/
+  naklady:
+    - polozka: "Hrubá stavba + dokončení RD cca 120–150 m² (vč. DPH, bez pozemku, přípojek a zařízení)"
+      typ: stavba
+      min: 4560000
+      max: 7050000
+      zdroj: https://www.nejremeslnici.cz/blog/kolik-stoji-stavba-domu-cena-za-jednotlive-casti-stavby/
+      poznamka: "Dům na klíč podle zdroje (aktualizace 1/2026) 38 000–47 000 Kč/m², tedy 120 m² × 38 000 až 150 m² × 47 000. Samotná hrubá stavba 10 000–25 000 Kč/m² (cca 1,2–3,75 mil. Kč). Závisí na standardu, technologii, regionu a rozsahu dodávky."
+
+kontrolni-prohlidky-stavby:
+  doba:
+    min: 1
+    max: 14
+    obvykle: 3
+    poznamka: "Úřad provede prohlídku obvykle do několika dnů až týdnů od ohlášení fáze; lhůta zákonem stanovena není. Probíhá souběžně s výstavbou."
+    zdroj: https://e-sbirka.gov.cz/sb/2021/283
+    volitelne: true
+  naklady:
+    - polozka: "Kontrolní prohlídka během výstavby (správní poplatek)"
+      typ: poplatek
+      min: 0
+      max: 0
+      zdroj: https://e-sbirka.gov.cz/sb/2021/283
+      poznamka: "Za kontrolní prohlídku se u stavebníka poplatek obvykle nevybírá; náklady jsou jen čas a případné odstranění zjištěných závad."
+      volitelne: true
+
+dokonceni-stavby:
+  doba:
+    min: 7
+    max: 60
+    obvykle: 21
+    poznamka: "Odstranění vad a nedodělků, finální úklid, předávací protokol a sestavení dokladů; vlastní dokončovací práce jsou v kroku provedeni-stavby. Závisí na rozsahu vad a součinnosti zhotovitele."
+    zdroj: https://e-sbirka.gov.cz/sb/2021/283
+  naklady:
+    - polozka: "Převzetí díla, odstranění drobných vad a nedodělků, závěrečný úklid"
+      typ: jine
+      min: 0
+      max: 50000
+      zdroj: https://www.nejremeslnici.cz/blog/kolik-stoji-stavba-domu-cena-za-jednotlive-casti-stavby/
+      poznamka: "Odstranění vad je obvykle na náklady zhotovitele; částka je jen odhad za úklid a drobné práce navíc. Často se zadržuje část ceny díla jako pojistka."

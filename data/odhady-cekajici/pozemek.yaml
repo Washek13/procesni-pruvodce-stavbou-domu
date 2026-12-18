@@ -1,0 +1,262 @@
+zamer-a-pozadavky:
+  doba:
+    min: 7
+    max: 90
+    obvykle: 30
+    poznamka: "Vlastní rozmyšlení záměru, požadavků a rozpočtu; závisí na tom, jak rychle se rodina shodne a zda konzultuje banku či architekta. Orientační odhad z praxe."
+    zdroj: https://www.cnb.cz/cs/financni-stabilita/makroobezretnostni-politika/stanoveni-horni-hranice-uverovych-ukazatelu/
+  naklady: []
+
+vyhledani-pozemku:
+  doba:
+    min: 14
+    max: 365
+    obvykle: 120
+    poznamka: "Nejvíce proměnný krok: závisí na lokalitě, nabídce a rozpočtu. V atraktivních lokalitách i přes rok, v regionech týdny. Odhad z praxe, nelze podložit jedním zdrojem."
+    zdroj: https://nahlizenidokn.cuzk.gov.cz/
+  naklady: []
+
+overeni-katastru:
+  doba:
+    min: 1
+    max: 14
+    obvykle: 3
+    poznamka: "Online nahlédnutí do katastru je okamžité; prověření exekucí a insolvencí a případná konzultace s právníkem zabere dny. Při komplikovaných zatíženích (plomba, věcná břemena) déle."
+    zdroj: https://nahlizenidokn.cuzk.gov.cz/
+  naklady:
+    - polozka: "Výpis z listu vlastnictví přes dálkový přístup (za každý LV)"
+      typ: poplatek
+      min: 0
+      max: 300
+      zdroj: https://www.cuzk.gov.cz/Aplikace-DP-do-KN/Aplikace-DP-do-KN/Uctovani-vystupu-z-KN-poskytovanych-DP-A-WSDP.aspx
+      poznamka: "Nahlížení je zdarma; ověřený výpis cca 100 Kč za LV přes dálkový přístup, na Czech POINT cca 100 Kč za první stranu + 50 Kč za další. Zdroje se u částek rozcházejí, ověřte aktuální sazebník ČÚZK."
+    - polozka: "Právní prověrka listu vlastnictví advokátem (samostatně mimo balíček kupní smlouvy)"
+      typ: sluzba
+      min: 0
+      max: 5000
+      zdroj: https://www.aksmarda.cz/rady-a-tipy/kolik-stoji-prevod-nemovitosti/
+      poznamka: "Obvykle je prověrka součástí balíčku s kupní smlouvou (viz kupni-smlouva); samostatná konzultace dle hodinové sazby advokáta. Odhad."
+      volitelne: true
+
+overeni-uzemniho-planu:
+  doba:
+    min: 1
+    max: 45
+    obvykle: 7
+    zakonna_lhuta: "Předběžná informace stavebního úřadu do 30 dnů (§ 174 stavebního zákona č. 283/2021 Sb.); od 2028 ji bude vydávat státní stavební správa (novela 215/2026 Sb.)"
+    poznamka: "Vlastní studium územního plánu na geoportálu trvá hodiny až dny; pokud se žádá o předběžnou informaci nebo územně plánovací informaci, je to až cca 30 dnů (lhůtu u ÚPI po novele 215/2026 Sb. ověřit)."
+    zdroj: https://www.zakonyprolidi.cz/cs/2021-283
+  naklady:
+    - polozka: "Správní poplatek za vydání předběžné informace stavebního úřadu (položka 17 sazebníku)"
+      typ: poplatek
+      min: 0
+      max: 1000
+      zdroj: https://www.brno.cz/w/zadost-o-vydani-predbezne-informace
+      poznamka: "1 000 Kč podle sazebníku zákona 634/2004 Sb. (aktuální znění viz e-sbirka.gov.cz/sb/2004/634); 0 Kč pokud žádost nepodáte a plán prostudujete sami. Pro rok 2026 nebyla nalezena změna sazby."
+      volitelne: true
+    - polozka: "Územně plánovací informace od úřadu územního plánování (poplatek)"
+      typ: poplatek
+      min: 0
+      max: 1000
+      zdroj: https://e-sbirka.gov.cz/sb/2004/634
+      poznamka: "Výše poplatku za ÚPI v aktuálním sazebníku nebyla v tomto průzkumu ověřena a po novele 215/2026 Sb. se postup může měnit; odhad, ověřit na úřadu."
+      volitelne: true
+
+overeni-siti-a-pristupu:
+  doba:
+    min: 7
+    max: 60
+    obvykle: 21
+    poznamka: "Dotazy na správce sítí (ČEZ Distribuce, EG.D, PREdistribuce, vodárny, plynárny) a obec se obvykle vyřizují desítkami dnů; mapové podklady lze zjistit za dny. Delší při nutnosti jednat s obcí o prodloužení sítí nebo se soukromým vlastníkem cesty."
+    zdroj: https://e-sbirka.gov.cz/sb/2000/458
+  naklady:
+    - polozka: "Informace o stávajících sítích od správců (situace, vyjádření k existenci sítí)"
+      typ: sluzba
+      min: 0
+      max: 3000
+      zdroj: https://e-sbirka.gov.cz/sb/2001/274
+      poznamka: "Základní informace o poloze sítí a možnosti připojení bývá zdarma nebo za symbolický poplatek; závazná vyjádření se řeší až v přípravě. Orientační odhad, ceník správců se liší."
+    - polozka: "Právní ošetření přístupu (věcné břemeno cesty, smlouva s vlastníkem cesty) – návrh smlouvy a vklad do katastru"
+      typ: sluzba
+      min: 2000
+      max: 12000
+      zdroj: https://www.aksmarda.cz/rady-a-tipy/kolik-stoji-prevod-nemovitosti/
+      poznamka: "Zahrnuje vklad práva do katastru 2 000 Kč (viz koupe-pozemku) a případnou advokátní smlouvu; jen pokud přístup není přes veřejnou komunikaci nebo vlastní pozemek."
+      volitelne: true
+
+proverka-rizik-pozemku:
+  doba:
+    min: 2
+    max: 21
+    obvykle: 7
+    poznamka: "Kontrola veřejných map (BPEJ, záplavy, ochranná pásma, radon, poddolování, les do 50 m) je práce na hodiny až dny; delší při dotazech na úřady (ochrana přírody, archeologie)."
+    zdroj: https://mapy.geology.cz/
+  naklady:
+    - polozka: "Odvod za trvalé odnětí půdy ze ZPF (jen u pozemku zemědělského charakteru; platí se až při povolení stavby)"
+      typ: poplatek
+      min: 0
+      max: 300000
+      zdroj: https://www.zakonyprolidi.cz/cs/1992-334
+      poznamka: "Závisí na třídě ochrany BPEJ, výměře odnímané půdy a druhu pozemku (u zastavěného území nebo pozemků mimo ZPF odvod 0). Rozpětí je odhad; přesný výpočet podle přílohy zákona 334/1992 Sb. a BPEJ z katastru."
+      volitelne: true
+    - polozka: "Případná rychlá konzultace s odborníkem (stavební technik, geolog) před koupí"
+      typ: sluzba
+      min: 0
+      max: 8000
+      zdroj: https://www.hyponamiru.cz/odhad-nemovitosti-pod-drobnohledem/
+      poznamka: "Odhad; podrobný geologický průzkum a zaměření jsou až ve fázi přípravy. Zdroj uvádí jen ceny odhadu nemovitosti, výše je tedy hrubá orientace."
+      volitelne: true
+
+financovani-koupe:
+  doba:
+    min: 7
+    max: 45
+    obvykle: 21
+    poznamka: "Předschválení a porovnání nabídek bank; u příslibu úvěru běžně dny až týdny. Doba záleží na úplnosti dokladů a poradci. Platí jen pokud nejde o vlastní zdroje."
+    zdroj: https://www.cnb.cz/cs/financni-stabilita/makroobezretnostni-politika/stanoveni-horni-hranice-uverovych-ukazatelu/
+    volitelne: true
+  naklady:
+    - polozka: "Hypoteční poradce / předschválení hypotéky"
+      typ: sluzba
+      min: 0
+      max: 0
+      zdroj: https://hypoteky.com/blog/poplatky-za-hypoteku/
+      poznamka: "Služba poradce je pro klienta obvykle zdarma (platí ho banka provizí), předschválení bývá bez poplatku."
+
+uverova-a-zastavni-smlouva:
+  doba:
+    min: 14
+    max: 60
+    obvykle: 30
+    poznamka: "Ocenění pozemku bankou (dny), schválení úvěru a podpis smluv. Závisí na bance a úplnosti dokladů. Krok odpadá při koupi z vlastních zdrojů."
+    zdroj: https://e-sbirka.gov.cz/sb/2016/257
+    volitelne: true
+  naklady:
+    - polozka: "Odhad (ocenění) pozemku pro banku"
+      typ: sluzba
+      min: 0
+      max: 6900
+      zdroj: https://www.hyponamiru.cz/odhad-nemovitosti-pod-drobnohledem/
+      poznamka: "Odhad pro hypotéku zhruba 3 500–6 900 Kč, u některých bank zdarma nebo ve slevě (podle zdrojů ve vyhledávání 2026). Pro stavební pozemek spíše dolní polovina."
+    - polozka: "Poplatek za zpracování úvěru"
+      typ: sluzba
+      min: 0
+      max: 5000
+      zdroj: https://hypoteky.com/blog/poplatky-za-hypoteku/
+      poznamka: "U většiny velkých bank zdarma, někde do 0,5 % z úvěru (u úvěru 3 mil. Kč až 15 000 Kč). Závisí na bance."
+    - polozka: "Správní poplatek za vklad zástavního práva do katastru"
+      typ: poplatek
+      min: 2000
+      max: 2000
+      zdroj: https://www.cuzk.gov.cz/Katastr-nemovitosti/Poplatky/Sazby-spravnich-poplatku.aspx
+      poznamka: "Sazba 2 000 Kč za návrh na vklad (zadání); platí kupující, případně banka v rámci poplatků."
+
+rezervacni-smlouva:
+  doba:
+    min: 1
+    max: 14
+    obvykle: 5
+    poznamka: "Sepsání a podpis smlouvy; u realitní kanceláře dny, u smlouvy o smlouvě budoucí s vlastníkem a právníkem déle. Volitelný krok."
+    zdroj: https://e-sbirka.gov.cz/sb/2012/89
+    volitelne: true
+  naklady:
+    - polozka: "Rezervační záloha (započítává se do kupní ceny, jde o zálohu, ne o náklad)"
+      typ: jine
+      min: 10000
+      max: 100000
+      zdroj: https://e-sbirka.gov.cz/sb/2020/39
+      poznamka: "Výše je dohodou; obvykle jednotky až desítky tisíc Kč nebo cca 1–5 % kupní ceny. Odhad z praxe, bez konkrétního ceníku. Při neuzavření koupě může propadnout."
+      volitelne: true
+    - polozka: "Advokátní sepsání smlouvy o smlouvě budoucí kupní"
+      typ: sluzba
+      min: 3000
+      max: 10000
+      zdroj: https://www.aksmarda.cz/rady-a-tipy/kolik-stoji-prevod-nemovitosti/
+      poznamka: "Odhad podle ceníků advokátů na kupní smlouvy (7 000 Kč + DPH a výše); smlouva o smlouvě budoucí bývá jednodušší."
+      volitelne: true
+
+deleni-sceleni-pozemku:
+  doba:
+    min: 30
+    max: 150
+    obvykle: 75
+    poznamka: "Geodetický návrh, povolení stavebním úřadem, vyhotovení geometrického plánu (alespoň týden) a potvrzení katastrem. Po novele 215/2026 Sb. se od 2027 postup povolování dělení mění, odhad proto s větší nejistotou. Volitelný krok."
+    zdroj: https://www.zakonyprolidi.cz/cs/2021-283
+    volitelne: true
+  naklady:
+    - polozka: "Správní poplatek za povolení dělení nebo scelení pozemků"
+      typ: poplatek
+      min: 0
+      max: 1000
+      zdroj: https://www.mestocernosice.cz/e_download.php?file=data/editor/854cs_1.pdf&original=Povolen%C3%AD+z%C3%A1m%C4%9Bru.pdf
+      poznamka: "1 000 Kč podle sazebníku zákona 634/2004 Sb. (sekundární zdroj); po novele 215/2026 Sb. se sazba i postup od 2027 mohou změnit."
+      volitelne: true
+    - polozka: "Geometrický plán pro rozdělení pozemku (geodet)"
+      typ: sluzba
+      min: 4000
+      max: 15000
+      zdroj: https://www.geodeti-hd.cz/cenik
+      poznamka: "Podle ceníků 2026: od cca 3 700 Kč (Jihlava) po 6 000–12 000 Kč (Praha); cena závisí na počtu nových parcel a délce hranice, někde bez DPH."
+    - polozka: "Ověření geometrického plánu katastrem a vytyčení / mezníky"
+      typ: sluzba
+      min: 0
+      max: 6000
+      zdroj: https://www.geodeziejb.cz/inpage/geometricky-plan
+      poznamka: "Vytyčení hranic a mezníky se obvykle účtují zvlášť; odhad."
+      volitelne: true
+
+kupni-smlouva:
+  doba:
+    min: 7
+    max: 60
+    obvykle: 21
+    poznamka: "Sepsání a vyjednání smlouvy, úschova, ověření podpisů a složení kupní ceny. Závisí na vyjednávání s prodávajícím, výmazu zástav a bance (čerpání úvěru)."
+    zdroj: https://e-sbirka.gov.cz/sb/2012/89
+  naklady:
+    - polozka: "Advokátní sepsání kupní smlouvy včetně návrhu na vklad"
+      typ: sluzba
+      min: 6500
+      max: 24000
+      zdroj: https://www.aksmarda.cz/rady-a-tipy/kolik-stoji-prevod-nemovitosti/
+      poznamka: "Podle ceníků advokátů od cca 6 500–10 000 Kč do 23 900 Kč bez DPH; závisí na složitosti. Často hradí kupující, dohodou i prodávající."
+    - polozka: "Advokátní nebo notářská úschova kupní ceny"
+      typ: sluzba
+      min: 3500
+      max: 7000
+      zdroj: https://www.bricks.legal/uschova
+      poznamka: "Pevné ceny od 1 500 Kč (částky nad 5 mil. Kč) po cca 7 000 Kč; u balíčku s kupní smlouvou často v ceně."
+    - polozka: "Úřední ověření podpisů (obec / notář / advokát)"
+      typ: poplatek
+      min: 100
+      max: 1000
+      zdroj: https://vykupnemovitosticr.cz/overeni-podpisu-na-kupni-smlouve/
+      poznamka: "Úřad 50 Kč za podpis, notář kolem 70 Kč + DPH za podpis, advokát dohodou."
+    - polozka: "Kupní cena stavebního pozemku (samotná cena pozemku, není to náklad služby)"
+      typ: pozemek
+      min: 700000
+      max: 10000000
+      zdroj: https://www.realitakroku.cz/aktuality/pozemky-pro-bydleni-cr-10-let-2026-okresy-ceny-rust
+      poznamka: "Průměrná cena pozemků pro bydlení v ČR kolem 2 600 Kč/m² (06/2026), v Praze přes 20 000 Kč/m², v nejlevnějších krajích do cca 1 700 Kč/m². Pro pozemek 800–1 000 m² se rozpětí silně liší dle lokality; zdroj ocenito.cz: https://ocenito.cz/ceny-pozemku."
+
+koupe-pozemku:
+  doba:
+    min: 20
+    max: 60
+    obvykle: 30
+    zakonna_lhuta: "Katastrální úřad rozhoduje o vkladu do 20 dnů od podání návrhu (§ 17 katastrálního zákona 256/2013 Sb.; v praxi se lhůty u složitějších případů prodlužují); vlastnictví vzniká s účinky ke dni podání návrhu"
+    poznamka: "Doba vkladového řízení v praxi 20–30 dnů, poté vyrovnání z úschovy, převzetí pozemku a přiznání k dani z nemovitých věcí (do 31. 1. následujícího roku)."
+    zdroj: https://e-sbirka.gov.cz/sb/2013/256
+  naklady:
+    - polozka: "Správní poplatek za návrh na vklad vlastnického práva do katastru"
+      typ: poplatek
+      min: 2000
+      max: 2000
+      zdroj: https://www.cuzk.gov.cz/Katastr-nemovitosti/Poplatky/Sazby-spravnich-poplatku.aspx
+      poznamka: "2 000 Kč za každý návrh (platí kupující, dohodou i prodávající); zástavní právo banky se hradí zvlášť (viz uverova-a-zastavni-smlouva)."
+    - polozka: "Poplatek za vklad dalších práv (např. věcné břemeno cesty), jen pokud vznikají"
+      typ: poplatek
+      min: 0
+      max: 4000
+      zdroj: https://aikatastr.cz/poradna/spravni-poplatky-katastr-nemovitosti-ceniky
+      poznamka: "Každé právo vkládané samostatným návrhem 2 000 Kč; odhad podle sazby."
+      volitelne: true
