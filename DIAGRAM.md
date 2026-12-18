@@ -18,6 +18,16 @@ flowchart TD
     vyhledani_pozemku["Vyhledání a předvýběr pozemku"]
     zamer_a_pozadavky["Ujasnění záměru, požadavků a rozpočtu"]
   end
+  subgraph faze_povoleni["3. Povolení stavby"]
+    povoleni_nakladani_s_vodami["Povolení vodního díla a nakládání s vodami (volitelné – studna, ČOV, vsak)"]
+    povoleni_zameru["Rozhodnutí o povolení stavby a nabytí právní moci"]
+    povolovaci_rizeni["Řízení o povolení stavby (vyrozumění, námitky, posouzení)"]
+    predbezna_informace["Předběžná informace stavebního úřadu a dotčených orgánů (volitelné)"]
+    souhlasy_ucastniku_rizeni["Souhlasy sousedů a dalších účastníků pro zrychlené řízení (volitelné)"]
+    zadost_o_povoleni_stavby["Podání žádosti o povolení stavby"]
+    zavazna_stanoviska_dotcenych_organu["Závazná stanoviska a vyjádření dotčených orgánů"]
+    zmena_povoleni["Změna povolení (změna stavby před dokončením, volitelné)"]
+  end
   subgraph faze_realizace["4. Realizace"]
     dokonceni_stavby["Dokončení stavebních prací a převzetí díla"]
   end
@@ -36,7 +46,9 @@ flowchart TD
     zaverecna_kontrolni_prohlidka["Závěrečná kontrolní prohlídka"]
     zkusebni_provoz["Zkušební provoz (jen je-li nařízen)"]
   end
+  dokumentace_pro_povoleni_stavby["dokumentace-pro-povoleni-stavby (zatím chybí)"]:::chybi
   provedeni_stavby["provedeni-stavby (zatím chybí)"]:::chybi
+  vyjadreni_spravcu_siti["vyjadreni-spravcu-siti (zatím chybí)"]:::chybi
   classDef chybi stroke-dasharray: 5 5,fill:#f5f5f5,color:#888
   overeni_uzemniho_planu --> deleni_sceleni_pozemku
   overeni_siti_a_pristupu --> deleni_sceleni_pozemku
@@ -62,12 +74,16 @@ flowchart TD
   vyhledani_pozemku --> overeni_siti_a_pristupu
   vyhledani_pozemku --> overeni_uzemniho_planu
   dokonceni_stavby --> penb
+  dokumentace_pro_povoleni_stavby --> povoleni_nakladani_s_vodami
+  povolovaci_rizeni --> povoleni_zameru
+  zadost_o_povoleni_stavby --> povolovaci_rizeni
   revize_a_zkousky --> predcasne_uzivani
   vyhledani_pozemku --> proverka_rizik_pozemku
   overeni_katastru --> proverka_rizik_pozemku
   dokonceni_stavby --> revize_a_zkousky
   vyhledani_pozemku --> rezervacni_smlouva
   overeni_katastru --> rezervacni_smlouva
+  dokumentace_pro_povoleni_stavby --> souhlasy_ucastniku_rizeni
   revize_a_zkousky --> stanoviska_a_souvisejici_povoleni
   financovani_koupe --> uverova_a_zastavni_smlouva
   overeni_katastru --> uverova_a_zastavni_smlouva
@@ -79,10 +95,17 @@ flowchart TD
   dokumentace_skutecneho_provedeni --> zadost_o_kolaudaci
   stanoviska_a_souvisejici_povoleni --> zadost_o_kolaudaci
   voda_a_odpadni_vody --> zadost_o_kolaudaci
+  dokumentace_pro_povoleni_stavby --> zadost_o_povoleni_stavby
+  vyjadreni_spravcu_siti --> zadost_o_povoleni_stavby
+  zavazna_stanoviska_dotcenych_organu --> zadost_o_povoleni_stavby
+  souhlasy_ucastniku_rizeni --> zadost_o_povoleni_stavby
+  povoleni_nakladani_s_vodami --> zadost_o_povoleni_stavby
   dokonceni_stavby --> zamereni_a_geometricky_plan
   kolaudacni_rozhodnuti --> zapis_do_katastru
+  dokumentace_pro_povoleni_stavby --> zavazna_stanoviska_dotcenych_organu
   zadost_o_kolaudaci --> zaverecna_kontrolni_prohlidka
   dokonceni_stavby --> zkusebni_provoz
+  povoleni_zameru --> zmena_povoleni
   click deleni_sceleni_pozemku "kroky/deleni-sceleni-pozemku.md"
   click dokonceni_stavby "kroky/dokonceni-stavby.md"
   click dokumentace_skutecneho_provedeni "kroky/dokumentace-skutecneho-provedeni.md"
@@ -95,18 +118,26 @@ flowchart TD
   click overeni_siti_a_pristupu "kroky/overeni-siti-a-pristupu.md"
   click overeni_uzemniho_planu "kroky/overeni-uzemniho-planu.md"
   click penb "kroky/penb.md"
+  click povoleni_nakladani_s_vodami "kroky/povoleni-nakladani-s-vodami.md"
+  click povoleni_zameru "kroky/povoleni-zameru.md"
+  click povolovaci_rizeni "kroky/povolovaci-rizeni.md"
+  click predbezna_informace "kroky/predbezna-informace.md"
   click predcasne_uzivani "kroky/predcasne-uzivani.md"
   click proverka_rizik_pozemku "kroky/proverka-rizik-pozemku.md"
   click revize_a_zkousky "kroky/revize-a-zkousky.md"
   click rezervacni_smlouva "kroky/rezervacni-smlouva.md"
+  click souhlasy_ucastniku_rizeni "kroky/souhlasy-ucastniku-rizeni.md"
   click stanoviska_a_souvisejici_povoleni "kroky/stanoviska-a-souvisejici-povoleni.md"
   click uverova_a_zastavni_smlouva "kroky/uverova-a-zastavni-smlouva.md"
   click voda_a_odpadni_vody "kroky/voda-a-odpadni-vody.md"
   click vyhledani_pozemku "kroky/vyhledani-pozemku.md"
   click zadost_o_kolaudaci "kroky/zadost-o-kolaudaci.md"
+  click zadost_o_povoleni_stavby "kroky/zadost-o-povoleni-stavby.md"
   click zamer_a_pozadavky "kroky/zamer-a-pozadavky.md"
   click zamereni_a_geometricky_plan "kroky/zamereni-a-geometricky-plan.md"
   click zapis_do_katastru "kroky/zapis-do-katastru.md"
+  click zavazna_stanoviska_dotcenych_organu "kroky/zavazna-stanoviska-dotcenych-organu.md"
   click zaverecna_kontrolni_prohlidka "kroky/zaverecna-kontrolni-prohlidka.md"
   click zkusebni_provoz "kroky/zkusebni-provoz.md"
+  click zmena_povoleni "kroky/zmena-povoleni.md"
 ```
