@@ -33,6 +33,15 @@ zdroje:
   - nazev: Zákon č. 215/2026 Sb. – novela SZ
     url: https://e-sbirka.gov.cz/sb/2026/215
     paragraf: "čl. I body 61, 102, 496, 501, 504, 507, 511, 515, 575–584; čl. LXXXV"
+  - nazev: "Zákon č. 283/2021 Sb. – jednoduché stavby bez kolaudace, oznámení dokončení; studna a ČOV jako jednoduché stavby"
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 230 odst. 2 a 3; příloha č. 2 odst. 1 písm. o) a p)"
+  - nazev: "Zákon č. 634/2004 Sb., o správních poplatcích – správní úřad, vybírání poplatku"
+    url: https://e-sbirka.gov.cz/sb/2004/634
+    paragraf: "§ 1, § 5 odst. 1"
+  - nazev: "MMR – metodika k jednoduchým stavbám (26. 11. 2026)"
+    url: https://novystavebnizakon.gov.cz/media/f00llw2b/metodika-jednoduch%C3%A9-stavby_26112026.pdf
+    paragraf: "příloha č. 2 odst. 1 písm. o), p)"
 planovane_zmeny:
   - popis: "Novela 215/2026 Sb., čl. I body 496, 501–507, 511, 515, 519, 575, 583, 584 (účinné od 1. 12. 2026, čl. LXXXV písm. a): inspektor vede správní řízení obdobně jako stavební úřad a vydává kolaudační rozhodnutí, rozhodnutí o předčasném užívání a o zkušebním provozu; rozhodnutí doručuje i stavebnímu úřadu. Již účinné."
     ucinnost: "2026-12-01"
@@ -40,7 +49,7 @@ planovane_zmeny:
   - popis: "Novela 215/2026 Sb.: čl. I bod 576 (již od 1. 12. 2026) snížil požadovanou praxi pro udělení oprávnění z 15 na 7 let; čl. I body 61, 102 a 577–582 (od 1. 1. 2027) – oprávnění uděluje, ruší a kontroluje Úřad rozvoje území ČR místo MMR, podmínka osvědčení o zvláštní odborné způsobilosti nebo úřednické zkoušce znovu zavedena jako samostatné § 277 odst. 1 písm. e) (bod 576 ji k 1. 12. 2026 z písm. d) vypustil)."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
-stav: rozpracovano
+stav: overeno
 ---
 
 ## Co inspektor smí (§ 276 odst. 1, § 284 odst. 1)
@@ -53,8 +62,8 @@ stavební úřad (§ 237 odst. 2).
 ## Odborný posudek (varianta pro stavební úřad)
 Dokládá, že skutečné provedení odpovídá ověřené dokumentaci, umožňuje povolený účel užívání
 a splňuje požadavky na výstavbu (§ 284 odst. 2); obsahové minimum § 284 odst. 1 písm. a)–g).
-Posudek nelze vydat mj. pro **stavby vodních děl** (§ 284 odst. 6) – týká se např. studny či
-domovní ČOV, pokud se kolaudují.
+Posudek nelze vydat mj. pro **stavby vodních děl** (§ 284 odst. 6), např. studnu nebo domovní ČOV.
+Ty ale kolaudační rozhodnutí nepotřebují (viz níže).
 
 ## Odpovědnost a odvolání
 - Úplata podle písemné smlouvy, povinné pojištění odpovědnosti (§ 283 odst. 1 a 2).
@@ -64,11 +73,28 @@ domovní ČOV, pokud se kolaudují.
 - Inspektoři jmenovaní před 31. 12. 2023 mohou pokračovat do konce svého 10letého jmenování, splní-li
   § 277 odst. 1 písm. e) (§ 330 odst. 11).
 
-## Otevřené otázky
-- Zda inspektor může vydat kolaudační rozhodnutí pro RD, jehož součástí je vodní dílo (domovní ČOV),
-  když § 284 odst. 6 vylučuje u vodních děl odborný posudek.
-- Zda se k odměně inspektora platí i správní poplatek podle položky 18 bodu 5 sazebníku.
-- Nadřízený orgán inspektora v roce 2027, pokud povolení nevydal stavební úřad (úřady rozvoje území
-  krajů vznikají až 1. 1. 2028).
-- Zda se u inspektora uplatní integrace dotčených orgánů (§ 1b odst. 2), nebo je nutné doložit
-  závazná stanoviska (§ 232 odst. 2 písm. d) – předpoklad: doložit.
+## Dořešené otázky (ověřeno 18. 12. 2026)
+- **RD se studnou nebo domovní ČOV:** studna (do 6 000 m³/rok) a ČOV do 50 EO jsou jednoduché
+  stavby (příloha č. 2 odst. 1 písm. o) a p) SZ; metodika MMR k jednoduchým stavbám z 26. 11.
+  2026). Kolaudační rozhodnutí nepotřebují ani v souboru staveb s RD (§ 230 odst. 2). Užívají se
+  po dokončení a stavebník dokončení neprodleně oznámí stavebnímu úřadu (§ 230 odst. 3).
+  Kolaudační rozhodnutí se tak týká jen domu. § 284 odst. 6 zakazuje u vodních děl jen
+  **odborný posudek**, ne vydání kolaudačního rozhodnutí. Inspektor proto může kolaudovat RD
+  i tehdy, když je součástí záměru studna nebo ČOV. Oznámení dokončení vodního díla jde
+  stavebnímu úřadu, ne inspektorovi. Jde o výklad z textu zákona, metodiku MMR k této
+  kombinaci jsme nenašli.
+- **Správní poplatek:** neplatí se. Poplatky vyměřuje a vybírá „správní úřad“ (§ 1, § 5 odst. 1
+  zák. č. 634/2004 Sb.), tedy orgán moci výkonné, územního samosprávného celku nebo právnické
+  osoby vykonávající státní správu. Inspektor jím není a pracuje za smluvní úplatu (§ 283
+  odst. 1 SZ). Výklad z textu, metodika nenalezena.
+- **Nadřízený orgán v roce 2027:** u RD vždy existuje povolení stavebního úřadu, takže
+  nadřízeným orgánem je obecní stavební úřad, který dům povolil (§ 30 odst. 4, první část).
+  Úřad rozvoje území kraje podle sídla inspektora přichází v úvahu jen tehdy, když povolení
+  stavební úřad nevydal. U RD to nenastává.
+
+## Sledovat
+- Zda se u inspektora od 2028 uplatní integrace dotčených orgánů (§ 1b odst. 2). Inspektor je
+  podle § 30 odst. 1 stavebním úřadem, metodika k tomu ale chybí. Předpoklad: případná
+  stanoviska doložit (§ 232 odst. 2 písm. d)). U běžného RD se ke kolaudaci stanoviska
+  zpravidla nevyžadují (viz krok stanoviska-a-souvisejici-povoleni).
+- Lhůty a odvolání jsou stejné jako u stavebního úřadu (krok zadost-o-kolaudaci).
