@@ -62,6 +62,15 @@ def polozka_text(polozka) -> str:
     return str(polozka)
 
 
+VOLITELNY_KROK = ("volitelne", "alternativa", "je-li narizen")
+
+
+def krok_je_volitelny(data: dict) -> bool:
+    """Volitelný krok: pole `volitelne: true`, nebo v názvu „volitelné“, „alternativa“..."""
+    nazev = normalizuj(data.get("nazev", ""))
+    return bool(data.get("volitelne") or data.get("volitelny")) or any(v in nazev for v in VOLITELNY_KROK)
+
+
 def je_volitelny(text: str) -> bool:
     n = normalizuj(text)
     return n.startswith(VOLITELNY_ZACATEK) or any(v in n for v in VOLITELNY_KDEKOLI)
@@ -148,7 +157,7 @@ def nacti_kroky(slovnik: dict[str, Dokument], adresar: Path = ADRESAR_KROKU) -> 
             id=kid,
             nazev=nazev,
             faze=str(d.get("faze", "")),
-            volitelny=bool(d.get("volitelny")) or "volitelne" in normalizuj(nazev),
+            volitelny=krok_je_volitelny(d),
             zavisi_na=list(d.get("zavisi_na") or []),
             soubor=d["_soubor"],
         )

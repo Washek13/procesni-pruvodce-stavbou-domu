@@ -150,7 +150,7 @@ def uzel_id(kid: str) -> str:
 
 
 def je_volitelny(k: dict) -> bool:
-    return bool(k.get("volitelny")) or "volitelne" in navaznosti.normalizuj(k.get("nazev", ""))
+    return navaznosti.krok_je_volitelny(k)
 
 
 def vygeneruj(kroky: list[dict], cesta: list[str]) -> str:

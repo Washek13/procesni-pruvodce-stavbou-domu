@@ -1,28 +1,82 @@
 # Procesní průvodce stavbou rodinného domu
 
-Průvodce stavbou rodinného domu „na zelené louce“ v České republice, od nákupu
-pozemku po kolaudaci. Vychází z platných předpisů a sleduje i jejich plánované změny.
-Každý krok procesu má popis, vstupy, výstupy, závislosti na ostatních krocích
-a odkazy na zdroje.
+Průvodce stavbou rodinného domu „na zelené louce“ v České republice: od hledání
+pozemku až po zápis hotového domu do katastru. Vychází z platných předpisů
+(zejména stavebního zákona č. 283/2021 Sb.) a sleduje i schválené změny, hlavně
+novelu č. 215/2026 Sb. účinnou po etapách od 1. 1. 2027.
 
 ➡️ **[Interaktivní webová verze](docs/index.html)** (stáhnout a otevřít v prohlížeči, nebo přes GitHub Pages – viz níže)
-· **[Procesní diagram v Mermaidu](DIAGRAM.md)**
+· **[Procesní diagram s kritickou cestou](DIAGRAM.md)**
 · **[Časová osa a orientační náklady](docs/casova-osa.md)**
+
+> Průvodce je informativní a nenahrazuje právní ani odbornou radu.
+> Kroky ve stavu `rozpracovano` ještě nejsou plně ověřené v primárních zdrojích.
+
+## Jak průvodce číst
+
+1. **Začněte diagramem.** Každý obdélník je jeden krok, šipka vede od kroku, který musí
+   proběhnout dřív, ke kroku, který na něj navazuje. Kliknutím na krok otevřete jeho popis.
+2. **Žlutá páteř je kritická cesta** – řetězec povinných kroků, který určuje, co na sebe
+   musí čekat. Zpoždění kteréhokoli z nich posune celou stavbu.
+3. **Čárkované kroky a šipky jsou volitelné** – podle situace je vynecháte (studna, domovní
+   ČOV, plyn, dělení pozemku, zrychlené řízení, předčasné užívání…) nebo volíte jednu
+   z alternativ (kolaudace u stavebního úřadu, nebo u autorizovaného inspektora).
+4. **V popisu kroku** najdete:
+   - **Vstupy** – co musíte mít, než krok začne (dokumenty, rozhodnutí, podklady),
+   - **Výstupy** – co krok vyprodukuje; výstupy jsou vstupy navazujících kroků
+     a jmenují se stejně (viz [slovník dokumentů](dokumenty.yaml)),
+   - **Závisí na** – předchozí kroky,
+   - **Zdroje** – předpisy s paragrafy a odkazy (přednostně do [e-Sbírky](https://e-sbirka.gov.cz)),
+   - **Plánované změny** – co se mění a od kdy,
+   - podrobný postup, lhůty, poplatky a otevřené otázky.
+
+## Fáze a kritická cesta v kostce
+
+| Fáze | Co se v ní řeší | Klíčový výstup |
+|---|---|---|
+| 1. Pozemek | záměr a rozpočet, výběr pozemku, prověrky (územní plán, katastr, sítě, rizika), financování, kupní smlouva | pozemek ve vlastnictví stavebníka |
+| 2. Příprava a projekt | zadání, projektant, zaměření a průzkumy, studie, vyjádření správců sítí, dokumentace pro povolení, rozpočet, zhotovitel, úvěr | dokumentace pro povolení stavby |
+| 3. Povolení stavby | závazná stanoviska, žádost, řízení, volitelně vodní díla a souhlasy sousedů | pravomocné rozhodnutí o povolení záměru |
+| 4. Realizace | stavbyvedoucí, oznámení zahájení, stavební deník, staveniště, vytyčení, stavba, přípojky | dokončená stavba |
+| 5. Dokončení a kolaudace | zaměření a geometrický plán, revize, PENB, doklady, žádost, prohlídka | kolaudační rozhodnutí a zápis do katastru |
+
+Kritická cesta (aktuální podoba se generuje do [DIAGRAM.md](DIAGRAM.md#kritická-cesta)):
+
+> záměr a rozpočet → vyhledání pozemku → prověrky → kupní smlouva → vklad do katastru →
+> zadání → projektant → studie → vyjádření správců sítí → dokumentace pro povolení →
+> závazná stanoviska → žádost o povolení → řízení → povolení záměru → stavbyvedoucí →
+> oznámení zahájení → stavební deník → staveniště → vytyčení → provedení stavby →
+> dokončení → zaměření a geometrický plán → dokumentace skutečného provedení →
+> žádost o kolaudaci → závěrečná prohlídka → kolaudační rozhodnutí → zápis do katastru
+
+Souběžně s kritickou cestou běží větve, které ji mohou zdržet, pokud se začnou pozdě:
+financování stavby a výběr zhotovitele (před zahájením stavby), smlouvy o připojení
+a přípojky (před kolaudací), revize a PENB (před žádostí o kolaudaci).
+
+Kritická cesta v diagramu počítá kroky; [časová osa](docs/casova-osa.md) počítá kritickou cestu
+podle odhadované doby kroků a ukáže i celkovou dobu a náklady.
+
+Přehledy jednotlivých fází: [pozemek](docs/pozemek.md), [kolaudace](docs/kolaudace.md).
 
 ## Struktura repozitáře
 
 ```
-kroky/                   jeden soubor = jeden krok procesu (Markdown s YAML hlavičkou)
-skripty/generuj_diagram.py   generátor diagramu a kontrola dat
-skripty/dalsi_krok.py    výběr dalšího kroku k doplnění a zámky proti souběhu
-skripty/casova_osa.py    kritická cesta, celková doba a náklady -> docs/casova-osa.md
-skripty/dopln_odhady.py  vloží odhady doby a nákladů z YAML souboru do kroků
-data/odhady-cekajici/    odhady doby a nákladů, které ještě čekají na vložení do kroků
-.vcelky/zamky/           zámky kroků, na kterých právě pracuje automatický běh
-skripty/generuj_web.py   generátor webové verze (šablona skripty/web_sablona.html)
-DIAGRAM.md               vygenerovaný Mermaid diagram (needitovat ručně)
-docs/index.html          vygenerovaná webová verze průvodce (needitovat ručně)
-requirements.txt         závislosti skriptu (PyYAML)
+kroky/                     jeden soubor = jeden krok procesu (Markdown s YAML hlavičkou)
+dokumenty.yaml             slovník dokumentů, které si kroky předávají (jednotné názvy)
+DIAGRAM.md                 vygenerovaný Mermaid diagram s kritickou cestou (needitovat ručně)
+docs/index.html            vygenerovaná webová verze (needitovat ručně)
+docs/casova-osa.md         vygenerovaná časová osa a náklady
+skripty/generuj_diagram.py generátor diagramu a kontrola dat
+skripty/navaznosti.py      kontrola souladu vstupů, výstupů a závislostí
+skripty/generuj_web.py     generátor webové verze (šablona skripty/web_sablona.html)
+skripty/casova_osa.py      kritická cesta podle doby, celková doba a náklady -> docs/casova-osa.md
+skripty/dopln_odhady.py    vloží odhady doby a nákladů z YAML souboru do kroků
+data/odhady-cekajici/      odhady doby a nákladů, které ještě čekají na vložení do kroků
+skripty/dalsi_krok.py      výběr dalšího kroku k doplnění a zámky proti souběhu
+skripty/stahni_predpis.py  stažení aktuálního i budoucího znění předpisu z e-Sbírky
+skripty/pushni.sh          push do main při souběžné práci (přegeneruje diagram a web)
+.vcelky/zamky/             zámky kroků, na kterých právě pracuje automatický běh
+requirements.txt           závislosti skriptů (PyYAML)
 ```
 
 ## Formát kroku
@@ -31,20 +85,22 @@ Soubor `kroky/<id>.md`. Název souboru musí odpovídat `id`.
 
 ```yaml
 ---
-id: kolaudace                 # jednoznačný identifikátor, malá písmena a pomlčky
-nazev: Kolaudace stavby       # krátký název, zobrazí se v diagramu
+id: zadost-o-kolaudaci        # jednoznačný identifikátor, malá písmena a pomlčky
+nazev: Podání žádosti o kolaudační rozhodnutí   # krátký název do diagramu
 faze: dokonceni               # pozemek | priprava | povoleni | realizace | dokonceni
+volitelne: false              # nepovinné; volitelný krok lze označit i „(volitelné)“ v názvu
 popis: >                      # 1–3 věty, co krok je a proč se dělá
   ...
 vstupy:                       # co je potřeba mít před zahájením kroku
-  - ...
+  - PENB podle skutečného provedení
+  - Případně vyhodnocení zkušebního provozu   # „Případně…“ = volitelný vstup
 vystupy:                      # co krok vyprodukuje
-  - ...
-zavisi_na:                    # id kroků, které musí proběhnout dřív
-  - dokonceni-stavby
+  - Žádost o kolaudační rozhodnutí (podaná)
+zavisi_na:                    # id kroků, které musí proběhnout dřív (jen přímé předchůdce)
+  - dokumentace-skutecneho-provedeni
 zdroje:                       # odkazy na předpisy a metodiky
   - nazev: Zákon č. 283/2021 Sb., stavební zákon
-    url: https://www.zakonyprolidi.cz/cs/2021-283
+    url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 230–235"
 planovane_zmeny:              # nepovinné: schválené nebo připravované změny
   - popis: ...
@@ -55,8 +111,6 @@ stav: rozpracovano            # rozpracovano | overeno
 
 Volný text v Markdownu: podrobný postup, lhůty, tipy, otevřené otázky.
 ```
-
-Šipka v diagramu vede od předchozího kroku k následujícímu (`zavisi_na` → krok).
 
 ### Doba a náklady (nepovinná pole)
 
@@ -96,19 +150,46 @@ krok začne, až skončí všechny jeho závislosti; nezávislé kroky běží s
 Volitelné kroky mají v základním odhadu nulovou dobu (`--s-volitelnymi` je započte).
 Kroky, které pole ještě nemají, vezme z `data/odhady-cekajici/` a v přehledu je označí.
 
-## Generování diagramu
+### Pravidla pro vstupy, výstupy a závislosti
+
+- **Stejný dokument = stejný název.** Ve vstupech i výstupech použij název ze
+  [slovníku `dokumenty.yaml`](dokumenty.yaml) (např. „Rozhodnutí o povolení záměru“,
+  „Dokumentace pro povolení stavby“, „Smlouva o dílo“); upřesnění patří do závorky.
+  Nový dokument nejdřív přidej do slovníku.
+- **Výrobce lze uvést výslovně** id kroku v závorce: „Smlouva s projektantem (vyber-projektanta)“.
+- **Volitelný vstup** začíná „Případně“ nebo „Volitelně“ (případně obsahuje „je-li…“);
+  nevyžaduje závislost na kroku, který ho vyrábí.
+- **`zavisi_na` obsahuje jen přímé předchůdce.** Hrana, která už plyne z jiné cesty přes
+  povinné kroky, je nadbytečná. Přes volitelný krok se nepočítá: když A → (volitelný) → B
+  a zároveň A → B, přímá hrana zůstává.
+- **Zdroje:** zákony a vyhlášky odkazuj do e-Sbírky (`https://e-sbirka.gov.cz/sb/<rok>/<číslo>`)
+  s paragrafem; název ve tvaru „Zákon č. 283/2021 Sb. – stručně, čeho se odkaz týká“.
+
+## Kontrola a generování
 
 ```bash
 pip install -r requirements.txt
-python skripty/generuj_diagram.py            # přegeneruje DIAGRAM.md
-python skripty/generuj_diagram.py --kontrola # jen kontrola dat
-python skripty/generuj_diagram.py --kontrola --prisne # i chybějící závislosti jsou chyba
+python skripty/generuj_diagram.py --kontrola  # formát, id, cykly + souhrn návazností
+python skripty/navaznosti.py                  # nesoulady vstupů/výstupů a nadbytečné hrany
+python skripty/navaznosti.py --podrobne       # i nerozpoznané položky a nevyužité výstupy
+python skripty/navaznosti.py --krok penb      # rozbor jednoho kroku (co odkud přichází)
+python skripty/navaznosti.py --navrh          # navržené zavisi_na podle toku dokumentů
+python skripty/navaznosti.py --opravit --jen <id…>  # zapíše navržené zavisi_na
+python skripty/generuj_diagram.py             # přegeneruje DIAGRAM.md
+python skripty/generuj_web.py                 # přegeneruje docs/index.html
 ```
 
-Skript kontroluje povinná pole, jedinečnost `id` a cykly. Odkaz na krok, který ještě
-neexistuje, je jen varování a v diagramu se zobrazí jako čárkovaný zástupný uzel
-(průvodce vzniká od konce). Přepínač `--prisne` z varování udělá chyby.
-Diagram se vykreslí přímo na GitHubu, protože GitHub umí bloky ```` ```mermaid ````.
+`navaznosti.py` rozpozná v textu vstupů a výstupů dokumenty ze slovníku, spojí výrobce
+se spotřebiteli a hlásí:
+
+- **chybějící hranu** – povinný vstup vyrábí krok, který není (ani nepřímo) předchůdcem,
+- **vstup, který vzniká později** – rozpor v pořadí kroků,
+- **vstup bez výrobce** – dokument, který žádný krok nevyrábí (vnější dokumenty jsou ve
+  slovníku označené `externi: true`),
+- **nadbytečnou hranu** – závislost, která už plyne z jiné cesty.
+
+Odkaz na krok, který ještě neexistuje, je v `generuj_diagram.py` jen varování a v diagramu
+se zobrazí jako čárkovaný zástupný uzel; přepínač `--prisne` z varování udělá chyby.
 
 ## Webová verze
 
@@ -144,7 +225,7 @@ U soukromého repozitáře vyžaduje GitHub Pages placený tarif; veřejná str�
 
 ## Průběžné doplňování
 
-Naplánované automatické běhy doplňují průvodce krok po kroku podle skillu
+Naplánované automatické běhy doplňují a ověřují průvodce krok po kroku podle skillu
 [`.claude/skills/doplnit-krok`](.claude/skills/doplnit-krok/SKILL.md).
 
 ```bash
@@ -152,9 +233,4 @@ python skripty/dalsi_krok.py            # kandidáti podle priority
 python skripty/dalsi_krok.py --zamky    # kdo na čem právě pracuje
 ```
 
-## Postup tvorby
-
-Průvodce vzniká od konce: nejdřív kolaudace, pak postupně zpět až k nákupu pozemku.
-
-> Upozornění: průvodce je informativní a nenahrazuje právní ani odbornou radu.
-> Vždy ověřte aktuální znění předpisů.
+Průvodce vznikal od konce: nejdřív kolaudace, pak postupně zpět až k nákupu pozemku.
