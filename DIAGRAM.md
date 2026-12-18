@@ -136,7 +136,6 @@ flowchart TD
   zarizeni_staveniste --> pripojky_vody_a_kanalizace
   dokumentace_pro_povoleni_stavby --> provadeci_dokumentace
   vytyceni_stavby --> provedeni_stavby
-  stavebni_denik --> provedeni_stavby
   overeni_katastru --> proverka_rizik_pozemku
   overeni_uzemniho_planu --> proverka_rizik_pozemku
   dokonceni_stavby --> revize_a_zkousky
@@ -183,7 +182,7 @@ flowchart TD
   class zamer_a_pozadavky,vyhledani_pozemku,overeni_katastru,overeni_siti_a_pristupu,kupni_smlouva,koupe_pozemku,zamer_a_zadani,vyber_projektanta,architektonicka_studie,vyjadreni_spravcu_siti,dokumentace_pro_povoleni_stavby,provadeci_dokumentace,vyber_zhotovitele,smlouva_o_dilo,stavbyvedouci_a_dozor,oznameni_zahajeni_stavby,stavebni_denik,zarizeni_staveniste,vytyceni_stavby,provedeni_stavby,dokonceni_stavby,revize_a_zkousky,voda_a_odpadni_vody,zadost_o_kolaudaci,zaverecna_kontrolni_prohlidka,kolaudacni_rozhodnuti,zapis_do_katastru kriticka
   classDef volitelny fill:#f8f9fa,stroke:#999,stroke-dasharray: 3 3
   class deleni_sceleni_pozemku,dotace_nzu,hydrogeologicky_pruzkum,kolaudace_autorizovanym_inspektorem,kontrolni_prohlidky_stavby,povoleni_nakladani_s_vodami,predbezna_informace,predcasne_uzivani,pripojka_plynu,rezervacni_smlouva,souhlasy_ucastniku_rizeni,uverova_a_zastavni_smlouva,zkusebni_provoz,zmena_povoleni volitelny
-  linkStyle 0,4,13,31,33,34,38,39,41,56,57,61,64,69,71,74,75,76,78,79,80,86,92,95,96,98 stroke:#d39e00,stroke-width:3px
+  linkStyle 0,4,13,31,33,34,38,39,41,56,57,60,63,68,70,73,74,75,77,78,79,85,91,94,95,97 stroke:#d39e00,stroke-width:3px
   click architektonicka_studie "kroky/architektonicka-studie.md"
   click deleni_sceleni_pozemku "kroky/deleni-sceleni-pozemku.md"
   click dokonceni_stavby "kroky/dokonceni-stavby.md"
