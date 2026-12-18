@@ -15,14 +15,36 @@ import html
 import json
 import re
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 
 API = "https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/{kod}/fragmenty?cisloStranky={stranka}"
 
 
+def platne_url(cislo: str, rok: str, datum: str) -> str:
+    """Vrátí URL znění ke dni; když k danému dni znění není (např. novelizační zákon,
+    který existuje jen v jednom znění), použije znění, které nabízí metadata předpisu."""
+    url = f"/sb/{rok}/{cislo}/{datum}"
+    try:
+        urllib.request.urlopen(API.format(kod=urllib.parse.quote(url, safe=""), stranka=0), timeout=60).close()
+        return url
+    except urllib.error.HTTPError as e:
+        if e.code != 404:
+            raise
+    meta_url = "https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/" + urllib.parse.quote(f"/sb/{rok}/{cislo}", safe="")
+    with urllib.request.urlopen(meta_url, timeout=60) as r:
+        meta = json.load(r)
+    nahradni = meta.get("staleUrl")
+    if not nahradni:
+        sys.exit(f"Znění {url} neexistuje a metadata nenabízejí jiné.")
+    print(f"Pozn.: znění ke dni {datum} neexistuje, použito {nahradni} "
+          f"({meta.get('typZneni', '?')}).", file=sys.stderr)
+    return nahradni
+
+
 def stahni(cislo: str, rok: str, datum: str) -> list[dict]:
-    kod = urllib.parse.quote(f"/sb/{rok}/{cislo}/{datum}", safe="")
+    kod = urllib.parse.quote(platne_url(cislo, rok, datum), safe="")
     fragmenty, stranka, pocet = [], 0, 1
     while stranka < pocet:
         with urllib.request.urlopen(API.format(kod=kod, stranka=stranka), timeout=60) as r:
