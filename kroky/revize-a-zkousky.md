@@ -17,7 +17,7 @@ vystupy:
   - Zpráva o zkoušce a výchozí revizi vyhrazeného plynového zařízení (je-li plyn)
   - Zpráva o revizi spalinové cesty před uvedením do provozu (je-li komín / kouřovod)
   - Protokol o tlakové zkoušce vodovodu a o zkoušce těsnosti kanalizace / přípojek (podle projektu a ČSN – viz otevřené otázky)
-  - Rozbor vody (je-li zdrojem vlastní studna)
+  - Případně rozbor vody z vlastní studny (jen je-li podmínkou povolení; zákon ho u studny pro vlastní RD nevyžaduje)
   - Doklady k požární bezpečnosti (autonomní hlásič kouře, prohlášení o vlastnostech výrobků, PBŘ je-li)
 zavisi_na:
   - dokonceni-stavby
@@ -46,11 +46,14 @@ zdroje:
   - nazev: HZS ČR – Přehled dokladů k závěrečné kontrolní prohlídce
     url: https://hzscr.gov.cz/soubor/prehled-dokladu-k-zaverecne-kontrolni-prohlidce-stavby-doc.aspx
     paragraf: ""
+  - nazev: "Vyhláška č. 146/2024 Sb., o požadavcích na výstavbu – přípojky, žumpa, zkoušky vodovodní sítě"
+    url: https://e-sbirka.gov.cz/sb/2024/146
+    paragraf: "§ 39 odst. 1, § 40, § 41; příloha č. 8 část 3 body 3.6, 3.7"
 planovane_zmeny:
   - popis: Novela 215/2026 Sb., čl. VI bod 2 přechodných ustanovení k zákonu o požární ochraně – vyhláška 23/2008 Sb. se použije do účinnosti nového nařízení vlády podle § 26a zákona 133/1985 Sb., nejpozději do 31. 12. 2028. Požadavek na autonomní hlásič v RD (§ 15 odst. 5) tak zatím platí.
     ucinnost: "2028-12-31"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
-stav: rozpracovano
+stav: overeno
 ---
 
 ## Zákonný rámec
@@ -75,14 +78,18 @@ stav: rozpracovano
 - Čištění a kontrolu v provozu (příl. 2, lhůty podle paliva a výkonu) po kolaudaci zajišťuje provozovatel.
 
 ## Voda a kanalizace
-- **Tlaková zkouška vodovodu a zkouška těsnosti kanalizace** v primárních předpisech v rozsahu tohoto kroku **nejsou stanoveny jako zákonná povinnost s konkrétním postupem**; vyplývají z projektu, ČSN (ČSN EN 806-4, ČSN EN 1610, ČSN 75 6909) a smlouvy o dílo. Kolaudační úřad je typicky vyžaduje jako vyhodnocení zkoušek (§ 232 odst. 2 písm. e)). Otevřená otázka.
+- **Tlaková zkouška vodovodu a zkouška těsnosti kanalizace** v primárních předpisech v rozsahu tohoto kroku **nejsou stanoveny jako zákonná povinnost s konkrétním postupem**; vyplývají z projektu, ČSN (ČSN EN 806-4, ČSN EN 1610, ČSN 75 6909) a smlouvy o dílo. Ověřeno ve vyhl. 146/2024 Sb. (použije se do 31. 12. 2027): tlakovou zkoušku a zkoušku vodotěsnosti předepisuje jen pro vodovodní síť a nádrže, tedy veřejný vodovod jako vodní dílo (příl. 8 část 3 body 3.6 a 3.7). Pro vodovodní a kanalizační přípojku a vnitřní rozvody stanoví jen technické požadavky (§ 40, § 41), ne zkoušku. Žumpa musí být vodotěsná (§ 39 odst. 1). § 232 odst. 2 písm. e) SZ požaduje jen zkoušky „stanovené jinými právními předpisy“. Protokoly o tlakové zkoušce a těsnosti tedy nejsou zákonnou přílohou, ale prakticky se dokládají jako důkaz souladu provedení s dokumentací (§ 233 odst. 1). Vyžaduje je i vlastník sítě při připojení a obvykle je ukládá smlouva o dílo.
 - Přípojky vodovodu a kanalizace přejímá vlastník sítě (zkoušky, kontrola před zásypem) – krok `pripojky-vody-a-kanalizace`.
-- **Studna** (rozbor vody pro pitné účely) a **domovní ČOV / jímka / vsakování** jsou vodní díla – povolení a kolaudace u vodoprávního úřadu, viz `voda-a-odpadni-vody` a `povoleni-nakladani-s-vodami`.
+- **Studna** a **domovní ČOV** jsou vodní díla (§ 55 odst. 1 vodního zákona). Jako jednoduché stavby je povoluje stavební úřad (u souboru s RD obecní stavební úřad ORP) a kolaudační rozhodnutí nepotřebují: stavebník jen oznámí jejich dokončení (§ 230 odst. 2 a 3 SZ). Žumpa ani vsakovací objekt vodními díly nejsou (§ 55 odst. 3 vodního zákona). Rozbor vody ze soukromé studny není zákonnou podmínkou kolaudace (§ 3 odst. 2 zák. 258/2000 Sb.), dokládá se jen podle podmínek povolení. Podrobně viz `voda-a-odpadni-vody` a `povoleni-nakladani-s-vodami`.
 
 ## Požární bezpečnost
 - **Rodinný dům musí být vybaven zařízením autonomní detekce a signalizace** (autonomní hlásič kouře ČSN EN 14604 nebo hlásič řady EN 54) umístěným v části vedoucí k východu z bytu; u bytů nad 150 m² / vícepodlažních další hlásič (vyhl. 23/2008 § 15 odst. 5, příl. 5). Vyhláška se podle čl. VI bodu 2 novely 215/2026 Sb. použije do účinnosti nového nařízení vlády, nejpozději do 31. 12. 2028.
 - Prohlášení o vlastnostech použitých výrobků (komín, požární ucpávky, dveře apod.) a případné požárně bezpečnostní řešení – viz `stanoviska-a-souvisejici-povoleni`.
 
-## Otevřené otázky
-- Tlaková zkouška vodovodu a těsnost kanalizace: není ověřeno, zda existuje závazný předpis s postupem (ověřit u vodoprávního úřadu a ve smlouvě s provozovatelem sítě). ČSN jsou jen odkazem.
-- Lhůty periodických revizí elektro (příl. 4 NV 190/2022 Sb.) pro RD neověřeny, protože se na nepodnikajícího vlastníka nevztahují (viz výše).
+## Dořešeno (18. 12. 2026)
+- Tlaková zkouška vodovodu a těsnost kanalizace u přípojek a vnitřních rozvodů RD nemají
+  závazný právní předpis s postupem (viz oddíl Voda a kanalizace). Jde o ČSN, smlouvu
+  a požadavky vlastníka sítě.
+- Periodické revize elektro (příl. 4 NV 190/2022 Sb.) se na vlastníka RD, který dům užívá
+  k bydlení, nevztahují, protože není „provozovatelem“ podle § 20 odst. 1 zák. 250/2021 Sb.
+  Lhůty jsou proto jen doporučením (ČSN, pojišťovna).
