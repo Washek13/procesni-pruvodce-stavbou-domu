@@ -12,6 +12,8 @@ a odkazy na zdroje.
 ```
 kroky/                   jeden soubor = jeden krok procesu (Markdown s YAML hlavičkou)
 skripty/generuj_diagram.py   generátor diagramu a kontrola dat
+skripty/dalsi_krok.py    výběr dalšího kroku k doplnění a zámky proti souběhu
+.vcelky/zamky/           zámky kroků, na kterých právě pracuje automatický běh
 DIAGRAM.md               vygenerovaný Mermaid diagram (needitovat ručně)
 requirements.txt         závislosti skriptu (PyYAML)
 ```
@@ -62,6 +64,16 @@ Skript kontroluje povinná pole, jedinečnost `id` a cykly. Odkaz na krok, kter�
 neexistuje, je jen varování a v diagramu se zobrazí jako čárkovaný zástupný uzel
 (průvodce vzniká od konce). Přepínač `--prisne` z varování udělá chyby.
 Diagram se vykreslí přímo na GitHubu, protože GitHub umí bloky ```` ```mermaid ````.
+
+## Průběžné doplňování
+
+Naplánované automatické běhy doplňují průvodce krok po kroku podle skillu
+[`.claude/skills/doplnit-krok`](.claude/skills/doplnit-krok/SKILL.md).
+
+```bash
+python skripty/dalsi_krok.py            # kandidáti podle priority
+python skripty/dalsi_krok.py --zamky    # kdo na čem právě pracuje
+```
 
 ## Postup tvorby
 
