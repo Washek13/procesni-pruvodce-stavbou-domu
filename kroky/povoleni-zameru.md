@@ -39,10 +39,13 @@ zdroje:
     paragraf: "§ 73, § 83 odst. 1, § 85 odst. 1, § 178 odst. 2"
   - nazev: Zákon č. 634/2004 Sb., o správních poplatcích
     url: https://e-sbirka.gov.cz/sb/2004/634
-    paragraf: "příloha, položka 18 (bod 1 písm. a), bod 3, osvobození)"
+    paragraf: "§ 2 odst. 1; příloha, položka 18 (bod 1 písm. a), bod 3, osvobození)"
   - nazev: Zákon č. 215/2026 Sb. – změny § 195–198, § 211–212a, § 225–226, přechodná ustanovení
     url: https://e-sbirka.gov.cz/sb/2026/215
     paragraf: "čl. I body 448–459, 464–473, 490–492; čl. II body 40, 45; čl. LVII body 3 a 7; čl. LVIII"
+  - nazev: "MMR – metodické sdělení k účinnosti a přechodným ustanovením novely 215/2026 Sb. (30. 11. 2026)"
+    url: https://novystavebnizakon.gov.cz/media/bikddige/metodicke-sdeleni-k-ucinnosti-a-prechodnym-ustanovenim.pdf
+    paragraf: "čl. II bod 45"
 planovane_zmeny:
   - popis: >
       Povolení záměru uplynutím lhůty (§ 212a): požádal-li stavebník o zrychlené řízení a úřad
@@ -63,8 +66,9 @@ planovane_zmeny:
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: >
-      Nerozhodne-li úřad ve lhůtě, je vydání povolení osvobozeno od poplatku. Platí pro řízení
-      zahájená po 1. 1. 2027 (čl. LVII bod 7, čl. LVIII, čl. II bod 45).
+      Nerozhodne-li úřad ve lhůtě, je vydání povolení osvobozeno od poplatku (čl. LVII bod 7).
+      Platí pro řízení zahájená po dni nabytí účinnosti novely (čl. II bod 45, čl. LVIII), podle
+      metodického sdělení MMR z 30. 11. 2026 tedy po 1. 12. 2026.
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: >
@@ -74,7 +78,7 @@ planovane_zmeny:
       k ochraně veřejných zájmů podle § 1b (§ 195 odst. 2).
     ucinnost: "2028-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
-stav: rozpracovano
+stav: overeno
 ---
 
 ## Obsah povolení stavby (§ 197, § 211)
@@ -115,14 +119,14 @@ pozemku a další podmínky. Zkušební provoz může uložit nejvýše na 3 rok
     podmínek.
   - Povolení pozbývá platnosti i oznámením, že stavebník od záměru upouští.
 - **Poplatek za prodloužení platnosti:** do 31. 12. 2026 ho zpoplatňovala položka 18 bod 3
-  (2 000 Kč). Od 1. 1. 2027 se bod 3 týká změny povolení (čl. LVII bod 3) a prodloužení platnosti
-  už sazebník výslovně neuvádí. To platí pro řízení zahájená po 1. 1. 2027 (čl. LVIII).
+  (2 000 Kč). Od 1. 1. 2027 se bod 3 týká „rozhodnutí o změně povolení“ (čl. LVII bod 3)
+  a prodloužení platnosti už sazebník neuvádí v žádné položce. Zpoplatnit lze jen úkony
+  vymezené v položkách sazebníku (§ 2 odst. 1 zákona č. 634/2004 Sb.), takže **rozhodnutí
+  o prodloužení platnosti povolení je od 1. 1. 2027 bez poplatku**. Změny položky 18 se
+  použijí v řízeních zahájených po nabytí účinnosti novely (čl. LVIII). V řízení zahájeném
+  ještě v roce 2026 může úřad vybrat 2 000 Kč podle dosavadního bodu 3.
 - **Prodej pozemku:** práva z povolení přecházejí na nástupce, který to oznámí úřadu. Na
   žádost dostane nový štítek (§ 199).
 
 Navazuje fáze realizace (zajištění zhotovitele, oznámení zahájení stavby, provádění stavby).
 Změna stavby před dokončením: krok zmena-povoleni.
-
-## Otevřená otázka
-- Zda úřady od 2027 za prodloužení platnosti povolení přestanou vybírat poplatek. Bod 3
-  položky 18 se nově týká „změny povolení“. Metodika ÚRÚ nebyla ověřena.
