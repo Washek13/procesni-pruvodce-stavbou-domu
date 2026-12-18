@@ -48,6 +48,12 @@ zdroje:
   - nazev: Portál stavebníka
     url: https://portal.stavebnisprava.gov.cz/
     paragraf: ""
+  - nazev: "MMR – metodické sdělení k účinnosti a přechodným ustanovením novely 215/2026 Sb. (30. 11. 2026)"
+    url: https://novystavebnizakon.gov.cz/media/bikddige/metodicke-sdeleni-k-ucinnosti-a-prechodnym-ustanovenim.pdf
+    paragraf: "čl. II body 45, 49, 53, 54"
+  - nazev: "MMR a MF – metodické doporučení k uplatnění slevy na správním poplatku (leden 2025)"
+    url: https://mmr.gov.cz/getattachment/05c84c59-23f6-4ec1-88d3-5f67b16d28c0/metodicke_doporuceni-k-uplatneni-slev-na-spravnim-poplatku.pdf.aspx?lang=cs-CZ&ext=.pdf
+    paragraf: "§ 9 zák. 634/2004 Sb."
 planovane_zmeny:
   - popis: >
       Žádost s dokumentací pro povolení lze podat jen jako digitální úkon (§ 172 odst. 1);
@@ -60,8 +66,9 @@ planovane_zmeny:
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: >
       Nerozhodne-li stavební úřad v zákonné lhůtě, je vydání povolení osvobozeno od poplatku
-      (položka 18, osvobození); platí jen pro řízení zahájená po 1. 1. 2027 (čl. LVII bod 7,
-      čl. LVIII, čl. II bod 45).
+      (položka 18, osvobození; čl. LVII bod 7, účinnost 1. 1. 2027). Podle čl. II bodu 45 platí
+      jen pro řízení zahájená po dni nabytí účinnosti novely; čl. II je v předsazené účinnosti,
+      takže podle metodického sdělení MMR z 30. 11. 2026 jde o řízení zahájená po 1. 12. 2026.
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: >
@@ -79,7 +86,7 @@ planovane_zmeny:
       (čl. II body 9, 10, 35).
     ucinnost: "2028-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
-stav: rozpracovano
+stav: overeno
 ---
 
 ## Postup
@@ -119,12 +126,25 @@ rozhodnutí (§ 193 odst. 6).
 - **Od 1. 1. 2028:** územní pracoviště úřadu rozvoje území kraje (§ 34 SZ ve znění od
   1. 1. 2028). Územní pracoviště sídlí v ORP a působí v jejím správním obvodu.
 
-## Otevřená otázka
-- **Sleva za elektronické podání:** § 9 zákona o správních poplatcích snižuje poplatek o 20 %,
-  nejvýše o 1 000 Kč (u RD tedy na 4 000 Kč). Sleva ale neplatí, pokud žádost nelze podat
-  jinak než na elektronickém formuláři. Od 2027 lze žádost s dokumentací podat jen digitálně
-  (§ 172 odst. 1). Zda se sleva ještě uplatní, z textu jednoznačně neplyne.
+## Sleva 20 % za elektronické podání (výklad)
+- § 9 zákona o správních poplatcích: sleva 20 %, nejvýše 1 000 Kč (u RD z 5 000 Kč na 4 000 Kč),
+  při podání na elektronickém formuláři zveřejněném podle zákona o právu na digitální služby.
+  Neuplatní se, pokud žádost **nelze podat jinak** než na tomto elektronickém formuláři.
+- MMR s MF v metodickém doporučení z ledna 2025 slevu u formulářů Portálu stavebníka přiznává.
+  Třetí podmínku tehdy opíralo o možnost listinného podání.
+- Od 1. 1. 2027 musí být žádost s dokumentací „digitálním úkonem“ (§ 172 odst. 1). Digitálním
+  úkonem je ale i podání datovou schránkou, nejen formulář Portálu. Do konce přechodného období
+  (§ 334b) lze podávat i datovými schránkami a dalšími způsoby podle správního řádu (čl. II bod 49
+  novely, potvrzuje metodické sdělení MMR z 30. 11. 2026). Žádost tedy jde podat i jinak než na
+  elektronickém formuláři, takže **sleva by se měla uplatnit i v roce 2027**, pokud žadatel
+  použije formulář Portálu stavebníka.
+- Výslovné stanovisko MMR nebo ÚRÚ k situaci od 2027 jsme k 18. 12. 2026 nenašli. Úřad slevu
+  sám odečte; když ji neodečte, lze přeplatek vrátit na žádost (§ 7 odst. 2, metodické
+  doporučení MMR).
+
+## Sledovat
 - **Formulář od 1. 1. 2028:** formulář stanoví vyhláška Úřadu (§ 333 odst. 2 ve spojení s § 172
-  odst. 2). Nová vyhláška zatím nebyla dohledána. Nejasné je i to, zda se vyhláška 149/2024 Sb.
-  po zrušení použije podle bodu 53, nebo podle bodu 54 čl. II. Oba body končí nejpozději
-  31. 12. 2027.
+  odst. 2). Vyhl. 149/2024 Sb. se použije nejdéle do 31. 12. 2027, ať už podle bodu 53 (zrušený
+  prováděcí předpis), nebo podle bodu 54 čl. II (dosavadní vyhláška MMR jako vyhláška Úřadu).
+  Výsledek je stejný. Nová vyhláška ani její návrh nebyly k 18. 12. 2026 zveřejněny. Stránka
+  dokumentů MMR k novele žádné nové prováděcí předpisy neuvádí.
