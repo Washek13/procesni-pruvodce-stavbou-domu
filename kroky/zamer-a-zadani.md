@@ -74,7 +74,7 @@ stav: overeno
    - ÚP nebo RP může stanovit požadavky na umisťování staveb (např. odstupy) odchylně
      od vyhlášky č. 146/2024 Sb. (§ 138 odst. 2). Čtěte proto textovou část ÚP.
 2. **Zkontrolovat další limity:** ochranná pásma sítí a komunikací, záplavové území, ochrana přírody,
-   les do 50 m, památková ochrana, územní opatření (stavební uzávěra). Část limitů ukáží územně
+   les do 30 m od okraje (§ 14 odst. 2 lesního zákona), památková ochrana, územní opatření (stavební uzávěra). Část limitů ukáží územně
    analytické podklady obce s rozšířenou působností.
 3. **Předběžná informace (§ 174, samostatný volitelný krok [predbezna-informace](predbezna-informace.md) ve fázi povolení).** Starý institut „územně plánovací informace“ (zák. 183/2006 Sb.)
    současný zákon nezná. Nahrazuje ho předběžná informace stavebního úřadu (podmínky využití území,

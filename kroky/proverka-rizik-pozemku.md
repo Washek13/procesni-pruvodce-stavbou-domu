@@ -6,7 +6,7 @@ popis: >
   Před koupí se z veřejných map a podkladů ověří omezení, která mohou stavbu zdražit nebo
   znemožnit: ochrana zemědělského půdního fondu (odvod za vynětí), záplavové území,
   ochranná pásma sítí a komunikací, poddolování a sesuvy, radonový index, ochrana přírody,
-  les do 50 m, archeologie. Podrobné průzkumy (geologie, radon na pozemku, zaměření)
+  les do 30 m od okraje (§ 14 odst. 2 lesního zákona), archeologie. Podrobné průzkumy (geologie, radon na pozemku, zaměření)
   následují až ve fázi přípravy.
 vstupy:
   - Parcelní číslo, druh pozemku a BPEJ z katastru
