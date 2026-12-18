@@ -44,17 +44,19 @@ Kritická cesta (aktuální podoba se generuje do [DIAGRAM.md](DIAGRAM.md#kritic
 
 > záměr a rozpočet → vyhledání pozemku → prověrky → kupní smlouva → vklad do katastru →
 > zadání → projektant → studie → vyjádření správců sítí → dokumentace pro povolení →
-> závazná stanoviska → žádost o povolení → řízení → povolení záměru → stavbyvedoucí →
+> rozpočet → výběr zhotovitele → financování stavby → smlouva o dílo → stavbyvedoucí →
 > oznámení zahájení → stavební deník → staveniště → vytyčení → provedení stavby →
-> dokončení → zaměření a geometrický plán → dokumentace skutečného provedení →
+> dokončení → zaměření a geometrický plán → dokumentace skutečného provedení → PENB →
 > žádost o kolaudaci → závěrečná prohlídka → kolaudační rozhodnutí → zápis do katastru
 
-Souběžně s kritickou cestou běží větve, které ji mohou zdržet, pokud se začnou pozdě:
-financování stavby a výběr zhotovitele (před zahájením stavby), smlouvy o připojení
-a přípojky (před kolaudací), revize a PENB (před žádostí o kolaudaci).
+Podle odhadované doby kroků je delší větev rozpočet → zhotovitel → úvěr → smlouva o dílo než
+samotné povolení (stanoviska → žádost → řízení → povolení záměru), které běží souběžně. Obě
+větve se potkávají u stavbyvedoucího: stavět se smí až s pravomocným povolením i podepsanou
+smlouvou o dílo (nebo rozhodnutím stavět svépomocí). Další souběžné větve, které mohou cestu zdržet, pokud začnou pozdě: smlouvy
+o připojení a přípojky (před kolaudací), revize a doklady k vodě (před žádostí o kolaudaci).
 
-Kritická cesta v diagramu počítá kroky; [časová osa](docs/casova-osa.md) počítá kritickou cestu
-podle odhadované doby kroků a ukáže i celkovou dobu a náklady.
+Diagram i [časová osa](docs/casova-osa.md) určují kritickou cestu podle odhadované doby kroků;
+časová osa navíc ukáže celkovou dobu a orientační náklady.
 
 Přehledy jednotlivých fází: [pozemek](docs/pozemek.md), [kolaudace](docs/kolaudace.md).
 
