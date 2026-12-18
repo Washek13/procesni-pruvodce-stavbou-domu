@@ -17,9 +17,10 @@ vstupy:
 vystupy:
   - "Jednotné environmentální stanovisko (JES) od obecního úřadu ORP (u odnětí ZPF nad 1 ha, lesa od 1 ha a dalších případů krajský úřad) – nahrazuje úkony podle předpisů o ochraně ŽP (ZPF, ochrana přírody, lesy, vody, ovzduší aj.); platí 5 let"
   - "Koordinované závazné stanovisko / koordinované vyjádření, je-li týž úřad dotčeným orgánem podle více předpisů (v roce 2027 podle dosavadního § 176 SZ)"
-  - "Závazné stanovisko nebo vyjádření HZS kraje (požární bezpečnost) – jen u staveb, u nichž to stanoví zákon o požární ochraně"
-  - "Závazné stanovisko krajské hygienické stanice – u RD jen ve zvláštních případech"
-  - "Rozhodnutí silničního správního úřadu o připojení pozemku k pozemní komunikaci (nový sjezd)"
+  - "Závazné stanovisko nebo vyjádření HZS kraje (požární bezpečnost) – jen u staveb kategorie II (vyjádření) a III (závazné stanovisko); běžný RD kategorie I je nepotřebuje"
+  - "Závazné stanovisko krajské hygienické stanice – u RD jen ve zvláštních případech a jen v roce 2027 (od 1. 1. 2027 hygiena v řízení podle SZ není dotčeným orgánem, do vzniku úřadů rozvoje území krajů postupuje podle dosavadního § 77)"
+  - "Vyjádření vlastníka pozemní komunikace a Policie ČR k připojení pozemku (nový sjezd) – o připojení rozhodne stavební úřad v povolení záměru (§ 10 odst. 4 a 5 zák. 13/1997 Sb.)"
+  - "Vyjádření vodoprávního úřadu, mohou-li být dotčeny zájmy podle vodního zákona (§ 104 odst. 4 vodního zákona; zůstává i od 2028)"
   - "Závazné stanovisko orgánu státní památkové péče (kulturní památka, památková zóna/rezervace)"
   - Případně fikce souhlasného stanoviska, pokud orgán nevydal stanovisko do 30 dnů (§ 178 odst. 1)
 zavisi_na:
@@ -42,10 +43,28 @@ zdroje:
     paragraf: "§ 9"
   - nazev: Zákon č. 13/1997 Sb., o pozemních komunikacích – připojení sousední nemovitosti
     url: https://e-sbirka.gov.cz/sb/1997/13
-    paragraf: "§ 10"
+    paragraf: "§ 10 odst. 4 a 5"
   - nazev: Zákon č. 215/2026 Sb. (novela) – § 1b, změny § 175–179a, přechodná ustanovení, zrušení zákona o JES
     url: https://e-sbirka.gov.cz/sb/2026/215
     paragraf: "čl. I body 4, 396–405; čl. II body 34–40, 43; čl. V; čl. XVI body 13, 17; čl. XVII bod 3; čl. LXXXIV bod 1; čl. LXXXV písm. b)"
+  - nazev: "Zákon č. 133/1985 Sb., o požární ochraně – výsledek posouzení podle kategorie stavby"
+    url: https://e-sbirka.gov.cz/sb/1985/133
+    paragraf: "§ 31 odst. 3, § 39 odst. 1"
+  - nazev: "Vyhláška č. 460/2021 Sb. – kategorie staveb z hlediska požární bezpečnosti"
+    url: https://e-sbirka.gov.cz/sb/2021/460
+    paragraf: "§ 7"
+  - nazev: "Zákon č. 258/2000 Sb., o ochraně veřejného zdraví – orgán ochrany veřejného zdraví není dotčeným orgánem v řízení podle SZ"
+    url: https://e-sbirka.gov.cz/sb/2000/258
+    paragraf: "§ 77 odst. 1 a 3"
+  - nazev: "Zákon č. 254/2001 Sb., vodní zákon – vyjádření vodoprávního úřadu k záměru"
+    url: https://e-sbirka.gov.cz/sb/2001/254
+    paragraf: "§ 104 odst. 4"
+  - nazev: "MMR – odůvodnění komplexního pozměňovacího návrhu novely SZ (sněmovní tisk 67/11)"
+    url: https://novystavebnizakon.gov.cz/media/ghgj5gyd/oduvodneni_kpn.pdf
+    paragraf: "shrnutí změn dotčených orgánů; k § 17 a § 104 vodního zákona"
+  - nazev: "MMR – metodické sdělení k účinnosti a přechodným ustanovením novely 215/2026 Sb. (30. 11. 2026)"
+    url: https://novystavebnizakon.gov.cz/media/bikddige/metodicke-sdeleni-k-ucinnosti-a-prechodnym-ustanovenim.pdf
+    paragraf: "čl. II body 35, 36, 38, 39"
 planovane_zmeny:
   - popis: >
       Dotčený orgán vydává vyjádření nebo závazné stanovisko jen tam, kde to stanoví zákon
@@ -71,7 +90,7 @@ planovane_zmeny:
       bod 38).
     ucinnost: "2028-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
-stav: rozpracovano
+stav: overeno
 ---
 
 ## Jak postupovat
@@ -110,15 +129,40 @@ stav: rozpracovano
   výroku povolení (§ 195 odst. 2). Samostatná stanoviska zůstávají tam, kde to stanoví zvláštní
   zákon. Již vydaná stanoviska lze předložit a úřad je znovu neposuzuje (čl. II bod 36).
 
-## Otevřená otázka
-- **Lhůta pro JES v roce 2027:** zákon o JES stanoví 60 dnů a možnost prodloužení (§ 5).
-  SZ stanoví 30 dnů bez možnosti prodloužení a fikci souhlasu (§ 178). Vztah obou lhůt
-  primární text výslovně neřeší.
-- **HZS u RD:** novela zákona o požární ochraně (čl. V body 4 a 6) zavádí závazné stanovisko
-  nebo vyjádření HZS jen u staveb podle § 39 odst. 1 písm. c) a d) tohoto zákona. Zda pod ně
-  běžný RD spadá, je třeba ověřit. Není jasné ani to, zda jde o „jinou úpravu zvláštního
-  zákona“ podle § 1b odst. 2, kdy HZS zůstane dotčeným orgánem i od 2028.
-- **Další orgány od 2028:** zda rozhodnutí o připojení na pozemní komunikaci (§ 10 zákona
-  č. 13/1997 Sb.) a stanovisko KHS přecházejí od 2028 pod § 1b. Novela zákona o pozemních
-  komunikacích (čl. XXVII) to výslovně neupravuje.
-- Výčet dotčených orgánů pro běžný RD je orientační a závisí na lokalitě.
+## Dořešené otázky (ověřeno 18. 12. 2026)
+- **HZS u RD:** od 1. 1. 2027 je výsledkem posouzení HZS závazné stanovisko jen u stavby
+  kategorie III a vyjádření jen u stavby kategorie II (§ 31 odst. 3 zákona č. 133/1985 Sb.
+  ve znění čl. V novely). Běžný RD je stavbou kategorie I (§ 7 vyhl. č. 460/2021 Sb., viz krok
+  stanoviska-a-souvisejici-povoleni), takže **HZS se k němu nevyjadřuje** v roce 2027 ani
+  později. Požární bezpečnost doloží projektant v dokumentaci. Podle odůvodnění KPN zůstává
+  HZS dotčeným orgánem jen u kategorií II a III.
+- **Připojení na pozemní komunikaci:** samostatné rozhodnutí silničního správního úřadu se
+  nevydává. Souvisí-li připojení se záměrem povolovaným podle SZ, rozhodne o něm stavební úřad
+  v povolení záměru (§ 10 odst. 4 zák. č. 13/1997 Sb.). Žadatel přiloží vyjádření vlastníka
+  komunikace (obec nebo kraj) a Policie ČR. Mlčí-li vlastník 30 dnů od úplné žádosti, platí
+  souhlas (§ 10 odst. 5). Platí už dnes, nezávisle na § 1b.
+- **Hygiena (KHS):** od 1. 1. 2027 není orgán ochrany veřejného zdraví dotčeným orgánem
+  v řízeních podle stavebního zákona (§ 77 odst. 1 zák. č. 258/2000 Sb. „s výjimkou řízení
+  podle stavebního zákona“). Do vzniku úřadů rozvoje území krajů (1. 1. 2028) ale krajské
+  hygienické stanice postupují podle dosavadního § 77 (čl. XLI bod 3). MMR v metodickém
+  sdělení z 30. 11. 2026 vykládá obdobný bod 35 tak, že v roce 2027 působí dosavadní dotčené
+  orgány i v nových řízeních. Od 2028 posuzuje ochranu zdraví stavební úřad sám (§ 1b odst. 1
+  písm. a)). U RD je stanovisko KHS potřeba jen výjimečně, např. v území zatíženém nadlimitním
+  hlukem. Měření hluku nebo hlukovou studii pak stavebník předkládá stavebnímu úřadu (§ 77
+  odst. 3).
+- **Vodoprávní úřad:** i od 2028 vydává vyjádření jako odborný podklad pro stavební úřad
+  (§ 104 odst. 4 vodního zákona; odůvodnění KPN k § 17 a § 104). Povolení k nakládání s vodami
+  vydává samostatně (krok povoleni-nakladani-s-vodami).
+
+## Zbývající nejistota
+- **Lhůta pro JES v roce 2027:** v roce 2027 se JES pro RD dál vydává (dosavadní § 176
+  a § 178 odst. 4 písm. b) SZ podle čl. II bodu 35; MMR to potvrzuje). Zákon o JES stanoví
+  60 dnů s možností prodloužení o 30 dnů (§ 5 zák. č. 148/2023 Sb.). Nový § 178 SZ stanoví
+  30 dnů bez prodloužení a fikci souhlasu, která se ale nepoužije na JES vydávané místo
+  stanoviska EIA nebo vybraných úkonů ochrany přírody. Metodické sdělení MMR vztah obou lhůt
+  neřeší. **Doporučení:** počítat s až 60 (90) dny. Na fikci souhlasu po 30 dnech u JES
+  nespoléhat. JES vydané do 31. 12. 2027 zůstává podkladem i pro řízení od 2028 (čl. II
+  bod 36). Neskončená žádost o JES po 31. 12. 2027 propadá a zájmy posoudí stavební úřad
+  (bod 38).
+- Výčet dotčených orgánů pro běžný RD je orientační a závisí na lokalitě (ZPF, ochrana přírody,
+  památky, ochranná pásma). Ověří ho předběžná informace.
