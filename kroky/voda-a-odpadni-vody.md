@@ -70,6 +70,15 @@ zdroje:
   - nazev: MZe – Dotazy k vodoprávní problematice (metodika, ne pramen práva)
     url: https://mze.gov.cz/public/portal/mze/-a31288---r4s1v9ki/dotazy-vpu-mze-mzp
     paragraf: ""
+  - nazev: "Zákon č. 258/2000 Sb., o ochraně veřejného zdraví – kdo musí zajistit jakost pitné vody"
+    url: https://e-sbirka.gov.cz/sb/2000/258
+    paragraf: "§ 3 odst. 2"
+  - nazev: "Zákon č. 254/2001 Sb., vodní zákon – vodní díla, co jimi není, pochybnosti"
+    url: https://e-sbirka.gov.cz/sb/2001/254
+    paragraf: "§ 55 odst. 1, 3 a 4; § 9 odst. 10 a pozn. 71; § 38 odst. 6 a 15"
+  - nazev: "Zákon č. 283/2021 Sb. – jednoduché stavby bez kolaudace, oznámení dokončení"
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 230 odst. 2 a 3; § 284 odst. 6; příloha č. 2 odst. 1 písm. o), p)"
 planovane_zmeny:
   - popis: "Od 1. 1. 2027 platí pro domovní ČOV do 50 EO s výrobkem s CE: vypouštění je povolené povolením záměru (§ 9 odst. 10 VZ), odpadá měření (§ 38 odst. 15) a vlastník zajišťuje technickou revizi do 6 měsíců od zprovoznění a pak každé 2 roky (§ 59 odst. 1 písm. l). Jde o čl. XLVII body 5, 15 a 29 zák. 215/2026 Sb."
     ucinnost: "2027-01-01"
@@ -80,7 +89,7 @@ planovane_zmeny:
   - popis: "Kolaudaci RD a oznámení dokončení studny či ČOV v roce 2027 přijímá obecní stavební úřad (u vodních děl a souborů s nimi ORP), od 1. 1. 2028 územní pracoviště úřadu rozvoje území kraje (čl. II body 9, 10 a 35 zák. 215/2026 Sb.; § 34 SZ)."
     ucinnost: "2028-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
-stav: rozpracovano
+stav: overeno
 ---
 
 ## Výchozí pravidlo (§ 5 odst. 3 vodního zákona)
@@ -180,17 +189,33 @@ pripojky-vody-a-kanalizace.
   vsakování se objevuje jen u vybraných drobných a jednoduchých staveb v přílohách č. 1 a 2 SZ.
   Nařízení vlády, které má od roku 2028 nahradit vyhlášku č. 146/2024 Sb., zatím neznáme.
 
-## Otevřené otázky
-- Pokud se studna nebo ČOV povolují jako **soubor staveb s RD**, není jasné, zda se kolaudační
-  rozhodnutí RD vztahuje i na ně, nebo stačí oznámení jejich dokončení podle § 230 odst. 3 SZ.
-  Text zákona to výslovně neřeší.
-- Zákaz odborného posudku AI pro vodní díla (§ 284 odst. 6 SZ): může AI kolaudovat RD, jehož
-  souborem je studna nebo ČOV? Ověřit u stavebního úřadu nebo v metodice ÚRÚ.
-- Nařízení vlády podle § 38 odst. 15 VZ (výčet výrobků s CE pro režim § 9 odst. 10) jsme
-  v e-Sbírce nenašli.
-- Předpis pro rozbor pitné vody ze studny (vyhláška k zákonu č. 258/2000 Sb.) jsme neověřovali.
-  Pro soukromou studnu jedné domácnosti nemusí být rozbor ze zákona povinný. Prakticky ho
-  vyžadují banky a úřady.
-- Zda je vsakovací objekt pro srážkovou vodu vodním dílem, z § 55 VZ jednoznačně neplyne.
-  Povolení k nakládání nevyžaduje (§ 8 odst. 3 písm. i).
+## Dořešené otázky (ověřeno 18. 12. 2026)
+- **Kolaudace RD se studnou nebo ČOV v souboru staveb:** studna a ČOV do 50 EO jsou jednoduché
+  stavby (příloha č. 2 odst. 1 písm. o) a p) SZ), které kolaudační rozhodnutí nevyžadují
+  (§ 230 odst. 2). Kolaudační rozhodnutí se vztahuje jen na dům. Studnu a ČOV lze užívat po
+  dokončení a stavebník jejich dokončení neprodleně oznámí stavebnímu úřadu (§ 230 odst. 3).
+  Výjimkou je jen RD, který je sám jednoduchou stavbou pro bydlení: ten kolaudaci potřebuje.
+  Prakticky se oznámení dokončení studny nebo ČOV podává spolu s žádostí o kolaudaci domu.
+- **Autorizovaný inspektor:** § 284 odst. 6 zakazuje u vodních děl jen odborný posudek.
+  Inspektor může vydat kolaudační rozhodnutí domu, protože studna a ČOV kolaudační rozhodnutí
+  nepotřebují (výklad z textu, viz krok kolaudace-autorizovanym-inspektorem).
+- **ČOV s CE a NV podle § 38 odst. 15 VZ:** režim § 9 odst. 10 (vypouštění povoleno povolením
+  záměru) závisí na označení CE podle zákona č. 22/1997 Sb. (poznámka 71 VZ), ne na nařízení
+  vlády. NV podle § 38 odst. 15 se týká osvobození od měření. Zatím nevyšlo a klasifikace výrobků
+  zůstává v příloze č. 2 NV č. 57/2016 Sb. Podrobněji v kroku povoleni-nakladani-s-vodami.
+- **Rozbor vody ze soukromé studny:** jakost pitné vody (vyhl. č. 252/2004 Sb.) musí ze zákona
+  zajistit jen osoby podle § 3 odst. 2 zák. č. 258/2000 Sb.: provozovatel veřejného vodovodu,
+  podnikatel vyrábějící pitnou vodu z individuálního zdroje, zásobování veřejných objektů apod.
+  Vlastník studny pro vlastní RD mezi ně nepatří. **Rozbor proto není zákonnou podmínkou
+  kolaudace.** Doporučuje se kvůli zdraví a bývá požadován bankou nebo v podmínkách povolení
+  stavby. Pak se dokládá podle § 232 odst. 2 písm. e) SZ.
+- **Vsakovací objekt srážkové vody:** vsakování nevyžaduje povolení k nakládání (§ 8 odst. 3
+  písm. i) VZ), a proto nespadá pod § 55 odst. 1 písm. l) (stavby k povolovanému nakládání).
+  Jednoduchá zařízení k zachycení vody na pozemcích nejsou vodními díly (§ 55 odst. 3 VZ).
+  Běžný vsakovací objekt u RD tedy vodním dílem není. V pochybnostech rozhodne místně
+  příslušný stavební úřad (§ 55 odst. 4 VZ ve znění od 1. 1. 2027).
+
+## Sledovat
+- Nařízení vlády podle § 38 odst. 15 VZ a nařízení vlády nahrazující vyhl. č. 146/2024 Sb.
+  (nejpozději od 1. 1. 2028).
 - Další rozklad na podprocesy podle varianty až podle potřeby (rozhodnutí Václava, 18. 12. 2026).
