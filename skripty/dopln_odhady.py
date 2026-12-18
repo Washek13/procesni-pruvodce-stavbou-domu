@@ -20,6 +20,7 @@ Použití:
 """
 from __future__ import annotations
 
+import re
 import argparse
 import json
 import sys
@@ -84,7 +85,7 @@ def odstran_pole(radky: list[str], pole: set[str]) -> list[str]:
 
 def dopln(soubor: Path, odhad: dict, prepsat: bool) -> bool:
     text = soubor.read_text(encoding="utf-8")
-    _, hlavicka, telo = text.split("---", 2)
+    _, hlavicka, telo = re.split(r"^---[ \t]*$", text, maxsplit=2, flags=re.M)
     data = yaml.safe_load(hlavicka) or {}
     odhad = {k: v for k, v in odhad.items() if k in ("doba", "naklady")}
     if not prepsat:
@@ -98,7 +99,7 @@ def dopln(soubor: Path, odhad: dict, prepsat: bool) -> bool:
     pozice = next((i for i, r in enumerate(radky) if r.startswith("stav:")), len(radky))
     radky[pozice:pozice] = vlozit
     novy = "---\n" + "\n".join(radky) + "\n---" + telo
-    kontrola = yaml.safe_load(novy.split("---", 2)[1])
+    kontrola = yaml.safe_load(re.split(r"^---[ \t]*$", novy, maxsplit=2, flags=re.M)[1])
     if any(kontrola.get(k) != data.get(k) for k in data if k not in odhad):
         raise RuntimeError(f"{soubor.name}: vložení by změnilo jiná pole, přeskakuji")
     soubor.write_text(novy, encoding="utf-8")

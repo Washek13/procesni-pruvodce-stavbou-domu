@@ -72,6 +72,8 @@ docs/index.html            vygenerovaná webová verze (needitovat ručně)
 docs/casova-osa.md         vygenerovaná časová osa a náklady
 skripty/generuj_diagram.py generátor diagramu a kontrola dat
 skripty/navaznosti.py      kontrola souladu vstupů, výstupů a závislostí
+skripty/kontrola_odkazu.py kontrola dostupnosti odkazů (URL), u e-Sbírky existence předpisu
+skripty/kontroly.sh        spustí všechny kontroly najednou
 skripty/generuj_web.py     generátor webové verze (šablona skripty/web_sablona.html)
 skripty/casova_osa.py      kritická cesta podle doby, celková doba a náklady -> docs/casova-osa.md
 skripty/dopln_odhady.py    vloží odhady doby a nákladů z YAML souboru do kroků
@@ -173,12 +175,15 @@ Kroky, které pole ještě nemají, vezme z `data/odhady-cekajici/` a v přehled
 
 ```bash
 pip install -r requirements.txt
+skripty/kontroly.sh                           # všechny kontroly (--bez-site = bez odkazů)
 python skripty/generuj_diagram.py --kontrola  # formát, id, cykly + souhrn návazností
 python skripty/navaznosti.py                  # nesoulady vstupů/výstupů a nadbytečné hrany
 python skripty/navaznosti.py --podrobne       # i nerozpoznané položky a nevyužité výstupy
 python skripty/navaznosti.py --krok penb      # rozbor jednoho kroku (co odkud přichází)
 python skripty/navaznosti.py --navrh          # navržené zavisi_na podle toku dokumentů
 python skripty/navaznosti.py --opravit --jen <id…>  # zapíše navržené zavisi_na
+python skripty/kontrola_odkazu.py             # nefunkční odkazy (CHYBA = 404, neexistující předpis)
+python skripty/kontrola_odkazu.py --podrobne  # i odkazy, které server automaticky blokuje
 python skripty/generuj_diagram.py             # přegeneruje DIAGRAM.md
 python skripty/generuj_web.py                 # přegeneruje docs/index.html
 skripty/kontrola.sh                           # všechny kontroly naráz (jako GitHub Actions)

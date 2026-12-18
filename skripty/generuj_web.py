@@ -36,7 +36,7 @@ def kratky_nazev(nazev: str) -> str:
 
 def telo_kroku(soubor: str) -> str:
     text = (KOREN / "kroky" / soubor).read_text(encoding="utf-8")
-    return text.split("---", 2)[2].strip()
+    return re.split(r"^---[ \t]*$", text, maxsplit=2, flags=re.M)[2].strip()
 
 
 def priprav_data(kroky: list[dict], kriticka: list[str]) -> dict:

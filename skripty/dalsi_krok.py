@@ -31,6 +31,7 @@ které zámky nezná. Přepínač --bez-novych nové kroky vypne úplně.
 """
 from __future__ import annotations
 
+import re
 import argparse
 import json
 import subprocess
@@ -54,7 +55,7 @@ def nacti_kroky() -> dict[str, dict]:
         text = soubor.read_text(encoding="utf-8")
         if not text.startswith("---"):
             continue
-        _, hlavicka, telo = text.split("---", 2)
+        _, hlavicka, telo = re.split(r"^---[ \t]*$", text, maxsplit=2, flags=re.M)
         data = yaml.safe_load(hlavicka) or {}
         data["_soubor"] = soubor
         data["_telo"] = telo.strip()

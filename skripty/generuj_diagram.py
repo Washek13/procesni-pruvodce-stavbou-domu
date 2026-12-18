@@ -11,6 +11,7 @@ ve skriptu skripty/navaznosti.py; --kontrola vypíše její souhrn jako varován
 """
 from __future__ import annotations
 
+import re
 import argparse
 import sys
 from pathlib import Path
@@ -94,7 +95,7 @@ def nacti_kroky() -> list[dict]:
         text = soubor.read_text(encoding="utf-8")
         if not text.startswith("---"):
             raise ValueError(f"{soubor.name}: chybí YAML hlavička (--- na začátku)")
-        _, hlavicka, _ = text.split("---", 2)
+        _, hlavicka, _ = re.split(r"^---[ \t]*$", text, maxsplit=2, flags=re.M)
         data = yaml.safe_load(hlavicka) or {}
         data["_soubor"] = soubor.name
         kroky.append(data)

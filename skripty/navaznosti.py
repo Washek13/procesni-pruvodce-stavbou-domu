@@ -157,7 +157,7 @@ def nacti_kroky(slovnik: dict[str, Dokument], adresar: Path = ADRESAR_KROKU) -> 
         text = soubor.read_text(encoding="utf-8")
         if not text.startswith("---"):
             continue
-        data = yaml.safe_load(text.split("---", 2)[1]) or {}
+        data = yaml.safe_load(re.split(r"^---[ \t]*$", text, maxsplit=2, flags=re.M)[1]) or {}
         data["_soubor"] = soubor
         surova[data.get("id", soubor.stem)] = data
     ids = set(surova)
