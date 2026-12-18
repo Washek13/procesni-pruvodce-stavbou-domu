@@ -14,7 +14,7 @@ flowchart TD
     penb["Průkaz energetické náročnosti budovy (PENB)"]
     predcasne_uzivani["Povolení předčasného užívání (volitelné)"]
     revize_a_zkousky["Revize, zkoušky a měření technických zařízení"]
-    stanoviska_a_souvisejici_povoleni["Stanoviska dotčených orgánů, přípojky a vodní díla"]
+    stanoviska_a_souvisejici_povoleni["Stanoviska dotčených orgánů a splnění podmínek povolení"]
     voda_a_odpadni_vody["Zásobování vodou a odpadní vody – dokončení a doklady"]
     zadost_o_kolaudaci["Podání žádosti o kolaudační rozhodnutí"]
     zamereni_a_geometricky_plan["Zaměření stavby, geometrický plán a údaje do DTM"]

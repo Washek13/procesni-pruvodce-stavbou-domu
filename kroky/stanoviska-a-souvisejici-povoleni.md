@@ -1,6 +1,6 @@
 ---
 id: stanoviska-a-souvisejici-povoleni
-nazev: Stanoviska dotčených orgánů, přípojky a vodní díla
+nazev: Stanoviska dotčených orgánů a splnění podmínek povolení
 faze: dokonceni
 popis: >
   Pokud to vyžaduje zákon nebo podmínky povolení, stavebník zajistí vyjádření, závazná
