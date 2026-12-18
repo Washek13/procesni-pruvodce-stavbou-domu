@@ -45,11 +45,13 @@ dokumenty:
   povoleni-deleni:
     nazev: Povolení dělení nebo scelení pozemků
     vzory: [povolení dělení pozemku]
+    koncovy: true
   gp-deleni:
     nazev: Geometrický plán pro rozdělení pozemku
-    vzory: [geometrický plán a povolení dělení]
+    vzory: [geometrický plán a povolení dělení, geometrický plán pro rozdělení]
   rezervacni-smlouva:
     nazev: Rezervační smlouva
+    vzory: [rezervační smlouva nebo smlouva o smlouvě budoucí]
   navrh-kupni-smlouvy:
     nazev: Návrh kupní smlouvy
     externi: true
@@ -133,7 +135,7 @@ dokumenty:
     vzory: [závazná stanoviska a vyjádření dotčených orgánů, stanoviska dotčených orgánů, jednotné environmentální stanovisko, vyjádření / závazná stanoviska dotčených orgánů]
   souhlasy-ucastniku:
     nazev: Souhlasy účastníků řízení
-    vzory: [souhlasy účastníků, písemné souhlasy všech účastníků]
+    vzory: [souhlasy všech účastníků, souhlasy účastníků, písemné souhlasy všech účastníků]
   povoleni-vody:
     nazev: Povolení k nakládání s vodami
     vzory: [povolení k odběru podzemní vody, povolení k vypouštění odpadních vod, povolení stavby vodního díla, povolení vodního díla]
@@ -155,6 +157,7 @@ dokumenty:
   zmena-povoleni:
     nazev: Rozhodnutí o změně povolení
     vzory: [ověřená dokumentace změny]
+    koncovy: true
 
   # ------------------------------------------------------------------ 4. Realizace
   stavbyvedouci:
@@ -176,6 +179,7 @@ dokumenty:
     nazev: Provedené konstrukce a rozvody
   kontrolni-prohlidka:
     nazev: Protokol o kontrolní prohlídce
+    koncovy: true
   pripojka-elektro:
     nazev: Přípojka elektřiny a elektroměr
     vzory: [přípojka NN]
@@ -192,30 +196,39 @@ dokumenty:
   predavaci-protokol:
     nazev: Předávací protokol díla
     vzory: [předávací protokol (zhotovitel]
+    koncovy: true
   seznam-odchylek:
     nazev: Seznam nepodstatných odchylek
     vzory: [evidence nepodstatných odchylek, popis odchylek, seznam nepodstatných odchylek, odchylek od dokumentace pro povolení]
   doklady-vyrobku:
     nazev: Prohlášení o vlastnostech výrobků
     vzory: [doklady o vlastnostech použitých výrobků, prohlášení o vlastnostech /, doklady o výrobcích]
+    koncovy: true
   doklady-odpady:
     nazev: Doklady o předání odpadů
     vzory: [doklady o předání odpadů, zajištění nakládání se stavebním odpadem]
+    koncovy: true
 
   # volitelné větve realizace (OZE, vedlejší stavby) – viz data/varianty.yaml
   provedena-fve:
     nazev: Provedená FVE a bateriové úložiště
+    koncovy: true
   potvrzeni-pds-vyrobna:
     nazev: Potvrzení PDS o připojení výrobny a úložiště
     vzory: [výrobna připojena a uvedena do provozu]
+    koncovy: true
   provedene-tc:
     nazev: Provedená instalace tepelného čerpadla
+    koncovy: true
   souhlas-vodopravniho-uradu-vrty:
     nazev: Souhlas vodoprávního úřadu k vrtům
+    koncovy: true
   doklady-tc:
     nazev: Doklady o instalaci TČ
+    koncovy: true
   provedene-vedlejsi-stavby:
     nazev: Provedené vedlejší stavby a oplocení
+    koncovy: true
   ohlaseni-drobne-stavby-katastr:
     nazev: Ohlášení dokončení drobné stavby do katastru
     koncovy: true
@@ -241,6 +254,7 @@ dokumenty:
   doklady-pripojeni:
     nazev: Doklady o splnění podmínek povolení
     vzory: [doklady o připojení na sítě]
+    koncovy: true
   zkusebni-provoz:
     nazev: Vyhodnocení zkušebního provozu
   smlouva-ai:
@@ -254,6 +268,7 @@ dokumenty:
     vzory: [podaná žádost o kolaudační rozhodnutí, žádost o vydání kolaudačního rozhodnutí]
   zaverecna-prohlidka:
     nazev: Protokol o závěrečné kontrolní prohlídce
+    koncovy: true
   cislo-popisne:
     nazev: Číslo popisné
     vzory: [přidělené číslo popisné, přidělení čísla popisného]

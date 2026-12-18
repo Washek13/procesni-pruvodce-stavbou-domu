@@ -15,7 +15,8 @@ vstupy:
   - Zajištěný přístup každého nového pozemku z veřejně přístupné pozemní komunikace nebo věcným právem (služebnost)
   - Dohoda s úředně oprávněným zeměměřickým inženýrem o vyhotovení plánu dělení
 vystupy:
-  - Geometrický plán pro rozdělení (scelení) pozemku, ověřený a potvrzený katastrálním úřadem
+  - Geometrický plán pro rozdělení pozemku (při scelení obdobně), ověřený a potvrzený katastrálním úřadem
+  - Povolení dělení nebo scelení pozemků – jen u žádostí podaných do 31. 12. 2026; od 1. 1. 2027 se nevydává (§ 216–217 SZ zrušeny)
   - Listina o rozdělení/převodu (kupní smlouva nebo prohlášení vlastníka) s odkazem na geometrický plán
   - Zápis nových parcel do katastru nemovitostí (vklad, správní poplatek 2 000 Kč za návrh na vklad)
   - Případně zřízená služebnost cesty k nově vzniklému pozemku

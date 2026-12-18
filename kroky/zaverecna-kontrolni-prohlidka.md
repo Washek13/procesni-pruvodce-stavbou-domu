@@ -14,6 +14,7 @@ vstupy:
   - Přístupná dokončená stavba
   - Případně odborný posudek autorizovaného inspektora (§ 234 odst. 2, § 284 odst. 1–3)
 vystupy:
+  - Protokol o závěrečné kontrolní prohlídce – zápis o průběhu ústního jednání a zjištěních, podepisují ho úřední osoba i přítomní (§ 18 správního řádu 500/2004)
   - Provedená prohlídka – datum a výsledek se uvádějí ve výroku kolaudačního rozhodnutí (§ 235 odst. 2 písm. e)
   - Případně zjištěné drobné nedostatky (k odstranění v podmínkách rozhodnutí – § 235 odst. 3 písm. b)
   - Nebo upuštění od prohlídky

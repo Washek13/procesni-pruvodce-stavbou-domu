@@ -10,6 +10,7 @@ popis: >
 vstupy:
   - Výsledky prověrek (územní plán, katastr, sítě a přístup, rizika)
   - Zajištěné financování: vlastní zdroje, nebo úvěrová a zástavní smlouva (uverova-a-zastavni-smlouva)
+  - Případně rezervační smlouva nebo smlouva o smlouvě budoucí (rezervacni-smlouva), z níž plynou sjednané podmínky
   - Případně geometrický plán pro rozdělení pozemku (deleni-sceleni-pozemku); povolení dělení od 1. 1. 2027 nevydává stavební úřad
 vystupy:
   - Podepsaná kupní smlouva s ověřenými podpisy
@@ -19,6 +20,7 @@ zavisi_na:
   - overeni-siti-a-pristupu
   - proverka-rizik-pozemku
   - financovani-koupe
+  - rezervacni-smlouva
   - uverova-a-zastavni-smlouva
 zdroje:
   - nazev: Zákon č. 89/2012 Sb., občanský zákoník – kupní smlouva (základní ustanovení)
