@@ -34,7 +34,7 @@ zdroje:
     paragraf: "§ 230 odst. 1 a 2; příloha č. 2 odst. 1 písm. a)"
   - nazev: Zákon č. 283/2021 Sb. – účastníci, obsah a součásti žádosti
     url: https://e-sbirka.gov.cz/sb/2021/283
-    paragraf: "§ 231, § 232"
+    paragraf: "§ 200a, § 225, § 231, § 232, § 234, § 235, § 283 odst. 1"
   - nazev: Zákon č. 283/2021 Sb. – podání přes portál stavebníka, formulář
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 172"
@@ -46,18 +46,24 @@ zdroje:
     paragraf: "§ 11, příloha č. 10"
   - nazev: Zákon č. 634/2004 Sb., o správních poplatcích (znění k 1. 1. 2027)
     url: https://e-sbirka.gov.cz/sb/2004/634
-    paragraf: "§ 9; sazebník položka 18 bod 5, Osvobození"
+    paragraf: "§ 1, § 5 odst. 1, § 9; sazebník položka 18 bod 5, Osvobození"
   - nazev: Zákon č. 215/2026 Sb. (novela SZ) – změny kolaudace, přechodná ustanovení, účinnost
     url: https://e-sbirka.gov.cz/sb/2026/215
     paragraf: "čl. I body 495–510; čl. II body 9, 10, 32, 35, 45, 53, 55; čl. LVII bod 7; čl. LVIII; čl. LXXXIV bod 11; čl. LXXXV"
   - nazev: Portál veřejné správy – Vydání kolaudačního rozhodnutí
     url: https://portal.gov.cz/sluzby-vs/vydani-kolaudacniho-rozhodnuti-S47217
     paragraf: ""
+  - nazev: "MMR – metodické sdělení k účinnosti a přechodným ustanovením novely 215/2026 Sb. (30. 11. 2026)"
+    url: https://novystavebnizakon.gov.cz/media/bikddige/metodicke-sdeleni-k-ucinnosti-a-prechodnym-ustanovenim.pdf
+    paragraf: "předsazená účinnost čl. II; body 32, 45, 53, 54"
+  - nazev: "Zákon č. 500/2004 Sb., správní řád – lhůta pro odvolání"
+    url: https://e-sbirka.gov.cz/sb/2004/500
+    paragraf: "§ 83 odst. 1"
 planovane_zmeny:
   - popis: "Novela 215/2026 Sb., čl. I body 495–500 (účinné od 1. 12. 2026 podle čl. LXXXV písm. a): kolaudační rozhodnutí vydává stavební úřad nebo autorizovaný inspektor; součásti žádosti lze předložit nejpozději k závěrečné kontrolní prohlídce (případně ke kolaudaci, pokud se od prohlídky upouští). Již účinné."
     ucinnost: "2026-12-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
-  - popis: "Novela 215/2026 Sb., čl. LVII bod 7: osvobození od poplatku za kolaudační rozhodnutí, pokud stavební úřad nerozhodne ve lhůtě podle SZ; jen v řízeních zahájených po 1. 1. 2027 (čl. LVIII, čl. II bod 45)."
+  - popis: "Novela 215/2026 Sb., čl. LVII bod 7: osvobození od poplatku za kolaudační rozhodnutí, pokud stavební úřad nerozhodne ve lhůtě podle SZ; podle čl. II bodu 45 a čl. LVIII jen v řízeních zahájených po nabytí účinnosti novely, podle metodického sdělení MMR z 30. 11. 2026 tedy po 1. 12. 2026. Lhůtou podle SZ je u kolaudace 15 dnů (§ 234, § 235)."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: "Novela 215/2026 Sb., čl. LXXXIV bod 11 ruší vyhlášku č. 149/2024 Sb. k 1. 1. 2027; podle čl. II bodu 53 se podle zrušených prováděcích předpisů postupuje do účinnosti nařízení vlády podle § 333 odst. 1, nejpozději do 31. 12. 2027. Formuláře nově stanoví vyhláška Úřadu rozvoje území ČR (§ 333 odst. 2 k § 172 odst. 2)."
@@ -66,7 +72,7 @@ planovane_zmeny:
   - popis: "Novela 215/2026 Sb., čl. II body 9 a 10: obecní a krajské stavební úřady zanikají 31. 12. 2027; od 1. 1. 2028 žádost vyřizuje územní pracoviště úřadu rozvoje území kraje (§ 34 SZ). Neskončená řízení převezme (čl. II bod 35)."
     ucinnost: "2028-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
-stav: rozpracovano
+stav: overeno
 ---
 
 ## Kdo žádá a kde
@@ -86,8 +92,15 @@ stav: rozpracovano
   RD je jednoduchou stavbou, má-li nejvýše dvě nadzemní a jedno podzemní podlaží a podkroví nebo
   ustoupené podlaží (příloha č. 2 odst. 1 písm. a) SZ).
 - § 9: sleva 20 % (max. 1 000 Kč) při podání na elektronickém formuláři.
-- Osvobození, pokud stavební úřad nerozhodne ve lhůtě podle SZ (doplněno čl. LVII bodem 7 novely),
-  jen pro řízení zahájená po 1. 1. 2027 (čl. LVIII).
+- Osvobození, pokud stavební úřad nerozhodne ve lhůtě podle SZ (doplněno čl. LVII bodem 7 novely,
+  účinnost 1. 1. 2027). Platí pro řízení zahájená po 1. 12. 2026 (čl. II bod 45 podle výkladu
+  MMR). Rozhodná je lhůta 15 dnů podle § 234 a § 235 (viz Lhůty). Poplatek zaplacený před
+  zmeškáním lhůty úřad na žádost vrátí (metodické sdělení MMR k bodu 45).
+- **Kolaudace u autorizovaného inspektora:** správní poplatek se neplatí. Poplatky vybírá
+  „správní úřad“, tedy orgán moci výkonné, územního samosprávného celku nebo právnické osoby
+  vykonávající státní správu (§ 1 a § 5 odst. 1 zák. č. 634/2004 Sb.). Inspektor jím není
+  a za svou činnost dostává smluvní úplatu (§ 283 odst. 1 SZ). Jde o výklad z textu zákona,
+  metodiku MMR jsme nenašli.
 - Sazby za kolaudaci novela neměnila.
 
 ## Dotčené orgány
@@ -96,10 +109,29 @@ V roce 2027 se u obecních stavebních úřadů neuplatní integrace dotčených
 písm. d). Od vzniku úřadů rozvoje území krajů (1. 1. 2028) vykonává stavební úřad pravomoc
 dotčených orgánů sám, nestanoví-li zvláštní zákon jinak (§ 1b odst. 2).
 
-## Otevřená otázka
-- Obsah formuláře (přílohy č. 10 vyhl. 149/2024 Sb.) je v e-Sbírce jen jako obrazové PDF – nepodařilo
-  se ho strojově přečíst. Neověřeno, zda už vyšla vyhláška Úřadu rozvoje území s novými formuláři.
-- Zda čl. II (zařazený mezi ustanovení účinná od 1. 12. 2026) chápe „den nabytí účinnosti“ jako
-  1. 12. 2026, nebo 1. 1. 2027 (dopad na kolaudační řízení zahájená před 1. 12. 2026).
-- Zda se správní poplatek platí i při kolaudaci u autorizovaného inspektora (sazebník mluví o
-  „správním úřadu“; inspektor je podle § 30 odst. 1 stavebním úřadem, ale je placen smluvně).
+## Lhůty a odvolání (SZ ve znění od 1. 1. 2027)
+- Od 1. 1. 2027 se díl 1 hlavy III (včetně obecné lhůty § 196), díl 6 (odvolání) a hlava IV
+  použijí i pro kolaudaci, „není-li v hlavách IV až IX uvedeno jinak“ (§ 200a). Kolaudace má
+  vlastní, kratší lhůty, a ty mají přednost:
+  - závěrečná kontrolní prohlídka do 15 dnů od úplné žádosti (nebo od odstranění vad),
+    vyrozumění účastníků nejméně 5 dnů předem (§ 234 odst. 1),
+  - kolaudační rozhodnutí do 15 dnů od prohlídky (§ 235 odst. 1),
+  - bez prohlídky jako první úkon do 15 dnů od podání žádosti (§ 235 odst. 4).
+
+  Lhůta 30 dnů podle § 196 se na kolaudační rozhodnutí nepoužije. Pro předčasné užívání
+  a zkušební provoz, které vlastní lhůtu nemají, platí přes § 200a 30 dnů (§ 196 odst. 1
+  písm. a)).
+- **Odvolání:** do 15 dnů od oznámení (§ 83 odst. 1 správního řádu; SZ zvláštní lhůtu
+  nestanoví). Nemá odkladný účinek (§ 235 odst. 6), dům lze užívat hned. Odvolací orgán
+  rozhodnutí změní, nesmí ho zrušit a vrátit, a rozhodne ve lhůtě podle § 196 (§ 225 odst. 1
+  a 2 přes § 200a). V roce 2027 rozhoduje krajský úřad, od 2028 úřad rozvoje území kraje.
+- **Přechod:** čl. II novely je v předsazené účinnosti od 1. 12. 2026. MMR vykládá „den nabytí
+  účinnosti“ v přechodných ustanoveních jako 1. 12. 2026. Kolaudační řízení zahájená předtím se
+  dokončí podle nového znění (čl. II bod 32). Osvobození od poplatku se na ně nevztahuje
+  (bod 45).
+
+## Sledovat
+- Formulář: v roce 2027 příloha č. 10 vyhl. č. 149/2024 Sb. (čl. II body 53 a 54, nejdéle do
+  31. 12. 2027). V e-Sbírce je jen jako obrázek a jeho obsah se nepodařilo strojově přečíst.
+  Náležitosti žádosti ale stanoví přímo § 232 SZ (výše). Nová vyhláška Úřadu s formuláři
+  (§ 333 odst. 2) ani její návrh nebyly k 18. 12. 2026 zveřejněny.
