@@ -131,3 +131,6 @@ stav: overeno
   povolení. Ověřte u stavebního úřadu.
 - **Banky a dotace:** zda banka nebo program Nová zelená úsporám vyžaduje DPS či rozpočet podle ní,
   záleží na jejich podmínkách. Nejde o právní otázku, ověřit u poskytovatele.
+- **PENB podle DPS:** § 7 odst. 1 zák. 406/2000 Sb. (znění k 18. 12. 2026) nadále počítá s tím, že stavebník na vyžádání
+  stavebního úřadu dokládá v průběhu stavby PENB „zpracovaný podle dokumentace pro provádění stavby“. Jak tuto povinnost
+  splnit u RD bez (od 2027 nepovinné) DPS, zákon neřeší; pravděpodobně PENB podle DPP. Ověřit u stavebního úřadu.
