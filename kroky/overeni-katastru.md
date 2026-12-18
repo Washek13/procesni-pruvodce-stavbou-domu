@@ -22,7 +22,7 @@ zdroje:
   - nazev: "Zákon č. 256/2013 Sb., katastrální zákon – právo nahlížet, plomba, poznámky, poznámka spornosti"
     url: https://e-sbirka.gov.cz/sb/2013/256
     paragraf: "§ 9 odst. 1, § 22–24, § 52 odst. 1"
-  - nazev: "Vyhláška č. 357/2013 Sb., o katastru nemovitostí – členění listu vlastnictví (části A, B, B1, C, D)"
+  - nazev: "Vyhláška č. 357/2013 Sb., o katastru nemovitostí – členění listu vlastnictví (části A, B, B1, C, D, E, F)"
     url: https://e-sbirka.gov.cz/sb/2013/357
     paragraf: "§ 23 odst. 2"
   - nazev: "Zákon č. 89/2012 Sb., občanský zákoník – právní vady"
@@ -41,12 +41,13 @@ stav: overeno
 - Nahlížet do katastru může každý (§ 52 odst. 1 zákona 256/2013 Sb.); výpis z LV lze získat dálkově.
   Správní poplatek za vydání výpisu z katastru je položka 119 sazebníku (zákon 634/2004 Sb.), viz
   [koupe-pozemku](koupe-pozemku.md) pro poplatek za vklad.
-- Členění listu vlastnictví (§ 23 odst. 2 vyhlášky 357/2013 Sb.): část A vlastník, část B nemovitosti
+- Členění listu vlastnictví (§ 23 odst. 2 vyhlášky 357/2013 Sb., části A, B, B1, C, D, E a F): část A vlastník, část B nemovitosti
   (a plomby vyznačené „P“ před označením nemovitosti), část B1 práva ve prospěch nemovitosti (např. právo
   cesty), část C věcná práva k věci cizí, která nemovitost zatěžují (zástavní právo, věcné břemeno,
   předkupní právo) včetně poznámek a upozornění, které se k nim přímo vážou, část D omezení převodu,
   ostatní poznámky (např. o exekučním příkazu k prodeji nemovitosti, o zákazu nakládání), plomby
-  a upozornění. Exekuce a návrhy na výkon rozhodnutí proto hledejte zejména v části D (poznámky podle
+  a upozornění, část E listiny, na jejichž základě vlastník nabyl, část F údaje pro daňové účely
+  k pozemkům. Exekuce a návrhy na výkon rozhodnutí proto hledejte zejména v části D (poznámky podle
   § 23 zákona 256/2013 Sb.).
 - Plomba: dojde-li katastru návrh na zápis práva, vyznačí u dotčených nemovitostí nejpozději následující
   pracovní den, že práva jsou dotčena změnou (§ 9 odst. 1). Každý má právo nahlédnout do přehledu
@@ -71,3 +72,9 @@ stav: overeno
 ## Otevřené otázky
 - Lhůty pro zápis exekučních poznámek a insolvenčních vyznačení v praxi (zpoždění mezi rozhodnutím
   a zápisem) nejsou v zákoně ověřeny; proto před podpisem i před vkladem zkontrolujte LV znovu.
+  (Zákon jen ukládá katastrálnímu úřadu zapsat poznámku do 30 dnů od doručení listiny, § 33 písm. c)
+  zákona 256/2013 Sb.)
+- Lhůta 6 měsíců pro vytknutí vady (§ 1921 odst. 1 OZ) je obecné pravidlo; u kupní smlouvy platí
+  zvláštní úprava vytýkání vad (§ 2112 OZ: bez zbytečného odkladu, u skryté vady nejpozději do dvou let
+  po odevzdání; u stavby § 2129 odst. 2 pět let). Která lhůta se uplatní na právní vadu koupeného
+  pozemku, z textu zákona jednoznačně neplyne; ověřit u advokáta, ve smlouvě raději sjednat výslovně.

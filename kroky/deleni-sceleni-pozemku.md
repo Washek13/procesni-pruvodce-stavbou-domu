@@ -35,13 +35,13 @@ zdroje:
   - nazev: Zákon č. 215/2026 Sb., novela stavebního zákona – čl. I body 9, 452 a 476 (zrušení oddílu o dělení a scelení), čl. II bod 46
     url: https://e-sbirka.gov.cz/sb/2026/215
     paragraf: "čl. I bod 476, čl. II bod 46"
-  - nazev: Zákon č. 256/2013 Sb., katastrální zákon – přílohy návrhu na vklad (souhlas orgánu s dělením jen tehdy, vyplývá-li z jiného předpisu)
+  - nazev: Zákon č. 256/2013 Sb., katastrální zákon – geometrický plán jako součást listiny u části pozemku; přílohy návrhu na vklad (souhlas orgánu s dělením jen tehdy, vyplývá-li z jiného předpisu)
     url: https://e-sbirka.gov.cz/sb/2013/256
-    paragraf: "§ 15 odst. 1 písm. d)"
+    paragraf: "§ 7 odst. 3, § 15 odst. 1 písm. d)"
   - nazev: Vyhláška č. 357/2013 Sb., katastrální vyhláška – označování nových parcel, potvrzení geometrického plánu katastrálním úřadem
     url: https://e-sbirka.gov.cz/sb/2013/357
     paragraf: "§ 36, § 85"
-  - nazev: Zákon č. 634/2004 Sb., o správních poplatcích – položka 17 (povolení dělení 1 000 Kč do 31. 12. 2026, od 2027 zrušeno) a položka 120 (návrh na vklad)
+  - nazev: Zákon č. 634/2004 Sb., o správních poplatcích – položka 17 (povolení dělení 1 000 Kč do 31. 12. 2026, od 2027 zrušeno čl. LVII bodem 1 zákona 215/2026 Sb.) a položka 120 (návrh na vklad)
     url: https://e-sbirka.gov.cz/sb/2004/634
     paragraf: "příloha, položka 17 bod 1 písm. b)"
   - nazev: Zákon č. 139/2002 Sb., o pozemkových úpravách (znění od 1. 1. 2027)
@@ -70,7 +70,8 @@ stav: overeno
    úředně oprávněný zeměměřický inženýr a katastrální úřad ho potvrdí (§ 85 katastrální
    vyhlášky 357/2013 Sb.; nové parcely se očíslují podle § 36).
 4. **Listina a vklad** – kupní smlouva (nebo prohlášení vlastníka o rozdělení při dělení bez
-   změny vlastníka) odkáže na geometrický plán; návrh na vklad se podá katastrálnímu úřadu.
+   změny vlastníka) odkáže na geometrický plán, který je součástí listiny (§ 7 odst. 3 zákona
+   256/2013 Sb.); návrh na vklad se podá katastrálnímu úřadu.
    Povolení stavebního úřadu se od 2027 nepřikládá, protože ho stavební zákon nevyžaduje
    (katastrální zákon § 15 odst. 1 písm. d) chce souhlas orgánu s dělením jen tehdy,
    „vyplývá-li jeho potřeba z jiného právního předpisu“).
@@ -109,5 +110,9 @@ stavebního zákona se nevyžaduje (§ 12 odst. 3 zákona 139/2002 Sb.).
 - Zákon o pozemkových úpravách ve znění od 2027 (§ 12 odst. 3) dál mluví o tom, že dělení
   zahrnuté do pozemkových úprav „nevyžaduje povolení záměru“. Vyplývá to z nekonzistence
   předpisů, ne z nové povinnosti, ale praxe katastrálních úřadů není ověřená.
+- Zda se rozdělení pozemku bez změny vlastníka (prohlášení vlastníka) zapisuje vkladem
+  s poplatkem 2 000 Kč (položka 120 písm. a)), nebo jiným zápisem, z § 11 zákona 256/2013 Sb.
+  přímo neplyne (vkladem se zapisuje vznik a změna práv); u převodu části pozemku jde o vklad
+  vlastnického práva. Ověřit u katastrálního úřadu.
 - Jestli katastrální úřady od 2027 nebudou chtít pro vklad žádný doklad stavebního úřadu
   (například ke kontrole § 140 SZ), ověřte u ČÚZK.

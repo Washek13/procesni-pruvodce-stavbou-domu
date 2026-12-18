@@ -39,7 +39,9 @@ stav: overeno
 ## Tipy
 - Prohlédněte pozemek osobně, za deště i v suchu: podmáčení, svah, příjezd, hluk, okolí.
 - Inzerát „stavební pozemek“ nic nezaručuje. Rozhoduje územní plán: rodinný dům lze
-  postavit jen v zastavitelné ploše, v nezastavitelném území ne (§ 122 SZ). Viz
+  postavit jen v zastavitelném území (v zastavitelné ploše územního plánu, v obci bez ÚP
+  ve vymezeném zastavitelném území, § 12 písm. h) a i), § 139 odst. 2 SZ ve znění od 2027),
+  v nezastavitelném území ne (§ 122 SZ). Viz
   [overeni-uzemniho-planu](overeni-uzemniho-planu.md).
 - V Nahlížení do katastru zkontrolujte vlastníka, výměru, druh pozemku (orná půda
   znamená budoucí vynětí ze ZPF), věcná břemena, zástavní práva a poznámky

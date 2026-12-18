@@ -49,16 +49,21 @@ stav: overeno
 - Smlouvu o smlouvě budoucí na nemovitost doporučujeme uzavřít písemně a dostatečně určit obsah
   budoucí kupní smlouvy (cena, pozemek, lhůta). Kupní smlouva na nemovitost musí mít písemnou
   formu s projevy stran na téže listině (§ 2128 odst. 1, § 560, § 561 odst. 2 OZ).
-- Platba před uzavřením smlouvy se považuje za zálohu (§ 1807 OZ). Chcete-li, aby šlo o závdavek
+- Co strana zaplatí před uzavřením smlouvy, je podle vyvratitelné domněnky záloha (§ 1807 OZ: „má se za to“). Chcete-li, aby šlo o závdavek
   nebo odstupné, ujednejte to výslovně: kdo závdavek dal a smlouva se nesplní z jeho příčiny,
-  přichází o něj; kdo jej přijal a nesplní, vrací dvojnásobek (§ 1808 odst. 2, § 1809).
+  přichází o něj; nesplní-li ten, kdo jej přijal, může druhá strana žádat dvojnásobek, nebo splnění
+  dluhu či náhradu škody (§ 1808 odst. 2); je-li závdavek odstupným a od smlouvy odstoupí příjemce,
+  vrací dvojnásobek (§ 1809).
   Kdy a za jakých podmínek se záloha vrací, sepište.
-- Kupující, který je spotřebitel, nesmí být ve smlouvě o realitním zprostředkování zavázán
-  k uzavření realitní smlouvy ani smlouvy o uzavření budoucí realitní smlouvy (§ 14 zák. 39/2020 Sb.).
-- Zálohu na provizi ujednanou se spotřebitelem nesmí činit více než dvě třetiny provize (§ 19
-  odst. 3 zák. 39/2020 Sb.). Realitní kancelář smí nabízet úschovu jen přes banku, notáře,
-  advokáta, nebo soudního exekutora, případně vlastní úschovu za podmínek § 4 odst. 2
-  (samostatný účet, písemná žádost na samostatné listině).
+- Ochrana podle zákona 39/2020 Sb. se týká „zájemce“, tj. toho, kdo s realitní kanceláří uzavřel
+  smlouvu o realitním zprostředkování (§ 2 písm. c); typicky prodávající, kupující jen tehdy, pokud si
+  kancelář sám najal). Zájemce-spotřebitele nelze ve smlouvě o realitním zprostředkování zavázat
+  k uzavření realitní smlouvy ani smlouvy o uzavření budoucí realitní smlouvy (§ 14) a záloha na
+  provizi ujednaná se zájemcem-spotřebitelem nesmí činit více než dvě třetiny provize (§ 19 odst. 3).
+  Na rezervační smlouvu kupujícího s kanceláří, která zastupuje prodávajícího, se tato ustanovení
+  přímo nevztahují. Realitní kancelář smí nabízet úschovu jen přes banku, notáře,
+  advokáta, nebo soudního exekutora (§ 4 odst. 1), případně vlastní úschovu na písemnou žádost
+  zájemce na samostatné listině a za dalších podmínek § 4 odst. 2 (mj. samostatný účet úschovy).
 - Sjednejte odkládací nebo rozvazovací podmínky: zastavitelnost podle ÚP, schválení úvěru,
   výmaz zástavních práv, případně povolení dělení pozemku.
 
