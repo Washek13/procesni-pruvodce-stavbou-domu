@@ -40,7 +40,7 @@ zdroje:
   - nazev: Zákon č. 13/1997 Sb., o pozemních komunikacích – zvláštní užívání
     url: https://e-sbirka.gov.cz/sb/1997/13
     paragraf: "§ 25 odst. 1 a 2"
-  - nazev: Zákon č. 541/2020 Sb., o odpadech – povinnosti původce stavebního a demoličního odpadu (i nepodnikající FO)
+  - nazev: Zákon č. 541/2020 Sb., o odpadech – povinnosti původce stavebního a demoličního odpadu (písm. b) a c) i nepodnikající FO)
     url: https://e-sbirka.gov.cz/sb/2020/541
     paragraf: "§ 15 odst. 2 písm. b), c) a f)"
   - nazev: Nařízení vlády č. 591/2006 Sb., o požadavcích na BOZP na staveništích
@@ -65,11 +65,14 @@ stav: overeno
      připojení (ověřeno jen sekundárně).
 4. Zvláštní užívání komunikace (skládka, kontejner, výkop přípojky v silnici) povoluje silniční správní úřad
    rozhodnutím na písemnou žádost, na dobu určitou, s předchozím souhlasem vlastníka komunikace a případně
-   Policie ČR (§ 25 odst. 1 a 2 zák. 13/1997 Sb.). Obec může vybírat místní poplatek za užívání veřejného prostranství.
+   Policie ČR (§ 25 odst. 1 a 2 zák. 13/1997 Sb.). Zvláštním užíváním je podle § 25 odst. 6 písm. c) umístění
+   zařízení staveniště nebo skládky (bod 2), ale provádění stavebních prací jen tehdy, nepodléhají-li povolení
+   záměru (bod 3). Obec může vybírat místní poplatek za užívání veřejného prostranství.
 5. Odpady: i nepodnikající stavebník (svépomoc) musí mít předání stavebního a demoličního odpadu zajištěno
    písemnou smlouvou předem a umět předání doložit, pokud množství přesáhne to, co lze odevzdat obci
    (§ 15 odst. 2 písm. b) a c) zák. 541/2020 Sb.). Při provádění stavby je třeba upřednostnit opětovné použití
-   a recyklaci (písm. f). Doklady schovat; stavební úřady je často chtějí při kolaudaci.
+   a recyklaci (písm. f; tato povinnost se podle § 15 odst. 1 na nepodnikající fyzickou osobu výslovně
+   nevztahuje, dopadá tedy hlavně na zhotovitele jako původce odpadu). Doklady schovat; stavební úřady je často chtějí při kolaudaci.
 6. Oplocení a označení staveniště, zabezpečení výkopů, sociální zázemí (NV 591/2006 Sb.).
    Stavby zařízení staveniště jsou jednoduché stavby (příloha č. 2 odst. 1 písm. m) stavebního zákona) a obvykle
    se řeší v rámci povolení záměru.
@@ -77,3 +80,6 @@ stav: overeno
 ## Otevřené otázky
 - Místní poplatek za užívání veřejného prostranství (zák. 565/1990 Sb.) a sazby obce neověřeny.
 - Podmínky krátkodobého připojení u EG.D a PREdistribuce neověřeny (weby EG.D blokují automatický přístup).
+- Zda výkop přípojky v silnici vyžaduje povolení zvláštního užívání: podle § 25 odst. 6 písm. c) bodu 3
+  zák. 13/1997 Sb. jsou stavební práce zvláštním užíváním, jen nepodléhají-li povolení záměru; přípojky
+  povolené spolu s RD tedy možná ne, zábor pro skládku a mechanizaci ano. Praxe silničních úřadů neověřena.

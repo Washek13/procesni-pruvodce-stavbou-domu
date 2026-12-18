@@ -28,7 +28,7 @@ planovane_zmeny:
     ucinnost: "2028-01-01"
     zdroj: https://www.zakonyprolidi.cz/cs/2026-215
   - popis: >
-      Od 1. 1. 2027 (novela 215/2026 Sb.) se § 174 rozšiřuje: dosavadní odst. 1 (stavební úřad)
+      Od 1. 1. 2027 (novela 215/2026 Sb., čl. I body 387–395) se § 174 rozšiřuje: dosavadní odst. 1 (stavební úřad)
       se stává odst. 2 a předběžná informace nově zahrnuje i soulad záměru s územně plánovací
       dokumentací, účastníky řízení, výklad požadavků na výstavbu podle § 137 a možnost výjimek
       podle § 138 odst. 1 a posouzení změn stavby podle § 224; dotčený orgán nově informuje

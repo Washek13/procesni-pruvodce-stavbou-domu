@@ -5,7 +5,7 @@ faze: realizace
 popis: >
   Stavební úřad může v povolení záměru stanovit povinnost strpět kontrolní prohlídky
   a fáze výstavby, po jejichž dokončení je stavebník ohlásí. Stavebník je povinen fáze
-  ohlásit, prohlídku umožnit a zúčastnit se jí. Pokud povolení kontrolní prohlídky nestanoví,
+  ohlásit, prohlídku umožnit a zúčastnit se jí, pokud tomu nebrání vážné důvody. Pokud povolení kontrolní prohlídky nestanoví,
   krok odpadá; stavební úřad ale může provést kontrolu i z vlastního podnětu (§ 292).
 vstupy:
   - Podmínky povolení záměru se stanovenými fázemi výstavby (povoleni-zameru)
@@ -49,10 +49,11 @@ případně dokumentace pro provádění stavby (§ 19 odst. 2).
 2. Po dokončení fáze ji ohlásit stavebnímu úřadu (forma ani lhůta nejsou předepsány; doporučeno
    s předstihem, aby se nezdržela navazující práce).
 3. Prohlídky se účastní stavebník. Na písemnou výzvu doručenou nejméně 5 dnů předem i další osoby, je-li to
-   nezbytné: vlastník, projektant, zhotovitel, stavbyvedoucí (§ 227 odst. 2, § 292 odst. 3).
+   nezbytné: vlastník stavby, hlavní projektant, projektant, zhotovitel, stavbyvedoucí, osoba vykonávající
+   stavební dozor; výzva se doručuje do vlastních rukou (§ 227 odst. 2, § 292 odst. 3).
 4. Úřad pořídí protokol se skutkovými zjištěními, který dostanou všichni účastníci (§ 227 odst. 3).
    Zjištěné nedostatky může ústně nařídit odstranit v přiměřené lhůtě a zapíše to do protokolu (§ 292 odst. 4).
-   Výsledek se zapisuje i do stavebního deníku.
+   Výsledek se zapisuje i do stavebního deníku (příloha č. 12 vyhl. 131/2024 Sb., část B bod 2 písm. t).
 
 Závěrečná kontrolní prohlídka v rámci kolaudace je samostatný krok zaverecna-kontrolni-prohlidka.
 
