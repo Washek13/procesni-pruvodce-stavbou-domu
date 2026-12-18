@@ -4,6 +4,10 @@
 Použití:
     python skripty/generuj_diagram.py            # zapíše DIAGRAM.md
     python skripty/generuj_diagram.py --kontrola # jen ověří data a skončí chybou, pokud něco nesedí
+
+Diagram zvýrazní kritickou cestu (nejdelší řetězec povinných kroků) a hrany
+k volitelným krokům kreslí čárkovaně. Kontrola návazností vstupů a výstupů je
+ve skriptu skripty/navaznosti.py; --kontrola vypíše její souhrn jako varování.
 """
 from __future__ import annotations
 
@@ -12,6 +16,9 @@ import sys
 from pathlib import Path
 
 import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import navaznosti  # noqa: E402
 
 KOREN = Path(__file__).resolve().parent.parent
 ADRESAR_KROKU = KOREN / "kroky"
@@ -89,8 +96,14 @@ def uzel_id(kid: str) -> str:
     return kid.replace("-", "_")
 
 
-def vygeneruj(kroky: list[dict]) -> str:
+def je_volitelny(k: dict) -> bool:
+    return bool(k.get("volitelny")) or "volitelne" in navaznosti.normalizuj(k.get("nazev", ""))
+
+
+def vygeneruj(kroky: list[dict], cesta: list[str]) -> str:
     radky = ["flowchart TD"]
+    na_ceste = set(cesta)
+    hrany_cesty = set(zip(cesta, cesta[1:]))
     podle_faze: dict[str, list[dict]] = {}
     for k in kroky:
         podle_faze.setdefault(k["faze"], []).append(k)
@@ -108,9 +121,24 @@ def vygeneruj(kroky: list[dict]) -> str:
         radky.append(f'  {uzel_id(dep)}["{mermaid_text(dep)} (zatím chybí)"]:::chybi')
     if chybejici:
         radky.append("  classDef chybi stroke-dasharray: 5 5,fill:#f5f5f5,color:#888")
+    volitelne = {k["id"] for k in kroky if je_volitelny(k)}
+    index_hrany = 0
+    tlusta = []
     for k in kroky:
         for dep in k.get("zavisi_na") or []:
-            radky.append(f"  {uzel_id(dep)} --> {uzel_id(k['id'])}")
+            sipka = "-.->" if (dep in volitelne or k["id"] in volitelne) else "-->"
+            radky.append(f"  {uzel_id(dep)} {sipka} {uzel_id(k['id'])}")
+            if (dep, k["id"]) in hrany_cesty:
+                tlusta.append(str(index_hrany))
+            index_hrany += 1
+    if na_ceste:
+        radky.append("  classDef kriticka fill:#fff3cd,stroke:#d39e00,stroke-width:2px")
+        radky.append("  class " + ",".join(uzel_id(x) for x in cesta) + " kriticka")
+    if volitelne:
+        radky.append("  classDef volitelny fill:#f8f9fa,stroke:#999,stroke-dasharray: 3 3")
+        radky.append("  class " + ",".join(uzel_id(x) for x in sorted(volitelne - na_ceste)) + " volitelny")
+    if tlusta:
+        radky.append(f"  linkStyle {','.join(tlusta)} stroke:#d39e00,stroke-width:3px")
     for k in kroky:
         radky.append(f'  click {uzel_id(k["id"])} "kroky/{k["_soubor"]}"')
     return "\n".join(radky)
@@ -124,6 +152,14 @@ def main() -> int:
 
     kroky = nacti_kroky()
     chyby, varovani = zkontroluj(kroky)
+    slovnik = navaznosti.nacti_slovnik()
+    kroky_n = navaznosti.nacti_kroky(slovnik)
+    if not chyby:
+        nalezy = navaznosti.analyzuj(kroky_n, slovnik)
+        nesoulad = [n for n in nalezy if n.druh != "nadbytecna"]
+        if nesoulad or len(nalezy) > len(nesoulad):
+            varovani.append(f"návaznosti: {len(nesoulad)} nesouladů vstupů/výstupů, "
+                            f"{len(nalezy) - len(nesoulad)} nadbytečných hran (podrobně: python skripty/navaznosti.py)")
     if varovani:
         print("Varování:", *varovani, sep="\n  - ", file=sys.stderr)
         if args.prisne:
@@ -134,10 +170,18 @@ def main() -> int:
     if args.kontrola:
         print(f"OK: {len(kroky)} kroků bez chyb ({len(varovani)} varování).")
         return 0
+    cesta = navaznosti.kriticka_cesta(kroky_n)
+    nazvy = {k["id"]: k["nazev"] for k in kroky}
+    seznam_cesty = "\n".join(
+        f"{i}. [{nazvy[kid]}](kroky/{kid}.md)" for i, kid in enumerate(cesta, 1))
     obsah = (
         "# Procesní diagram\n\n"
         "<!-- Soubor je generovaný skriptem skripty/generuj_diagram.py. Needitujte ručně. -->\n\n"
-        "```mermaid\n" + vygeneruj(kroky) + "\n```\n"
+        "Žlutě je zvýrazněná **kritická cesta** – nejdelší řetězec povinných kroků, bez kterých se\n"
+        "k zápisu domu do katastru nedostanete. Čárkované uzly a šipky jsou volitelné kroky a větve.\n"
+        "Uzel v diagramu je odkaz na popis kroku.\n\n"
+        "```mermaid\n" + vygeneruj(kroky, cesta) + "\n```\n\n"
+        f"## Kritická cesta ({len(cesta)} kroků)\n\n" + seznam_cesty + "\n"
     )
     VYSTUP.write_text(obsah, encoding="utf-8")
     print(f"Zapsáno {VYSTUP.relative_to(KOREN)} ({len(kroky)} kroků).")

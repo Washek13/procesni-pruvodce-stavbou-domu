@@ -1,0 +1,246 @@
+# Slovník dokumentů a stavů, které si kroky průvodce předávají.
+#
+# Skript skripty/navaznosti.py v textu vstupů a výstupů hledá `nazev` a `vzory`
+# (bez ohledu na velikost písmen a diakritiku; delší shoda má přednost před kratší)
+# a z toho odvozuje, který krok dokument vyrábí a které kroky ho potřebují.
+#
+# Pravidla pro autory kroků:
+#   * Ve vstupech i výstupech používej název dokumentu ze slovníku (`nazev`),
+#     upřesnění dej do závorky: „Rozhodnutí o povolení záměru (pravomocné)“.
+#   * Nový dokument přidej sem; `vzory` jsou jen pro běžné synonymní obraty.
+#   * externi: true  – dokument vzniká mimo průvodce (není to chyba, že ho nikdo nevyrábí).
+#   * koncovy: true  – konečný výsledek, který už žádný další krok nepotřebuje.
+
+dokumenty:
+  # ------------------------------------------------------------------ 1. Pozemek
+  pozadavky-na-pozemek:
+    nazev: Seznam požadavků na pozemek
+    vzory: [požadavků na pozemek, požadavky na pozemek]
+  celkovy-rozpocet:
+    nazev: Celkový rozpočet
+    vzory: [rozpočet na pozemek, celkového rozpočtu]
+  vyber-pozemku:
+    nazev: Užší výběr pozemků
+    vzory: [vybraný pozemek, parcelní číslo]
+  vypis-z-katastru:
+    nazev: Výpis z listu vlastnictví
+    vzory: [výpis z katastru, výpis z LV, list vlastnictví (LV), katastrální mapa, snímek katastrální mapy]
+  vysledek-overeni-up:
+    nazev: Výsledek ověření územního plánu
+    vzory: [výřez územního plánu, regulativy plochy, regulativy ÚP, závěr, zda a jaký dům lze]
+  vysledek-overeni-siti:
+    nazev: Výsledek ověření sítí a přístupu
+    vzory: [informace o vzdálenosti a kapacitě sítí, ověřený přístup z veřejně přístupné komunikace, informace o dostupnosti sítí]
+  vysledek-proverky-rizik:
+    nazev: Seznam omezení a rizik
+    vzory: [výsledky prověrek, výsledky dosavadních prověrek]
+  prislib-uveru-na-pozemek:
+    nazev: Předběžný příslib úvěru
+  uverova-smlouva-pozemek:
+    nazev: Úvěrová smlouva na koupi pozemku
+    vzory: [zajištěné financování]
+  povoleni-deleni:
+    nazev: Povolení dělení nebo scelení pozemků
+    vzory: [povolení dělení pozemku]
+  gp-deleni:
+    nazev: Geometrický plán pro rozdělení pozemku
+    vzory: [geometrický plán a povolení dělení]
+  rezervacni-smlouva:
+    nazev: Rezervační smlouva
+  kupni-smlouva:
+    nazev: Kupní smlouva
+    vzory: [návrh kupní smlouvy]
+  navrh-na-vklad:
+    nazev: Návrh na vklad
+  vlastnictvi-pozemku:
+    nazev: Pozemek ve vlastnictví stavebníka
+    vzory: [pozemek zapsaný na kupujícího, pozemek (po koupi), pozemek (vlastnictví, právo k pozemku, doklad o právu k pozemku]
+  volba-varianty-vody:
+    nazev: Volba varianty vody a odpadních vod
+    vzory: [zvolená varianta zásobování vodou, rozhodnutí o variantě likvidace odpadních vod, zvolená varianta:]
+
+  # ------------------------------------------------------------------ 2. Příprava
+  zadani-stavby:
+    nazev: Zadání stavby (stavební program)
+    vzory: [písemné zadání, zadání (stavební program), záměr a zadání stavby, zadání a regulativy]
+  zpusob-realizace:
+    nazev: Rozhodnutí o způsobu realizace
+    vzory: [zvolená varianta realizace, rozhodnutí stavět svépomocí]
+  smlouva-s-projektantem:
+    nazev: Smlouva s projektantem
+    vzory: [smlouva s hlavním projektantem, smluvní rozsah projektových prací]
+  zamereni-pozemku:
+    nazev: Polohopisné a výškopisné zaměření pozemku
+    vzory: [polohopisné a výškopisné zaměření, zaměření pozemku]
+  ig-pruzkum:
+    nazev: Zpráva o inženýrskogeologickém průzkumu
+    vzory: [zpráva o inženýrskogeologickém, inženýrskogeologického průzkumu, geologický, geologického, geologie, výsledky průzkumů]
+  radonovy-index:
+    nazev: Protokol o stanovení radonového indexu pozemku
+    vzory: [radonový průzkum, radonového průzkumu, radon]
+  hg-posudek:
+    nazev: Hydrogeologický posudek
+    vzory: [hydrogeologický průzkum, hydrogeologické posouzení, výsledky vsakovací zkoušky]
+  studie:
+    nazev: Architektonická studie
+    vzory: [odsouhlasená studie, studie a energetický koncept]
+  energeticke-hodnoceni:
+    nazev: Projektový PENB
+    vzory: [energetické hodnocení, PENB z projektu, projektový PENB]
+  vyjadreni-spravcu:
+    nazev: Vyjádření vlastníků technické infrastruktury
+    vzory: [vyjádření správců sítí, vyjádření vlastníků a správců sítí, vyjádření vlastníků veřejné dopravní a technické infrastruktury, vyjádření a technické podmínky vlastníka/provozovatele vodovodu]
+  dtm:
+    nazev: Údaje z digitální technické mapy
+    vzory: [přehled vlastníků sítí z DTM]
+    externi: true
+  dpp:
+    nazev: Dokumentace pro povolení stavby
+    vzory: [DPP, dokumentace pro povolení, koncept dokumentace pro povolení]
+  rozpocet-stavby:
+    nazev: Rozpočet stavby
+    vzory: [položkový rozpočet, oceněný výkaz výměr]
+  dps:
+    nazev: Dokumentace pro provádění stavby
+    vzory: [DPS, dokumentace pro provádění]
+  uverova-smlouva-stavba:
+    nazev: Úvěrová smlouva na stavbu
+    vzory: [schválená a podepsaná úvěrová smlouva, úvěrová smlouva / příslib]
+  nabidka-zhotovitele:
+    nazev: Vybraný zhotovitel
+    vzory: [vybraný zhotovitel, nabídka zhotovitele]
+  smlouva-o-dilo:
+    nazev: Smlouva o dílo
+  smlouva-o-pripojeni:
+    nazev: Smlouva o připojení
+    vzory: [smlouvy o připojení, smlouvy s distributory, smlouva / souhlas provozovatele vodovodu]
+  dotace:
+    nazev: Rozhodnutí o dostupnosti dotace NZÚ
+    vzory: [podpora dostupná]
+    koncovy: true
+
+  # ------------------------------------------------------------------ 3. Povolení
+  predbezna-informace:
+    nazev: Předběžná informace stavebního úřadu
+    vzory: [předběžná informace, předběžné informace dotčených orgánů]
+  zavazna-stanoviska:
+    nazev: Závazná stanoviska dotčených orgánů
+    vzory: [závazná stanoviska a vyjádření dotčených orgánů, stanoviska dotčených orgánů, jednotné environmentální stanovisko, vyjádření / závazná stanoviska dotčených orgánů]
+  souhlasy-ucastniku:
+    nazev: Souhlasy účastníků řízení
+    vzory: [souhlasy účastníků, písemné souhlasy všech účastníků]
+  povoleni-vody:
+    nazev: Povolení k nakládání s vodami
+    vzory: [povolení k odběru podzemní vody, povolení k vypouštění odpadních vod, povolení stavby vodního díla, povolení vodního díla]
+  zadost-o-povoleni:
+    nazev: Žádost o povolení záměru
+    vzory: [podaná úplná žádost o povolení záměru, podaná žádost o povolení záměru]
+  podklady-rizeni:
+    nazev: Podklady pro rozhodnutí
+    vzory: [podklady z řízení o povolení stavby, vypořádané námitky]
+  povoleni-zameru:
+    nazev: Rozhodnutí o povolení záměru
+    vzory: [povolení záměru, povolení stavby, stavební povolení, pravomocné povolení, podmínky povolení, podmínky z povolení, podmínka v povolení]
+  overena-dpp:
+    nazev: Ověřená dokumentace pro povolení stavby
+    vzory: [ověřená dokumentace pro povolení, ověřená dokumentace, oznámení o ověření dokumentace]
+  stitek:
+    nazev: Štítek o povolení stavby
+    vzory: [štítek]
+  zmena-povoleni:
+    nazev: Rozhodnutí o změně povolení
+    vzory: [ověřená dokumentace změny]
+
+  # ------------------------------------------------------------------ 4. Realizace
+  stavbyvedouci:
+    nazev: Stavbyvedoucí
+    vzory: [jméno stavbyvedoucího, jména stavbyvedoucího]
+  oznameni-zahajeni:
+    nazev: Oznámení zahájení stavby
+    vzory: [oznámení termínu zahájení stavby]
+  stavebni-denik:
+    nazev: Stavební deník
+    vzory: [založený stavební deník, vedený stavební deník, jednoduchý záznam o stavbě]
+  predani-staveniste:
+    nazev: Předané staveniště
+    vzory: [zařízené staveniště, předání a převzetí staveniště]
+  vytyceni:
+    nazev: Protokol o vytyčení stavby
+    vzory: [vytyčená stavba, ověřená dokumentace o vytyčení, vytyčení prostorové polohy stavby]
+  provedena-stavba:
+    nazev: Provedené konstrukce a rozvody
+  kontrolni-prohlidka:
+    nazev: Protokol o kontrolní prohlídce
+  pripojka-elektro:
+    nazev: Přípojka elektřiny a elektroměr
+    vzory: [přípojka NN]
+  pripojka-plyn:
+    nazev: Plynovodní přípojka
+  pripojka-voda:
+    nazev: Vodovodní přípojka nebo studna
+    vzory: [vodovodní přípojka, vyhloubená studna]
+  pripojka-kanal:
+    nazev: Kanalizační přípojka, jímka nebo domovní ČOV
+    vzory: [kanalizační přípojka, osazená jímka nebo ČOV]
+  dokoncena-stavba:
+    nazev: Dokončená stavba
+  predavaci-protokol:
+    nazev: Předávací protokol díla
+    vzory: [předávací protokol (zhotovitel]
+  seznam-odchylek:
+    nazev: Seznam nepodstatných odchylek
+    vzory: [evidence nepodstatných odchylek, popis odchylek, seznam nepodstatných odchylek]
+  doklady-vyrobku:
+    nazev: Prohlášení o vlastnostech výrobků
+    vzory: [doklady o vlastnostech použitých výrobků, prohlášení o vlastnostech, doklady o výrobcích]
+  doklady-odpady:
+    nazev: Doklady o předání odpadů
+    vzory: [doklady o předání odpadů, zajištění nakládání se stavebním odpadem]
+
+  # ------------------------------------------------------------------ 5. Dokončení a kolaudace
+  revize:
+    nazev: Revizní zprávy a protokoly o zkouškách
+    vzory: [zpráva o výchozí revizi, doklady z revizí a zkoušek, vyhodnocení zkoušek a měření, revize, zkoušky dokončených částí]
+  penb:
+    nazev: PENB podle skutečného provedení
+    vzory: [PENB (protokol + grafické znázornění) pro skutečné provedení]
+  gp-budova:
+    nazev: Geometrický plán pro vyznačení budovy
+    vzory: [číslo GP, geometrický plán]
+  definicni-bod:
+    nazev: Definiční bod a adresní místo
+    vzory: [údaj o poloze definičního bodu]
+  dtm-zaznam:
+    nazev: Identifikátor záznamu v digitální technické mapě
+    vzory: [identifikátor DTM]
+  dsps:
+    nazev: Dokumentace skutečného provedení
+    vzory: [DSPS, dokumentace s vyznačenými odchylkami, dokumentace pro povolení s vyznačením nepodstatných odchylek]
+  doklady-pripojeni:
+    nazev: Doklady o připojení na sítě
+  doklady-voda:
+    nazev: Doklady k vodě a odpadním vodám pro kolaudaci
+  zkusebni-provoz:
+    nazev: Vyhodnocení zkušebního provozu
+  smlouva-ai:
+    nazev: Smlouva s autorizovaným inspektorem
+    externi: true
+  posudek-ai:
+    nazev: Odborný posudek autorizovaného inspektora
+    vzory: [posudek inspektora, posudek autorizovaného inspektora]
+  zadost-o-kolaudaci:
+    nazev: Žádost o kolaudační rozhodnutí
+    vzory: [podaná žádost o kolaudační rozhodnutí]
+  zaverecna-prohlidka:
+    nazev: Protokol o závěrečné kontrolní prohlídce
+  cislo-popisne:
+    nazev: Číslo popisné
+    vzory: [přidělené číslo popisné, přidělení čísla popisného]
+  kolaudacni-rozhodnuti:
+    nazev: Kolaudační rozhodnutí
+  predcasne-uzivani:
+    nazev: Povolení předčasného užívání
+    koncovy: true
+  zapis-budovy:
+    nazev: Budova zapsaná v katastru nemovitostí
+    koncovy: true

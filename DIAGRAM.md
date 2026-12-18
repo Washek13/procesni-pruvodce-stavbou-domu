@@ -2,6 +2,10 @@
 
 <!-- Soubor je generovaný skriptem skripty/generuj_diagram.py. Needitujte ručně. -->
 
+Žlutě je zvýrazněná **kritická cesta** – nejdelší řetězec povinných kroků, bez kterých se
+k zápisu domu do katastru nedostanete. Čárkované uzly a šipky jsou volitelné kroky a větve.
+Uzel v diagramu je odkaz na popis kroku.
+
 ```mermaid
 flowchart TD
   subgraph faze_pozemek["1. Pozemek"]
@@ -76,29 +80,29 @@ flowchart TD
   end
   vyber_projektanta --> architektonicka_studie
   zamereni_pozemku --> architektonicka_studie
-  overeni_uzemniho_planu --> deleni_sceleni_pozemku
-  overeni_siti_a_pristupu --> deleni_sceleni_pozemku
+  overeni_uzemniho_planu -.-> deleni_sceleni_pozemku
+  overeni_siti_a_pristupu -.-> deleni_sceleni_pozemku
   provedeni_stavby --> dokonceni_stavby
-  kontrolni_prohlidky_stavby --> dokonceni_stavby
+  kontrolni_prohlidky_stavby -.-> dokonceni_stavby
   pripojka_elektro --> dokonceni_stavby
   pripojky_vody_a_kanalizace --> dokonceni_stavby
-  pripojka_plynu --> dokonceni_stavby
-  zmena_povoleni --> dokonceni_stavby
+  pripojka_plynu -.-> dokonceni_stavby
+  zmena_povoleni -.-> dokonceni_stavby
   architektonicka_studie --> dokumentace_pro_povoleni_stavby
   zamereni_pozemku --> dokumentace_pro_povoleni_stavby
   geologicky_a_radonovy_pruzkum --> dokumentace_pro_povoleni_stavby
   vyjadreni_spravcu_siti --> dokumentace_pro_povoleni_stavby
   energeticke_hodnoceni_v_projektu --> dokumentace_pro_povoleni_stavby
-  hydrogeologicky_pruzkum --> dokumentace_pro_povoleni_stavby
+  hydrogeologicky_pruzkum -.-> dokumentace_pro_povoleni_stavby
   dokonceni_stavby --> dokumentace_skutecneho_provedeni
   zamereni_a_geometricky_plan --> dokumentace_skutecneho_provedeni
-  energeticke_hodnoceni_v_projektu --> dotace_nzu
+  energeticke_hodnoceni_v_projektu -.-> dotace_nzu
   architektonicka_studie --> energeticke_hodnoceni_v_projektu
   zamer_a_pozadavky --> financovani_koupe
   zamer_a_zadani --> financovani_stavby
   rozpocet_stavby --> financovani_stavby
   koupe_pozemku --> geologicky_a_radonovy_pruzkum
-  architektonicka_studie --> hydrogeologicky_pruzkum
+  architektonicka_studie -.-> hydrogeologicky_pruzkum
   revize_a_zkousky --> kolaudace_autorizovanym_inspektorem
   penb --> kolaudace_autorizovanym_inspektorem
   zamereni_a_geometricky_plan --> kolaudace_autorizovanym_inspektorem
@@ -106,7 +110,7 @@ flowchart TD
   stanoviska_a_souvisejici_povoleni --> kolaudace_autorizovanym_inspektorem
   voda_a_odpadni_vody --> kolaudace_autorizovanym_inspektorem
   zaverecna_kontrolni_prohlidka --> kolaudacni_rozhodnuti
-  oznameni_zahajeni_stavby --> kontrolni_prohlidky_stavby
+  oznameni_zahajeni_stavby -.-> kontrolni_prohlidky_stavby
   kupni_smlouva --> koupe_pozemku
   overeni_uzemniho_planu --> kupni_smlouva
   overeni_katastru --> kupni_smlouva
@@ -121,16 +125,16 @@ flowchart TD
   povoleni_zameru --> oznameni_zahajeni_stavby
   stavbyvedouci_a_dozor --> oznameni_zahajeni_stavby
   dokonceni_stavby --> penb
-  dokumentace_pro_povoleni_stavby --> povoleni_nakladani_s_vodami
+  dokumentace_pro_povoleni_stavby -.-> povoleni_nakladani_s_vodami
   povolovaci_rizeni --> povoleni_zameru
   zadost_o_povoleni_stavby --> povolovaci_rizeni
-  revize_a_zkousky --> predcasne_uzivani
+  revize_a_zkousky -.-> predcasne_uzivani
   smlouvy_o_pripojeni --> pripojka_elektro
   povoleni_zameru --> pripojka_elektro
   zarizeni_staveniste --> pripojka_elektro
-  smlouvy_o_pripojeni --> pripojka_plynu
-  povoleni_zameru --> pripojka_plynu
-  zarizeni_staveniste --> pripojka_plynu
+  smlouvy_o_pripojeni -.-> pripojka_plynu
+  povoleni_zameru -.-> pripojka_plynu
+  zarizeni_staveniste -.-> pripojka_plynu
   smlouvy_o_pripojeni --> pripojky_vody_a_kanalizace
   povoleni_zameru --> pripojky_vody_a_kanalizace
   zarizeni_staveniste --> pripojky_vody_a_kanalizace
@@ -140,13 +144,13 @@ flowchart TD
   vyhledani_pozemku --> proverka_rizik_pozemku
   overeni_katastru --> proverka_rizik_pozemku
   dokonceni_stavby --> revize_a_zkousky
-  vyhledani_pozemku --> rezervacni_smlouva
-  overeni_katastru --> rezervacni_smlouva
+  vyhledani_pozemku -.-> rezervacni_smlouva
+  overeni_katastru -.-> rezervacni_smlouva
   dokumentace_pro_povoleni_stavby --> rozpocet_stavby
   vyber_zhotovitele --> smlouva_o_dilo
   financovani_stavby --> smlouva_o_dilo
   vyjadreni_spravcu_siti --> smlouvy_o_pripojeni
-  dokumentace_pro_povoleni_stavby --> souhlasy_ucastniku_rizeni
+  dokumentace_pro_povoleni_stavby -.-> souhlasy_ucastniku_rizeni
   revize_a_zkousky --> stanoviska_a_souvisejici_povoleni
   smlouva_o_dilo --> stavbyvedouci_a_dozor
   povoleni_zameru --> stavbyvedouci_a_dozor
@@ -169,8 +173,8 @@ flowchart TD
   dokumentace_pro_povoleni_stavby --> zadost_o_povoleni_stavby
   vyjadreni_spravcu_siti --> zadost_o_povoleni_stavby
   zavazna_stanoviska_dotcenych_organu --> zadost_o_povoleni_stavby
-  souhlasy_ucastniku_rizeni --> zadost_o_povoleni_stavby
-  povoleni_nakladani_s_vodami --> zadost_o_povoleni_stavby
+  souhlasy_ucastniku_rizeni -.-> zadost_o_povoleni_stavby
+  povoleni_nakladani_s_vodami -.-> zadost_o_povoleni_stavby
   koupe_pozemku --> zamer_a_zadani
   dokonceni_stavby --> zamereni_a_geometricky_plan
   koupe_pozemku --> zamereni_pozemku
@@ -179,7 +183,12 @@ flowchart TD
   dokumentace_pro_povoleni_stavby --> zavazna_stanoviska_dotcenych_organu
   zadost_o_kolaudaci --> zaverecna_kontrolni_prohlidka
   dokonceni_stavby --> zkusebni_provoz
-  povoleni_zameru --> zmena_povoleni
+  povoleni_zameru -.-> zmena_povoleni
+  classDef kriticka fill:#fff3cd,stroke:#d39e00,stroke-width:2px
+  class zamer_a_pozadavky,vyhledani_pozemku,overeni_katastru,proverka_rizik_pozemku,kupni_smlouva,koupe_pozemku,zamer_a_zadani,vyber_projektanta,architektonicka_studie,vyjadreni_spravcu_siti,dokumentace_pro_povoleni_stavby,zavazna_stanoviska_dotcenych_organu,zadost_o_povoleni_stavby,povolovaci_rizeni,povoleni_zameru,stavbyvedouci_a_dozor,oznameni_zahajeni_stavby,stavebni_denik,zarizeni_staveniste,vytyceni_stavby,provedeni_stavby,dokonceni_stavby,zamereni_a_geometricky_plan,dokumentace_skutecneho_provedeni,zadost_o_kolaudaci,zaverecna_kontrolni_prohlidka,kolaudacni_rozhodnuti,zapis_do_katastru kriticka
+  classDef volitelny fill:#f8f9fa,stroke:#999,stroke-dasharray: 3 3
+  class deleni_sceleni_pozemku,dotace_nzu,hydrogeologicky_pruzkum,kontrolni_prohlidky_stavby,povoleni_nakladani_s_vodami,predbezna_informace,predcasne_uzivani,pripojka_plynu,rezervacni_smlouva,souhlasy_ucastniku_rizeni,zmena_povoleni volitelny
+  linkStyle 0,4,13,17,31,33,37,40,45,48,49,61,64,75,76,80,83,84,85,89,94,97,98,100,101,102,103 stroke:#d39e00,stroke-width:3px
   click architektonicka_studie "kroky/architektonicka-studie.md"
   click deleni_sceleni_pozemku "kroky/deleni-sceleni-pozemku.md"
   click dokonceni_stavby "kroky/dokonceni-stavby.md"
@@ -241,3 +250,34 @@ flowchart TD
   click zkusebni_provoz "kroky/zkusebni-provoz.md"
   click zmena_povoleni "kroky/zmena-povoleni.md"
 ```
+
+## Kritická cesta (28 kroků)
+
+1. [Ujasnění záměru, požadavků a rozpočtu](kroky/zamer-a-pozadavky.md)
+2. [Vyhledání a předvýběr pozemku](kroky/vyhledani-pozemku.md)
+3. [Prověření katastru a právních vad pozemku](kroky/overeni-katastru.md)
+4. [Orientační prověrka rizik a omezení pozemku](kroky/proverka-rizik-pozemku.md)
+5. [Kupní smlouva a úschova kupní ceny](kroky/kupni-smlouva.md)
+6. [Vklad do katastru – nabytí vlastnictví pozemku](kroky/koupe-pozemku.md)
+7. [Stavební záměr a zadání pro projektanta](kroky/zamer-a-zadani.md)
+8. [Výběr projektanta a smlouva o projektových službách](kroky/vyber-projektanta.md)
+9. [Architektonická studie domu](kroky/architektonicka-studie.md)
+10. [Vyjádření vlastníků a správců technické infrastruktury](kroky/vyjadreni-spravcu-siti.md)
+11. [Dokumentace pro povolení stavby (DPP)](kroky/dokumentace-pro-povoleni-stavby.md)
+12. [Závazná stanoviska a vyjádření dotčených orgánů](kroky/zavazna-stanoviska-dotcenych-organu.md)
+13. [Podání žádosti o povolení stavby](kroky/zadost-o-povoleni-stavby.md)
+14. [Řízení o povolení stavby (vyrozumění, námitky, posouzení)](kroky/povolovaci-rizeni.md)
+15. [Rozhodnutí o povolení stavby a nabytí právní moci](kroky/povoleni-zameru.md)
+16. [Stavbyvedoucí, dozory a BOZP před nástupem na stavbu](kroky/stavbyvedouci-a-dozor.md)
+17. [Oznámení zahájení stavby a štítek na staveništi](kroky/oznameni-zahajeni-stavby.md)
+18. [Založení a vedení stavebního deníku](kroky/stavebni-denik.md)
+19. [Předání a zařízení staveniště](kroky/zarizeni-staveniste.md)
+20. [Vytyčení prostorové polohy stavby](kroky/vytyceni-stavby.md)
+21. [Provedení stavby (zemní práce, hrubá stavba, dokončovací práce)](kroky/provedeni-stavby.md)
+22. [Dokončení stavebních prací a převzetí díla](kroky/dokonceni-stavby.md)
+23. [Zaměření stavby, geometrický plán a údaje do DTM](kroky/zamereni-a-geometricky-plan.md)
+24. [Dokumentace skutečného provedení / vyznačení odchylek](kroky/dokumentace-skutecneho-provedeni.md)
+25. [Podání žádosti o kolaudační rozhodnutí](kroky/zadost-o-kolaudaci.md)
+26. [Závěrečná kontrolní prohlídka](kroky/zaverecna-kontrolni-prohlidka.md)
+27. [Vydání kolaudačního rozhodnutí](kroky/kolaudacni-rozhodnuti.md)
+28. [Zápis budovy do katastru a navazující povinnosti](kroky/zapis-do-katastru.md)
