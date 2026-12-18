@@ -18,6 +18,24 @@ flowchart TD
     vyhledani_pozemku["Vyhledání a předvýběr pozemku"]
     zamer_a_pozadavky["Ujasnění záměru, požadavků a rozpočtu"]
   end
+  subgraph faze_priprava["2. Příprava a projekt"]
+    architektonicka_studie["Architektonická studie domu"]
+    dokumentace_pro_povoleni_stavby["Dokumentace pro povolení stavby (DPP)"]
+    dotace_nzu["Dotace Nová zelená úsporám (volitelné)"]
+    energeticke_hodnoceni_v_projektu["Energetické hodnocení a PENB v projektu"]
+    financovani_stavby["Financování stavby (hypotéka, stavební spoření, vlastní zdroje)"]
+    geologicky_a_radonovy_pruzkum["Inženýrskogeologický průzkum a radonový index pozemku"]
+    hydrogeologicky_pruzkum["Hydrogeologický průzkum (volitelné)"]
+    provadeci_dokumentace["Dokumentace pro provádění stavby (DPS)"]
+    rozpocet_stavby["Rozpočet stavby"]
+    smlouva_o_dilo["Smlouva o dílo se zhotovitelem stavby"]
+    smlouvy_o_pripojeni["Žádosti a smlouvy o připojení k sítím (elektřina, voda, kanalizace, plyn)"]
+    vyber_projektanta["Výběr projektanta a smlouva o projektových službách"]
+    vyber_zhotovitele["Výběr zhotovitele a způsobu realizace stavby"]
+    vyjadreni_spravcu_siti["Vyjádření vlastníků a správců technické infrastruktury"]
+    zamer_a_zadani["Stavební záměr a zadání pro projektanta"]
+    zamereni_pozemku["Zaměření pozemku (polohopis, výškopis, hranice)"]
+  end
   subgraph faze_povoleni["3. Povolení stavby"]
     povoleni_nakladani_s_vodami["Povolení vodního díla a nakládání s vodami (volitelné – studna, ČOV, vsak)"]
     povoleni_zameru["Rozhodnutí o povolení stavby a nabytí právní moci"]
@@ -52,16 +70,28 @@ flowchart TD
     zaverecna_kontrolni_prohlidka["Závěrečná kontrolní prohlídka"]
     zkusebni_provoz["Zkušební provoz (jen je-li nařízen)"]
   end
-  dokumentace_pro_povoleni_stavby["dokumentace-pro-povoleni-stavby (zatím chybí)"]:::chybi
   provedeni_stavby["provedeni-stavby (zatím chybí)"]:::chybi
-  vyjadreni_spravcu_siti["vyjadreni-spravcu-siti (zatím chybí)"]:::chybi
   classDef chybi stroke-dasharray: 5 5,fill:#f5f5f5,color:#888
+  vyber_projektanta --> architektonicka_studie
+  zamereni_pozemku --> architektonicka_studie
   overeni_uzemniho_planu --> deleni_sceleni_pozemku
   overeni_siti_a_pristupu --> deleni_sceleni_pozemku
   provedeni_stavby --> dokonceni_stavby
+  architektonicka_studie --> dokumentace_pro_povoleni_stavby
+  zamereni_pozemku --> dokumentace_pro_povoleni_stavby
+  geologicky_a_radonovy_pruzkum --> dokumentace_pro_povoleni_stavby
+  vyjadreni_spravcu_siti --> dokumentace_pro_povoleni_stavby
+  energeticke_hodnoceni_v_projektu --> dokumentace_pro_povoleni_stavby
+  hydrogeologicky_pruzkum --> dokumentace_pro_povoleni_stavby
   dokonceni_stavby --> dokumentace_skutecneho_provedeni
   zamereni_a_geometricky_plan --> dokumentace_skutecneho_provedeni
+  energeticke_hodnoceni_v_projektu --> dotace_nzu
+  architektonicka_studie --> energeticke_hodnoceni_v_projektu
   zamer_a_pozadavky --> financovani_koupe
+  zamer_a_zadani --> financovani_stavby
+  rozpocet_stavby --> financovani_stavby
+  koupe_pozemku --> geologicky_a_radonovy_pruzkum
+  architektonicka_studie --> hydrogeologicky_pruzkum
   revize_a_zkousky --> kolaudace_autorizovanym_inspektorem
   penb --> kolaudace_autorizovanym_inspektorem
   zamereni_a_geometricky_plan --> kolaudace_autorizovanym_inspektorem
@@ -86,11 +116,16 @@ flowchart TD
   povolovaci_rizeni --> povoleni_zameru
   zadost_o_povoleni_stavby --> povolovaci_rizeni
   revize_a_zkousky --> predcasne_uzivani
+  dokumentace_pro_povoleni_stavby --> provadeci_dokumentace
   vyhledani_pozemku --> proverka_rizik_pozemku
   overeni_katastru --> proverka_rizik_pozemku
   dokonceni_stavby --> revize_a_zkousky
   vyhledani_pozemku --> rezervacni_smlouva
   overeni_katastru --> rezervacni_smlouva
+  dokumentace_pro_povoleni_stavby --> rozpocet_stavby
+  vyber_zhotovitele --> smlouva_o_dilo
+  financovani_stavby --> smlouva_o_dilo
+  vyjadreni_spravcu_siti --> smlouvy_o_pripojeni
   dokumentace_pro_povoleni_stavby --> souhlasy_ucastniku_rizeni
   revize_a_zkousky --> stanoviska_a_souvisejici_povoleni
   zajisteni_zhotovitele --> stavbyvedouci_a_dozor
@@ -98,7 +133,11 @@ flowchart TD
   financovani_koupe --> uverova_a_zastavni_smlouva
   overeni_katastru --> uverova_a_zastavni_smlouva
   revize_a_zkousky --> voda_a_odpadni_vody
+  zamer_a_zadani --> vyber_projektanta
+  provadeci_dokumentace --> vyber_zhotovitele
+  rozpocet_stavby --> vyber_zhotovitele
   zamer_a_pozadavky --> vyhledani_pozemku
+  architektonicka_studie --> vyjadreni_spravcu_siti
   zarizeni_staveniste --> vytyceni_stavby
   revize_a_zkousky --> zadost_o_kolaudaci
   penb --> zadost_o_kolaudaci
@@ -112,17 +151,26 @@ flowchart TD
   souhlasy_ucastniku_rizeni --> zadost_o_povoleni_stavby
   povoleni_nakladani_s_vodami --> zadost_o_povoleni_stavby
   povoleni_zameru --> zajisteni_zhotovitele
+  koupe_pozemku --> zamer_a_zadani
   dokonceni_stavby --> zamereni_a_geometricky_plan
+  koupe_pozemku --> zamereni_pozemku
   kolaudacni_rozhodnuti --> zapis_do_katastru
   stavebni_denik --> zarizeni_staveniste
   dokumentace_pro_povoleni_stavby --> zavazna_stanoviska_dotcenych_organu
   zadost_o_kolaudaci --> zaverecna_kontrolni_prohlidka
   dokonceni_stavby --> zkusebni_provoz
   povoleni_zameru --> zmena_povoleni
+  click architektonicka_studie "kroky/architektonicka-studie.md"
   click deleni_sceleni_pozemku "kroky/deleni-sceleni-pozemku.md"
   click dokonceni_stavby "kroky/dokonceni-stavby.md"
+  click dokumentace_pro_povoleni_stavby "kroky/dokumentace-pro-povoleni-stavby.md"
   click dokumentace_skutecneho_provedeni "kroky/dokumentace-skutecneho-provedeni.md"
+  click dotace_nzu "kroky/dotace-nzu.md"
+  click energeticke_hodnoceni_v_projektu "kroky/energeticke-hodnoceni-v-projektu.md"
   click financovani_koupe "kroky/financovani-koupe.md"
+  click financovani_stavby "kroky/financovani-stavby.md"
+  click geologicky_a_radonovy_pruzkum "kroky/geologicky-a-radonovy-pruzkum.md"
+  click hydrogeologicky_pruzkum "kroky/hydrogeologicky-pruzkum.md"
   click kolaudace_autorizovanym_inspektorem "kroky/kolaudace-autorizovanym-inspektorem.md"
   click kolaudacni_rozhodnuti "kroky/kolaudacni-rozhodnuti.md"
   click koupe_pozemku "kroky/koupe-pozemku.md"
@@ -137,22 +185,31 @@ flowchart TD
   click povolovaci_rizeni "kroky/povolovaci-rizeni.md"
   click predbezna_informace "kroky/predbezna-informace.md"
   click predcasne_uzivani "kroky/predcasne-uzivani.md"
+  click provadeci_dokumentace "kroky/provadeci-dokumentace.md"
   click proverka_rizik_pozemku "kroky/proverka-rizik-pozemku.md"
   click revize_a_zkousky "kroky/revize-a-zkousky.md"
   click rezervacni_smlouva "kroky/rezervacni-smlouva.md"
+  click rozpocet_stavby "kroky/rozpocet-stavby.md"
+  click smlouva_o_dilo "kroky/smlouva-o-dilo.md"
+  click smlouvy_o_pripojeni "kroky/smlouvy-o-pripojeni.md"
   click souhlasy_ucastniku_rizeni "kroky/souhlasy-ucastniku-rizeni.md"
   click stanoviska_a_souvisejici_povoleni "kroky/stanoviska-a-souvisejici-povoleni.md"
   click stavbyvedouci_a_dozor "kroky/stavbyvedouci-a-dozor.md"
   click stavebni_denik "kroky/stavebni-denik.md"
   click uverova_a_zastavni_smlouva "kroky/uverova-a-zastavni-smlouva.md"
   click voda_a_odpadni_vody "kroky/voda-a-odpadni-vody.md"
+  click vyber_projektanta "kroky/vyber-projektanta.md"
+  click vyber_zhotovitele "kroky/vyber-zhotovitele.md"
   click vyhledani_pozemku "kroky/vyhledani-pozemku.md"
+  click vyjadreni_spravcu_siti "kroky/vyjadreni-spravcu-siti.md"
   click vytyceni_stavby "kroky/vytyceni-stavby.md"
   click zadost_o_kolaudaci "kroky/zadost-o-kolaudaci.md"
   click zadost_o_povoleni_stavby "kroky/zadost-o-povoleni-stavby.md"
   click zajisteni_zhotovitele "kroky/zajisteni-zhotovitele.md"
   click zamer_a_pozadavky "kroky/zamer-a-pozadavky.md"
+  click zamer_a_zadani "kroky/zamer-a-zadani.md"
   click zamereni_a_geometricky_plan "kroky/zamereni-a-geometricky-plan.md"
+  click zamereni_pozemku "kroky/zamereni-pozemku.md"
   click zapis_do_katastru "kroky/zapis-do-katastru.md"
   click zarizeni_staveniste "kroky/zarizeni-staveniste.md"
   click zavazna_stanoviska_dotcenych_organu "kroky/zavazna-stanoviska-dotcenych-organu.md"
