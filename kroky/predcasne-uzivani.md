@@ -50,8 +50,9 @@ a vlastník stavby (§ 236 odst. 4). Po dokončení se postupuje podle § 230–
 
 ## Lhůty
 - Rozhodnutí je prvním úkonem v řízení (§ 236 odst. 1). Otevřená otázka: zda se uplatní lhůta
-  30 dnů podle § 196 odst. 1 písm. a) (je v hlavě o povolení záměru; odkaz dosavadního § 246 na
-  procesní ustanovení novela od 1. 1. 2027 zrušila).
+  30 dnů podle § 196 odst. 1 písm. a) (od 1. 1. 2027 výslovně i pro rozhodnutí vydávané jako první
+  úkon, ale ustanovení je v hlavě o povolení záměru; odkaz dosavadního § 246 na procesní ustanovení
+  novela od 1. 1. 2027 zrušila).
 - Doba trvání max. 3 roky včetně prodloužení (§ 238 odst. 2 a 3). Žádost o prodloužení se podává
   před uplynutím doby.
 - Podáním žádosti o kolaudaci před koncem doby se předčasné užívání prodlužuje do vykonatelnosti

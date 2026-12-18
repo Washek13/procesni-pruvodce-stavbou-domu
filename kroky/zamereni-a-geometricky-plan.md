@@ -50,8 +50,11 @@ planovane_zmeny:
   - popis: Novela 215/2026 Sb., čl. XXI – § 4b odst. 8 zákona 200/1994 Sb. nově stanoví, že podkladem pro zápis údajů o objektech a zařízeních dopravní a technické infrastruktury do DTM je dokumentace zaměření prostorové polohy, rozměru a tvaru dokončené stavby; platí pro infrastrukturu dokončenou od 1. 1. 2027 (čl. XXII).
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
-  - popis: Novela 215/2026 Sb., čl. I body 495–499 (§ 230) a bod 500 (§ 232 odst. 2) – číslo GP a identifikátor DTM se uvádí i v oznámení dokončení stavby, která nevyžaduje kolaudaci; u RD (kolaudace povinná) jde o přílohy žádosti. Znění k 18. 12. 2026 je již účinné.
+  - popis: Novela 215/2026 Sb., čl. I bod 500 (§ 232 odst. 2 úvodní část – přílohy se předkládají i autorizovanému inspektorovi) a body 495–499 (§ 230 odst. 1, 2, 4, 6–8; § 230 odst. 3 s číslem GP a identifikátorem DTM v oznámení dokončení stavby bez kolaudace novela neměnila). U RD (kolaudace povinná) jde o přílohy žádosti. Znění k 18. 12. 2026 je již účinné.
     ucinnost: "2026-12-01"
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
+  - popis: Novela 215/2026 Sb., čl. I bod 531 – nové znění § 246 SZ (stavební úřad nebo autorizovaný inspektor vyzve obec k přidělení čísla stavbě, která musí být označena číslem). Bod 531 není mezi body účinnými od 1. 12. 2026 (čl. LXXXV písm. a), dnešní § 246 je obecné procesní ustanovení ke kolaudaci.
+    ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
 stav: overeno
 ---
@@ -68,7 +71,7 @@ Předkládá se nejpozději k závěrečné kontrolní prohlídce (§ 232 odst. 
 - **Obsah (§ 84 vyhl.):** popisové pole, grafické znázornění, výkaz dosavadního a nového stavu údajů katastru, seznam souřadnic (obvod budovy), výkaz BPEJ; elektronická podoba, stejnopis listinný podle potřeby.
 - **Potvrzení katastrálním úřadem (§ 85 vyhl.):** ověřovatel požádá katastrální úřad o potvrzení GP (souhlas s očíslováním parcel) elektronicky na formuláři ČÚZK nebo webovou službou; úřad potvrdí, pokud nebyla zjištěna vada při přezkoumání a plán odpovídá záznamu podrobného měření změn. Poplatek: **položka 119 písm. d) sazebníku zákona 634/2004 Sb. – 100 Kč za každých i započatých 20 parcel v novém stavu** (platí se při žádosti o potvrzení; obvykle součástí ceny GP). Lhůtu na potvrzení vyhláška nestanoví (otevřená otázka – v praxi dny až týdny).
 - **Kdy:** GP lze vyhotovit po dokončení obvodových konstrukcí; k žádosti o kolaudaci musí být už potvrzen (číslo GP). Platnost potvrzení GP v právních předpisech časově omezena není (ověřeno čtením § 85–86 vyhl.). Praxe: zeměměřiče objednat s předstihem před závěrečnou kontrolní prohlídkou.
-- U RD na vlastním pozemku jde o „změnu obvodu“ hlavní stavby; samostatný GP na dělení pozemku řeší krok `deleni-sceleni-pozemku`.
+- U nového RD na vlastním pozemku jde o „vyznačení obvodu“ budovy, která je hlavní stavbou (§ 79 odst. 1 písm. d) vyhl.); samostatný GP na dělení pozemku řeší krok `deleni-sceleni-pozemku`.
 
 ## Zaměření stavby a DTM (zákon 200/1994, vyhláška 393/2020)
 - **Zaměření prostorové polohy, rozměru a tvaru dokončené stavby** je zeměměřická činnost ve výstavbě a její výsledek musí ověřit autorizovaný zeměměřický inženýr (§ 12 odst. 2).
@@ -77,7 +80,7 @@ Předkládá se nejpozději k závěrečné kontrolní prohlídce (§ 232 odst. 
 - Novela 215/2026 Sb. (čl. XXI–XXII) zavádí od 1. 1. 2027 jako povinný podklad pro zápis infrastruktury dokumentaci zaměření dokončené stavby.
 
 ## Definiční bod, adresní místo, číslo popisné
-- Na výzvu stavebního úřadu (nebo autorizovaného inspektora, § 246 SZ) přidělí obecní úřad popisné/evidenční číslo (zákon 128/2000 § 31a odst. 1 písm. a)); RD má popisné číslo, stavba pro rodinnou rekreaci evidenční (§ 31 odst. 1, 2 písm. a)). Obec sdělí údaje stavebnímu úřadu a zapíše je do RÚIAN (§ 31a odst. 2, 7).
+- Na písemnou výzvu stavebního úřadu přidělí obecní úřad popisné/evidenční číslo (zákon 128/2000 § 31a odst. 1 písm. a)); od 1. 1. 2027 výzvu výslovně upravuje i § 246 SZ (stavební úřad nebo autorizovaný inspektor, bod 531 novely 215/2026 Sb.), v dnešním znění SZ ji výslovně upravuje jen § 230 odst. 5 pro stavby bez kolaudace; RD má popisné číslo, stavba pro rodinnou rekreaci evidenční (§ 31 odst. 1, 2 písm. a)). Obec sdělí údaje stavebnímu úřadu a zapíše je do RÚIAN (§ 31a odst. 2, 7).
 - Údaje o stavebním objektu (definiční bod, typ, využití) zapisuje do RÚIAN stavební úřad jako editor (zákon 111/2009 § 42 odst. 1, 2); souřadnice definičního bodu v S-JTSK eviduje i katastr (vyhl. 357/2013 § 11 odst. 1 písm. m)). Adresní místo zapisuje obec (§ 44).
 - Vlastník je povinen označit budovu přidělenými čísly na svůj náklad (zákon 128/2000 § 32 odst. 1).
 

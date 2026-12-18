@@ -26,7 +26,7 @@ zdroje:
     paragraf: "§ 233"
   - nazev: Zákon č. 283/2021 Sb. – nadřízený orgán autorizovaného inspektora, příslušnost od 2028
     url: https://e-sbirka.gov.cz/sb/2021/283
-    paragraf: "§ 30 odst. 4, § 34"
+    paragraf: "§ 30 odst. 4 a § 34 (ve znění od 1. 1. 2027)"
   - nazev: Zákon č. 634/2004 Sb. – poplatek a osvobození při nedodržení lhůty
     url: https://e-sbirka.gov.cz/sb/2004/634
     paragraf: "sazebník položka 18 bod 5, Osvobození"
@@ -54,14 +54,20 @@ stav: overeno
 ## Užívání a odvolání
 - Odvolání nemá odkladný účinek (§ 235 odst. 6) – užívat lze od oznámení rozhodnutí, není nutné čekat
   na právní moc.
-- O odvolání proti rozhodnutí autorizovaného inspektora rozhoduje stavební úřad, který vydal povolení
-  záměru (§ 30 odst. 4); inspektor rozhodnutí doručí i stavebnímu úřadu (§ 283 odst. 3).
+- O odvolání proti rozhodnutí autorizovaného inspektora rozhoduje od 1. 1. 2027 stavební úřad, který vydal
+  povolení záměru (§ 30 odst. 4 ve znění čl. I bodu 77 novely 215/2026 Sb., účinného až 1. 1. 2027; dnešní
+  § 30 odst. 4 upravuje správní obvody obecních stavebních úřadů); inspektor rozhodnutí doručí i stavebnímu
+  úřadu (§ 283 odst. 3).
 - Kolaudační rozhodnutí lze vydat i pro samostatně užívatelnou část stavby (§ 235 odst. 5).
 - Starší kolaudační souhlas se považuje za kolaudační rozhodnutí (§ 330 odst. 10).
 
 ## Otevřené otázky
-- Zda se na kolaudační řízení od 1. 1. 2027 uplatní obecná lhůta § 196 (30 dnů) – výslovný odkaz
-  dosavadního § 246 na procesní ustanovení byl novelou (čl. I bod 531) nahrazen; pro osvobození od
+- Zda se na kolaudační řízení od 1. 1. 2027 uplatní obecná lhůta § 196 (30 dnů; od 1. 1. 2027 § 196
+  odst. 1 písm. a) výslovně i „v případech, kdy je rozhodnutí prvním úkonem stavebního úřadu v řízení“,
+  ale stojí v části o povolení záměru) – výslovný odkaz dosavadního § 246 na procesní ustanovení byl
+  novelou (čl. I bod 531) nahrazen; pro osvobození od
   poplatku je pravděpodobně rozhodná lhůta § 234/§ 235, ale metodika MMR/ÚRÚ k tomu nebyla nalezena.
+- Kdo je v období 1.–31. 12. 2026 nadřízeným orgánem inspektora, který už může kolaudační rozhodnutí
+  vydat (bod 507 účinný od 1. 12. 2026): nové znění § 30 odst. 4 (bod 77) je účinné až 1. 1. 2027.
 - Kdo je v roce 2027 nadřízeným orgánem inspektora, pokud stavbu nepovoloval žádný stavební úřad
   (§ 30 odst. 4 odkazuje na úřad rozvoje území kraje, který vzniká až 1. 1. 2028).
