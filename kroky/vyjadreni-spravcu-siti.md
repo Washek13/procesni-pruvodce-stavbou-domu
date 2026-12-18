@@ -29,9 +29,12 @@ zdroje:
   - nazev: Zákon č. 283/2021 Sb. – vyjádření jako součást žádosti o povolení záměru
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 184 odst. 2 písm. f)"
-  - nazev: Zákon č. 283/2021 Sb. – stavební úřad vychází z vyjádření a z DTM (od 1. 1. 2027)
+  - nazev: Zákon č. 283/2021 Sb. – stavební úřad vychází z vyjádření a z DTM (od 1. 12. 2026)
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 193 odst. 4"
+  - nazev: Zákon č. 283/2021 Sb. – v přechodném období se § 180 odst. 2 a § 181 odst. 2 a 3 (portál stavebníka) nepoužijí
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 334b odst. 1, 2"
   - nazev: Zákon č. 283/2021 Sb. – přestupek vlastníka, který nesplní povinnost
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 302 odst. 5"
@@ -72,8 +75,9 @@ planovane_zmeny:
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: >
       § 193 odst. 4: stavební úřad vychází z vyjádření a z DTM; sítě nezapsané v DTM se považují za neexistující, následky
-      nese vlastník sítě (tato věta druhá se použije až u řízení zahájených po 3 letech od 1. 1. 2027, čl. II bod 47).
-    ucinnost: "2027-01-01"
+      nese vlastník sítě (tato věta druhá se použije až u řízení zahájených po 3 letech od nabytí účinnosti novely, čl. II bod 47).
+      Bod 446 novely je podle čl. LXXXV písm. a) účinný už od 1. 12. 2026 (odstavec je v dnešním znění zákona).
+    ucinnost: "2026-12-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: >
       Vyhlášky 131/2024 a 149/2024 (dokladová část, formulář žádosti o vyjádření) se zrušují; do účinnosti nového nařízení vlády,
@@ -93,11 +97,12 @@ stav: overeno
    (GasNet), CETIN (telekomunikace), provozovatel vodovodu a kanalizace, případně obec (místní komunikace, veřejné osvětlení)
    a správce komunikace u připojení na silnici.
 3. **Podat žádost** na formuláři podle přílohy č. 2 vyhlášky č. 149/2024 Sb. (§ 3; přechodně i po 1. 1. 2027, viz výše;
-   lze podat prostřednictvím Portálu stavebníka, pokud má vlastník datovou schránku nebo přístup k datovému rozhraní, § 180
-   odst. 2). Žádost obsahuje identifikační údaje žadatele a záměru (§ 180 odst. 1) a **dokumentaci pro povolení záměru**:
-   do 31. 12. 2026 „vždy“, od 1. 1. 2027 jen „v rozsahu nezbytném pro vydání vyjádření“ (§ 180 odst. 3). Žádost podaná přes
-   Portál stavebníka se vlastníkovi s přístupem k datovému rozhraní považuje za doručenou okamžikem odeslání (§ 181 odst. 2);
-   vyjádření se doručuje vložením do evidence stavebních postupů (§ 181 odst. 3).
+   podání přes Portál stavebníka upravuje § 180 odst. 2, ten se ale v přechodném období nepoužije – dnes do 31. 12. 2027,
+   od 1. 1. 2027 do 31. 12. 2030, § 334b odst. 1 a 2). Žádost obsahuje identifikační údaje žadatele a záměru (§ 180 odst. 1) a **dokumentaci pro povolení záměru**:
+   do 31. 12. 2026 „vždy“, od 1. 1. 2027 jen „v rozsahu nezbytném pro vydání vyjádření“ (§ 180 odst. 3). Pravidla o doručení
+   žádosti okamžikem odeslání přes Portál stavebníka a o doručení vyjádření vložením do evidence stavebních postupů
+   (§ 181 odst. 2 a 3) se v přechodném období rovněž nepoužijí (§ 334b odst. 2); doručuje se jinak (datová schránka,
+   pošta, portál správce).
 4. **Lhůta:** do 31. 12. 2026 vydá vlastník vyjádření do 30 dnů, ve zvlášť složitých případech do 60 dnů od doručení úplné
    žádosti. **Od 1. 1. 2027 do 30 dnů; u energetické infrastruktury ji může před uplynutím prodloužit o 15 dnů; nevydá-li
    vyjádření včas, považuje se za souhlasné a bez podmínek** (§ 181 odst. 1 a 5 ve znění 215/2026 Sb.; lhůty podle § 181 odst. 5
@@ -110,7 +115,8 @@ stav: overeno
 
 ## Ochranná pásma (orientačně)
 - Elektřina (§ 46 EZ): podzemní vedení do 110 kV 1 m od krajního kabelu (odst. 5); nadzemní vedení 1–35 kV s izolovanými vodiči
-  2 m, bez izolace 7 m (odst. 3). Plyn (§ 68 odst. 2 EZ): plynovody a přípojky do 4 bar 1 m v zastavitelném území (2 m mimo),
+  2 m, bez izolace 7 m (odst. 3). Plyn (§ 68 odst. 2 EZ): plynovody a přípojky do 4 bar 1 m v zastavěném území obce (2 m mimo;
+  od 1. 1. 2027 „zastavitelném“, čl. XLIII bod 39 zák. 215/2026 Sb.),
   4–40 bar 2 m. Voda a kanalizace (§ 23 odst. 3): do DN 500 1,5 m, nad DN 500 2,5 m od vnějšího líce potrubí.
 - Stavby, zemní práce a trvalé porosty v pásmu jen se souhlasem vlastníka (§ 46 odst. 8 EZ, § 68 odst. 4 EZ, § 23 odst. 4).
 
@@ -138,3 +144,6 @@ ve vyjádření; vždy ji zkontrolujte a hlídejte, aby vyjádření nebylo při
 - Zda už vyšlo nebo je v připomínkovém řízení nové nařízení vlády podle § 333 odst. 1 (nahrazující 131/2024 a 149/2024): vyhledáváním nenalezeno; sledovat eKLEP/MMR.
 - Někteří vlastníci data do DTM dosud nenahráli (kraj 12/2024); stav se mohl změnit.
 - Doba platnosti vyjádření – ze zákona neplyne; řídí se obsahem vyjádření.
+- Čl. II novely 215/2026 Sb. je podle čl. LXXXV písm. a) účinný už od 1. 12. 2026, jeho body ale počítají lhůty „ode dne nabytí
+  účinnosti tohoto zákona“. Zda tříletá lhůta pro § 193 odst. 4 větu druhou (čl. II bod 47) běží od 1. 12. 2026, nebo od 1. 1. 2027,
+  z textu jednoznačně neplyne; prakticky jde o rozdíl jednoho měsíce (řízení zahájená zhruba od prosince 2029 / ledna 2030).
