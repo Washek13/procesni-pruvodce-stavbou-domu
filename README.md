@@ -254,7 +254,9 @@ Při každém pushi (a pull requestu) spustí GitHub Actions workflow
 2. návaznosti – `navaznosti.py --prisne` (jakýkoli nesoulad vstupů a výstupů je chyba),
 3. testy skriptů – `pytest` nad složkou [`tests/`](tests/) (funkce skriptů na umělých datech
    i kontroly skutečných kroků),
-4. aktuálnost vygenerovaných souborů – po přegenerování se `DIAGRAM.md`, `docs/index.html`
+4. dostupnost odkazů – `kontrola_odkazu.py` (selže jen na 404 nebo neexistujícím předpisu v e-Sbírce;
+   servery, které automatické klienty blokují, se hlásí jako NEOVERENO a kontrolu neshodí),
+5. aktuálnost vygenerovaných souborů – po přegenerování se `DIAGRAM.md`, `docs/index.html`
    a `docs/casova-osa.md` nesmí lišit od commitnutých.
 
 Výsledek ukazuje odznak nahoře v README. Když kontrola selže na zastaralých vygenerovaných
