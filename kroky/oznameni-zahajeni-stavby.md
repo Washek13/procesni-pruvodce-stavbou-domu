@@ -55,7 +55,8 @@ stav: overeno
    Od 1. 1. 2027 už ji stavební zákon u RD nevyžaduje, ale zhotovitelé ji prakticky obvykle potřebují
    (rozpočet, výkresy detailů, statika).
 3. Oznámit stavebnímu úřadu předem termín zahájení stavby, název a sídlo stavebního podnikatele,
-   u svépomoci jméno a příjmení stavbyvedoucího; změny oznámit neprodleně (§ 160 odst. 2 písm. c).
+   u svépomoci jméno a příjmení stavbyvedoucího, nebo osoby, která bude vykonávat stavební dozor;
+   změny oznámit neprodleně (§ 160 odst. 2 písm. c).
    Zákon neurčuje formu ani lhůtu „předem“. Podat lze datovou schránkou, poštou nebo přes Portál stavebníka.
 4. Vyvěsit štítek na viditelném místě u vstupu na staveniště a ponechat ho tam do dokončení stavby,
    popřípadě do vydání kolaudačního rozhodnutí (§ 160 odst. 2 písm. d). Štítek obsahuje označení, účel a druh stavby,

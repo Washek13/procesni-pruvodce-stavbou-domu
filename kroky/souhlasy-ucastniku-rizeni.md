@@ -28,7 +28,8 @@ planovane_zmeny:
   - popis: >
       Souhlas účastníka nelze po podání žádosti vzít zpět ani změnit, ledaže dojde k podstatné
       změně záměru (§ 190 odst. 6). Nerozhodne-li úřad ve zrychleném řízení o jednoduché
-      stavbě (RD) do 30 dnů, považuje se záměr za povolený a úřad vydá osvědčení (§ 212a).
+      stavbě (RD) ve lhůtě podle § 196 (30 dnů), považuje se záměr za povolený a úřad do 15 dnů
+      vydá osvědčení (§ 212a odst. 1 a 2).
     ucinnost: "2027-01-01"
     zdroj: https://www.zakonyprolidi.cz/cs/2026-215
 doba:
@@ -56,7 +57,8 @@ stav: overeno
 1. Z katastru zjistit vlastníky všech sousedních pozemků a staveb, jejichž práva mohou být
    stavbou přímo dotčena (§ 182 odst. 1 písm. d)), a obec.
 2. Každému ukázat situační výkres (a podle potřeby další části DPP) a získat podepsaný souhlas.
-   Od 1. 12. 2026 se nevyžaduje vyznačení souhlasu přímo na situačním výkresu.
+   Od 1. 12. 2026 se nevyžaduje vyznačení souhlasu přímo na situačním výkresu (§ 212 odst. 1
+   písm. d) ve znění novely 215/2026 Sb., čl. I bod 471, účinný od 1. 12. 2026 podle čl. LXXXV písm. a)).
 3. Souhlasy přiložit k žádosti o povolení stavby a zaškrtnout žádost o zrychlené řízení.
 
 Chybí-li byť jediný souhlas, úřad pokračuje běžným řízením (krok povolovaci-rizeni).

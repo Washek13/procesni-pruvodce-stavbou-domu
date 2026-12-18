@@ -55,8 +55,8 @@ stav: overeno
 ## Jak se vede (příloha č. 12 část C)
 - Od předání a převzetí staveniště do dokončení stavby, popřípadě do odstranění vad z kontrolní prohlídky.
 - Musí být na stavbě kdykoli přístupný oprávněným osobám; číslované strany, bez vynechaných míst, originál a kopie.
-- Zápisy se dělají týž den, nejpozději následující pracovní den. U technicky jednoduchých staveb lze se souhlasem
-  stavebního úřadu zapisovat nejdéle po týdnu.
+- Zápisy se dělají týž den, nejpozději následující den, ve kterém se na stavbě pracuje. U technicky jednoduchých
+  staveb lze se souhlasem stavebního úřadu zapisovat nejdéle za období jednoho pracovního týdne.
 
 ## Kdo smí zapisovat (§ 166 odst. 2)
 Stavebník, stavbyvedoucí, stavební dozor, osoba provádějící kontrolní prohlídku, osoba odpovědná za vybrané
