@@ -103,12 +103,12 @@ flowchart TD
   rozpocet_stavby --> financovani_stavby
   koupe_pozemku --> geologicky_a_radonovy_pruzkum
   architektonicka_studie -.-> hydrogeologicky_pruzkum
-  revize_a_zkousky --> kolaudace_autorizovanym_inspektorem
-  penb --> kolaudace_autorizovanym_inspektorem
-  zamereni_a_geometricky_plan --> kolaudace_autorizovanym_inspektorem
-  dokumentace_skutecneho_provedeni --> kolaudace_autorizovanym_inspektorem
-  stanoviska_a_souvisejici_povoleni --> kolaudace_autorizovanym_inspektorem
-  voda_a_odpadni_vody --> kolaudace_autorizovanym_inspektorem
+  revize_a_zkousky -.-> kolaudace_autorizovanym_inspektorem
+  penb -.-> kolaudace_autorizovanym_inspektorem
+  zamereni_a_geometricky_plan -.-> kolaudace_autorizovanym_inspektorem
+  dokumentace_skutecneho_provedeni -.-> kolaudace_autorizovanym_inspektorem
+  stanoviska_a_souvisejici_povoleni -.-> kolaudace_autorizovanym_inspektorem
+  voda_a_odpadni_vody -.-> kolaudace_autorizovanym_inspektorem
   zaverecna_kontrolni_prohlidka --> kolaudacni_rozhodnuti
   oznameni_zahajeni_stavby -.-> kontrolni_prohlidky_stavby
   kupni_smlouva --> koupe_pozemku
@@ -182,12 +182,12 @@ flowchart TD
   stavebni_denik --> zarizeni_staveniste
   dokumentace_pro_povoleni_stavby --> zavazna_stanoviska_dotcenych_organu
   zadost_o_kolaudaci --> zaverecna_kontrolni_prohlidka
-  dokonceni_stavby --> zkusebni_provoz
+  dokonceni_stavby -.-> zkusebni_provoz
   povoleni_zameru -.-> zmena_povoleni
   classDef kriticka fill:#fff3cd,stroke:#d39e00,stroke-width:2px
   class zamer_a_pozadavky,vyhledani_pozemku,overeni_katastru,proverka_rizik_pozemku,kupni_smlouva,koupe_pozemku,zamer_a_zadani,vyber_projektanta,architektonicka_studie,vyjadreni_spravcu_siti,dokumentace_pro_povoleni_stavby,zavazna_stanoviska_dotcenych_organu,zadost_o_povoleni_stavby,povolovaci_rizeni,povoleni_zameru,stavbyvedouci_a_dozor,oznameni_zahajeni_stavby,stavebni_denik,zarizeni_staveniste,vytyceni_stavby,provedeni_stavby,dokonceni_stavby,zamereni_a_geometricky_plan,dokumentace_skutecneho_provedeni,zadost_o_kolaudaci,zaverecna_kontrolni_prohlidka,kolaudacni_rozhodnuti,zapis_do_katastru kriticka
   classDef volitelny fill:#f8f9fa,stroke:#999,stroke-dasharray: 3 3
-  class deleni_sceleni_pozemku,dotace_nzu,hydrogeologicky_pruzkum,kontrolni_prohlidky_stavby,povoleni_nakladani_s_vodami,predbezna_informace,predcasne_uzivani,pripojka_plynu,rezervacni_smlouva,souhlasy_ucastniku_rizeni,zmena_povoleni volitelny
+  class deleni_sceleni_pozemku,dotace_nzu,hydrogeologicky_pruzkum,kolaudace_autorizovanym_inspektorem,kontrolni_prohlidky_stavby,povoleni_nakladani_s_vodami,predbezna_informace,predcasne_uzivani,pripojka_plynu,rezervacni_smlouva,souhlasy_ucastniku_rizeni,zkusebni_provoz,zmena_povoleni volitelny
   linkStyle 0,4,13,17,31,33,37,40,45,48,49,61,64,75,76,80,83,84,85,89,94,97,98,100,101,102,103 stroke:#d39e00,stroke-width:3px
   click architektonicka_studie "kroky/architektonicka-studie.md"
   click deleni_sceleni_pozemku "kroky/deleni-sceleni-pozemku.md"
