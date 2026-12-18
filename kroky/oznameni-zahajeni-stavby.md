@@ -17,6 +17,7 @@ vystupy:
   - Štítek vyvěšený u vstupu na staveniště (do kolaudace)
   - "Případně oznámení o zahájení prací oblastnímu inspektorátu práce (jen velké stavby)"
 zavisi_na:
+  - provadeci-dokumentace
   - povoleni-zameru
   - stavbyvedouci-a-dozor
 zdroje:

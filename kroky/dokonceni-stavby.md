@@ -18,14 +18,19 @@ vystupy:
   - Seznam nepodstatných odchylek od dokumentace pro povolení
   - Doklady o vlastnostech použitých výrobků (prohlášení o vlastnostech, certifikáty)
 zavisi_na:
-  - provedeni-stavby   # zatím neexistuje, doplní se při zpracování fáze realizace
+  - provedeni-stavby
+  - kontrolni-prohlidky-stavby   # jen pokud je povolení stanoví
+  - pripojka-elektro
+  - pripojky-vody-a-kanalizace
+  - pripojka-plynu               # volitelné
+  - zmena-povoleni               # volitelné, jen při podstatné změně
 zdroje:
   - nazev: Zákon č. 283/2021 Sb., stavební zákon – povinnosti stavebníka a dokumentace na stavbě
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 160, § 161"
   - nazev: Zákon č. 283/2021 Sb. – stavební deník
     url: https://e-sbirka.gov.cz/sb/2021/283
-    paragraf: "§ 166 nebo § 167 (k ověření)"
+    paragraf: "§ 166, § 167 písm. c)"
   - nazev: Zákon č. 283/2021 Sb. – nepodstatné odchylky
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 233"
@@ -35,5 +40,7 @@ zdroje:
 stav: rozpracovano
 ---
 
-## Nejistoty
-- Číslo paragrafu pro stavební deník (§ 166 vs. § 167) a obsah deníku podle vyhlášky č. 131/2024 Sb. ověřit v aktuálním znění.
+## Poznámky
+- Stavební deník upravuje § 166 (vede zhotovitel, po dokončení předá originál stavebníkovi), uchování vlastníkem 10 let § 167 písm. c); obsah příloha č. 12 vyhl. 131/2024 Sb. (ověřeno v e-Sbírce 18. 12. 2026). Viz krok stavebni-denik.
+- Nepodstatné odchylky: § 224 odst. 3 (od 1. 1. 2027 v upraveném znění, viz krok provedeni-stavby).
+- Nepodstatné odchylky posuzuje stavební úřad nebo autorizovaný inspektor při kolaudaci a uvede je v kolaudačním rozhodnutí (§ 233 odst. 2).

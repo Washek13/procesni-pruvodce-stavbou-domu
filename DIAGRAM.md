@@ -48,11 +48,15 @@ flowchart TD
   end
   subgraph faze_realizace["4. Realizace"]
     dokonceni_stavby["Dokončení stavebních prací a převzetí díla"]
+    kontrolni_prohlidky_stavby["Kontrolní prohlídky stavby během výstavby (volitelné)"]
     oznameni_zahajeni_stavby["Oznámení zahájení stavby a štítek na staveništi"]
-    stavbyvedouci_a_dozor["Stavbyvedoucí, stavební dozor a technický dozor stavebníka"]
+    pripojka_elektro["Připojení k distribuční soustavě elektřiny"]
+    pripojka_plynu["Připojení k plynárenské distribuční soustavě (volitelné)"]
+    pripojky_vody_a_kanalizace["Provedení přípojek vody a kanalizace, případně studny, jímky nebo ČOV"]
+    provedeni_stavby["Provedení stavby (zemní práce, hrubá stavba, dokončovací práce)"]
+    stavbyvedouci_a_dozor["Stavbyvedoucí, dozory a BOZP před nástupem na stavbu"]
     stavebni_denik["Založení a vedení stavebního deníku"]
     vytyceni_stavby["Vytyčení prostorové polohy stavby"]
-    zajisteni_zhotovitele["Zajištění zhotovitele a smlouva o dílo"]
     zarizeni_staveniste["Předání a zařízení staveniště"]
   end
   subgraph faze_dokonceni["5. Dokončení a kolaudace"]
@@ -70,13 +74,16 @@ flowchart TD
     zaverecna_kontrolni_prohlidka["Závěrečná kontrolní prohlídka"]
     zkusebni_provoz["Zkušební provoz (jen je-li nařízen)"]
   end
-  provedeni_stavby["provedeni-stavby (zatím chybí)"]:::chybi
-  classDef chybi stroke-dasharray: 5 5,fill:#f5f5f5,color:#888
   vyber_projektanta --> architektonicka_studie
   zamereni_pozemku --> architektonicka_studie
   overeni_uzemniho_planu --> deleni_sceleni_pozemku
   overeni_siti_a_pristupu --> deleni_sceleni_pozemku
   provedeni_stavby --> dokonceni_stavby
+  kontrolni_prohlidky_stavby --> dokonceni_stavby
+  pripojka_elektro --> dokonceni_stavby
+  pripojky_vody_a_kanalizace --> dokonceni_stavby
+  pripojka_plynu --> dokonceni_stavby
+  zmena_povoleni --> dokonceni_stavby
   architektonicka_studie --> dokumentace_pro_povoleni_stavby
   zamereni_pozemku --> dokumentace_pro_povoleni_stavby
   geologicky_a_radonovy_pruzkum --> dokumentace_pro_povoleni_stavby
@@ -99,6 +106,7 @@ flowchart TD
   stanoviska_a_souvisejici_povoleni --> kolaudace_autorizovanym_inspektorem
   voda_a_odpadni_vody --> kolaudace_autorizovanym_inspektorem
   zaverecna_kontrolni_prohlidka --> kolaudacni_rozhodnuti
+  oznameni_zahajeni_stavby --> kontrolni_prohlidky_stavby
   kupni_smlouva --> koupe_pozemku
   overeni_uzemniho_planu --> kupni_smlouva
   overeni_katastru --> kupni_smlouva
@@ -109,6 +117,7 @@ flowchart TD
   vyhledani_pozemku --> overeni_katastru
   vyhledani_pozemku --> overeni_siti_a_pristupu
   vyhledani_pozemku --> overeni_uzemniho_planu
+  provadeci_dokumentace --> oznameni_zahajeni_stavby
   povoleni_zameru --> oznameni_zahajeni_stavby
   stavbyvedouci_a_dozor --> oznameni_zahajeni_stavby
   dokonceni_stavby --> penb
@@ -116,7 +125,18 @@ flowchart TD
   povolovaci_rizeni --> povoleni_zameru
   zadost_o_povoleni_stavby --> povolovaci_rizeni
   revize_a_zkousky --> predcasne_uzivani
+  smlouvy_o_pripojeni --> pripojka_elektro
+  povoleni_zameru --> pripojka_elektro
+  zarizeni_staveniste --> pripojka_elektro
+  smlouvy_o_pripojeni --> pripojka_plynu
+  povoleni_zameru --> pripojka_plynu
+  zarizeni_staveniste --> pripojka_plynu
+  smlouvy_o_pripojeni --> pripojky_vody_a_kanalizace
+  povoleni_zameru --> pripojky_vody_a_kanalizace
+  zarizeni_staveniste --> pripojky_vody_a_kanalizace
   dokumentace_pro_povoleni_stavby --> provadeci_dokumentace
+  vytyceni_stavby --> provedeni_stavby
+  stavebni_denik --> provedeni_stavby
   vyhledani_pozemku --> proverka_rizik_pozemku
   overeni_katastru --> proverka_rizik_pozemku
   dokonceni_stavby --> revize_a_zkousky
@@ -128,7 +148,8 @@ flowchart TD
   vyjadreni_spravcu_siti --> smlouvy_o_pripojeni
   dokumentace_pro_povoleni_stavby --> souhlasy_ucastniku_rizeni
   revize_a_zkousky --> stanoviska_a_souvisejici_povoleni
-  zajisteni_zhotovitele --> stavbyvedouci_a_dozor
+  smlouva_o_dilo --> stavbyvedouci_a_dozor
+  povoleni_zameru --> stavbyvedouci_a_dozor
   oznameni_zahajeni_stavby --> stavebni_denik
   financovani_koupe --> uverova_a_zastavni_smlouva
   overeni_katastru --> uverova_a_zastavni_smlouva
@@ -150,7 +171,6 @@ flowchart TD
   zavazna_stanoviska_dotcenych_organu --> zadost_o_povoleni_stavby
   souhlasy_ucastniku_rizeni --> zadost_o_povoleni_stavby
   povoleni_nakladani_s_vodami --> zadost_o_povoleni_stavby
-  povoleni_zameru --> zajisteni_zhotovitele
   koupe_pozemku --> zamer_a_zadani
   dokonceni_stavby --> zamereni_a_geometricky_plan
   koupe_pozemku --> zamereni_pozemku
@@ -173,6 +193,7 @@ flowchart TD
   click hydrogeologicky_pruzkum "kroky/hydrogeologicky-pruzkum.md"
   click kolaudace_autorizovanym_inspektorem "kroky/kolaudace-autorizovanym-inspektorem.md"
   click kolaudacni_rozhodnuti "kroky/kolaudacni-rozhodnuti.md"
+  click kontrolni_prohlidky_stavby "kroky/kontrolni-prohlidky-stavby.md"
   click koupe_pozemku "kroky/koupe-pozemku.md"
   click kupni_smlouva "kroky/kupni-smlouva.md"
   click overeni_katastru "kroky/overeni-katastru.md"
@@ -185,7 +206,11 @@ flowchart TD
   click povolovaci_rizeni "kroky/povolovaci-rizeni.md"
   click predbezna_informace "kroky/predbezna-informace.md"
   click predcasne_uzivani "kroky/predcasne-uzivani.md"
+  click pripojka_elektro "kroky/pripojka-elektro.md"
+  click pripojka_plynu "kroky/pripojka-plynu.md"
+  click pripojky_vody_a_kanalizace "kroky/pripojky-vody-a-kanalizace.md"
   click provadeci_dokumentace "kroky/provadeci-dokumentace.md"
+  click provedeni_stavby "kroky/provedeni-stavby.md"
   click proverka_rizik_pozemku "kroky/proverka-rizik-pozemku.md"
   click revize_a_zkousky "kroky/revize-a-zkousky.md"
   click rezervacni_smlouva "kroky/rezervacni-smlouva.md"
@@ -205,7 +230,6 @@ flowchart TD
   click vytyceni_stavby "kroky/vytyceni-stavby.md"
   click zadost_o_kolaudaci "kroky/zadost-o-kolaudaci.md"
   click zadost_o_povoleni_stavby "kroky/zadost-o-povoleni-stavby.md"
-  click zajisteni_zhotovitele "kroky/zajisteni-zhotovitele.md"
   click zamer_a_pozadavky "kroky/zamer-a-pozadavky.md"
   click zamer_a_zadani "kroky/zamer-a-zadani.md"
   click zamereni_a_geometricky_plan "kroky/zamereni-a-geometricky-plan.md"
