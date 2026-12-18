@@ -19,7 +19,6 @@ vystupy:
   - Přehlášený trvalý pobyt (je-li záměr)
 zavisi_na:
   - kolaudacni-rozhodnuti
-  - zamereni-a-geometricky-plan
 zdroje:
   - nazev: Zákon č. 256/2013 Sb., katastrální zákon – způsoby zápisu
     url: https://e-sbirka.gov.cz/sb/2013/256

@@ -2,6 +2,7 @@
 id: zkusebni-provoz
 nazev: Zkušební provoz (jen je-li nařízen nebo potřeba)
 faze: dokonceni
+volitelne: true
 popis: >
   Zkušebním provozem se ověřuje funkčnost dokončené stavby (§ 237 odst. 1). Na žádost stavebníka
   ho povolí stavební úřad nebo autorizovaný inspektor, z moci úřední ho nařídí stavební úřad –

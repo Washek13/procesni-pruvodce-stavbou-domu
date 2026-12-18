@@ -17,7 +17,7 @@ vystupy:
   - Posouzení alternativních systémů dodávek energie a doporučená opatření (součást protokolu)
   - Příloha žádosti o kolaudaci (§ 232 odst. 2 písm. h)
 zavisi_na:
-  - dokonceni-stavby
+  - dokumentace-skutecneho-provedeni
 zdroje:
   - nazev: Zákon č. 406/2000 Sb., o hospodaření energií – požadavky na novou budovu, PENB při kolaudaci
     url: https://e-sbirka.gov.cz/sb/2000/406

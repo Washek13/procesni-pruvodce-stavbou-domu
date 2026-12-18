@@ -20,8 +20,6 @@ vystupy:
   - Podaná žádost o povolení záměru (řízení je zahájeno dnem doručení žádosti úřadu)
   - "Zaplacený správní poplatek: 5 000 Kč za RD (položka 18 bod 1 písm. a) sazebníku), +5 000 Kč, je-li součástí povolení výjimka z požadavků na výstavbu (poznámka 2)"
 zavisi_na:
-  - dokumentace-pro-povoleni-stavby
-  - vyjadreni-spravcu-siti
   - zavazna-stanoviska-dotcenych-organu
   - souhlasy-ucastniku-rizeni
   - povoleni-nakladani-s-vodami

@@ -15,7 +15,7 @@ vystupy:
   - Protokol o kontrolní prohlídce (se skutkovými zjištěními) a zápis ve stavebním deníku
   - "Případně výzva k odstranění nedostatků se lhůtou nebo opatření k nápravě"
 zavisi_na:
-  - oznameni-zahajeni-stavby
+  - stavebni-denik
 zdroje:
   - nazev: Zákon č. 283/2021 Sb. – povinnost ohlašovat fáze výstavby a účastnit se prohlídky
     url: https://e-sbirka.gov.cz/sb/2021/283

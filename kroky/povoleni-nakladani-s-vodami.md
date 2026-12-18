@@ -24,7 +24,6 @@ vystupy:
   - Povolení záměru vodního díla (zpravidla jako součást souboru staveb s rodinným domem)
 zavisi_na:
   - dokumentace-pro-povoleni-stavby
-  - hydrogeologicky-pruzkum
 zdroje:
   - nazev: Zákon č. 254/2001 Sb., vodní zákon – povolení k nakládání s vodami, výjimky
     url: https://e-sbirka.gov.cz/sb/2001/254

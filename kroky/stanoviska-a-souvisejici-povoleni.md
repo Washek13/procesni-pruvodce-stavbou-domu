@@ -10,8 +10,8 @@ popis: >
   v řízeních podle SZ přestává být dotčeným orgánem. Vodní díla (studna, ČOV, vsakování) se řeší zvlášť.
 vstupy:
   - Podmínky z povolení stavby (výrok, podmínky dotčených orgánů z povolení)
-  - Doklady z revizí a zkoušek
-  - Smlouvy s distributory (elektřina, plyn, voda, kanalizace)
+  - Revizní zprávy a protokoly o zkouškách
+  - Přípojka elektřiny a elektroměr, případně plynovodní přípojka; smlouvy o připojení s distributory
   - Smlouva s oprávněnou osobou o odpadech ze stavby
 vystupy:
   - Vyjádření / závazná stanoviska / rozhodnutí dotčených orgánů (jen je-li vyžadováno, např. památkáři, vodoprávní úřad u vodních děl)

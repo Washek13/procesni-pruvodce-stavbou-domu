@@ -25,10 +25,7 @@ vystupy:
   - Podaná žádost o vydání kolaudačního rozhodnutí (zahájení kolaudačního řízení)
   - Zaplacený správní poplatek – 1 000 Kč (RD jako jednoduchá stavba) nebo 2 000 Kč (RD, který nesplňuje parametry jednoduché stavby); při podání na elektronickém formuláři sleva 20 %
 zavisi_na:
-  - revize-a-zkousky
   - penb
-  - zamereni-a-geometricky-plan
-  - dokumentace-skutecneho-provedeni
   - stanoviska-a-souvisejici-povoleni
   - voda-a-odpadni-vody
 zdroje:

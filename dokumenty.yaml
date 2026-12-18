@@ -197,7 +197,7 @@ dokumenty:
     vzory: [evidence nepodstatných odchylek, popis odchylek, seznam nepodstatných odchylek, odchylek od dokumentace pro povolení]
   doklady-vyrobku:
     nazev: Prohlášení o vlastnostech výrobků
-    vzory: [doklady o vlastnostech použitých výrobků, prohlášení o vlastnostech, doklady o výrobcích]
+    vzory: [doklady o vlastnostech použitých výrobků, prohlášení o vlastnostech /, doklady o výrobcích]
   doklady-odpady:
     nazev: Doklady o předání odpadů
     vzory: [doklady o předání odpadů, zajištění nakládání se stavebním odpadem]
@@ -208,23 +208,22 @@ dokumenty:
     vzory: [zpráva o výchozí revizi, doklady z revizí a zkoušek, vyhodnocení zkoušek a měření, revize, zkoušky dokončených částí]
   penb:
     nazev: PENB podle skutečného provedení
-    vzory: [PENB (protokol + grafické znázornění) pro skutečné provedení]
+    vzory: [PENB (protokol + grafické znázornění A4, průkaz energetické náročnosti budovy, PENB pro skutečné provedení]
   gp-budova:
     nazev: Geometrický plán pro vyznačení budovy
-    vzory: [číslo GP, geometrický plán]
+    vzory: [číslo GP, číslo geometrického plánu, geometrický plán]
   definicni-bod:
     nazev: Definiční bod a adresní místo
     vzory: [údaj o poloze definičního bodu]
   dtm-zaznam:
     nazev: Identifikátor záznamu v digitální technické mapě
-    vzory: [identifikátor DTM]
+    vzory: [identifikátor DTM, identifikátor záznamu]
   dsps:
     nazev: Dokumentace skutečného provedení
-    vzory: [DSPS, dokumentace s vyznačenými odchylkami, dokumentace pro povolení s vyznačením nepodstatných odchylek]
+    vzory: [DSPS, dokumentace s vyznačenými odchylkami, dokumentace s vyznačením odchylek, dokumentace pro povolení s vyznačením nepodstatných odchylek, dokumentace pro povolení stavby s vyznačením]
   doklady-pripojeni:
-    nazev: Doklady o připojení na sítě
-  doklady-voda:
-    nazev: Doklady k vodě a odpadním vodám pro kolaudaci
+    nazev: Doklady o splnění podmínek povolení
+    vzory: [doklady o připojení na sítě]
   zkusebni-provoz:
     nazev: Vyhodnocení zkušebního provozu
   smlouva-ai:
@@ -235,7 +234,7 @@ dokumenty:
     vzory: [posudek inspektora, posudek autorizovaného inspektora]
   zadost-o-kolaudaci:
     nazev: Žádost o kolaudační rozhodnutí
-    vzory: [podaná žádost o kolaudační rozhodnutí]
+    vzory: [podaná žádost o kolaudační rozhodnutí, žádost o vydání kolaudačního rozhodnutí]
   zaverecna-prohlidka:
     nazev: Protokol o závěrečné kontrolní prohlídce
   cislo-popisne:

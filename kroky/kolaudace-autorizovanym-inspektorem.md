@@ -2,6 +2,7 @@
 id: kolaudace-autorizovanym-inspektorem
 nazev: Kolaudace u autorizovaného inspektora (alternativa)
 faze: dokonceni
+volitelne: true
 popis: >
   Od 1. 12. 2026 může stavebník nebo vlastník požádat autorizovaného inspektora, aby místo
   stavebního úřadu vedl kolaudační řízení a vydal kolaudační rozhodnutí (ne „osvědčení“ –
@@ -9,17 +10,14 @@ popis: >
   postupuje podle § 230–235 se stejnými lhůtami. Druhá, starší varianta: inspektor vydá jen
   odborný posudek pro účely kolaudace a stavební úřad pak může upustit od prohlídky (§ 234 odst. 2).
 vstupy:
-  - Stejné součásti žádosti jako u stavebního úřadu (§ 232)
+  - Stejné součásti žádosti jako u stavebního úřadu (§ 232): dokumentace skutečného provedení, geometrický plán, revizní zprávy, PENB podle skutečného provedení, závazná stanoviska dotčených orgánů
   - Písemná smlouva s autorizovaným inspektorem o úplatě (§ 283 odst. 1)
   - Inspektor, který se na přípravě ani provádění stavby nepodílel (ani osoba jemu blízká – § 283 odst. 4)
 vystupy:
   - Kolaudační rozhodnutí vydané inspektorem (doručí ho i stavebnímu úřadu se žádostí a přílohami – § 283 odst. 3)
   - Nebo odborný posudek pro účely kolaudace (náležitosti § 284 odst. 1 a 2) k žádosti podané stavebnímu úřadu
 zavisi_na:
-  - revize-a-zkousky
   - penb
-  - zamereni-a-geometricky-plan
-  - dokumentace-skutecneho-provedeni
   - stanoviska-a-souvisejici-povoleni
   - voda-a-odpadni-vody
 zdroje:

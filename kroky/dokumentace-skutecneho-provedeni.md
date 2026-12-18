@@ -17,7 +17,6 @@ vystupy:
   - Archiv dokumentace u vlastníka (ověřená dokumentace, dokumentace pro provádění, dokumentace s odchylkami, rozhodnutí, doklady)
   - Pasport stavby jen tehdy, nedochovala-li se dokumentace nebo to nařídí stavební úřad (§ 245 odst. 3)
 zavisi_na:
-  - dokonceni-stavby
   - zamereni-a-geometricky-plan
 zdroje:
   - nazev: Zákon č. 283/2021 Sb. – změna záměru před dokončením, nepodstatné odchylky

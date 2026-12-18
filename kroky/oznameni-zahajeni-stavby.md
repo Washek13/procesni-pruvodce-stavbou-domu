@@ -8,7 +8,7 @@ popis: >
   nabytí právní moci povolení. Zahájením stavby v době platnosti povolení (2 roky od
   právní moci) se platnost povolení prodlužuje na 10 let.
 vstupy:
-  - Pravomocné povolení záměru, štítek a oznámení o ověření dokumentace pro povolení stavby (povoleni-zameru)
+  - Rozhodnutí o povolení záměru (pravomocné), štítek a oznámení o ověření dokumentace pro povolení stavby (povoleni-zameru)
   - Údaje o zhotoviteli (název, sídlo) nebo u svépomoci jméno stavbyvedoucího (stavbyvedouci-a-dozor)
   - Splněné podmínky povolení, které je nutné splnit před zahájením stavby
   - "Do 31. 12. 2026: dokumentace pro provádění stavby RD (provadeci-dokumentace); od 1. 1. 2027 u RD nepovinná"

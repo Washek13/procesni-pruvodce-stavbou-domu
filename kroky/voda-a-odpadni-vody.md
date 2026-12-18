@@ -11,7 +11,8 @@ popis: >
   (E) domovní ČOV s vypouštěním do povrchových vod, (F) domovní ČOV se vsakem do podzemních vod.
   Varianty – srážková voda: akumulace a využití, vsakování na pozemku, výpar, regulovaný odvod.
 vstupy:
-  - Zvolená varianta zásobování vodou a odkanalizování (z dokumentace pro povolení stavby)
+  - Volba varianty vody a odpadních vod (z dokumentace pro povolení stavby)
+  - Vodovodní přípojka nebo studna, kanalizační přípojka, jímka nebo domovní ČOV (pripojky-vody-a-kanalizace)
   - Povolení záměru (RD a vodní díla jako soubor staveb)
   - "B: povolení k odběru podzemní vody (vodoprávní úřad ORP)"
   - "E, F: povolení k vypouštění odpadních vod, nebo u ČOV do 50 EO s CE povolení záměru, které od 1. 1. 2027 vypouštění zahrnuje (§ 9 odst. 10 VZ)"
@@ -26,7 +27,6 @@ vystupy:
   - Doklady k žádosti o kolaudační rozhodnutí RD (§ 232 odst. 2 písm. d) a e) SZ)
 zavisi_na:
   - revize-a-zkousky
-  - povoleni-nakladani-s-vodami
 zdroje:
   - nazev: Zákon č. 254/2001 Sb., vodní zákon – povinnost zabezpečit vodu, odpadní a srážkové vody; podmínka povolení užívání
     url: https://e-sbirka.gov.cz/sb/2001/254
