@@ -2,6 +2,7 @@
 id: provadeci-dokumentace
 nazev: Dokumentace pro provádění stavby (DPS)
 faze: priprava
+volitelne: true
 popis: >
   Dokumentace pro provádění stavby (DPS) rozpracuje ověřenou dokumentaci pro povolení do
   podrobnosti potřebné pro stavbu: detaily, skladby, statiku, technická zařízení (TZB)
@@ -10,9 +11,9 @@ popis: >
   31. 12. 2026. Od 1. 1. 2027 tuto povinnost pro RD ruší novela č. 215/2026 Sb. Ke spolehlivé
   ceně a ke kontrole kvality ji ale v praxi potřebujete dál.
 vstupy:
-  - Dokumentace pro povolení stavby (ideálně ověřená v povolení) a podmínky povolení
+  - Dokumentace pro povolení stavby, případně již ověřená dokumentace a podmínky povolení
   - Smluvní rozsah projektových prací (vyber-projektanta)
-  - Výsledky průzkumů (geologie, radon, hydrogeologie), PENB z projektu
+  - Zpráva o inženýrskogeologickém průzkumu, radonový index, případně hydrogeologický posudek; projektový PENB
   - Rozhodnutí stavebníka o standardu (okna, podlahy, TZB, povrchy)
 vystupy:
   - "DPS podle přílohy č. 9 vyhl. 131/2024 Sb. jako vodítko: A průvodní list, B souhrnná technická zpráva, C situační výkresy, D dokumentace objektů (D.1 architektonicko-stavební, D.2 technika prostředí staveb, D.3 stavebně konstrukční, D.4 požárně bezpečnostní řešení), dokladová část"

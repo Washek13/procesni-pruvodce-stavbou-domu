@@ -13,9 +13,9 @@ popis: >
   31. 12. 2027) se podle ní dál postupuje.
 vstupy:
   - Odsouhlasená studie (architektonicka-studie)
-  - Zaměření pozemku, geologický a radonový průzkum, případně hydrogeologický průzkum
-  - Vyjádření vlastníků technické infrastruktury (smlouvy o připojení pro DPP povinné nejsou, ale jejich technické podmínky se do projektu promítají)
-  - Energetické hodnocení / projektový PENB
+  - Polohopisné a výškopisné zaměření pozemku, zpráva o inženýrskogeologickém průzkumu, protokol o stanovení radonového indexu pozemku, případně hydrogeologický posudek
+  - Vyjádření vlastníků technické infrastruktury, případně smlouvy o připojení (pro DPP nejsou povinné, ale jejich technické podmínky se do projektu promítají)
+  - Projektový PENB (energetické hodnocení)
   - Souhlas vlastníka pozemku (není-li stavebník vlastníkem)
   - Případně předběžná informace stavebního úřadu nebo dotčeného orgánu (predbezna-informace)
 vystupy:
@@ -25,8 +25,6 @@ vystupy:
   - Dokumentace vložená do evidence elektronických dokumentací (EED)
   - Podklad pro žádosti o vyjádření a závazná stanoviska dotčených orgánů (řeší fáze povoleni)
 zavisi_na:
-  - architektonicka-studie
-  - zamereni-pozemku
   - geologicky-a-radonovy-pruzkum
   - vyjadreni-spravcu-siti
   - energeticke-hodnoceni-v-projektu

@@ -10,10 +10,10 @@ popis: >
   sítí, energetické hodnocení i dokumentace pro povolení stavby. Po odsouhlasení studie by
   se koncept už neměl zásadně měnit.
 vstupy:
-  - Zadání a regulativy ÚP, případně regulačního plánu nebo územní studie (zamer-a-zadani)
+  - Zadání stavby (stavební program) a regulativy ÚP, případně regulačního plánu nebo územní studie (zamer-a-zadani)
   - Smlouva s projektantem (vyber-projektanta)
   - Polohopisné a výškopisné zaměření pozemku (zamereni-pozemku)
-  - Výsledky geologického a radonového průzkumu, jsou-li již k dispozici
+  - Případně zpráva o inženýrskogeologickém průzkumu a radonový index, jsou-li již k dispozici
   - Údaje z digitální technické mapy kraje (sítě, ochranná pásma) – projektant má na ně nárok
 vystupy:
   - Odsouhlasená studie (situace osazení, půdorysy, řezy, pohledy, vizualizace)

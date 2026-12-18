@@ -62,7 +62,7 @@ dokumenty:
     vzory: [pozemek zapsaný na kupujícího, pozemek (po koupi), pozemek (vlastnictví, právo k pozemku, doklad o právu k pozemku]
   volba-varianty-vody:
     nazev: Volba varianty vody a odpadních vod
-    vzory: [zvolená varianta zásobování vodou, rozhodnutí o variantě likvidace odpadních vod, zvolená varianta:]
+    vzory: [volba varianty vody, zvolená varianta zásobování vodou, rozhodnutí o variantě likvidace odpadních vod, zvolená varianta:]
 
   # ------------------------------------------------------------------ 2. Příprava
   zadani-stavby:

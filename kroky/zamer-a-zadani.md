@@ -16,7 +16,7 @@ vstupy:
 vystupy:
   - Písemné zadání (stavební program) – plochy, dispozice, standard, rozpočet, termíny
   - Ověření souladu záměru s územně plánovací dokumentací (regulativy plochy)
-  - Předběžná informace stavebního úřadu nebo dotčeného orgánu (je-li vyžádána)
+  - Případně dotazy pro předběžnou informaci stavebního úřadu (krok predbezna-informace)
   - Rozhodnutí o způsobu realizace (individuální projekt / typový dům / dům na klíč; dodavatel / svépomoc)
 zavisi_na:
   - koupe-pozemku

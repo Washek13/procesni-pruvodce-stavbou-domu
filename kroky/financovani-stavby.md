@@ -10,15 +10,14 @@ vstupy:
   - Záměr a zadání stavby (velikost, standard, rozpočet)
   - Rozpočet stavby včetně rezervy
   - Doklady o příjmech a závazcích, výpis z katastru (pozemek jako zástava), znalecký odhad
-  - Pravomocné stavební povolení nebo jeho očekávaný termín (banka je potřebuje nejpozději k čerpání)
-  - Dokumentace, harmonogram prací, smlouva o dílo nebo nabídka zhotovitele
+  - Rozhodnutí o povolení záměru nebo jeho očekávaný termín (banka je potřebuje nejpozději k čerpání)
+  - Rozpočet stavby, harmonogram prací, vybraný zhotovitel a jeho nabídka (vyber-zhotovitele)
 vystupy:
   - Schválená a podepsaná úvěrová smlouva (limit, doba čerpání, zástava)
   - Plán čerpání vlastních a cizích zdrojů v čase
-  - Podklady pro výběr zhotovitele (rozpočet financování) a smlouvu o dílo
+  - Podklady pro smlouvu o dílo (podmínky čerpání, platební kalendář)
 zavisi_na:
-  - zamer-a-zadani
-  - rozpocet-stavby
+  - vyber-zhotovitele
 zdroje:
   - nazev: "ČNB – záznam z jednání bankovní rady o finanční stabilitě 4. 6. 2026 (LTV 80 %/90 % ponecháno, DTI a DSTI zůstávají deaktivované)"
     url: https://www.cnb.cz/cs/financni-stabilita/rozhodnuti-bankovni-rady-cnb/Rozhodnuti-bankovni-rady-CNB-v-oblasti-financni-stability-1780578000000/?tab=record

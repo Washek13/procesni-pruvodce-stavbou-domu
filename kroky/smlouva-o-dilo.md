@@ -10,15 +10,14 @@ popis: >
   sladěné s čerpáním úvěru, zádržné, zajištění, převzetí stavby a odpovědnost za vady.
 vstupy:
   - Vybraný zhotovitel a jeho nabídka (vyber-zhotovitele)
-  - DPS a oceněný výkaz výměr / rozpočet
-  - Povolení stavby (nebo odkládací podmínka jeho vydání)
-  - Úvěrová smlouva / příslib a podmínky čerpání (financovani-stavby)
+  - Dokumentace pro provádění stavby (je-li) nebo dokumentace pro povolení stavby, rozpočet stavby (oceněný výkaz výměr)
+  - Rozhodnutí o povolení záměru (nebo odkládací podmínka jeho vydání)
+  - Úvěrová smlouva na stavbu a podmínky čerpání (financovani-stavby)
 vystupy:
   - Podepsaná smlouva o dílo s přílohami (dokumentace, rozpočet, harmonogram, platební kalendář)
   - Zajištění (bankovní záruka, zádržné, pojištění zhotovitele)
   - Údaje pro oznámení zahájení stavby (zhotovitel, stavbyvedoucí) stavebnímu úřadu
 zavisi_na:
-  - vyber-zhotovitele
   - financovani-stavby
 zdroje:
   - nazev: "Zákon č. 89/2012 Sb., občanský zákoník – smlouva o dílo (základní ustanovení, cena, předání, vady)"

@@ -12,14 +12,13 @@ vstupy:
   - Dokumentace pro provádění stavby a výkaz výměr (provadeci-dokumentace; od 2027 u RD není dokumentace pro provádění stavby povinná, výkaz výměr si nechte zpracovat i tak)
   - Rozpočet stavby (rozpocet-stavby)
   - Povolení stavby nebo předpokládaný termín jeho vydání (fáze povoleni)
-  - Požadavky banky na rozpočet a harmonogram čerpání (financovani-stavby)
+  - Případně požadavky banky na rozpočet a harmonogram čerpání (z předběžného jednání o úvěru)
 vystupy:
   - Zvolená varianta realizace
   - Porovnání nabídek nad stejným výkazem výměr (cena, termín, záruky, reference)
   - Vybraný zhotovitel (nebo seznam dílčích dodavatelů) a stavbyvedoucí
   - Návrh smlouvy o dílo k vyjednání (smlouva-o-dilo)
 zavisi_na:
-  - provadeci-dokumentace
   - rozpocet-stavby
 zdroje:
   - nazev: "Zákon č. 283/2021 Sb. – provádění staveb stavebním podnikatelem se stavbyvedoucím; svépomoc (znění do 31. 12. 2026 i od 1. 1. 2027)"

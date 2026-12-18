@@ -9,10 +9,10 @@ popis: >
   dovolí, a vypracuje posudek/vyjádření pro vodoprávní úřad a projektanta.
 vstupy:
   - Architektonická studie (poloha domu, zpevněných ploch, předpokládaný počet osob, plocha střech)
-  - Zvolená varianta: studna, vsak dešťové vody, ČOV se vsakem
-  - Výsledky inženýrskogeologického průzkumu, pokud už existují
+  - "Volba varianty vody a odpadních vod: studna, vsak dešťové vody, ČOV se vsakem"
+  - Případně zpráva o inženýrskogeologickém průzkumu (pokud už existuje)
 vystupy:
-  - Hydrogeologický posudek (podle varianty: využitelnost zdroje vody, vsakovací poměry, vliv vypouštění na podzemní vodu)
+  - "Hydrogeologický posudek (podle varianty: využitelnost zdroje vody, vsakovací poměry, vliv vypouštění na podzemní vodu)"
   - Výsledky vsakovací zkoušky (koeficient filtrace) pro návrh vsaku
   - Podklad pro žádost o povolení k nakládání s vodami (podává se vodoprávnímu úřadu, řeší fáze povolení)
 zavisi_na:

@@ -7,7 +7,8 @@ popis: >
   (pro první úvahu o financování) po položkový rozpočet z dokumentace pro povolení stavby.
   Rozpočet je podkladem pro banku, výběr zhotovitele a smlouvu o dílo; vždy se do něj zahrnuje rezerva.
 vstupy:
-  - Dokumentace pro povolení stavby (výkaz výměr, technická zpráva, standard provedení)
+  - Dokumentace pro povolení stavby (technická zpráva, standard provedení)
+  - Případně položkový výkaz výměr z dokumentace pro provádění stavby (provadeci-dokumentace)
   - Orientační obestavěný prostor a zastavěná/podlahová plocha z architektonické studie
   - Seznam nákladů mimo vlastní dům (přípojky, studna/ČOV, oplocení, terénní a zahradní úpravy, vybavení)
   - Ceníky nebo cenové ukazatele (ÚRS, ČSÚ, nabídky firem)
@@ -17,6 +18,7 @@ vystupy:
   - Rezerva a harmonogram nákladů (průběh čerpání peněz v čase)
 zavisi_na:
   - dokumentace-pro-povoleni-stavby
+  - provadeci-dokumentace
 zdroje:
   - nazev: "Vyhláška č. 131/2024 Sb., o dokumentaci staveb – položkový výkaz výměr je součástí dokumentace pro provádění stavby RD (příloha č. 9, § 7 odst. 2); zrušena novelou 215/2026 Sb. (čl. LXXXIV bod 9), do nového nařízení vlády se podle ní postupuje"
     url: https://e-sbirka.gov.cz/sb/2024/131
