@@ -29,8 +29,10 @@ Kroky jsou seřazené po fázích a v nich v pořadí, v jakém na sebe navazuj�
   - [ ] Získat: **Výsledek ověření územního plánu** – Stavebník sám z územního plánu (geoportál, web obce, pořizovatel); nejjistější je písemná předběžná informace stavebního úřadu nebo od 1. 1. 2027 pořizovatele ÚP (§ 174)
   - [ ] Získat: **Předběžná informace stavebního úřadu** – Stavební úřad, dotčený orgán, od 1. 1. 2027 i pořizovatel územního plánu (§ 174 SZ)
 - [ ] **[Dělení nebo scelení pozemků (volitelné)](../kroky/deleni-sceleni-pozemku.md)** – *volitelné*, obvykle 2 měs.
-  - [ ] Získat: **Geometrický plán pro vyznačení budovy** – Autorizovaný zeměměřický inženýr vyhotoví, katastrální úřad potvrdí
+  - [ ] Získat: **Geometrický plán pro rozdělení pozemku** – Zeměměřický inženýr (geodet) vyhotoví a ověří, katastrální úřad potvrdí (§ 85 vyhl. 357/2013 Sb.)
+  - [ ] Získat: **Povolení dělení nebo scelení pozemků** – Do 31. 12. 2026 stavební úřad (nestavební záměr, § 216–217 SZ); od 1. 1. 2027 se nevydává
   - [ ] Získat: **Kupní smlouva** – Prodávající a kupující (smluvní strany), zpravidla s advokátem nebo notářem
+  - [ ] Získat: **Geometrický plán pro vyznačení budovy** – Autorizovaný zeměměřický inženýr vyhotoví, katastrální úřad potvrdí
   - [ ] Získat: **Návrh na vklad** – Kupující (účastník) podává katastrálnímu úřadu; poplatek 2 000 Kč (položka 120 sazebníku)
 - [ ] **[Orientační prověrka rizik a omezení pozemku](../kroky/proverka-rizik-pozemku.md)** – obvykle 7 dnů
   - Mít připraveno: Užší výběr pozemků; Výsledek ověření územního plánu
@@ -43,7 +45,7 @@ Kroky jsou seřazené po fázích a v nich v pořadí, v jakém na sebe navazuj�
   - [ ] Získat: **Úvěrová smlouva na koupi pozemku** – Banka a stavebník (smluvní strany); zástavní smlouva k pozemku samostatně
   - [ ] Získat: **Návrh na vklad** – Kupující (účastník) podává katastrálnímu úřadu; poplatek 2 000 Kč (položka 120 sazebníku)
 - [ ] **[Kupní smlouva a úschova kupní ceny](../kroky/kupni-smlouva.md)** – obvykle 21 dnů, poplatky 100 Kč – 1 000 Kč
-  - Mít připraveno: Seznam omezení a rizik; Úvěrová smlouva na koupi pozemku; Geometrický plán pro rozdělení pozemku
+  - Mít připraveno: Seznam omezení a rizik; Úvěrová smlouva na koupi pozemku; Rezervační smlouva; Geometrický plán pro rozdělení pozemku
   - [ ] Získat: **Kupní smlouva** – Prodávající a kupující (smluvní strany), zpravidla s advokátem nebo notářem
   - [ ] Získat: **Návrh na vklad** – Kupující (účastník) podává katastrálnímu úřadu; poplatek 2 000 Kč (položka 120 sazebníku)
 - [ ] **[Vklad do katastru – nabytí vlastnictví pozemku](../kroky/koupe-pozemku.md)** – obvykle 30 dnů, poplatky 2 000 Kč
@@ -129,14 +131,14 @@ Kroky jsou seřazené po fázích a v nich v pořadí, v jakém na sebe navazuj�
   - [ ] Získat: **Závazná stanoviska dotčených orgánů** – Dotčené orgány (např. obecní úřad ORP – JES, HZS kraje, KHS, silniční správní úřad, památková péče)
   - [ ] Získat: **Rozhodnutí o povolení záměru** – Stavební úřad (od 1. 1. 2028 územní pracoviště úřadu rozvoje území kraje)
 - [ ] **[Podání žádosti o povolení stavby](../kroky/zadost-o-povoleni-stavby.md)** – obvykle 3 dny, poplatky 5 000 Kč
-  - Mít připraveno: Dokumentace pro povolení stavby; Vyjádření vlastníků technické infrastruktury; Výsledek ověření územního plánu; Povolení k nakládání s vodami
+  - Mít připraveno: Dokumentace pro povolení stavby; Vyjádření vlastníků technické infrastruktury; Souhlasy účastníků řízení; Výsledek ověření územního plánu; Povolení k nakládání s vodami
   - [ ] Získat: **Žádost o povolení záměru** – Stavebník (nebo projektant na základě plné moci); podává se na formuláři, od 1. 1. 2027 elektronicky přes Portál stavebníka
 - [ ] **[Řízení o povolení stavby (vyrozumění, námitky, posouzení)](../kroky/povolovaci-rizeni.md)** – obvykle 30 dnů
   - Mít připraveno: Žádost o povolení záměru
   - [ ] Získat: **Podklady pro rozhodnutí** – Stavební úřad (vyrozumění o zahájení řízení, vypořádání námitek); námitky podávají účastníci
   - [ ] Získat: **Výsledek ověření územního plánu** – Stavebník sám z územního plánu (geoportál, web obce, pořizovatel); nejjistější je písemná předběžná informace stavebního úřadu nebo od 1. 1. 2027 pořizovatele ÚP (§ 174)
 - [ ] **[Rozhodnutí o povolení stavby a nabytí právní moci](../kroky/povoleni-zameru.md)** – obvykle 20 dnů
-  - Mít připraveno: Podklady pro rozhodnutí
+  - Mít připraveno: Podklady pro rozhodnutí; Souhlasy účastníků řízení
   - [ ] Získat: **Rozhodnutí o povolení záměru** – Stavební úřad (od 1. 1. 2028 územní pracoviště úřadu rozvoje území kraje)
   - [ ] Získat: **Ověřená dokumentace pro povolení stavby** – Stavební úřad (oznámení o ověření dokumentace po právní moci povolení, uložení v EED)
   - [ ] Získat: **Štítek o povolení stavby** – Stavební úřad (zasílá po právní moci spolu s oznámením o ověření dokumentace, § 197 odst. 3)
@@ -246,7 +248,7 @@ Kroky jsou seřazené po fázích a v nich v pořadí, v jakém na sebe navazuj�
   - [ ] Získat: **Žádost o kolaudační rozhodnutí** – Stavebník nebo vlastník stavby (podává stavebnímu úřadu nebo od 1. 12. 2026 autorizovanému inspektorovi)
 - [ ] **[Závěrečná kontrolní prohlídka](../kroky/zaverecna-kontrolni-prohlidka.md)** – obvykle 15 dnů
   - Mít připraveno: Žádost o kolaudační rozhodnutí; Dokončená stavba; Odborný posudek autorizovaného inspektora
-  - [ ] Výsledek: Provedená prohlídka – datum a výsledek se uvádějí ve výroku kolaudačního rozhodnutí (§ 235 odst. 2 písm. e)
+  - [ ] Získat: **Protokol o závěrečné kontrolní prohlídce** – Stavební úřad nebo autorizovaný inspektor
 - [ ] **[Vydání kolaudačního rozhodnutí](../kroky/kolaudacni-rozhodnuti.md)** – obvykle 15 dnů
   - Mít připraveno: Výsledek ověření územního plánu
   - [ ] Získat: **Kolaudační rozhodnutí** – Stavební úřad (od 1. 1. 2028 územní pracoviště úřadu rozvoje území kraje) nebo autorizovaný inspektor
