@@ -43,6 +43,9 @@ zdroje:
     url: https://e-sbirka.gov.cz/sb/1997/22
     paragraf: ""
 planovane_zmeny:
+  - popis: "Novela 215/2026 Sb. ruší vyhlášku č. 146/2024 Sb. od 1. 1. 2027 (čl. LXXXIV); do vydání nového nařízení vlády, nejdéle do 31. 12. 2027, se podle ní dál postupuje (čl. II bod 53). Po vydání nařízení vlády odkaz aktualizovat."
+    ucinnost: "2027-01-01"
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: "Novela 215/2026 Sb. upravuje § 224: nepodstatné odchylky jsou ty, kdy se nemění půdorysný ani výškový rozsah, mechanická odolnost a stabilita, účel užívání a požární bezpečnost (nově i „jiné nepodstatné změny“); stavební úřad posuzuje změnu jen v rozsahu požadované změny."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2021/283

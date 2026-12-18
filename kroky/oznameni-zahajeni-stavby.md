@@ -37,6 +37,9 @@ zdroje:
     url: https://e-sbirka.gov.cz/sb/2006/309
     paragraf: "§ 15 odst. 1"
 planovane_zmeny:
+  - popis: "Novela 215/2026 Sb. ruší vyhlášku č. 149/2024 Sb. od 1. 1. 2027 (čl. LXXXIV); do vydání nového nařízení vlády, nejdéle do 31. 12. 2027, se podle ní dál postupuje (čl. II bod 53). Po vydání nařízení vlády odkaz aktualizovat."
+    ucinnost: "2027-01-01"
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: "Od 1. 1. 2027 stavební zákon u RD nevyžaduje před zahájením stavby dokumentaci pro provádění stavby; povinná je jen u bytových domů z přílohy č. 2 odst. 1 písm. b), vyhrazených a ostatních staveb (nové znění § 160 odst. 2 písm. a). Souhlas HZS ke změnám DPS s vlivem na požární bezpečnost (písm. b)."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2021/283

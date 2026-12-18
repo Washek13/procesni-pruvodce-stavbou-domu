@@ -26,6 +26,10 @@ zdroje:
   - nazev: Vyhláška č. 149/2024 Sb. – rozsah kontrolní prohlídky
     url: https://e-sbirka.gov.cz/sb/2024/149
     paragraf: "§ 19"
+planovane_zmeny:
+  - popis: "Novela 215/2026 Sb. ruší vyhlášku č. 149/2024 Sb. od 1. 1. 2027 (čl. LXXXIV); do vydání nového nařízení vlády, nejdéle do 31. 12. 2027, se podle ní dál postupuje (čl. II bod 53). Po vydání nařízení vlády odkaz aktualizovat."
+    ucinnost: "2027-01-01"
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
 stav: rozpracovano
 ---
 
