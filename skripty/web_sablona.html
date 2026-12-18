@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Procesní průvodce stavbou rodinného domu</title>
+<!-- Soubor je generovaný skriptem skripty/generuj_web.py ze šablony skripty/web_sablona.html. Needitujte ručně. -->
+<style>
+:root {
+  --bg: #f6f7f9; --panel: #fff; --text: #1d2430; --muted: #5d6675; --line: #d9dde4;
+  --edge: #b7bec9; --anc: #2563eb; --desc: #d9480f; --sel: #111827; --ok: #2f9e44;
+  --f-pozemek: #2b8a3e; --f-priprava: #1971c2; --f-povoleni: #9c36b5; --f-realizace: #e67700; --f-dokonceni: #c92a2a;
+  --nw: 200px; --nh: 66px;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--text); background: var(--bg); display: flex; flex-direction: column; }
+a { color: #1c5fc8; }
+header { background: var(--panel); border-bottom: 1px solid var(--line); padding: 10px 16px; display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; z-index: 3; }
+header h1 { font-size: 17px; margin: 0; white-space: nowrap; }
+header .souhrn { color: var(--muted); font-size: 13px; }
+.ovladani { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin-left: auto; }
+.ovladani label { display: inline-flex; gap: 5px; align-items: center; cursor: pointer; white-space: nowrap; }
+input[type=search], select { font: inherit; padding: 4px 8px; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+input[type=search] { width: 210px; }
+.zoom { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.zoom button { font: inherit; border: 0; background: #fff; padding: 4px 9px; cursor: pointer; }
+.zoom button + button { border-left: 1px solid var(--line); }
+.zoom button:hover { background: #eef1f5; }
+.legenda { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: var(--muted); padding: 6px 16px; background: var(--panel); border-bottom: 1px solid var(--line); }
+.legenda span { display: inline-flex; align-items: center; gap: 5px; }
+.legenda i { display: inline-block; width: 14px; height: 10px; border-radius: 3px; border: 2px solid; }
+main { flex: 1; display: flex; min-height: 0; position: relative; }
+#pohled { flex: 1; overflow: auto; position: relative; cursor: grab; }
+#pohled.tazeni { cursor: grabbing; user-select: none; }
+#obal { position: relative; }
+#platno { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+#hrany { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; }
+.pas { position: absolute; left: 0; border-top: 1px solid var(--line); }
+.pas:nth-child(even) { background: rgba(0,0,0,.018); }
+.pas h2 { position: sticky; left: 0; display: inline-block; margin: 0; padding: 8px 16px 0; font-size: 14px; font-weight: 650; letter-spacing: .2px; }
+.pas h2 small { font-weight: 400; color: var(--muted); margin-left: 6px; }
+.uzel { position: absolute; width: var(--nw); height: var(--nh); background: #fff; border: 1.5px solid #c5cbd5; border-left: 5px solid var(--fc, #888); border-radius: 7px; padding: 5px 8px 5px 8px; cursor: pointer; font-size: 12.5px; line-height: 1.3; box-shadow: 0 1px 2px rgba(0,0,0,.06); transition: opacity .15s, box-shadow .15s, transform .15s; display: flex; flex-direction: column; justify-content: center; }
+.uzel .n { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.uzel:hover { box-shadow: 0 2px 8px rgba(0,0,0,.18); z-index: 2; }
+.uzel:focus-visible { outline: 3px solid #74a7f5; outline-offset: 2px; }
+.uzel.volitelny { border-style: dashed; border-left-style: solid; }
+.uzel .stitky { position: absolute; top: -9px; right: 6px; display: flex; gap: 4px; }
+.stitek { font-size: 10.5px; line-height: 1; padding: 3px 5px; border-radius: 4px; background: #eef1f5; color: var(--muted); border: 1px solid var(--line); white-space: nowrap; }
+.stitek.ok { background: #e6f4ea; color: #1e6b30; border-color: #b6dfc0; }
+.stitek.vol { background: #fff7e6; color: #8a5a00; border-color: #f2d79b; }
+.stitek.zmena { background: #f1ecfb; color: #5f3dc4; border-color: #d4c7f2; }
+.uzel.chybi { background: #f3f4f6; color: #8b929e; border: 1.5px dashed #b7bec9; border-left: 5px dashed #b7bec9; cursor: default; }
+.uzel.ztlumeny { opacity: .22; }
+.uzel.odfiltrovany { opacity: .12; }
+.uzel.vybrany { border-color: var(--sel); box-shadow: 0 0 0 3px rgba(17,24,39,.25), 0 4px 14px rgba(0,0,0,.2); z-index: 2; }
+.uzel.predchudce { border-color: var(--anc); box-shadow: 0 0 0 2px rgba(37,99,235,.18); }
+.uzel.naslednik { border-color: var(--desc); box-shadow: 0 0 0 2px rgba(217,72,15,.18); }
+.uzel.primy.predchudce { background: #eef4ff; }
+.uzel.primy.naslednik { background: #fff3ec; }
+.uzel.shoda { box-shadow: 0 0 0 3px #ffd43b; }
+path.hrana { fill: none; stroke: var(--edge); stroke-width: 1.4; opacity: .75; transition: opacity .15s; }
+path.hrana.mezi { stroke-dasharray: 4 3; opacity: .45; }
+path.hrana.chybi { stroke-dasharray: 2 3; }
+path.hrana.ztlumena { opacity: .07; }
+path.hrana.anc { stroke: var(--anc); stroke-width: 1.5; opacity: .45; stroke-dasharray: none; }
+path.hrana.desc { stroke: var(--desc); stroke-width: 1.5; opacity: .45; stroke-dasharray: none; }
+path.hrana.prima { stroke-width: 2.6; opacity: .95; }
+aside { width: min(460px, 42vw); border-left: 1px solid var(--line); background: var(--panel); overflow-y: auto; padding: 14px 18px 30px; display: none; z-index: 3; }
+aside.otevreny { display: block; }
+aside .hlavicka { display: flex; gap: 10px; align-items: flex-start; }
+aside h2 { font-size: 18px; margin: 0 0 4px; flex: 1; line-height: 1.3; }
+aside .zavrit { font: inherit; font-size: 20px; line-height: 1; border: 0; background: none; cursor: pointer; color: var(--muted); padding: 2px 6px; }
+aside .meta { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 10px; align-items: center; }
+aside .meta .faze { color: #fff; background: var(--fc); border-color: transparent; }
+aside h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .5px; color: var(--muted); margin: 18px 0 6px; border-bottom: 1px solid var(--line); padding-bottom: 3px; }
+aside ul { margin: 0; padding-left: 20px; }
+aside li { margin: 2px 0; }
+aside .popis { font-size: 14.5px; }
+aside a.krok { color: inherit; text-decoration: none; border-bottom: 1px dotted currentColor; cursor: pointer; }
+aside a.krok:hover { color: #1c5fc8; }
+aside ul.vazby li::marker { color: var(--fc); }
+aside .zdroj small, aside .zmena small { color: var(--muted); }
+aside .zmena { border-left: 3px solid #b197fc; padding: 4px 10px; margin: 6px 0; background: #f8f5ff; border-radius: 0 6px 6px 0; }
+aside .zmena.platna { border-left-color: #94d3a2; background: #f3faf5; }
+aside .telo h2, aside .telo h3, aside .telo h4 { font-size: 15px; text-transform: none; letter-spacing: 0; color: var(--text); border: 0; margin: 16px 0 4px; }
+aside .telo table { border-collapse: collapse; font-size: 13px; margin: 6px 0; width: 100%; }
+aside .telo th, aside .telo td { border: 1px solid var(--line); padding: 4px 6px; vertical-align: top; text-align: left; }
+aside .telo th { background: #f3f5f8; }
+aside .telo code { background: #f1f3f5; padding: 0 3px; border-radius: 3px; font-size: 12.5px; }
+aside .telo blockquote { margin: 6px 0; padding: 2px 10px; border-left: 3px solid var(--line); color: var(--muted); }
+aside .paticka { margin-top: 22px; font-size: 12.5px; color: var(--muted); }
+.prazdne { color: var(--muted); font-style: italic; }
+@media (max-width: 760px) {
+  aside { position: absolute; inset: 0; width: auto; }
+  input[type=search] { width: 150px; }
+  .ovladani { margin-left: 0; }
+}
+@media print { header .ovladani, .legenda { display: none; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Procesní průvodce stavbou rodinného domu</h1>
+  <span class="souhrn" id="souhrn"></span>
+  <div class="ovladani">
+    <input type="search" id="hledat" placeholder="Hledat krok…" aria-label="Hledat krok">
+    <label><input type="checkbox" id="volitelne" checked> volitelné větve</label>
+    <label>stav <select id="stav" aria-label="Stav ověření">
+      <option value="">vše</option>
+      <option value="overeno">ověřené</option>
+      <option value="rozpracovano">rozpracované</option>
+    </select></label>
+    <span class="zoom" role="group" aria-label="Přiblížení">
+      <button id="oddalit" title="Oddálit">−</button>
+      <button id="prizpusobit" title="Přizpůsobit šířce okna">⤢</button>
+      <button id="priblizit" title="Přiblížit">+</button>
+    </span>
+  </div>
+</header>
+<div class="legenda" id="legenda">
+  <span><i style="border-color:var(--anc);background:#eef4ff"></i>předchůdci vybraného kroku</span>
+  <span><i style="border-color:var(--desc);background:#fff3ec"></i>následníci</span>
+  <span><i style="border-color:#c5cbd5;border-style:dashed"></i>volitelná větev</span>
+  <span><i style="border-color:#b7bec9;border-style:dashed;background:#f3f4f6"></i>krok zatím chybí</span>
+  <span><b class="stitek ok">ověřeno</b> ověřeno v primárních zdrojích</span>
+  <span><b class="stitek zmena">změna</b> plánovaná změna předpisů</span>
+  <span>Klikněte na krok pro detail. Tažením myší posunete diagram, Ctrl + kolečko přibližuje.</span>
+</div>
+<main>
+  <div id="pohled"><div id="obal"><div id="platno"><svg id="hrany" xmlns="http://www.w3.org/2000/svg"></svg></div></div></div>
+  <aside id="detail" aria-live="polite"></aside>
+</main>
+<script>
+"use strict";
+const DATA = /*__DATA__*/null;
+
+const NW = 200, NH = 66, GX = 52, GY = 20, PAD_X = 22, HLAVICKA = 40, PAD_Y = 20;
+const $ = (s) => document.querySelector(s);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+
+const KROKY = new Map(DATA.kroky.map((k) => [k.id, k]));
+const FAZE = DATA.faze.slice();
+for (const k of DATA.kroky) if (!FAZE.some((f) => f.id === k.faze)) FAZE.push({ id: k.faze, nazev: k.faze });
+const NAZEV_FAZE = new Map(FAZE.map((f) => [f.id, f.nazev]));
+const barvaFaze = (f) => `var(--f-${f}, #868e96)`;
+
+// Následníci (odvozené z zavisi_na) a zástupné uzly pro chybějící kroky.
+const NASLEDNICI = new Map();
+const CHYBI = new Map();
+for (const k of DATA.kroky) {
+  for (const d of k.zavisi_na) {
+    if (!NASLEDNICI.has(d)) NASLEDNICI.set(d, []);
+    NASLEDNICI.get(d).push(k.id);
+    if (!KROKY.has(d) && !CHYBI.has(d)) CHYBI.set(d, { id: d, nazev: d, kratky: d, faze: k.faze, zavisi_na: [], chybi: true });
+  }
+}
+const uzelDat = (id) => KROKY.get(id) || CHYBI.get(id);
+
+const stavUI = { volitelne: true, stav: "", hledat: "", vybrany: null, zoom: 1 };
+
+// ---------- Markdown a vkládání textu ----------
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const bezpecnaUrl = (u) => /^(https?:\/\/|#|\.{0,2}\/)/i.test(u.trim()) ? u.trim() : null;
+const ID_VZOR = new RegExp("(^|[^\\w-])(" + [...KROKY.keys()].sort((a, b) => b.length - a.length).map((i) => i.replace(/[-]/g, "\\-")).join("|") + ")(?![\\w-])", "g");
+
+function inline(text) {
+  const ulozene = [];
+  const uloz = (html) => "\u0000" + (ulozene.push(html) - 1) + "\u0000";
+  let s = String(text);
+  s = s.replace(/`([^`]+)`/g, (_, c) => uloz("<code>" + esc(c) + "</code>"));
+  s = s.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, t, u) => {
+    const url = bezpecnaUrl(u);
+    return url ? uloz(`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(t)}</a>`) : m;
+  });
+  s = s.replace(/https?:\/\/[^\s<>()]+[^\s<>().,;:!?]/g, (u) => uloz(`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a>`));
+  s = esc(s);
+  s = s.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+  s = s.replace(/(^|[\s(])\*([^*\s][^*]*)\*/g, "$1<em>$2</em>");
+  s = s.replace(ID_VZOR, (m, pred, id) => `${pred}<a class="krok" data-krok="${id}" title="${esc(KROKY.get(id).nazev)}">${id}</a>`);
+  return s.replace(/\u0000(\d+)\u0000/g, (_, i) => ulozene[+i]);
+}
+
+function markdown(src) {
+  const radky = String(src).replace(/\r/g, "").split("\n");
+  const out = [];
+  let i = 0;
+  const bunky = (r) => r.trim().replace(/^\||\|$/g, "").split("|").map((c) => c.trim());
+  while (i < radky.length) {
+    const r = radky[i];
+    if (!r.trim()) { i++; continue; }
+    let m;
+    if ((m = r.match(/^(#{1,6})\s+(.*)$/))) {
+      const u = Math.min(m[1].length + 1, 4);
+      out.push(`<h${u}>${inline(m[2])}</h${u}>`); i++; continue;
+    }
+    if (/^\s*\|/.test(r)) {
+      const tab = [];
+      while (i < radky.length && /^\s*\|/.test(radky[i])) tab.push(radky[i++]);
+      let html = "<table>";
+      let tel = tab;
+      if (tab.length > 1 && /^\s*\|?[\s:|-]+\|?\s*$/.test(tab[1])) {
+        html += "<thead><tr>" + bunky(tab[0]).map((c) => `<th>${inline(c)}</th>`).join("") + "</tr></thead>";
+        tel = tab.slice(2);
+      }
+      html += "<tbody>" + tel.map((t) => "<tr>" + bunky(t).map((c) => `<td>${inline(c)}</td>`).join("") + "</tr>").join("") + "</tbody></table>";
+      out.push(html); continue;
+    }
+    if (/^\s*([-*+]|\d+[.)])\s+/.test(r)) {
+      const cislovany = /^\s*\d+[.)]\s+/.test(r);
+      const polozky = [];
+      while (i < radky.length && radky[i].trim() && (/^\s*([-*+]|\d+[.)])\s+/.test(radky[i]) || /^\s{2,}\S/.test(radky[i]))) {
+        const t = radky[i];
+        const mm = t.match(/^(\s*)([-*+]|\d+[.)])\s+(.*)$/);
+        if (mm) polozky.push({ odsazeni: mm[1].length, text: mm[3] });
+        else if (polozky.length) polozky[polozky.length - 1].text += " " + t.trim();
+        i++;
+      }
+      const tag = cislovany ? "ol" : "ul";
+      out.push(`<${tag}>` + polozky.map((p) => `<li${p.odsazeni >= 2 ? ' style="margin-left:18px"' : ""}>${inline(p.text)}</li>`).join("") + `</${tag}>`);
+      continue;
+    }
+    if (/^>\s?/.test(r)) {
+      const q = [];
+      while (i < radky.length && /^>\s?/.test(radky[i])) q.push(radky[i++].replace(/^>\s?/, ""));
+      out.push(`<blockquote>${inline(q.join(" "))}</blockquote>`); continue;
+    }
+    const p = [];
+    while (i < radky.length && radky[i].trim() && !/^(#{1,6}\s|\s*\||\s*([-*+]|\d+[.)])\s+|>)/.test(radky[i])) p.push(radky[i++].trim());
+    out.push(`<p>${inline(p.join(" "))}</p>`);
+  }
+  return out.join("\n");
+}
+
+// ---------- Graf ----------
+function predchudciVse(id, jenViditelne) {
+  const vys = new Set(); const fronta = [id];
+  while (fronta.length) {
+    const u = fronta.pop();
+    for (const d of (uzelDat(u) || {}).zavisi_na || []) if (!vys.has(d) && (!jenViditelne || jenViditelne.has(d))) { vys.add(d); fronta.push(d); }
+  }
+  return vys;
+}
+function naslednciVse(id, jenViditelne) {
+  const vys = new Set(); const fronta = [id];
+  while (fronta.length) {
+    const u = fronta.pop();
+    for (const d of NASLEDNICI.get(u) || []) if (!vys.has(d) && (!jenViditelne || jenViditelne.has(d))) { vys.add(d); fronta.push(d); }
+  }
+  return vys;
+}
+
+// ---------- Rozvržení: pás pro každou fázi, uvnitř sloupce podle hloubky závislostí ve fázi ----------
+let POZICE = new Map();
+let VIDITELNE = new Set();
+
+function rozvrhni() {
+  VIDITELNE = new Set();
+  for (const k of DATA.kroky) if (stavUI.volitelne || !k.volitelne) VIDITELNE.add(k.id);
+  for (const [id, c] of CHYBI) if ((NASLEDNICI.get(id) || []).some((n) => VIDITELNE.has(n))) VIDITELNE.add(id);
+
+  POZICE = new Map();
+  const pasy = [];
+  let y = 0, sirka = 0;
+  for (const f of FAZE) {
+    const uzly = [...VIDITELNE].filter((id) => uzelDat(id).faze === f.id);
+    if (!uzly.length) continue;
+    const vPasu = new Set(uzly);
+    const hloubka = new Map();
+    const spocti = (id, cesta = new Set()) => {
+      if (hloubka.has(id)) return hloubka.get(id);
+      if (cesta.has(id)) return 0;
+      cesta.add(id);
+      let h = 0;
+      for (const d of uzelDat(id).zavisi_na) if (vPasu.has(d)) h = Math.max(h, spocti(d, cesta) + 1);
+      cesta.delete(id);
+      hloubka.set(id, h);
+      return h;
+    };
+    uzly.forEach((id) => spocti(id));
+    const sloupce = [];
+    for (const id of uzly) (sloupce[hloubka.get(id)] ||= []).push(id);
+    for (let c = 0; c < sloupce.length; c++) sloupce[c] ||= [];
+
+    // Počáteční pořadí: podle polohy předchůdců z dřívějších fází (vlevo nahoře dřív), jinak podle pořadí v datech.
+    const poradiDat = new Map(DATA.kroky.map((k, i) => [k.id, i]));
+    const vnejsiKlic = (id) => {
+      const xs = uzelDat(id).zavisi_na.filter((d) => POZICE.has(d)).map((d) => POZICE.get(d).x);
+      return xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 1e6 + (poradiDat.get(id) ?? 0);
+    };
+    sloupce.forEach((s) => s.sort((a, b) => vnejsiKlic(a) - vnejsiKlic(b)));
+    const radek = new Map();
+    const ocisluj = () => sloupce.forEach((s) => s.forEach((id, r) => radek.set(id, r - (s.length - 1) / 2)));
+    ocisluj();
+    const bary = (id, sousede) => {
+      const r = sousede.filter((d) => vPasu.has(d) && radek.has(d)).map((d) => radek.get(d));
+      return r.length ? r.reduce((a, b) => a + b, 0) / r.length : radek.get(id);
+    };
+    for (let kolo = 0; kolo < 4; kolo++) {
+      for (let c = 1; c < sloupce.length; c++) { sloupce[c].sort((a, b) => bary(a, uzelDat(a).zavisi_na) - bary(b, uzelDat(b).zavisi_na)); ocisluj(); }
+      for (let c = sloupce.length - 2; c >= 0; c--) { sloupce[c].sort((a, b) => bary(a, NASLEDNICI.get(a) || []) - bary(b, NASLEDNICI.get(b) || [])); ocisluj(); }
+    }
+    const maxRadku = Math.max(...sloupce.map((s) => s.length));
+    const vyska = HLAVICKA + maxRadku * (NH + GY) - GY + PAD_Y * 2;
+    sloupce.forEach((s, c) => {
+      const posun = (maxRadku - s.length) * (NH + GY) / 2;
+      s.forEach((id, r) => POZICE.set(id, { x: PAD_X + c * (NW + GX), y: y + HLAVICKA + PAD_Y + posun + r * (NH + GY) }));
+    });
+    sirka = Math.max(sirka, PAD_X * 2 + sloupce.length * (NW + GX) - GX);
+    pasy.push({ faze: f, y, vyska, pocet: uzly.filter((id) => KROKY.has(id)).length });
+    y += vyska;
+  }
+  return { pasy, sirka, vyska: y };
+}
+
+function cesta(a, b) {
+  const p = POZICE.get(a), q = POZICE.get(b);
+  if (q.x > p.x + NW / 2 && Math.abs(q.y - p.y) < 3 * (NH + GY) || q.x > p.x + NW + GX / 2) {
+    const x1 = p.x + NW, y1 = p.y + NH / 2, x2 = q.x - 2, y2 = q.y + NH / 2;
+    const dx = Math.max(30, (x2 - x1) / 2);
+    return `M${x1},${y1} C${x1 + dx},${y1} ${x2 - dx},${y2} ${x2},${y2}`;
+  }
+  const x1 = p.x + NW / 2, y1 = p.y + NH, x2 = q.x + NW / 2, y2 = q.y - 2;
+  const dy = Math.max(30, Math.abs(y2 - y1) / 2.5);
+  return `M${x1},${y1} C${x1},${y1 + dy} ${x2},${y2 - dy} ${x2},${y2}`;
+}
+
+let UZLY_EL = new Map(), HRANY_EL = [];
+
+function vykresli() {
+  const { pasy, sirka, vyska } = rozvrhni();
+  const platno = $("#platno"), svg = $("#hrany");
+  platno.querySelectorAll(".pas, .uzel").forEach((e) => e.remove());
+  svg.innerHTML = `<defs>${[["s", "var(--edge)"], ["a", "var(--anc)"], ["d", "var(--desc)"]].map(([n, c]) =>
+    `<marker id="m-${n}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="${c}"/></marker>`).join("")}</defs>`;
+  platno.style.width = sirka + "px"; platno.style.height = vyska + "px";
+  svg.setAttribute("width", sirka); svg.setAttribute("height", vyska);
+
+  for (const p of pasy) {
+    const pas = el("div", "pas");
+    pas.style.top = p.y + "px"; pas.style.height = p.vyska + "px"; pas.style.width = sirka + "px";
+    const h = el("h2", null, p.faze.nazev);
+    h.style.color = barvaFaze(p.faze.id);
+    h.append(el("small", null, `${p.pocet} ${p.pocet === 1 ? "krok" : p.pocet < 5 ? "kroky" : "kroků"}`));
+    pas.append(h);
+    platno.insertBefore(pas, svg);
+  }
+
+  HRANY_EL = [];
+  for (const id of VIDITELNE) {
+    for (const d of uzelDat(id).zavisi_na) {
+      if (!VIDITELNE.has(d)) continue;
+      const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+      path.setAttribute("d", cesta(d, id));
+      path.setAttribute("class", "hrana" + (uzelDat(d).faze !== uzelDat(id).faze ? " mezi" : "") + (CHYBI.has(d) ? " chybi" : ""));
+      path.setAttribute("marker-end", "url(#m-s)");
+      svg.append(path);
+      HRANY_EL.push({ z: d, do: id, el: path });
+    }
+  }
+
+  UZLY_EL = new Map();
+  for (const id of VIDITELNE) {
+    const k = uzelDat(id), pos = POZICE.get(id);
+    const u = el("div", "uzel" + (k.chybi ? " chybi" : "") + (k.volitelne ? " volitelny" : ""));
+    u.style.left = pos.x + "px"; u.style.top = pos.y + "px";
+    u.style.setProperty("--fc", barvaFaze(k.faze));
+    u.dataset.id = id;
+    u.append(el("span", "n", k.chybi ? `${id} (zatím chybí)` : k.kratky));
+    if (!k.chybi) {
+      u.title = k.nazev;
+      u.tabIndex = 0;
+      u.setAttribute("role", "button");
+      const st = el("span", "stitky");
+      if (k.volitelne) st.append(el("span", "stitek vol", "volitelné"));
+      if (k.planovane_zmeny.length) st.append(el("span", "stitek zmena", "změna"));
+      if (k.stav === "overeno") st.append(el("span", "stitek ok", "ověřeno"));
+      if (st.childNodes.length) u.append(st);
+    } else u.title = "Krok zatím v průvodci chybí";
+    platno.append(u);
+    UZLY_EL.set(id, u);
+  }
+  if (stavUI.vybrany && !VIDITELNE.has(stavUI.vybrany)) vyber(null);
+  nastavZoom(stavUI.zoom);
+  zvyrazni();
+}
+
+function odpovidaFiltru(k) {
+  if (k.chybi) return !stavUI.stav && !stavUI.hledat;
+  if (stavUI.stav && k.stav !== stavUI.stav) return false;
+  if (stavUI.hledat) {
+    const q = normalizuj(stavUI.hledat);
+    const text = normalizuj([k.id, k.nazev, k.popis, ...k.vstupy, ...k.vystupy, k.telo].join(" "));
+    return q.split(/\s+/).every((w) => text.includes(w));
+  }
+  return true;
+}
+const normalizuj = (s) => String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+
+function zvyrazni() {
+  const v = stavUI.vybrany;
+  const anc = v ? predchudciVse(v, VIDITELNE) : new Set();
+  const desc = v ? naslednciVse(v, VIDITELNE) : new Set();
+  const primiP = new Set(v ? uzelDat(v).zavisi_na : []);
+  const primiN = new Set(v ? NASLEDNICI.get(v) || [] : []);
+  const filtrAktivni = !!(stavUI.stav || stavUI.hledat);
+  for (const [id, u] of UZLY_EL) {
+    const k = uzelDat(id);
+    const shoda = odpovidaFiltru(k);
+    u.classList.toggle("vybrany", id === v);
+    u.classList.toggle("predchudce", anc.has(id));
+    u.classList.toggle("naslednik", desc.has(id));
+    u.classList.toggle("primy", primiP.has(id) || primiN.has(id));
+    u.classList.toggle("ztlumeny", !!v && id !== v && !anc.has(id) && !desc.has(id));
+    u.classList.toggle("odfiltrovany", filtrAktivni && !shoda);
+    u.classList.toggle("shoda", !!stavUI.hledat && shoda && !k.chybi);
+  }
+  for (const h of HRANY_EL) {
+    const a = v && anc.has(h.z) && (anc.has(h.do) || h.do === v);
+    const d = v && desc.has(h.do) && (desc.has(h.z) || h.z === v);
+    h.el.classList.toggle("anc", !!a);
+    h.el.classList.toggle("desc", !!d);
+    h.el.classList.toggle("prima", !!v && (h.z === v || h.do === v));
+    h.el.classList.toggle("ztlumena", (!!v && !a && !d) || (filtrAktivni && !v));
+    h.el.setAttribute("marker-end", `url(#m-${a ? "a" : d ? "d" : "s"})`);
+  }
+  const pocet = filtrAktivni ? DATA.kroky.filter((k) => VIDITELNE.has(k.id) && odpovidaFiltru(k)).length : null;
+  $("#souhrn").textContent = souhrn() + (pocet != null ? ` · filtru odpovídá ${pocet}` : "");
+}
+
+function souhrn() {
+  const n = DATA.kroky.length;
+  const ok = DATA.kroky.filter((k) => k.stav === "overeno").length;
+  const vol = DATA.kroky.filter((k) => k.volitelne).length;
+  return `${n} kroků · ${ok} ověřených · ${vol} volitelných` + (CHYBI.size ? ` · ${CHYBI.size} chybějících` : "");
+}
+
+// ---------- Detail kroku ----------
+function formatDatum(iso) {
+  const m = String(iso).match(/^(\d{4})-(\d{2})-(\d{2})/);
+  return m ? `${+m[3]}. ${+m[2]}. ${m[1]}` : iso;
+}
+
+function seznamKroku(ids) {
+  if (!ids.length) return '<p class="prazdne">žádné</p>';
+  return '<ul class="vazby">' + ids.map((id) => {
+    const k = uzelDat(id);
+    if (!k || k.chybi) return `<li>${esc(id)} <span class="stitek">zatím chybí</span></li>`;
+    return `<li style="--fc:${barvaFaze(k.faze)}"><a class="krok" data-krok="${esc(id)}">${esc(k.nazev)}</a> <small style="color:var(--muted)">(${esc(NAZEV_FAZE.get(k.faze) || k.faze)})</small></li>`;
+  }).join("") + "</ul>";
+}
+
+function seznam(polozky) {
+  return polozky.length ? "<ul>" + polozky.map((p) => `<li>${inline(p)}</li>`).join("") + "</ul>" : '<p class="prazdne">neuvedeno</p>';
+}
+
+function vykresliDetail() {
+  const aside = $("#detail");
+  const k = stavUI.vybrany && KROKY.get(stavUI.vybrany);
+  aside.classList.toggle("otevreny", !!k);
+  if (!k) { aside.innerHTML = ""; return; }
+  const dnes = new Date().toISOString().slice(0, 10);
+  const zdroje = k.zdroje.length ? "<ul>" + k.zdroje.map((z) => {
+    const url = bezpecnaUrl(z.url || "");
+    const nazev = url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(z.nazev || url)}</a>` : esc(z.nazev);
+    return `<li class="zdroj">${nazev}${z.paragraf ? ` <small>– ${esc(z.paragraf)}</small>` : ""}</li>`;
+  }).join("") + "</ul>" : '<p class="prazdne">zatím bez zdrojů</p>';
+  const zmeny = k.planovane_zmeny.map((z) => {
+    const platna = z.ucinnost && z.ucinnost <= dnes;
+    const url = z.zdroj && bezpecnaUrl(z.zdroj);
+    return `<div class="zmena${platna ? " platna" : ""}"><small>${z.ucinnost ? (platna ? "účinné od " : "účinnost od ") + esc(formatDatum(z.ucinnost)) : "účinnost zatím neznámá"}</small><div>${inline(z.popis)}</div>${url ? `<small><a href="${esc(url)}" target="_blank" rel="noopener">zdroj</a></small>` : ""}</div>`;
+  }).join("");
+  const nasl = (NASLEDNICI.get(k.id) || []).slice().sort((a, b) => FAZE.findIndex((f) => f.id === uzelDat(a).faze) - FAZE.findIndex((f) => f.id === uzelDat(b).faze));
+  aside.innerHTML = `
+    <div class="hlavicka"><h2>${esc(k.nazev)}</h2><button class="zavrit" title="Zavřít (Esc)" aria-label="Zavřít">×</button></div>
+    <div class="meta" style="--fc:${barvaFaze(k.faze)}">
+      <span class="stitek faze">${esc(NAZEV_FAZE.get(k.faze) || k.faze)}</span>
+      ${k.stav === "overeno" ? '<span class="stitek ok">ověřeno</span>' : '<span class="stitek">rozpracováno</span>'}
+      ${k.volitelne ? '<span class="stitek vol">volitelná větev</span>' : ""}
+      <code style="font-size:12px;color:var(--muted)">${esc(k.id)}</code>
+    </div>
+    <div class="popis">${inline(k.popis)}</div>
+    <h3>Vstupy</h3>${seznam(k.vstupy)}
+    <h3>Výstupy</h3>${seznam(k.vystupy)}
+    <div style="--fc:var(--anc)"><h3>Závisí na (předchozí kroky)</h3>${seznamKroku(k.zavisi_na)}</div>
+    <div style="--fc:var(--desc)"><h3>Navazující kroky</h3>${seznamKroku(nasl)}</div>
+    <h3>Zdroje</h3>${zdroje}
+    ${zmeny ? `<h3>Plánované změny předpisů</h3>${zmeny}` : ""}
+    ${k.telo ? `<h3>Podrobnosti</h3><div class="telo">${markdown(k.telo)}</div>` : ""}
+    <p class="paticka">Zdrojový soubor: <a href="${esc(DATA.repo)}/blob/main/kroky/${esc(k.soubor)}" target="_blank" rel="noopener">kroky/${esc(k.soubor)}</a></p>`;
+  aside.scrollTop = 0;
+}
+
+function vyber(id, posunout) {
+  if (id && !KROKY.has(id)) id = null;
+  if (id && !VIDITELNE.has(id)) { stavUI.volitelne = true; $("#volitelne").checked = true; stavUI.vybrany = id; vykresli(); }
+  stavUI.vybrany = id;
+  const hash = id ? "#" + id : " ";
+  if (location.hash.slice(1) !== (id || "")) history.replaceState(null, "", id ? hash : location.pathname + location.search);
+  zvyrazni();
+  vykresliDetail();
+  if (id && posunout) zobrazUzel(id);
+}
+
+function zobrazUzel(id) {
+  const p = POZICE.get(id), pohled = $("#pohled");
+  if (!p) return;
+  const z = stavUI.zoom;
+  const vlevo = p.x * z, nahore = p.y * z;
+  if (vlevo < pohled.scrollLeft || vlevo + NW * z > pohled.scrollLeft + pohled.clientWidth || nahore < pohled.scrollTop || nahore + NH * z > pohled.scrollTop + pohled.clientHeight)
+    pohled.scrollTo({ left: vlevo - pohled.clientWidth / 2 + NW * z / 2, top: nahore - pohled.clientHeight / 2 + NH * z / 2, behavior: "smooth" });
+}
+
+// ---------- Přiblížení a posun ----------
+function nastavZoom(z, kotva) {
+  const pohled = $("#pohled"), platno = $("#platno"), obal = $("#obal");
+  z = Math.min(2, Math.max(0.25, z));
+  const stary = stavUI.zoom;
+  const kx = kotva ? kotva.x : pohled.clientWidth / 2, ky = kotva ? kotva.y : pohled.clientHeight / 2;
+  const sx = (pohled.scrollLeft + kx) / stary, sy = (pohled.scrollTop + ky) / stary;
+  stavUI.zoom = z;
+  platno.style.transform = `scale(${z})`;
+  obal.style.width = parseFloat(platno.style.width) * z + "px";
+  obal.style.height = parseFloat(platno.style.height) * z + "px";
+  pohled.scrollLeft = sx * z - kx; pohled.scrollTop = sy * z - ky;
+}
+function prizpusob() {
+  const pohled = $("#pohled");
+  nastavZoom(Math.min(1, (pohled.clientWidth - 4) / parseFloat($("#platno").style.width)));
+}
+
+$("#priblizit").addEventListener("click", () => nastavZoom(stavUI.zoom * 1.2));
+$("#oddalit").addEventListener("click", () => nastavZoom(stavUI.zoom / 1.2));
+$("#prizpusobit").addEventListener("click", prizpusob);
+$("#pohled").addEventListener("wheel", (e) => {
+  if (!e.ctrlKey && !e.metaKey) return;
+  e.preventDefault();
+  const r = $("#pohled").getBoundingClientRect();
+  nastavZoom(stavUI.zoom * (e.deltaY < 0 ? 1.1 : 1 / 1.1), { x: e.clientX - r.left, y: e.clientY - r.top });
+}, { passive: false });
+
+let tah = null;
+$("#pohled").addEventListener("pointerdown", (e) => {
+  if (e.button !== 0 || e.target.closest(".uzel") || e.pointerType === "touch") return;
+  const p = $("#pohled");
+  tah = { x: e.clientX, y: e.clientY, sl: p.scrollLeft, st: p.scrollTop, posun: false };
+});
+window.addEventListener("pointermove", (e) => {
+  if (!tah) return;
+  const dx = e.clientX - tah.x, dy = e.clientY - tah.y;
+  if (!tah.posun && Math.hypot(dx, dy) < 4) return;
+  tah.posun = true;
+  const p = $("#pohled");
+  p.classList.add("tazeni");
+  p.scrollLeft = tah.sl - dx; p.scrollTop = tah.st - dy;
+});
+window.addEventListener("pointerup", (e) => {
+  if (!tah) return;
+  const bylPosun = tah.posun;
+  tah = null;
+  $("#pohled").classList.remove("tazeni");
+  if (!bylPosun && e.target.closest && e.target.closest("#pohled") && !e.target.closest(".uzel")) vyber(null);
+});
+
+// ---------- Události ----------
+$("#platno").addEventListener("click", (e) => {
+  const u = e.target.closest(".uzel");
+  if (u && !u.classList.contains("chybi")) vyber(u.dataset.id === stavUI.vybrany ? null : u.dataset.id);
+});
+$("#platno").addEventListener("keydown", (e) => {
+  const u = e.target.closest(".uzel");
+  if (u && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); vyber(u.dataset.id); }
+});
+$("#detail").addEventListener("click", (e) => {
+  if (e.target.closest(".zavrit")) return vyber(null);
+  const a = e.target.closest("a.krok");
+  if (a) { e.preventDefault(); vyber(a.dataset.krok, true); }
+});
+document.addEventListener("click", (e) => {
+  const a = e.target.closest("#platno a.krok");
+  if (a) { e.preventDefault(); vyber(a.dataset.krok, true); }
+});
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && stavUI.vybrany) vyber(null);
+});
+$("#volitelne").addEventListener("change", (e) => { stavUI.volitelne = e.target.checked; vykresli(); });
+$("#stav").addEventListener("change", (e) => { stavUI.stav = e.target.value; zvyrazni(); });
+$("#hledat").addEventListener("input", (e) => { stavUI.hledat = e.target.value.trim(); zvyrazni(); });
+$("#hledat").addEventListener("keydown", (e) => {
+  if (e.key !== "Enter") return;
+  const prvni = DATA.kroky.find((k) => VIDITELNE.has(k.id) && odpovidaFiltru(k));
+  if (prvni) vyber(prvni.id, true);
+});
+window.addEventListener("hashchange", () => vyber(decodeURIComponent(location.hash.slice(1)) || null, true));
+
+vykresli();
+if ($("#pohled").clientWidth < parseFloat($("#platno").style.width)) prizpusob();
+if (location.hash.length > 1) vyber(decodeURIComponent(location.hash.slice(1)), true);
+</script>
+</body>
+</html>
