@@ -1,0 +1,29 @@
+name: Kontrola dat
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+# Na main pushuje mnoho vláken: starší běh téže větve zrušit.
+concurrency:
+  group: kontrola-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  kontrola:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Instalace závislostí
+        run: pip install -r requirements.txt pytest
+      - name: Validace, návaznosti, testy a aktuálnost vygenerovaných souborů
+        run: skripty/kontrola.sh

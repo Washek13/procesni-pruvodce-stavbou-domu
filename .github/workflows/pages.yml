@@ -1,0 +1,50 @@
+name: Nasazení na GitHub Pages
+
+# Nasadí složku docs/ na GitHub Pages. Dokud Pages v nastavení repozitáře
+# nejsou zapnuté se zdrojem „GitHub Actions“, workflow nasazení jen přeskočí.
+on:
+  push:
+    branches: [main]
+    paths: ["docs/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  zjisti:
+    runs-on: ubuntu-latest
+    outputs:
+      zapnuto: ${{ steps.pages.outputs.zapnuto }}
+    steps:
+      - id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          typ=$(gh api "repos/${{ github.repository }}/pages" --jq .build_type 2>/dev/null || true)
+          echo "Pages build_type: ${typ:-nezapnuto}"
+          if [ "$typ" = "workflow" ]; then echo "zapnuto=true" >> "$GITHUB_OUTPUT"; else
+            echo "::notice::GitHub Pages nejsou zapnuté se zdrojem GitHub Actions – nasazení přeskočeno."
+            echo "zapnuto=false" >> "$GITHUB_OUTPUT"; fi
+
+  nasad:
+    needs: zjisti
+    if: needs.zjisti.outputs.zapnuto == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.nasazeni.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: nasazeni
+        uses: actions/deploy-pages@v4

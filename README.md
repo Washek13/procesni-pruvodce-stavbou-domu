@@ -1,5 +1,7 @@
 # Procesní průvodce stavbou rodinného domu
 
+[![Kontrola dat](https://github.com/Washek13/procesni-pruvodce-stavbou-domu/actions/workflows/kontrola.yml/badge.svg?branch=main)](https://github.com/Washek13/procesni-pruvodce-stavbou-domu/actions/workflows/kontrola.yml)
+
 Průvodce stavbou rodinného domu „na zelené louce“ v České republice: od hledání
 pozemku až po zápis hotového domu do katastru. Vychází z platných předpisů
 (zejména stavebního zákona č. 283/2021 Sb.) a sleduje i schválené změny, hlavně
@@ -179,7 +181,23 @@ python skripty/navaznosti.py --navrh          # navržené zavisi_na podle toku 
 python skripty/navaznosti.py --opravit --jen <id…>  # zapíše navržené zavisi_na
 python skripty/generuj_diagram.py             # přegeneruje DIAGRAM.md
 python skripty/generuj_web.py                 # přegeneruje docs/index.html
+skripty/kontrola.sh                           # všechny kontroly naráz (jako GitHub Actions)
 ```
+
+### Automatická kontrola na GitHubu
+
+Při každém pushi (a pull requestu) spustí GitHub Actions workflow
+[`.github/workflows/kontrola.yml`](.github/workflows/kontrola.yml) skript `skripty/kontrola.sh`:
+
+1. validace kroků – `generuj_diagram.py --kontrola --prisne` (varování jsou chyby),
+2. návaznosti – `navaznosti.py --prisne` (jakýkoli nesoulad vstupů a výstupů je chyba),
+3. testy skriptů – `pytest` nad složkou [`tests/`](tests/) (funkce skriptů na umělých datech
+   i kontroly skutečných kroků),
+4. aktuálnost vygenerovaných souborů – po přegenerování se `DIAGRAM.md`, `docs/index.html`
+   a `docs/casova-osa.md` nesmí lišit od commitnutých.
+
+Výsledek ukazuje odznak nahoře v README. Když kontrola selže na zastaralých vygenerovaných
+souborech, stačí spustit `skripty/pushni.sh` (přegeneruje je a pushne).
 
 `navaznosti.py` rozpozná v textu vstupů a výstupů dokumenty ze slovníku, spojí výrobce
 se spotřebiteli a hlásí:
@@ -219,9 +237,13 @@ Stránka zatím není nikde zveřejněná. Pokud ji chcete mít na adrese
 `https://washek13.github.io/procesni-pruvodce-stavbou-domu/`:
 
 1. Na GitHubu otevřete repozitář → **Settings** → **Pages**.
-2. V části **Build and deployment** zvolte **Source: Deploy from a branch**.
-3. Vyberte větev **main** a složku **/docs**, uložte (**Save**).
-4. Za minutu až dvě se stránka objeví na uvedené adrese a po každém pushu se sama aktualizuje.
+2. V části **Build and deployment** zvolte **Source: GitHub Actions** (nic dalšího se nevybírá).
+3. Otevřete záložku **Actions** → **Nasazení na GitHub Pages** → **Run workflow** (větev main).
+4. Za minutu až dvě se stránka objeví na uvedené adrese a po každé změně v `docs/` se sama
+   aktualizuje (workflow [`.github/workflows/pages.yml`](.github/workflows/pages.yml)).
+
+Dokud Pages takto zapnuté nejsou, workflow nasazení jen přeskočí. Jednodušší alternativa bez
+workflow: **Source: Deploy from a branch**, větev **main**, složka **/docs**, **Save**.
 
 U soukromého repozitáře vyžaduje GitHub Pages placený tarif; veřejná stránka je pak dostupná komukoli.
 
