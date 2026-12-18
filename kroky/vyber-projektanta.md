@@ -4,84 +4,138 @@ nazev: Výběr projektanta a smlouva o projektových službách
 faze: priprava
 popis: >
   Dokumentaci pro povolení stavby rodinného domu musí zpracovat projektant, tedy osoba
-  s autorizací podle zákona č. 360/1992 Sb. (výjimka pro neautorizované zpracovatele
-  jednoduchých staveb se na RD nevztahuje). Stavebník vybere autorizovaného architekta
-  nebo inženýra (případně technika v rozsahu jeho oboru), který bude hlavním projektantem
-  a zajistí i další profese, a uzavře s ním smlouvu o dílo s nehmotným výsledkem.
+  s autorizací podle zákona č. 360/1992 Sb. Výjimka pro neautorizované zpracovatele
+  jednoduchých staveb se na RD nevztahuje ani po novele 2027. Stavebník vybere autorizovaného
+  architekta nebo inženýra, který bude hlavním projektantem a zajistí i další profese.
+  Uzavře s ním smlouvu o dílo s nehmotným výsledkem.
 vstupy:
   - Zadání (stavební program) a rozpočtový strop ze zamer-a-zadani
   - Reference a ověření autorizace v seznamech ČKA / ČKAIT
   - Nabídky projektantů (rozsah fází, cena, termíny)
 vystupy:
-  - Smlouva s hlavním projektantem (rozsah fází, cena, termíny, autorská práva, pojištění, inženýrská činnost)
+  - Smlouva s hlavním projektantem (rozsah fází, cena, termíny, licence, pojištění, inženýrská činnost, plná moc)
   - Seznam profesí a subdodavatelů projektu (statika, TZB, PBŘ, energetik, geodet, geolog)
   - Doklad o pojištění odpovědnosti projektanta
+  - Rozhodnutí, zda objednat i dokumentaci pro provádění stavby (od 2027 u RD nepovinná)
 zavisi_na:
   - zamer-a-zadani
 zdroje:
   - nazev: Zákon č. 283/2021 Sb. – vybrané činnosti (zpracování projektové dokumentace)
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 155 písm. a)"
-  - nazev: Zákon č. 283/2021 Sb. – projektová činnost, výjimka pro jednoduché stavby se netýká RD
+  - nazev: Zákon č. 283/2021 Sb. – projektová činnost; výjimka pro neautorizované zpracovatele se netýká staveb pro bydlení
     url: https://e-sbirka.gov.cz/sb/2021/283
-    paragraf: "§ 156"
-  - nazev: Zákon č. 283/2021 Sb. – povinnosti stavebníka a projektanta, hlavní projektant
+    paragraf: "§ 156 odst. 1, 2"
+  - nazev: Zákon č. 283/2021 Sb. – DPP rodinného domu je projektová dokumentace
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 157 odst. 1 písm. a); příloha č. 2 odst. 1 písm. a)"
+  - nazev: Zákon č. 283/2021 Sb. – projektant, hlavní projektant, povinnosti stavebníka a projektanta
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 14 písm. b), c); § 160 odst. 1; § 162"
-  - nazev: Zákon č. 360/1992 Sb., autorizační zákon – obory a působnost autorizovaných osob
-    url: https://www.zakonyprolidi.cz/cs/1992-360
-    paragraf: "§ 4, § 5, § 17, § 18, § 19"
-  - nazev: Zákon č. 360/1992 Sb. – povinné pojištění odpovědnosti
+  - nazev: Zákon č. 283/2021 Sb. – stavební úřad neposuzuje technické požadavky, za které odpovídá projektant (od 1. 1. 2027)
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 193 odst. 1 písm. c)"
+  - nazev: Zákon č. 360/1992 Sb., autorizační zákon – působnost autorizovaného architekta, inženýra a technika
+    url: https://e-sbirka.gov.cz/sb/1992/360
+    paragraf: "§ 17 písm. c), f), m); § 18 odst. 1 písm. a), c), l), odst. 2; § 19 písm. a), h)"
+  - nazev: Zákon č. 360/1992 Sb. – povinné pojištění odpovědnosti, doklad objednateli
     url: https://e-sbirka.gov.cz/sb/1992/360
     paragraf: "§ 16"
-  - nazev: Zákon č. 89/2012 Sb., občanský zákoník – dílo s nehmotným výsledkem
-    url: https://www.zakonyprolidi.cz/cs/2012-89
-    paragraf: "§ 2586 a násl.; § 2631–2635"
+  - nazev: Zákon č. 89/2012 Sb., občanský zákoník – smlouva o dílo, cena, dílo s nehmotným výsledkem, licence
+    url: https://e-sbirka.gov.cz/sb/2012/89
+    paragraf: "§ 2586, § 2587; § 2631–2634"
+  - nazev: Zákon č. 89/2012 Sb. – skryté vady projektové dokumentace, společná odpovědnost
+    url: https://e-sbirka.gov.cz/sb/2012/89
+    paragraf: "§ 2629 odst. 1; § 2630"
   - nazev: ČKA – Standard služeb architekta (pozemní stavby)
     url: https://www.cka.cz/++api++/svet-architektury/publikace/publikace-cka/standard-sluzeb-architekta-pozemni-stavby/@@download/file
     paragraf: ""
-  - nazev: ČKA – kalkulačka honoráře, fáze Projekt pro povolení stavby
-    url: https://www.cka.cz/sluzby/clenum/kalkulacky/pozemni-a-krajinarske-stavby/4-projekt-pro-povoleni-stavby
+  - nazev: ČKA – seznam autorizovaných architektů
+    url: https://www.cka.cz
     paragraf: ""
   - nazev: ČKAIT – seznam autorizovaných osob
     url: https://www.ckait.cz
     paragraf: ""
+  - nazev: Zákon č. 215/2026 Sb., novela stavebního zákona
+    url: https://e-sbirka.gov.cz/sb/2026/215
+    paragraf: "čl. I body 351, 352, 366, 442; čl. XX"
 planovane_zmeny:
-  - popis: "Novela č. 215/2026 Sb. (čl. I bod 351): dokumentaci jednoduchých staveb (mimo RD a vodní díla) může zpracovat i osoba se SŠ stavebního směru pro pozemní stavby a 5 lety praxe (dosud 3 roky). Pro RD se nic nemění – nadále jen projektant."
+  - popis: "Novela č. 215/2026 Sb. (čl. I bod 351): dokumentaci jednoduchých staveb (s výjimkou staveb pro bydlení a rodinnou rekreaci a vodních děl) a pasport stavby může zpracovat i osoba se SŠ stavebního směru pro pozemní stavby a 5 lety praxe (dosud 3 roky). Pro RD se nic nemění, DPP smí zpracovat jen projektant."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
-stav: rozpracovano
+  - popis: "Novela č. 215/2026 Sb. (bod 442): stavební úřad neposuzuje technické požadavky na stavby, za které v DPP odpovídá projektant (§ 193 odst. 1 písm. c)). Kvalita projektanta, jeho pojištění a smluvní odpovědnost proto získávají na váze."
+    ucinnost: "2027-01-01"
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
+  - popis: "Novela č. 215/2026 Sb. (body 355, 366): DPS přestává být u RD povinná. Ve smlouvě s projektantem je proto třeba výslovně rozhodnout, zda se DPS (a výkaz výměr) objednává."
+    ucinnost: "2027-01-01"
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
+stav: overeno
 ---
 
 ## Postup
-1. **Ověřit autorizaci.** Dokumentaci pro povolení stavby RD smí zpracovat jen projektant (§ 155,
-   § 156 odst. 1). Autorizovaný architekt (obor architektura) i autorizovaný inženýr pro pozemní stavby
-   mohou zpracovat dokumentaci pro povolení stavby (§ 17 písm. c), § 18 písm. a) zák. 360/1992 Sb.);
-   autorizovaný technik jen v rozsahu svého oboru (§ 19). Číslo autorizace a obor najdete v seznamech
-   ČKA a ČKAIT a musí být uvedeny i v průvodním listu dokumentace.
-2. **Hlavní projektant** koordinuje celou dokumentaci (§ 14 písm. c)). Části, na které sám nemá
-   oprávnění (statika, PBŘ, TZB, PENB), zadá osobám s oprávněním (§ 162 odst. 3, 6). Ujasněte, zda
-   jsou v ceně, nebo je stavebník objednává zvlášť.
-3. **Porovnat nabídky** podle fází služeb (např. dle Standardu služeb ČKA): příprava a podklady →
-   studie → dokumentace pro povolení → inženýrská činnost (stanoviska, žádost) → dokumentace pro
-   provádění → výběr zhotovitele → autorský dozor. Honoráře lze orientačně porovnat kalkulačkami ČKA
-   a ČKAIT (konkrétní částky zde neuvádíme – závisí na rozsahu a ceně stavby).
-4. **Smlouva** (dílo s nehmotným výsledkem, § 2631 a násl. OZ) by měla obsahovat: rozsah a výstupy
-   každé fáze, harmonogram, cenu po fázích, počet konzultací a variant, kdo zajišťuje podklady
-   (geodet, geolog, vyjádření správců sítí), zda projektant zastupuje stavebníka při povolování
-   (plná moc), licenci k užití díla (i pro změny a typové opakování), pojištění odpovědnosti
-   (§ 16 zák. 360/1992 Sb.) a rozpočtový strop jako závazný parametr návrhu.
-5. **Skryté vady projektu** lze vytknout nejpozději do 5 let od převzetí stavby (§ 2629 odst. 1 OZ
-   platí i pro projektovou dokumentaci) a projektant ručí za vady stavby způsobené chybou dokumentace
-   společně se zhotovitelem (§ 2630).
+1. **Ověřit autorizaci.** Projektová dokumentace musí být zpracována projektantem (§ 155 písm. a),
+   § 156 odst. 1). Projektantem se rozumí fyzická osoba oprávněná podle autorizačního zákona
+   (§ 14 písm. b)). Dokumentace pro povolení RD je projektová dokumentace (§ 157 odst. 1 písm. a)).
+   Výjimka podle § 156 odst. 2 pro osoby se vzděláním a praxí se na stavby pro bydlení výslovně
+   nevztahuje. Kdo smí DPP zpracovat:
+   - **autorizovaný architekt** (obor architektura): DPP s výjimkou inženýrských staveb a v DPS jen
+     architektonicko-stavební řešení (§ 17 písm. c) zák. 360/1992 Sb.),
+   - **autorizovaný inženýr** (pozemní stavby): DPP i DPS. Výjimkou je pozemní stavba, kterou zvláštní
+     předpis, ÚP nebo RP označí za architektonicky či urbanisticky významnou; tam zpracuje DPP
+     architekt a inženýr se podílí (§ 18 odst. 1 písm. a), b)). Inženýr pro pozemní stavby smí
+     zpracovat i části statika, TZB, geotechnika a požární bezpečnost (§ 18 odst. 2),
+   - **autorizovaný technik:** projektovou dokumentaci, „jestliže celá přísluší jeho oboru“, jinak jen
+     její části (§ 19 písm. a)).
+
+   Číslo autorizace a obor ověřte v seznamech ČKA a ČKAIT. Uvádějí se i v průvodním listu
+   dokumentace (příloha č. 1 vyhl. 131/2024 Sb., bod A.1.2).
+2. **Hlavní projektant** koordinuje celou dokumentaci (§ 14 písm. c); § 17 písm. f), § 18 odst. 1
+   písm. c) zák. 360/1992 Sb.). Části, na které sám nemá oprávnění (statika, PBŘ, TZB), zadá osobám
+   s oprávněním, které za ně odpovídají (§ 162 odst. 3). Podklady jako geodezii a průzkumy zajišťuje
+   přes osoby oprávněné podle jiných předpisů (§ 162 odst. 6). Energetické hodnocení (PENB)
+   zpracovává energetický specialista podle zák. 406/2000 Sb. Ujasněte, zda jsou tyto profese
+   v ceně, nebo je stavebník objedná zvlášť.
+3. **Porovnat nabídky** podle fází služeb, např. podle Standardu služeb ČKA:
+   1. příprava a podklady,
+   2. studie,
+   3. dokumentace pro povolení,
+   4. inženýrská činnost (stanoviska, žádost),
+   5. dokumentace pro provádění,
+   6. výběr zhotovitele,
+   7. autorský dozor / dozor projektanta.
+
+   Honorář je věcí dohody. Žádný právní předpis ho nestanoví a honorářové kalkulačky komor jsou jen
+   orientační. Konkrétní částky neuvádíme, závisí na rozsahu a ceně stavby.
+4. **Smlouva** je smlouvou o dílo (§ 2586 OZ). Projekt je dílo s nehmotným výsledkem: zhotovitel
+   postupuje s odbornou péčí a dílo je předané, když je dokončeno a objednatel ho může užít
+   (§ 2631, § 2632 OZ). Do smlouvy patří:
+   - **rozsah a výstupy:** výstupy každé fáze, výslovně i to, zda se objednává DPS a výkaz výměr
+     (od 2027 u RD nepovinné),
+   - **termíny a cena:** harmonogram, cena po fázích, počet konzultací a variant,
+   - **podklady:** kdo zajišťuje geodeta, geologa a vyjádření správců sítí,
+   - **zastupování:** zda projektant zastupuje stavebníka v řízení na základě plné moci (§ 17
+     písm. m), § 18 odst. 1 písm. l), § 19 písm. h) zák. 360/1992 Sb.),
+   - **licence k užití díla:** i pro změny stavby a pro předání jinému projektantovi či zhotoviteli.
+     Bez výslovného ujednání se má za to, že licence je jen k účelu ze smlouvy (§ 2634 OZ).
+     Ujednejte také, zda smí projektant dílo poskytnout jiným (§ 2633 OZ),
+   - **pojištění:** pojištění odpovědnosti s dokladem pro objednatele (§ 16 zák. 360/1992 Sb.),
+   - **rozpočtový strop** jako závazný parametr návrhu.
+5. **Odpovědnost za vady:** skryté vady projektové dokumentace lze vytknout nejpozději do 5 let
+   od převzetí stavby (§ 2629 odst. 1 OZ). Kdo dodal stavební dokumentaci, ručí za vady stavby
+   společně a nerozdílně se zhotovitelem, ledaže prokáže, že vadu nezpůsobila chyba v dokumentaci
+   (§ 2630 odst. 1 písm. b)). Projektant odpovídá za soulad dokumentace s právními předpisy
+   (§ 162 odst. 4 stavebního zákona).
 
 ## Varianty
-- **Typový projekt:** smlouva s prodejcem projektu (licence) + smlouva s místním projektantem na
-  přizpůsobení pozemku a doplnění dokladové části.
-- **Dům na klíč:** projektanta zajišťuje zhotovitel; stavebník by si měl ověřit, kdo je hlavním
-  projektantem a že dokumentace bude jeho vlastnictvím / licencí i při změně zhotovitele.
+- **Typový projekt:** smlouva s prodejcem projektu (licence) a smlouva s místním autorizovaným
+  projektantem na přizpůsobení pozemku a doplnění dokladové části.
+- **Dům na klíč:** projektanta zajišťuje zhotovitel. Stavebník by si měl ověřit, kdo je hlavním
+  projektantem a že licenci k dokumentaci získá i pro případ změny zhotovitele.
 
 ## Nejistoty
-- Zda autorizovaný technik pozemních staveb smí zpracovat celou dokumentaci pro povolení RD
-  ("celá přísluší jeho oboru", § 19 písm. a)) – závisí na autorizačním řádu ČKAIT, neověřeno.
-- Aktuální výše honorářů za rok 2026 nebyla ze zdroje zjištěna.
+- **Autorizovaný technik:** zda smí autorizovaný technik pro pozemní stavby zpracovat celou DPP
+  rodinného domu („celá přísluší jeho oboru“, § 19 písm. a)), zákon výslovně neřeší. Záleží na
+  vymezení oboru v autorizačním řádu ČKAIT, což jsme neověřili. Bezpečná volba je autorizovaný
+  architekt nebo autorizovaný inženýr.
+- **Honoráře:** výši honorářů za rok 2026 jsme nezjistili. Kalkulačka ČKA je dostupná jen členům
+  (401). Nejde o právní otázku.

@@ -3,20 +3,25 @@ id: dokumentace-pro-povoleni-stavby
 nazev: Dokumentace pro povolení stavby (DPP)
 faze: priprava
 popis: >
-  Projektant zpracuje dokumentaci pro povolení stavby podle § 158 stavebního zákona
-  a přílohy č. 1 vyhlášky č. 131/2024 Sb.: průvodní list, souhrnnou technickou zprávu,
-  situační výkresy, dokumentaci objektů a dokladovou část. Rozsah odpovídá druhu a významu
-  stavby; části, které se záměru netýkají, se neuvádějí. DPP je povinnou součástí žádosti
-  o povolení záměru a vkládá se do evidence elektronických dokumentací přes Portál stavebníka.
+  Projektant zpracuje dokumentaci pro povolení stavby (DPP) podle § 158 stavebního zákona
+  a přílohy č. 1 vyhlášky č. 131/2024 Sb. Obsahuje průvodní list, souhrnnou technickou
+  zprávu, situační výkresy, dokumentaci objektů a dokladovou část. Rozsah má odpovídat
+  druhu a významu stavby a části, které se záměru netýkají, se neuvádějí. DPP je povinnou
+  součástí žádosti o povolení záměru a vkládá se přes Portál stavebníka do evidence
+  elektronických dokumentací. Od 1. 1. 2027 platí novela č. 215/2026 Sb. Vyhláška
+  č. 131/2024 Sb. se sice ruší, ale až do vydání nového nařízení vlády (nejdéle do
+  31. 12. 2027) se podle ní dál postupuje.
 vstupy:
   - Odsouhlasená studie (architektonicka-studie)
   - Zaměření pozemku, geologický a radonový průzkum, případně hydrogeologický průzkum
   - Vyjádření vlastníků technické infrastruktury (smlouvy o připojení pro DPP povinné nejsou, ale jejich technické podmínky se do projektu promítají)
   - Energetické hodnocení / projektový PENB
   - Souhlas vlastníka pozemku (není-li stavebník vlastníkem)
+  - Případně předběžná informace stavebního úřadu nebo dotčeného orgánu (predbezna-informace)
 vystupy:
-  - "DPP: A průvodní list, B souhrnná technická zpráva, C situační výkresy, D dokumentace objektů"
-  - Dokladová část (vyjádření, stanoviska, průzkumy, PENB, dokumentace oprávněných osob)
+  - "DPP podle přílohy č. 1 vyhl. 131/2024 Sb.: A průvodní list, B souhrnná technická zpráva, C situační výkresy, D dokumentace objektů"
+  - Odůvodnění odchylného řešení nebo navrhované výjimky z požadavků na výstavbu (od 1. 1. 2027 povinná část DPP, jen pokud se odchylka navrhuje)
+  - Dokladová část (vyjádření, stanoviska, průzkumy, PENB, dokumentace oprávněných osob – geodet)
   - Dokumentace vložená do evidence elektronických dokumentací (EED)
   - Podklad pro žádosti o vyjádření a závazná stanoviska dotčených orgánů (řeší fáze povoleni)
 zavisi_na:
@@ -27,75 +32,136 @@ zavisi_na:
   - energeticke-hodnoceni-v-projektu
   - hydrogeologicky-pruzkum
 zdroje:
+  - nazev: Zákon č. 283/2021 Sb., stavební zákon – projektová činnost (DPP rodinného domu jen projektant)
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 14 písm. b), c); § 156 odst. 1, 2"
   - nazev: Zákon č. 283/2021 Sb. – projektová dokumentace a dokumentace pro povolení záměru
     url: https://e-sbirka.gov.cz/sb/2021/283
-    paragraf: "§ 157"
-  - nazev: Zákon č. 283/2021 Sb. – obsah dokumentace (části, dokladová část, přiměřenost rozsahu)
-    url: https://www.zakonyprolidi.cz/cs/2021-283
-    paragraf: "§ 158 odst. 1, 4, 6"
-  - nazev: Zákon č. 283/2021 Sb. – projektová dokumentace RD jen projektantem
+    paragraf: "§ 157 odst. 1 písm. a), odst. 2 písm. a)"
+  - nazev: Zákon č. 283/2021 Sb. – obsah dokumentace, dokladová část, přiměřenost rozsahu
     url: https://e-sbirka.gov.cz/sb/2021/283
-    paragraf: "§ 156"
-  - nazev: Zákon č. 283/2021 Sb. – žádost o povolení záměru (DPP jako součást žádosti; JES může opatřit úřad)
+    paragraf: "§ 158 odst. 1, 4, 5, 6"
+  - nazev: Zákon č. 283/2021 Sb. – požadavky na výstavbu, odchylné použití a výjimky
     url: https://e-sbirka.gov.cz/sb/2021/283
-    paragraf: "§ 184 odst. 2, 3"
+    paragraf: "§ 137, § 138, § 152"
+  - nazev: Zákon č. 283/2021 Sb. – povinnost stavebníka opatřit dokumentaci oprávněnou osobou; povinnosti projektanta
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 160 odst. 1; § 162"
+  - nazev: Zákon č. 283/2021 Sb. – žádost o povolení záměru (DPP jako součást žádosti; stanoviska si může vyžádat úřad)
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 184 odst. 2–4; § 185 odst. 3"
+  - nazev: Zákon č. 283/2021 Sb. – co stavební úřad posuzuje (ve znění od 1. 1. 2027 ne technické požadavky, za které odpovídá projektant)
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 193 odst. 1"
+  - nazev: Zákon č. 283/2021 Sb. – evidence elektronických dokumentací, vkládání přes portál stavebníka
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 271 odst. 1, 2"
+  - nazev: Zákon č. 283/2021 Sb. – zmocnění k prováděcím předpisům (od 1. 1. 2027 nařízení vlády)
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 333 odst. 1"
   - nazev: Vyhláška č. 131/2024 Sb., o dokumentaci staveb – obsah DPP (příloha č. 1)
-    url: https://www.zakonyprolidi.cz/cs/2024-131
+    url: https://e-sbirka.gov.cz/sb/2024/131
     paragraf: "§ 2, § 3 odst. 1; příloha č. 1"
-  - nazev: Vyhláška č. 146/2024 Sb., o požadavcích na výstavbu
+  - nazev: Vyhláška č. 146/2024 Sb., o požadavcích na výstavbu (ve znění vyhl. č. 97/2026 Sb.) – parkování, pozemek RD, odstupy, technická infrastruktura
     url: https://e-sbirka.gov.cz/sb/2024/146
-    paragraf: ""
+    paragraf: "§ 7, § 10, § 11, § 12 a násl."
+  - nazev: Vyhláška č. 97/2026 Sb., kterou se mění vyhláška č. 146/2024 Sb. (účinnost 1. 7. 2026; přechodné ustanovení pro DPP zpracované dříve)
+    url: https://e-sbirka.gov.cz/sb/2026/97
+    paragraf: "čl. II, čl. IV"
+  - nazev: Zákon č. 215/2026 Sb., novela stavebního zákona – změny § 157, § 158, § 193, § 333; přechodná a zrušovací ustanovení
+    url: https://e-sbirka.gov.cz/sb/2026/215
+    paragraf: "čl. I body 353, 357–359, 442, 630; čl. II body 31, 42, 53; čl. LXXXIV body 9–11; čl. LXXXV"
+  - nazev: MMR – školení stavebních úřadů k novele (podzim 2026), kapitoly Prováděcí předpisy a Dokumentace
+    url: https://novystavebnizakon.gov.cz/media/y3keegzx/%C5%A1kolen%C3%AD-s%C3%BA_podzim-2026_15102026.pdf
+    paragraf: "snímky 6–7, 156–164"
 planovane_zmeny:
-  - popis: "Novela č. 215/2026 Sb. (čl. I body 353, 357, 358): pojem „dokumentace pro povolení stavby“ se přesouvá do § 157 odst. 2 písm. a); DPP nově obsahuje i odůvodnění řešení, které využívá odchylné použití požadavků na výstavbu (§ 137 odst. 4–8) nebo navrhuje výjimku (§ 138 odst. 1)."
+  - popis: "Novela č. 215/2026 Sb. (čl. I body 353, 357, 358): pojem „dokumentace pro povolení stavby“ se přesouvá do § 157 odst. 2 písm. a) a zahrnuje i dokumentaci jednoduchých staveb podle § 156 odst. 2. DPP nově obsahuje i odůvodnění řešení, které využívá odchylné použití požadavků na výstavbu (§ 137 odst. 4–8) nebo navrhuje výjimku (§ 138 odst. 1)."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
-  - popis: "Novela č. 215/2026 Sb. (body 398, 399, 409, 412, 413, 419): dotčený orgán posuzuje DPP jen v nezbytném rozsahu; nevydá-li vyjádření či závazné stanovisko ve lhůtě 30 dnů, považuje se za souhlasné bez podmínek (stejně u vlastníků infrastruktury); stanovisko se dokládá, jen týká-li se záměr chráněných zájmů; žádost se odloží jen tehdy, chybí-li DPP úplně."
+  - popis: "Novela č. 215/2026 Sb. (čl. I bod 442): stavební úřad v řízení neposuzuje technické požadavky na stavby, za jejichž splnění v DPP odpovídá projektant (§ 193 odst. 1 písm. c)). Posuzuje soulad s ÚPD a s požadavky na vymezování pozemků a umisťování staveb. Odpovědnost projektanta (§ 162 odst. 4) tím roste."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
-  - popis: "Novela č. 215/2026 Sb. (čl. LXXXIV body 9 a 11) ruší vyhlášky č. 131/2024 Sb. a č. 149/2024 Sb.; podle čl. II bodu 53 se podle nich postupuje až do vydání nového nařízení vlády, nejdéle do 31. 12. 2027. Dokumentaci zpracovanou podle dosavadních předpisů lze přikládat ještě 3 roky (čl. II bod 42)."
+  - popis: "Novela č. 215/2026 Sb. (body 398, 399, 409, 412, 413, 419): dotčený orgán posuzuje DPP jen v rozsahu nezbytném pro vyjádření či závazné stanovisko. Nevydá-li ho ve lhůtě, považuje se za souhlasné a bez podmínek. Totéž platí pro vyjádření vlastníků veřejné infrastruktury. Stanovisko a vyjádření se dokládají, jen týká-li se záměr chráněných zájmů nebo dané infrastruktury. Žádost se odloží, jen chybí-li DPP úplně."
+    ucinnost: "2027-01-01"
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
+  - popis: "Novela č. 215/2026 Sb. (čl. LXXXIV body 9–11; čl. II bod 53; čl. I bod 630): ruší vyhlášky č. 131/2024, 146/2024 a 149/2024 Sb. Nahradí je jednotné nařízení vlády podle § 333 odst. 1, které připravuje Úřad rozvoje území ČR. Do jeho účinnosti, nejdéle do 31. 12. 2027, se postupuje podle zrušených vyhlášek. K 18. 12. 2026 jsme návrh nařízení ve veřejných zdrojích nenašli. Podle MMR má vycházet z dosavadní vyhlášky MMR a z vybraných požadavků vyhlášek jiných resortů."
+    ucinnost: "2027-01-01"
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
+  - popis: "Přechodná ustanovení novely č. 215/2026 Sb. (čl. II bod 42): dokumentaci zpracovanou podle dosavadních předpisů lze k žádosti o povolení záměru přikládat do 3 let od účinnosti novely, tedy přibližně do konce roku 2029. Úřad ji přezkoumá podle dosavadních předpisů, ale k povolení stačí splnit požadavky na výstavbu podle nového znění. V řízeních zahájených před 1. 1. 2027 stačí splnit dosavadní požadavky na výstavbu, je-li to pro stavebníka příznivější (bod 31)."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
 stav: rozpracovano
 ---
 
 ## Postup
-1. **Struktura podle přílohy č. 1 vyhl. 131/2024 Sb.** (pro RD neexistuje zvláštní příloha DPP;
-   zjednodušení plyne z § 158 odst. 6 zákona a § 2 odst. 1 vyhlášky – části, které se záměru netýkají,
-   se neuvádějí):
-   - **A Průvodní list** – identifikace stavby, stavebníka, hlavního projektanta (číslo autorizace ČKA /
-     ČKAIT), seznam vstupních podkladů, A.3 technicko-ekonomické atributy budovy, A.4 atributy pro
-     napojení a ochranná pásma.
-   - **B Souhrnná technická zpráva** – popis území a stavby, urbanistické a architektonické řešení,
-     stavebně technické řešení, požární bezpečnost (B.3.6), úspora energie (B.3.7), hygienické
-     požadavky, ochrana před radonem a dalšími vlivy, připojení na sítě (B.4), dopravní řešení,
-     vegetace, vlivy na životní prostředí, vodohospodářské řešení (B.8), zásady organizace výstavby (B.10).
-   - **C Situační výkresy** – C.1 širší vztahy, C.2 katastrální situace, C.3 koordinační situace
-     (osazení, přípojky, odstupy, výškové kóty), případně C.4 speciální výkresy.
-   - **D Dokumentace objektů** – D.1 architektonicko-stavební (a technologické) řešení, D.2 základní
-     stavebně konstrukční řešení, D.3 požárně bezpečnostní řešení.
-   - **Dokladová část** (§ 158 odst. 4 zákona) – doklady o splnění požadavků jiných předpisů,
-     dokumentace oprávněných osob (geodet), závěry průzkumů (geologie, radon, hydrogeologie),
-     vyjádření správců sítí, projektový PENB.
-2. **Kontrola souladu** s ÚPD a vyhláškou č. 146/2024 Sb. (odstupy, vsakování, parkování, napojení).
-   Kde se navrhuje odchylka nebo výjimka, projektant ji v DPP odůvodní (po novele povinně).
-3. **Inženýrská činnost a stanoviska – jen odkaz:** DPP slouží jako podklad pro vyjádření a závazná
-   stanoviska dotčených orgánů a pro žádost o povolení. Stavebník je může opatřit sám a přiložit
-   k žádosti, nebo je nepřiloží a stavební úřad si je vyžádá sám (§ 184 odst. 3; lhůta pro
-   rozhodnutí se po dobu vyžádání staví). Podrobně řeší fáze povoleni.
-4. **Elektronická podoba:** DPP se vkládá do evidence elektronických dokumentací (přes Portál
-   stavebníka); bez DPP úřad žádost odloží (§ 185 odst. 3).
-5. **Převzetí od projektanta:** zkontrolovat úplnost oproti smlouvě, soulad se studií, s rozpočtem
-   a s požadavky banky (financovani-stavby) a dotace (dotace-nzu).
+1. **Struktura podle přílohy č. 1 vyhl. 131/2024 Sb.** Pro RD neexistuje zvláštní příloha DPP.
+   Vlastní přílohu (č. 9) má RD jen u dokumentace pro provádění stavby. Zjednodušení plyne
+   z § 158 odst. 6 zákona (části, které nejsou předmětem záměru, se neuvádějí) a z § 2 odst. 1
+   vyhlášky (obsah odpovídá druhu a účelu stavby). Příloha č. 1 obsahuje tyto části:
+   - **A Průvodní list:** identifikace stavby, stavebníka a zpracovatele. Uvádí se hlavní projektant
+     a projektanti částí s číslem v evidenci ČKA / ČKAIT a oborem autorizace a autorizovaný zeměměřický
+     inženýr. Dále A.2 seznam vstupních podkladů, A.3 technicko-ekonomické atributy budov
+     (obestavěný prostor, zastavěná a podlahová plocha, podlaží, vytápění, přípojky) a A.4 atributy pro
+     napojení a ochranná pásma (hloubka a výška stavby, termín realizace).
+   - **B Souhrnná technická zpráva:** B.1 popis území a stavby včetně souladu s ÚPD, B.2 urbanistické
+     a architektonické řešení, B.3 stavebně technické řešení, z toho B.3.6 požární bezpečnost,
+     B.3.7 úspora energie, B.3.8 hygienické požadavky a B.3.9 ochrana před radonem a dalšími vlivy.
+     Dále B.4 připojení na technickou infrastrukturu, B.5 dopravní řešení, B.6 vegetace, B.7 vlivy
+     na životní prostředí, B.8 vodohospodářské řešení, B.9 ochrana obyvatelstva a B.10 zásady
+     organizace výstavby.
+   - **C Situační výkresy:** C.1 širší vztahy, C.2 katastrální situace, C.3 koordinační situace
+     (osazení, přípojky, odstupy, výškové kóty), případně C.4 speciální výkresy a C.5 dělení nebo
+     scelení pozemků.
+   - **D Dokumentace objektů:** D.1 stavební a technologická část (D.1.1 architektonicko-stavební
+     řešení: technická zpráva, půdorysy, řezy, pohledy), D.2 základní stavebně konstrukční řešení
+     (technická zpráva, základní statický výpočet, výkresy) a D.3 požárně bezpečnostní řešení.
+   - **Dokladová část** (§ 158 odst. 4 zákona, závěr přílohy č. 1) obsahuje:
+     - závazná stanoviska a vyjádření dotčených orgánů,
+     - vyjádření vlastníků veřejné infrastruktury k napojení a k ochranným pásmům,
+     - posudky a průzkumy (geologie, radon, hydrogeologie),
+     - projekt zeměměřických činností od autorizovaného zeměměřického inženýra,
+     - projektový PENB.
+   - **Od 1. 1. 2027:** pokud projekt využívá odchylné řešení (§ 137 odst. 4–8) nebo žádá o výjimku
+     (§ 138 odst. 1), je jeho odůvodnění povinnou částí DPP (§ 158 odst. 1) i žádosti
+     (§ 184 odst. 2 písm. h)).
+2. **Kontrola souladu** s ÚPD a s požadavky na výstavbu, dnes podle vyhl. č. 146/2024 Sb. ve znění
+   vyhl. č. 97/2026 Sb. Kontroluje se parkování (§ 7), pozemek RD (§ 10), odstupy 2 m od hranice
+   (§ 11) a napojení na technickou infrastrukturu (§ 12). Pozor: DPP zpracovaná před
+   1. 7. 2026 se posuzuje podle znění vyhl. 146/2024 Sb. před novelou (čl. II vyhl. 97/2026 Sb.).
+   Od 1. 1. 2027 stavební úřad technické požadavky na stavbu nekontroluje (§ 193 odst. 1 písm. c)).
+   Odpovídá za ně projektant, proto má smysl požadovat ve smlouvě jeho prohlášení o souladu
+   a doklad o pojištění (vyber-projektanta).
+3. **Inženýrská činnost a stanoviska (jen odkaz):** DPP je podkladem pro vyjádření a závazná
+   stanoviska dotčených orgánů i pro žádost o povolení. Stavebník je může opatřit sám a přiložit
+   k žádosti. Pokud je nepřiloží, vyžádá si je stavební úřad sám (§ 184 odst. 3) a lhůta pro
+   rozhodnutí se po tu dobu staví (§ 184 odst. 4). Podrobně to řeší fáze povoleni.
+4. **Elektronická podoba:** žadatel vkládá DPP do evidence elektronických dokumentací přes Portál
+   stavebníka (§ 271 odst. 1, 2). Bez DPP úřad žádost neprojedná a odloží ji (§ 185 odst. 3).
+5. **Převzetí od projektanta:** zkontrolujte úplnost oproti smlouvě a soulad se studií. Ověřte také,
+   že DPP odpovídá rozpočtu a požadavkům banky (financovani-stavby) a dotace (dotace-nzu).
+
+## Kterým předpisem se DPP řídí (stav k 18. 12. 2026)
+- **Do 31. 12. 2026:** zákon v dosavadním znění a vyhlášky č. 131/2024 a 146/2024 Sb.
+- **Od 1. 1. 2027 do účinnosti nového nařízení vlády (nejdéle do 31. 12. 2027):** zákon ve znění
+  novely č. 215/2026 Sb. Obsah DPP se dál řídí přílohou č. 1 vyhl. 131/2024 Sb. a požadavky
+  na výstavbu vyhláškou 146/2024 Sb., přestože jsou formálně zrušené (čl. II bod 53).
+  K tomu je nově potřeba odůvodnění odchylek a výjimek.
+- **Po vydání nařízení vlády:** dokumentaci zpracovanou podle dosavadních předpisů lze přikládat
+  ještě 3 roky od účinnosti novely (čl. II bod 42). Rozpracovaný projekt tedy není nutné předělávat.
 
 ## Varianty
-- **Typový projekt:** obsah D lze převzít, ale A, B (vztah k pozemku), C a dokladovou část musí
-  projektant zpracovat pro konkrétní pozemek.
-- **Dům na klíč:** DPP zpracuje projektant zhotovitele; stavebník je přesto žadatelem a odpovídá
+- **Typový projekt:** obsah části D lze převzít. Části A, B (vztah k pozemku), C a dokladovou
+  část ale musí projektant zpracovat pro konkrétní pozemek.
+- **Dům na klíč:** DPP zpracuje projektant zhotovitele. Žadatelem je ale stavebník a odpovídá
   za úplnost žádosti.
 
 ## Nejistoty
-- Novela 215/2026 Sb. nemění seznam částí DPP v § 158 odst. 1 (jen doplňuje odůvodnění odchylek).
-  Zda MMR v návaznosti novelizuje vyhlášku č. 131/2024 Sb. (zmocnění § 158 odst. 5 se mění), neověřeno.
-- Kdo opatřuje závazná stanoviska: platí, že stavebník je přikládat může, ale nemusí (§ 184 odst. 3);
-  novela integruje řadu dotčených orgánů do stavebních úřadů (§ 1b, etapově) – detaily ve fázi povoleni.
-- Text novely čten ze zakonyprolidi.cz; ověřit proti e-Sbírce.
+- **Nové nařízení vlády:** návrh nařízení podle § 333 odst. 1 (dokumentace a požadavky
+  na výstavbu) jsme k 18. 12. 2026 v eKLEP/ODok ani na webu MMR nenašli. Jeho obsah a účinnost
+  nejsou známé. Ověřit před zahájením projektu v roce 2027.
+- **Odkaz na zmocnění:** § 333 odst. 1 ve znění novely odkazuje na „§ 158 odst. 6“, ale zmocnění
+  k obsahu dokumentace je v § 158 odst. 5 (odst. 6 upravuje přiměřenost obsahu). Patrně jde
+  o legislativní nepřesnost a na praktický postup nemá vliv.
+- **Počátek 3leté lhůty:** čl. II nabyl účinnosti dříve než zbytek zákona (čl. LXXXV písm. a)).
+  Lhůta podle bodu 42 se však počítá „ode dne nabytí účinnosti tohoto zákona“. Za ten den
+  považujeme obecnou účinnost 1. 1. 2027.
