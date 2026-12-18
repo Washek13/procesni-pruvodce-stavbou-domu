@@ -64,6 +64,18 @@ zdroje:
   - nazev: Zákon č. 634/2004 Sb., o správních poplatcích – povolení stavby
     url: https://e-sbirka.gov.cz/sb/2004/634
     paragraf: "příloha, položka 18 bod 1 písm. a), poznámka 4"
+  - nazev: "MMR – odpověď č. j. MMR-36008/2026-31 (20. 5. 2026): příslušnost k povolení RD s domovní ČOV"
+    url: https://www.mmr.gov.cz/getmedia/a19566bb-f6d9-4c99-8dce-6a269c6288ba/MMR-36008-2026-31-ze-dne-20-5-2026.pdf.aspx?ext=.pdf
+    paragraf: "§ 34a odst. 2 SZ"
+  - nazev: "MMR – odůvodnění komplexního pozměňovacího návrhu novely SZ (sněmovní tisk 67/11)"
+    url: https://novystavebnizakon.gov.cz/media/ghgj5gyd/oduvodneni_kpn.pdf
+    paragraf: "k vodnímu zákonu: § 8, 9, 17, 104, 107a"
+  - nazev: "Nařízení vlády č. 57/2016 Sb. – klasifikace výrobků CE pro domovní ČOV"
+    url: https://e-sbirka.gov.cz/sb/2016/57
+    paragraf: "§ 1 odst. 2, § 3 odst. 6, příloha č. 2"
+  - nazev: "MMR – metodické sdělení k účinnosti a přechodným ustanovením novely 215/2026 Sb. (30. 11. 2026)"
+    url: https://novystavebnizakon.gov.cz/media/bikddige/metodicke-sdeleni-k-ucinnosti-a-prechodnym-ustanovenim.pdf
+    paragraf: "čl. II bod 35"
 planovane_zmeny:
   - popis: "Od 1. 1. 2027 se domovní ČOV do 50 EO s výrobkem s CE považuje vypouštění za povolené dnem právní moci povolení záměru (nový § 9 odst. 10 a 11 VZ). Neplatí pro ni desetiletý limit. Odpadá povinnost měření (§ 38 odst. 15). Vlastník musí nechat první technickou revizi provést do 6 měsíců od zprovoznění, pak každé 2 roky, a výsledek předat vodoprávnímu úřadu do 30 pracovních dnů (§ 59 odst. 1 písm. l)."
     ucinnost: "2027-01-01"
@@ -77,7 +89,7 @@ planovane_zmeny:
   - popis: "Od 1. 1. 2028 povoluje stavbu vodního díla pro RD územní pracoviště úřadu rozvoje území kraje (§ 34 SZ; čl. II body 9 a 10 zák. 215/2026 Sb.). V roce 2027 ji povoluje obecní stavební úřad obce s rozšířenou působností (§ 34a odst. 2 SZ ve znění do 31. 12. 2026, čl. II bod 35). Vodní zákon zůstává k 1. 1. 2028 beze změny (porovnáno znění k 1. 1. 2027 a 1. 1. 2028), povolení k nakládání proto dál vydává vodoprávní úřad ORP (§ 106 odst. 1)."
     ucinnost: "2028-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
-stav: rozpracovano
+stav: overeno
 ---
 
 ## Kdo co povoluje
@@ -85,8 +97,8 @@ stav: rozpracovano
 | Úkon | 2027 | od 1. 1. 2028 |
 |---|---|---|
 | Povolení záměru studny / ČOV (vodní dílo), obvykle jako soubor staveb s RD | obecní stavební úřad obce s rozšířenou působností (§ 34a odst. 2 SZ ve znění do 31. 12. 2026; čl. II bod 35 zák. 215/2026 Sb.) | územní pracoviště úřadu rozvoje území kraje (§ 34 SZ) |
-| Povolení k nakládání s vodami (odběr ze studny, vypouštění z ČOV) | vodoprávní úřad ORP (§ 104 odst. 2 písm. c), § 106 odst. 1 VZ) | totéž, vodní zákon se k 1. 1. 2028 nemění. Viz otevřené otázky |
-| Vyjádření vodoprávního úřadu k záměru (podklad pro povolení domu) | vodoprávní úřad ORP (§ 104 odst. 4 VZ) | podle § 1b odst. 2 SZ by ho měl nahradit stavební úřad, „nestanoví-li zvláštní zákon jinak“. Viz otevřené otázky |
+| Povolení k nakládání s vodami (odběr ze studny, vypouštění z ČOV) | vodoprávní úřad ORP (§ 104 odst. 2 písm. c), § 106 odst. 1 VZ) | totéž. Vodní zákon se k 1. 1. 2028 nemění a povolení k nakládání zůstává samostatným rozhodnutím vodoprávního úřadu (§ 9 odst. 9, § 106 VZ) |
+| Vyjádření vodoprávního úřadu k záměru (podklad pro povolení domu) | vodoprávní úřad ORP (§ 104 odst. 4 VZ) | zůstává: vodoprávní úřad vydává vyjádření jako odborný podklad pro stavební úřad (§ 104 odst. 4 VZ, odůvodnění KPN k § 17 a § 104) |
 | Uložení povinnosti připojit se na kanalizaci | stavební úřad (§ 3 odst. 8, § 28a zák. 274/2001 Sb.) | stavební úřad |
 
 Povolení k nakládání s vodami je podmínkou vykonatelnosti povolení záměru vodního díla. Povolení
@@ -186,18 +198,29 @@ povolit.
 - Řízení o nakládání, které podle nové úpravy povolení nevyžaduje (vsak srážkové vody),
   vodoprávní úřad zastaví usnesením (čl. XLVIII bod 4 zák. 215/2026 Sb.).
 
-## Otevřené otázky
-- **Od 1. 1. 2028 – integrace podle § 1b odst. 2 SZ:** Stavební úřad vykonává pravomoc
-  dotčených orgánů „nestanoví-li zvláštní zákon jinak“. Vodní zákon ve znění k 1. 1. 2028
-  dál výslovně ukládá vodoprávnímu úřadu vydat vyjádření k záměru (§ 104 odst. 4). Zda je to
-  „jiná úprava“, která integraci vylučuje, z textu jednoznačně neplyne. Stejně tak není jasné,
-  zda by rozhodnutí ÚRÚ mohlo nahradit i samostatné povolení k nakládání s vodami.
-  Vodní zákon (§ 9 odst. 9, § 107 odst. 1 písm. w) počítá se samostatným povolením. Ověřit
-  v metodice MŽP/MZe nebo ÚRÚ.
-- Nařízení vlády podle § 38 odst. 15 VZ (výčet a klasifikace výrobků s CE a minimální
-  účinnost čištění) jsme v e-Sbírce nenašli. NV č. 57/2016 Sb. dosud odkazuje na zrušený
-  § 15a. Není proto jisté, podle čeho se od 1. 1. 2027 posuzuje, zda ČOV spadá pod § 9 odst. 10.
-- V roce 2027 jsme příslušnost obecního stavebního úřadu ORP odvodili z čl. II bodu 35 zák.
-  215/2026 Sb. Ten výslovně upravuje pokračování řízení, nová řízení zahájená v roce 2027
-  ne. Pro nová řízení vycházíme z čl. II bodu 10, podle něhož stavební úřady zanikají až
-  31. 12. 2027.
+## Dořešené otázky (ověřeno 18. 12. 2026)
+- **Vodoprávní úřad od 2028:** podle odůvodnění komplexního pozměňovacího návrhu (sněmovní tisk
+  67/11) vodoprávní úřad „neopouští svou odbornou roli“. Místo závazného stanoviska vydává
+  vyjádření jako odborný podklad pro rozhodnutí stavebního úřadu (k § 17 a § 104 VZ). Na
+  stavební úřad přechází jen výslovně vyjmenovaná rozhodování o vodních dílech (§ 13, 47, 55,
+  56, 59, 59a, 62 VZ). Povolení k nakládání s vodami mezi ně nepatří. Zůstává samostatným
+  rozhodnutím vodoprávního úřadu ORP a je podmínkou vykonatelnosti povolení záměru vodního díla
+  (§ 9 odst. 9 VZ).
+- **Příslušnost v roce 2027:** MMR v metodickém sdělení z 30. 11. 2026 vykládá čl. II bod 35
+  tak, že do vzniku úřadů rozvoje území krajů vykonávají působnost dosavadní krajské a obecní
+  stavební úřady a dotčené orgány podle dosavadních předpisů, a to i v nových řízeních. RD se
+  studnou nebo ČOV podaný jako jeden záměr (soubor staveb) proto povoluje obecní stavební úřad
+  ORP. Při samostatných žádostech povoluje ČOV (studnu) ORP a dům obecní stavební úřad podle
+  vyhl. č. 130/2024 Sb. (§ 34a odst. 2 SZ; odpověď MMR č. j. MMR-36008/2026-31 z 20. 5. 2026).
+- **ČOV s CE a § 9 odst. 10 VZ:** rozhoduje, zda je podstatnou součástí ČOV výrobek označovaný
+  CE podle zákona č. 22/1997 Sb. (poznámka 71 k § 9 odst. 10 VZ). Nařízení vlády podle § 38
+  odst. 15 VZ k tomu potřeba není. To nařízení (výčet a klasifikace výrobků CE a minimální
+  účinnost) se týká jen osvobození od povinnosti měřit vypouštěné vody (§ 38 odst. 6 a 15).
+  Nové NV k 18. 12. 2026 nevyšlo. Dosavadní klasifikace je v příloze č. 2 NV č. 57/2016 Sb.
+  (§ 1 odst. 2, § 3 odst. 6). NV se stále odvolává na zrušený § 15a, ale nebylo zrušeno.
+  Prakticky se proto dál použije jako měřítko účinnosti.
+
+## Sledovat
+- Vydání nařízení vlády podle § 38 odst. 15 VZ (nahradí klasifikaci v příloze č. 2 NV
+  č. 57/2016 Sb.).
+- Výpočet poplatku za soubor staveb (poznámka 4 položky 18) v praxi úřadů.
