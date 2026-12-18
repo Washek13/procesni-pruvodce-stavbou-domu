@@ -6,7 +6,7 @@ Kroky, které pole ještě nemají, vezme z čekajících odhadů v data/odhady-
 (jsou-li tam) a označí je. Krok bez jakéhokoli odhadu se počítá s nulovou dobou.
 
 Tři scénáře doby: optimistický (min), obvyklý (obvykle, jinak průměr min a max)
-a pesimistický (max). Volitelné kroky (`doba.volitelne: true`) mají v základním
+a pesimistický (max). Volitelné kroky (`doba.volitelne: true` nebo `volitelny: true`) mají v základním
 odhadu nulovou dobu; přepínač --s-volitelnymi je započítá.
 
 Použití:
@@ -24,7 +24,7 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from generuj_diagram import FAZE, KOREN, nacti_kroky  # noqa: E402
+from generuj_diagram import FAZE, KOREN, je_volitelny, nacti_kroky  # noqa: E402
 
 VYSTUP = KOREN / "docs" / "casova-osa.md"
 CEKAJICI = KOREN / "data" / "odhady-cekajici"
@@ -65,9 +65,14 @@ def priprav(kroky: list[dict]) -> tuple[dict[str, dict], list[str], list[str]]:
     return podle_id, z_cekajicich, bez_odhadu
 
 
+def volitelny(k: dict) -> bool:
+    """Krok je volitelný podle odhadu doby (doba.volitelne) nebo podle pole volitelny."""
+    return bool(k["k_doba"].get("volitelne")) or je_volitelny(k)
+
+
 def trvani(k: dict, scenar: str, s_volitelnymi: bool) -> int:
     d = k["k_doba"]
-    if not d or (d.get("volitelne") and not s_volitelnymi):
+    if not d or (volitelny(k) and not s_volitelnymi):
         return 0
     if scenar == "obvykle":
         return d.get("obvykle", round((d["min"] + d["max"]) / 2))
@@ -112,7 +117,7 @@ def kriticka_cesta(kroky: dict[str, dict], scenar: str, s_volitelnymi: bool):
 
 
 def naklady_kroku(k: dict) -> list[dict]:
-    volitelny_krok = bool(k["k_doba"].get("volitelne"))
+    volitelny_krok = volitelny(k)
     return [dict(n, volitelne=bool(n.get("volitelne")) or volitelny_krok) for n in k["k_naklady"]]
 
 
@@ -245,7 +250,7 @@ def vygeneruj(kroky, z_cekajicich, bez_odhadu, start: date, s_volitelnymi: bool)
             n = naklady_kroku(k)
             cena = f"{kc(sum(x['min'] for x in n))} – {kc(sum(x['max'] for x in n))}" if n else "–"
             pozn = []
-            if d.get("volitelne"):
+            if volitelny(k):
                 pozn.append("volitelný")
             if k["id"] in na_ceste:
                 pozn.append("kritická cesta")
