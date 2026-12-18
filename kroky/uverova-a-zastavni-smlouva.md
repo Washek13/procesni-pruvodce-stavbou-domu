@@ -2,6 +2,7 @@
 id: uverova-a-zastavni-smlouva
 nazev: Úvěrová a zástavní smlouva (při financování úvěrem)
 faze: pozemek
+volitelne: true
 popis: >
   Pokud se koupě financuje hypotékou, banka nechá pozemek ocenit, schválí úvěr a uzavře
   s kupujícím úvěrovou smlouvu a zástavní smlouvu k pozemku. Podmínkou čerpání bývá
@@ -13,7 +14,7 @@ vstupy:
   - Odhad (ocenění) pozemku objednaný přes banku
   - Předsmluvní informace banky a návrh smluvních podmínek úvěru
 vystupy:
-  - Úvěrová smlouva
+  - Úvěrová smlouva na koupi pozemku
   - Zástavní smlouva k pozemku a návrh na vklad zástavního práva
   - Podmínky čerpání úvěru (kam a kdy banka pošle peníze, např. do úschovy)
 zavisi_na:

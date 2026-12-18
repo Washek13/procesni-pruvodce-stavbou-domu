@@ -16,7 +16,7 @@ vystupy:
   - Představa o připojení sjezdu na místní komunikaci nebo silnici (povolení podle § 10 zákona o pozemních komunikacích, při povolení domu)
   - Volba varianty vody (vodovod × studna), odpadních vod (kanalizace × ČOV × žumpa) a srážkových vod (vsak, akumulace, odvod)
 zavisi_na:
-  - vyhledani-pozemku
+  - overeni-katastru
 zdroje:
   - nazev: Zákon č. 283/2021 Sb., stavební zákon (znění od 1. 1. 2027) – stavební pozemek dopravně napojený na veřejně přístupnou komunikaci nebo s přístupem přes věcné právo; parkování, odpadní a srážkové vody
     url: https://e-sbirka.gov.cz/sb/2021/283
