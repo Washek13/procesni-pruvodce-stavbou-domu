@@ -34,6 +34,12 @@ zdroje:
   - nazev: Zákon č. 215/2026 Sb. – změny § 200 a § 224, sazebníku a přechodná ustanovení
     url: https://e-sbirka.gov.cz/sb/2026/215
     paragraf: "čl. I body 460–463, 485–489; čl. II body 47, 53; čl. LVII body 3 a 4; čl. LVIII"
+  - nazev: "MMR – metodické sdělení k účinnosti a přechodným ustanovením novely 215/2026 Sb. (30. 11. 2026)"
+    url: https://novystavebnizakon.gov.cz/media/bikddige/metodicke-sdeleni-k-ucinnosti-a-prechodnym-ustanovenim.pdf
+    paragraf: "čl. II bod 32 (změna stavby před dokončením → změna povolení)"
+  - nazev: "MMR – školení stavebních úřadů k novele SZ, podzim 2026 (15. 10. 2026)"
+    url: https://novystavebnizakon.gov.cz/media/y3keegzx/%C5%A1kolen%C3%AD-s%C3%BA_podzim-2026_15102026.pdf
+    paragraf: "snímky k § 200 a § 224"
 planovane_zmeny:
   - popis: >
       § 200: ruší se věta, že povolení nelze změnit, bylo-li se stavbou započato. Ruší se
@@ -50,7 +56,8 @@ planovane_zmeny:
       Sazebník: položka 18 bod 3 nově zpoplatňuje „vydání rozhodnutí o změně povolení“
       (2 000 Kč, dříve prodloužení platnosti). Navýšení o 5 000 Kč při výjimce z požadavků na
       výstavbu platí i pro povolení změny záměru před dokončením (poznámka 2). Čl. LVII body 3
-      a 4; použije se v řízeních zahájených po 1. 1. 2027 (čl. LVIII).
+      a 4; použije se v řízeních zahájených po nabytí účinnosti novely (čl. LVIII), nejdříve
+      od 1. 1. 2027.
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: >
@@ -58,7 +65,7 @@ planovane_zmeny:
       obecního stavebního úřadu, který stavbu povolil (čl. II body 10 a 35).
     ucinnost: "2028-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
-stav: rozpracovano
+stav: overeno
 ---
 
 ## Kdy je změna potřeba
@@ -89,10 +96,21 @@ stav: rozpracovano
    původní žádosti. Na žádost stavebníka podle stavu ke dni žádosti o změnu nebo ke dni
    rozhodnutí (§ 224 odst. 6; platí i pro dříve podané žádosti – čl. II bod 47).
 
-## Otevřená otázka
-- **Hranice mezi § 200 a § 224:** zákon nevymezuje, kdy jde o „změnu povolení“ podle § 200
-  (poplatek 2 000 Kč) a kdy o „povolení změny záměru před dokončením“ podle § 224 (2 500 Kč).
-  § 224 odst. 2 od 2027 odkazuje na „změnu povolení“. Praxe (např. změna před zahájením
-  stavby vs. během ní) nebyla ověřena v metodice.
-- Přesný rozsah „jiných nepodstatných změn“ v § 224 odst. 3 u RD (viz též kroky
-  dokonceni-stavby a kolaudace).
+## Jedno řízení, dvě položky sazebníku (nejistota v praxi)
+- Od 1. 1. 2027 lze změnu záměru před dokončením realizovat „jen na základě změny povolení“
+  (§ 224 odst. 2) a o změnu povolení lze žádat kdykoli, i po zahájení stavby (§ 200 odst. 1,
+  zrušená omezující věta). MMR ve školení stavebních úřadů (podzim 2026) i v metodickém
+  sdělení z 30. 11. 2026 uvádí, že samostatné „řízení o povolení změny stavby před
+  dokončením“ podle § 224 mizí a probíhá jako **řízení o změně povolení podle § 200**.
+  Rozběhnutá řízení podle dosavadního § 224 v něm doběhnou.
+- Sazebník ale od 1. 1. 2027 dál zná obě položky: bod 3 „rozhodnutí o změně povolení“
+  (2 000 Kč) a bod 4 písm. a) „povolení změny záměru před dokončením“ u jednoduché stavby
+  (2 500 Kč). Novela k bodu 4 dokonce doplnila navýšení o 5 000 Kč při výjimce (čl. LVII
+  bod 4). Kterou položku úřad u RD použije, metodika MMR výslovně neříká.
+- **Doporučení:** u fyzické změny rozestavěného domu počítat s 2 500 Kč (bod 4 písm. a)).
+  2 000 Kč (bod 3) očekávat u změny povolení bez stavební změny (např. podmínek, etapizace,
+  změny před zahájením stavby). Při elektronickém podání na formuláři Portálu lze uplatnit slevu
+  20 % (§ 9 zák. 634/2004 Sb., viz krok zadost-o-povoleni-stavby).
+- Hranici „jiných nepodstatných změn“ (§ 224 odst. 3) zákon nevymezuje. Lze se na ni předem
+  zeptat formou předběžné informace (§ 174 odst. 2 písm. f)), viz také kroky dokonceni-stavby
+  a zadost-o-kolaudaci.
