@@ -13,7 +13,7 @@ vstupy:
   - Souhlas vlastníka (vlastníků) dělených nebo scelovaných pozemků; kupující jen s jeho součinností
   - Návrh nových hranic ověřený proti územnímu plánu (minimální výměra, plocha, uliční čára) a § 140 SZ
   - Zajištěný přístup každého nového pozemku z veřejně přístupné pozemní komunikace nebo věcným právem (služebnost)
-  - Dohoda s úředně oprávněným zeměměřickým inženýrem o vyhotovení plánu dělení
+  - Dohoda s autorizovaným zeměměřickým inženýrem o vyhotovení plánu dělení
 vystupy:
   - Geometrický plán pro rozdělení pozemku (při scelení obdobně), ověřený a potvrzený katastrálním úřadem
   - Povolení dělení nebo scelení pozemků – jen u žádostí podaných do 31. 12. 2026; od 1. 1. 2027 se nevydává (§ 216–217 SZ zrušeny)
@@ -68,7 +68,7 @@ stav: overeno
    přístupnou pozemní komunikaci, nebo k němu zřídit věcné právo (služebnost cesty)
    (§ 140 odst. 2 ve znění od 2027). Služebnost se zapisuje do katastru.
 3. **Geometrický plán** – geodet vyhotoví geometrický plán pro rozdělení pozemku, ověří ho
-   úředně oprávněný zeměměřický inženýr a katastrální úřad ho potvrdí (§ 85 katastrální
+   autorizovaný zeměměřický inženýr (§ 12 odst. 1 zák. 200/1994 Sb.) a katastrální úřad ho potvrdí (§ 85 katastrální
    vyhlášky 357/2013 Sb.; nové parcely se očíslují podle § 36).
 4. **Listina a vklad** – kupní smlouva (nebo prohlášení vlastníka o rozdělení při dělení bez
    změny vlastníka) odkáže na geometrický plán, který je součástí listiny (§ 7 odst. 3 zákona

@@ -5,7 +5,7 @@ faze: realizace
 popis: >
   Před zemními pracemi geodet vytyčí polohu a výšku domu podle ověřené dokumentace
   pro povolení stavby. Vytyčení zajišťuje zhotovitel a dokumentaci o vytyčení musí ověřit
-  úředně oprávněný (autorizovaný) zeměměřický inženýr. Výsledek se zapíše do stavebního
+  autorizovaný zeměměřický inženýr (§ 12 odst. 2 zák. 200/1994 Sb.; autorizaci uděluje Česká komora zeměměřičů, § 16e). Výsledek se zapíše do stavebního
   deníku; chybné vytyčení je častý důvod potíží při kolaudaci (odchylka od umístění).
 vstupy:
   - Ověřená dokumentace pro povolení stavby (koordinační situace, výškové osazení ±0,000)
