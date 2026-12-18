@@ -5,8 +5,9 @@ faze: priprava
 popis: >
   Geodet zaměří pozemek a jeho okolí (polohopis i výškopis) a vyhotoví podklad pro architektonickou
   studii a dokumentaci pro povolení stavby. Podle potřeby se nechá vytyčit i hranice pozemku.
-  Zaměření dělá geodetická firma s oprávněním (úředně oprávněný zeměměřický inženýr, ÚOZI,
-  tam, kde se výsledek ověřuje); mapa je v systému S-JTSK a výšky v Balt po vyrovnání (Bpv).
+  Zaměření dělá odborně způsobilá osoba (zeměměřické vzdělání); výsledek, který slouží jako geodetický
+  podklad pro výstavbu, musí ověřit autorizovaný zeměměřický inženýr (dříve „úředně oprávněný“ ZI).
+  Mapa je v systému S-JTSK a výšky v Balt po vyrovnání (Bpv).
 vstupy:
   - Kupní smlouva / výpis z katastru nemovitostí (LV) a katastrální mapa s parcelním číslem
   - Případně geometrický plán nebo přehled stávajících mezníků
@@ -19,33 +20,55 @@ vystupy:
 zavisi_na:
   - koupe-pozemku
 zdroje:
-  - nazev: Zákon č. 200/1994 Sb., o zeměměřictví (ÚOZI, zeměměřické činnosti)
-    url: https://www.zakonyprolidi.cz/cs/1994-200
-    paragraf: ""
-  - nazev: Zákon č. 283/2021 Sb., stavební zákon (náležitosti dokumentace, DTM)
+  - nazev: Zákon č. 200/1994 Sb., o zeměměřictví - zeměměřické činnosti ve výstavbě a odborná způsobilost
+    url: https://e-sbirka.gov.cz/sb/1994/200
+    paragraf: "§ 3 odst. 1 písm. b), odst. 3 a 4; § 4 odst. 1 písm. k)"
+  - nazev: Zákon č. 200/1994 Sb. - ověření geodetického podkladu pro výstavbu a vytyčení/zaměření stavby autorizovaným zeměměřickým inženýrem
+    url: https://e-sbirka.gov.cz/sb/1994/200
+    paragraf: "§ 12 odst. 2; § 16 odst. 1 a 2; § 16e, § 16f odst. 1 písm. c)"
+  - nazev: Zákon č. 200/1994 Sb. - dokumentace o vytyčení hranice pozemku a geometrický plán (ověřuje AZI s autorizací pro katastr)
+    url: https://e-sbirka.gov.cz/sb/1994/200
+    paragraf: "§ 4 odst. 1 písm. c); § 12 odst. 1; § 16f odst. 1 písm. a)"
+  - nazev: Vyhláška č. 31/1995 Sb. - geodetický podklad pro výstavbu (obsah, měřítka 1:200 / 1:500 / 1:1000)
+    url: https://e-sbirka.gov.cz/sb/1995/31
+    paragraf: "§ 13 odst. 1 písm. a); § 13a odst. 1"
+  - nazev: Nařízení vlády č. 159/2023 Sb. - závazné geodetické referenční systémy (S-JTSK, Bpv)
+    url: https://e-sbirka.gov.cz/sb/2023/159
+    paragraf: "§ 2 odst. 1 písm. b) bod 1, písm. c) bod 2"
+  - nazev: Zákon č. 283/2021 Sb., stavební zákon - ověřování zeměměřických činností ve výstavbě jako vybraná činnost; závěry průzkumů v dokumentaci
     url: https://e-sbirka.gov.cz/sb/2021/283
-    paragraf: ""
-  - nazev: Vyhláška č. 131/2024 Sb., o dokumentaci staveb (situační výkresy, podklady)
+    paragraf: "§ 155 písm. c); § 158 odst. 4"
+  - nazev: Vyhláška č. 131/2024 Sb., o dokumentaci staveb - koordinační situační výkres (stávající výškopis a polohopis, výška ±0,00)
     url: https://e-sbirka.gov.cz/sb/2024/131
+    paragraf: "příloha č. 1, část C.3 písm. e), f), část A.1.1 písm. b)"
+  - nazev: ČÚZK - geodetické referenční systémy S-JTSK a výškový systém Bpv
+    url: https://www.cuzk.gov.cz/
     paragraf: ""
-  - nazev: ČÚZK - Zeměměřický úřad, S-JTSK a výškový systém Bpv
-    url: https://zuzk.cuzk.gov.cz/
-    paragraf: ""
-stav: rozpracovano
+planovane_zmeny:
+  - popis: "Zákon č. 215/2026 Sb. (čl. XXI) doplňuje do § 4b odst. 8 zákona č. 200/1994 Sb. větu, že podkladem pro zápis údajů o objektech a zařízeních dopravní a technické infrastruktury do digitální technické mapy kraje je dokumentace o zaměření dokončené stavby (týká se staveb dokončených po 1. 1. 2027 – čl. XXII). Pro zaměření pozemku před stavbou se nic nemění. Vyhl. 131/2024 se k 1. 1. 2027 zrušuje, ale do vydání nařízení vlády (nejdéle do 31. 12. 2027) se podle ní postupuje (čl. II bod 53)."
+    ucinnost: "2027-01-01"
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
+stav: overeno
 ---
 
 ## Postup
-1. Zvolte geodeta (firmu s oprávněním). Nechte si nabídku s rozsahem a termínem; zaměření obvykle trvá dny až
-   několik týdnů podle vytížení (ověřit u konkrétní firmy).
-2. Rozsah zaměření dohodněte s projektantem nebo alespoň tak, aby pokryl: hranice pozemku, stávající
-   terén (výškopis ve vrstevnicích nebo bodech), stromy, oplocení, komunikace, sloupy a šachty sítí
-   v okolí, nejbližší přípojné body a sousední stavby.
-3. Souřadnice a výšky nechte vždy v systému **S-JTSK** a výškovém **Bpv** (Balt po vyrovnání) - tak to
-   očekává i digitální technická mapa a podklady pro povolení.
-4. Pokud nejsou na místě mezníky nebo si nejste jisti hranicemi, objednejte **vytyčení hranic pozemku**.
-   Vytyčení znamená přenesení hranice z katastru do terénu; není to to samé jako zaměření.
-   Pokud se hranice v katastru liší od skutečnosti, řeší se to jiným postupem (obnova/revize
-   katastrálního operátu, geometrický plán) a to může trvat měsíce.
+1. Zvolte geodeta. Zeměměřické činnosti smějí vykonávat jen odborně způsobilé osoby – fyzická osoba s ukončeným středoškolským
+   nebo vysokoškolským vzděláním zeměměřického směru (§ 3 odst. 3 a 4 zákona č. 200/1994 Sb.). Pokud má výsledek sloužit jako
+   **geodetický podklad pro výstavbu**, musí ho ověřit **autorizovaný zeměměřický inženýr** (AZI; § 12 odst. 2, § 16 zákona) –
+   zákon už pojem „úředně oprávněný zeměměřický inženýr (§ 13)“ nezná; autorizaci uděluje Česká komora zeměměřičů (§ 16e, § 16f).
+   Ověření se vyznačí textem „Náležitostmi a přesností odpovídá právním předpisům“ s razítkem a podpisem (§ 16 odst. 2). Nechte si
+   nabídku s rozsahem a termínem; doba zaměření se liší podle vytížení firmy (ověřit u konkrétní firmy).
+2. Rozsah zaměření dohodněte s projektantem nebo alespoň tak, aby pokryl: hranice pozemku, stávající terén (výškopis ve vrstevnicích
+   nebo bodech), stromy, oplocení, komunikace, sloupy a šachty sítí v okolí, nejbližší přípojné body a sousední stavby. Geodetický
+   podklad obsahuje číselné vyjádření polohy, rozměru a tvaru stávajících objektů, grafiku zpravidla v měřítku 1:200, 1:500 nebo
+   1:1000 a technickou zprávu (§ 13a odst. 1 vyhl. 31/1995 Sb.). Dokumentace pro povolení pak vyžaduje koordinační situační
+   výkres v měřítku nejvýše 1:200 se stávajícím výškopisem a polohopisem a výškou ±0,00 (vyhl. 131/2024, příloha č. 1, C.3).
+3. Souřadnice a výšky nechte vždy v systému **S-JTSK** a výškovém **Bpv** – jsou to závazné geodetické referenční systémy
+   (§ 2 odst. 1 NV 159/2023 Sb.); polohu stavby v dokumentaci uvádíte souřadnicemi X, Y v S-JTSK (vyhl. 131/2024, příloha č. 1, A.1.1).
+4. Pokud nejsou na místě mezníky nebo si nejste jisti hranicemi, objednejte **vytyčení hranic pozemku**. Vytyčení znamená přenesení
+   hranice z katastru do terénu (dokumentace o vytyčení hranice pozemku je činnost ve veřejném zájmu – § 4 odst. 1 písm. c) a ověřuje ji
+   AZI s autorizací pro katastr nemovitostí – § 16f odst. 1 písm. a)); není to totéž co zaměření. Pokud se hranice v katastru liší od
+   skutečnosti, řeší se to jiným postupem (obnova/revize katastrálního operátu, geometrický plán) a to může trvat měsíce.
 5. Výsledky předejte projektantovi (architektonická studie) a později je využije dokumentace pro povolení stavby.
 
 ## Varianty
@@ -53,11 +76,12 @@ stav: rozpracovano
 - Zaměření + vytyčení hranic (doporučeno, pokud jsou hranice sporné nebo hodláte stavět blízko hranice).
 
 ## Poznámky
-- Geodet bude potřeba znovu: vytyčení stavby před zahájením (krok jiné fáze) a po dokončení geometrický
-  plán pro zápis do katastru (viz krok zamereni-a-geometricky-plan).
+- Geodet bude potřeba znovu: vytyčení stavby před zahájením (výsledky ve výstavbě podléhají ověření AZI – § 12 odst. 2 zákona,
+  § 13 odst. 1 písm. g) vyhl. 31/1995 Sb.) a po dokončení zaměření stavby a geometrický plán pro zápis do katastru (krok
+  zamereni-a-geometricky-plan).
 - Ceny se silně liší podle velikosti pozemku a regionu; orientační cenu si vyžádejte nabídkou, zdroj s datem tu nemáme.
 
-## Nejistoty
-- Přesné paragrafy zákona č. 200/1994 Sb. pro vytyčení hranic a pro ověřování výsledků ÚOZI nejsou ověřeny (pole `paragraf` je proto prázdné).
-- Nebylo ověřeno, zda a v jakém rozsahu 131/2024 Sb. po novele 215/2026 Sb. požaduje zaměření v konkrétním formátu; zeptejte se projektanta.
+## Nejistoty (neprávní, ověření nebrání)
+- Zákon nestanoví výslovně, že zaměření pozemku pro studii musí ověřit AZI; povinné ověření se týká „geodetického podkladu pro
+  výstavbu“ (§ 12 odst. 2). Zda stavební úřad podklad pro povolení vyžaduje ověřený, je praxe – zeptejte se projektanta.
 - Cena a doba zpracování jsou jen odhad bez zdroje.
