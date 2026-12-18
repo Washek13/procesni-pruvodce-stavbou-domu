@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Spustí všechny kontroly průvodce (totéž dělá GitHub Actions při každém pushi):
 #   1. validace kroků (generuj_diagram.py --kontrola --prisne),
-#   2. návaznosti vstupů a výstupů (navaznosti.py --prisne),
+#   2. návaznosti vstupů a výstupů (navaznosti.py --prisne) a varianty (varianty.py --kontrola),
 #   3. testy skriptů (pytest),
 #   4. aktuálnost vygenerovaných souborů (DIAGRAM.md, docs/index.html, docs/casova-osa.md,
 #      přehledy pro stavebníka z generuj_seznamy.py).
@@ -20,15 +20,17 @@ krok() {
 
 krok "Validace kroků" python3 skripty/generuj_diagram.py --kontrola --prisne
 krok "Návaznosti" python3 skripty/navaznosti.py --prisne
+krok "Varianty" python3 skripty/varianty.py --kontrola
 if [ "${1:-}" != "--bez-testu" ]; then
   krok "Testy skriptů" python3 -m pytest -q tests
 fi
 
 echo "::group::Aktuálnost vygenerovaných souborů"
 GENEROVANE=(DIAGRAM.md docs/index.html docs/casova-osa.md docs/kontrolni-seznam.md
-  docs/registr-dokumentu.md docs/lhuty-a-poplatky.md docs/pozor-na.md)
+  docs/registr-dokumentu.md docs/lhuty-a-poplatky.md docs/pozor-na.md docs/varianty.md)
 python3 skripty/generuj_diagram.py >/dev/null && python3 skripty/generuj_web.py >/dev/null \
-  && python3 skripty/casova_osa.py >/dev/null && python3 skripty/generuj_seznamy.py --tise >/dev/null || selhalo+=("generování")
+  && python3 skripty/casova_osa.py >/dev/null && python3 skripty/generuj_seznamy.py --tise >/dev/null \
+  && python3 skripty/varianty.py >/dev/null || selhalo+=("generování")
 if ! git diff --quiet -- "${GENEROVANE[@]}"; then
   git --no-pager diff --stat -- "${GENEROVANE[@]}"
   echo "Vygenerované soubory nejsou aktuální. Spusť skripty/pushni.sh, nebo:"

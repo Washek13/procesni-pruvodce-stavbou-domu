@@ -67,6 +67,8 @@ Přehledy jednotlivých fází: [pozemek](docs/pozemek.md), [kolaudace](docs/kol
 ```
 kroky/                     jeden soubor = jeden krok procesu (Markdown s YAML hlavičkou)
 dokumenty.yaml             slovník dokumentů, které si kroky předávají (jednotné názvy)
+data/varianty.yaml         rozhodovací body a varianty (svépomoc, dřevostavba, inspektor, OZE…)
+skripty/varianty.py        kontrola variant a přehled docs/varianty.md
 DIAGRAM.md                 vygenerovaný Mermaid diagram s kritickou cestou (needitovat ručně)
 docs/index.html            vygenerovaná webová verze (needitovat ručně)
 docs/casova-osa.md         vygenerovaná časová osa a náklady
@@ -177,6 +179,55 @@ Kroky, které pole ještě nemají, vezme z `data/odhady-cekajici/` a v přehled
   a zároveň A → B, přímá hrana zůstává.
 - **Zdroje:** zákony a vyhlášky odkazuj do e-Sbírky (`https://e-sbirka.gov.cz/sb/<rok>/<číslo>`)
   s paragrafem; název ve tvaru „Zákon č. 283/2021 Sb. – stručně, čeho se odkaz týká“.
+
+### Varianty a rozhodovací body
+
+Kde se stavebník rozhoduje mezi možnostmi, popisuje je centrálně
+[`data/varianty.yaml`](data/varianty.yaml); přehled je v [docs/varianty.md](docs/varianty.md)
+a ve webové verzi v záložce **Varianty** a v detailu každého ovlivněného kroku.
+
+| Rozhodnutí | Možnosti |
+|---|---|
+| Kdo stavbu provede | generální dodavatel (na klíč) · dílčí dodavatelé · svépomoc se stavbyvedoucím |
+| Projekt | individuální · typový (katalogový) dům |
+| Konstrukce | zděná · montovaná dřevostavba |
+| Kdo kolauduje | stavební úřad · autorizovaný inspektor (povolení stavby inspektor vydat nemůže) |
+| Vytápění a energie | tepelné čerpadlo · fotovoltaika · plyn · jiné (lze kombinovat) |
+| Voda a odpady | vodovod a kanalizace · studna · žumpa nebo ČOV |
+| Vedlejší stavby | povolit s domem · později jako drobné stavby |
+
+Pravidlo: **nový krok** vzniká jen tam, kde varianta přidává samostatnou činnost s vlastními
+vstupy a výstupy (např. `fotovoltaika`, `tepelne-cerpadlo`, `vedlejsi-stavby-a-oploceni`,
+`kolaudace-autorizovanym-inspektorem`); taková varianta se uvede v `kroky` a krok je
+`volitelne: true`. Kde varianta jen mění obsah existujícího kroku (svépomoc, dřevostavba,
+typový dům…), zapíše se jako `dopady` u dotčených kroků a krok se nemění.
+
+```yaml
+rozhodnuti:
+  - id: zpusob-realizace
+    nazev: Kdo stavbu provede
+    popis: ...
+    rozhoduje_se_v: [zamer-a-zadani, vyber-zhotovitele]   # id kroků
+    vice_moznosti: false          # true = možnosti lze kombinovat
+    moznosti:
+      - id: svepomoc
+        nazev: Svépomoc se stavbyvedoucím
+        popis: ...
+        vhodne_kdyz: ...          # nepovinné
+        vyhody: [...]             # nepovinné
+        rizika: [...]             # nepovinné
+        kroky: [fotovoltaika]     # nepovinné: kroky, které varianta přidává
+        dopady:                   # nepovinné: jak varianta mění jiné kroky
+          - krok: stavbyvedouci-a-dozor
+            text: ...
+        zdroje: [{nazev: ..., url: https://e-sbirka.gov.cz/..., paragraf: ...}]
+```
+
+```bash
+python skripty/varianty.py --kontrola       # kontrola (id, odkazy na kroky, zdroje)
+python skripty/varianty.py                  # přegeneruje docs/varianty.md
+python skripty/varianty.py --krok penb      # jak varianty mění jeden krok
+```
 
 ## Kontrola a generování
 

@@ -9,6 +9,8 @@ echo "== Formát kroků a závislosti (generuj_diagram.py --kontrola)"
 python3 skripty/generuj_diagram.py --kontrola || chyba=1
 echo "== Návaznosti vstupů a výstupů (navaznosti.py)"
 python3 skripty/navaznosti.py || chyba=1
+echo "== Varianty (varianty.py --kontrola)"
+python3 skripty/varianty.py --kontrola || chyba=1
 if [ "${1:-}" != "--bez-site" ]; then
   echo "== Dostupnost odkazů (kontrola_odkazu.py)"
   python3 skripty/kontrola_odkazu.py --cache 24 || chyba=1

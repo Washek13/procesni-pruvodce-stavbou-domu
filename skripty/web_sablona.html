@@ -49,6 +49,7 @@ main { flex: 1; display: flex; min-height: 0; position: relative; }
 .stitek { font-size: 10.5px; line-height: 1; padding: 3px 5px; border-radius: 4px; background: #eef1f5; color: var(--muted); border: 1px solid var(--line); white-space: nowrap; }
 .stitek.ok { background: #e6f4ea; color: #1e6b30; border-color: #b6dfc0; }
 .stitek.vol { background: #fff7e6; color: #8a5a00; border-color: #f2d79b; }
+.stitek.var { background: #e7f5ff; color: #1864ab; border-color: #a5d8ff; }
 .stitek.zmena { background: #f1ecfb; color: #5f3dc4; border-color: #d4c7f2; }
 .kriticka-zap:not(.vyber) .uzel.kriticky { background: #fff8db; border-top-color: #e0b000; border-right-color: #e0b000; border-bottom-color: #e0b000; }
 .kriticka-zap:not(.vyber) path.hrana.kriticka { stroke: #d39e00; stroke-width: 2.4; opacity: .85; stroke-dasharray: none; }
@@ -84,6 +85,8 @@ aside a.krok:hover { color: #1c5fc8; }
 aside ul.vazby li::marker { color: var(--fc); }
 aside .zdroj small, aside .zmena small { color: var(--muted); }
 aside .zmena { border-left: 3px solid #b197fc; padding: 4px 10px; margin: 6px 0; background: #f8f5ff; border-radius: 0 6px 6px 0; }
+aside .varianta { border-left: 3px solid #4dabf7; padding: 4px 10px; margin: 6px 0; background: #f1f8ff; border-radius: 0 6px 6px 0; }
+aside .varianta small { color: var(--muted); }
 aside .zmena.platna { border-left-color: #94d3a2; background: #f3faf5; }
 aside .telo h2, aside .telo h3, aside .telo h4 { font-size: 15px; text-transform: none; letter-spacing: 0; color: var(--text); border: 0; margin: 16px 0 4px; }
 aside .telo table { border-collapse: collapse; font-size: 13px; margin: 6px 0; width: 100%; }
@@ -534,6 +537,11 @@ function vykresliDetail() {
     const url = z.zdroj && bezpecnaUrl(z.zdroj);
     return `<div class="zmena${platna ? " platna" : ""}"><small>${z.ucinnost ? (platna ? "účinné od " : "účinnost od ") + esc(formatDatum(z.ucinnost)) : "účinnost zatím neznámá"}</small><div>${inline(z.popis)}</div>${url ? `<small><a href="${esc(url)}" target="_blank" rel="noopener">zdroj</a></small>` : ""}</div>`;
   }).join("");
+  const varianty = (k.varianty || []).map((v) => {
+    const hlavicka = esc(v.nazev_rozhodnuti) + (v.nazev_moznosti ? " › <strong>" + esc(v.nazev_moznosti) + "</strong>" : "");
+    const druh = v.druh === "krok" ? "krok patří k variantě" : v.druh === "rozhodnuti" ? "rozhodovací bod" : "dopad varianty";
+    return `<div class="varianta"><small>${druh}: ${hlavicka}</small><div>${inline(v.text)}</div></div>`;
+  }).join("");
   const nasl = (NASLEDNICI.get(k.id) || []).slice().sort((a, b) => FAZE.findIndex((f) => f.id === uzelDat(a).faze) - FAZE.findIndex((f) => f.id === uzelDat(b).faze));
   aside.innerHTML = `
     <div class="hlavicka"><h2>${esc(k.nazev)}</h2><button class="zavrit" title="Zavřít (Esc)" aria-label="Zavřít">×</button></div>
@@ -541,6 +549,7 @@ function vykresliDetail() {
       <span class="stitek faze">${esc(NAZEV_FAZE.get(k.faze) || k.faze)}</span>
       ${k.stav === "overeno" ? '<span class="stitek ok">ověřeno</span>' : '<span class="stitek">rozpracováno</span>'}
       ${k.volitelne ? '<span class="stitek vol">volitelná větev</span>' : ""}
+      ${(k.varianty || []).length ? '<span class="stitek var">varianty</span>' : ""}
       ${KRITICKA.has(k.id) ? '<span class="stitek" style="background:#fff8db;border-color:#e0b000;color:#7a5a00">kritická cesta</span>' : ""}
       <code style="font-size:12px;color:var(--muted)">${esc(k.id)}</code>
     </div>
@@ -550,6 +559,7 @@ function vykresliDetail() {
     <div style="--fc:var(--anc)"><h3>Závisí na (předchozí kroky)</h3>${seznamKroku(k.zavisi_na)}</div>
     <div style="--fc:var(--desc)"><h3>Navazující kroky</h3>${seznamKroku(nasl)}</div>
     <h3>Zdroje</h3>${zdroje}
+    ${varianty ? `<h3>Varianty a jejich dopady</h3>${varianty}<p><small><a href="#seznam=varianty">Přehled všech variant</a></small></p>` : ""}
     ${zmeny ? `<h3>Plánované změny předpisů</h3>${zmeny}` : ""}
     ${k.telo ? `<h3>Podrobnosti</h3><div class="telo">${markdown(k.telo)}</div>` : ""}
     <p class="paticka">Zdrojový soubor: <a href="${esc(DATA.repo)}/blob/main/kroky/${esc(k.soubor)}" target="_blank" rel="noopener">kroky/${esc(k.soubor)}</a></p>`;

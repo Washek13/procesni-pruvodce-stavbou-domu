@@ -18,6 +18,7 @@ from pathlib import Path
 
 import generuj_seznamy
 import navaznosti
+import varianty
 from generuj_diagram import FAZE, KOREN, je_volitelny, nacti_kroky, zkontroluj
 
 VYSTUP = KOREN / "docs" / "index.html"
@@ -41,6 +42,8 @@ def telo_kroku(soubor: str) -> str:
 
 
 def priprav_data(kroky: list[dict], kriticka: list[str]) -> dict:
+    rozhodnuti = varianty.nacti()
+    podle_kroku = varianty.varianty_kroku(rozhodnuti)
     vystup = []
     for k in kroky:
         nazev = str(k.get("nazev", k["id"]))
@@ -65,6 +68,7 @@ def priprav_data(kroky: list[dict], kriticka: list[str]) -> dict:
             ],
             "stav": str(k.get("stav") or "rozpracovano"),
             "volitelne": je_volitelny(k),
+            "varianty": podle_kroku.get(k["id"], []),
             "telo": telo_kroku(k["_soubor"]),
             "soubor": k["_soubor"],
         })
@@ -73,7 +77,7 @@ def priprav_data(kroky: list[dict], kriticka: list[str]) -> dict:
         "kroky": vystup,
         "kriticka": kriticka,
         "repo": REPO_URL,
-        "seznamy": priprav_seznamy(),
+        "seznamy": priprav_seznamy() + priprav_varianty(rozhodnuti, kroky),
     }
 
 
@@ -83,6 +87,14 @@ def priprav_seznamy() -> list[dict]:
     return [{"id": sid, "nazev": generuj_seznamy.SEZNAMY[sid],
              "md": text.replace(generuj_seznamy.HLAVICKA, "", 1).strip()}
             for sid, text in texty.items()]
+
+
+def priprav_varianty(rozhodnuti: list[dict], kroky: list[dict]) -> list[dict]:
+    """Záložka „Varianty“ s přehledem rozhodovacích bodů (data/varianty.yaml)."""
+    if not rozhodnuti:
+        return []
+    nazvy = {k["id"]: str(k.get("nazev", k["id"])) for k in kroky}
+    return [{"id": "varianty", "nazev": "Varianty", "md": varianty.vygeneruj_md(rozhodnuti, nazvy, web=True)}]
 
 
 def vygeneruj_html(data: dict) -> str:
@@ -102,6 +114,10 @@ def main() -> int:
     if chyby:
         print("Nalezené chyby (oprav je, nebo spusť generuj_diagram.py --kontrola):",
               *chyby, sep="\n  - ", file=sys.stderr)
+        return 1
+    chyby_v = varianty.zkontroluj(varianty.nacti(), {k["id"] for k in kroky})
+    if chyby_v:
+        print("Chyby v data/varianty.yaml (spusť varianty.py --kontrola):", *chyby_v, sep="\n  - ", file=sys.stderr)
         return 1
     kriticka = navaznosti.kriticka_cesta(navaznosti.nacti_kroky(navaznosti.nacti_slovnik()))
     html = vygeneruj_html(priprav_data(kroky, kriticka))

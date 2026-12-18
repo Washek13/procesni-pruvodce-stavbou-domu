@@ -155,4 +155,4 @@ def test_seznamy_odkazy_na_kroky_existuji():
 def test_web_obsahuje_seznamy():
     kroky = gd.nacti_kroky()
     data = gw.priprav_data(kroky, [])
-    assert [s["id"] for s in data["seznamy"]] == ["kontrolni-seznam", "registr-dokumentu", "lhuty-a-poplatky", "pozor-na"]
+    assert [s["id"] for s in data["seznamy"]] == ["kontrolni-seznam", "registr-dokumentu", "lhuty-a-poplatky", "pozor-na", "varianty"]
