@@ -24,7 +24,10 @@ dokumenty:
     vzory: [vybraný pozemek, parcelní číslo]
   vypis-z-katastru:
     nazev: Výpis z listu vlastnictví
-    vzory: [výpis z katastru, výpis z LV, list vlastnictví (LV), katastrální mapa, snímek katastrální mapy]
+    vzory: [výpis z katastru, výpis z LV, list vlastnictví (LV)]
+  katastralni-mapa:
+    nazev: Katastrální mapa
+    externi: true
   vysledek-overeni-up:
     nazev: Výsledek ověření územního plánu
     vzory: [výřez územního plánu, regulativy plochy, regulativy ÚP, závěr, zda a jaký dům lze]
@@ -47,9 +50,11 @@ dokumenty:
     vzory: [geometrický plán a povolení dělení]
   rezervacni-smlouva:
     nazev: Rezervační smlouva
+  navrh-kupni-smlouvy:
+    nazev: Návrh kupní smlouvy
+    externi: true
   kupni-smlouva:
     nazev: Kupní smlouva
-    vzory: [návrh kupní smlouvy]
   navrh-na-vklad:
     nazev: Návrh na vklad
   vlastnictvi-pozemku:
@@ -83,7 +88,7 @@ dokumenty:
     vzory: [hydrogeologický průzkum, hydrogeologické posouzení, výsledky vsakovací zkoušky]
   studie:
     nazev: Architektonická studie
-    vzory: [odsouhlasená studie, studie a energetický koncept]
+    vzory: [odsouhlasená studie, studie a energetický koncept, koncept dokumentace pro povolení]
   energeticke-hodnoceni:
     nazev: Projektový PENB
     vzory: [energetické hodnocení, PENB z projektu, projektový PENB]
@@ -96,7 +101,7 @@ dokumenty:
     externi: true
   dpp:
     nazev: Dokumentace pro povolení stavby
-    vzory: [DPP, dokumentace pro povolení, koncept dokumentace pro povolení]
+    vzory: [DPP, dokumentace pro povolení]
   rozpocet-stavby:
     nazev: Rozpočet stavby
     vzory: [položkový rozpočet, oceněný výkaz výměr]
@@ -143,7 +148,7 @@ dokumenty:
     vzory: [povolení záměru, povolení stavby, stavební povolení, pravomocné povolení, podmínky povolení, podmínky z povolení, podmínka v povolení]
   overena-dpp:
     nazev: Ověřená dokumentace pro povolení stavby
-    vzory: [ověřená dokumentace pro povolení, ověřená dokumentace, oznámení o ověření dokumentace]
+    vzory: [ověřená dokumentace pro povolení, ověřená dokumentace, ověřené dokumentace, oznámení o ověření dokumentace pro povolení stavby]
   stitek:
     nazev: Štítek o povolení stavby
     vzory: [štítek]
@@ -189,7 +194,7 @@ dokumenty:
     vzory: [předávací protokol (zhotovitel]
   seznam-odchylek:
     nazev: Seznam nepodstatných odchylek
-    vzory: [evidence nepodstatných odchylek, popis odchylek, seznam nepodstatných odchylek]
+    vzory: [evidence nepodstatných odchylek, popis odchylek, seznam nepodstatných odchylek, odchylek od dokumentace pro povolení]
   doklady-vyrobku:
     nazev: Prohlášení o vlastnostech výrobků
     vzory: [doklady o vlastnostech použitých výrobků, prohlášení o vlastnostech, doklady o výrobcích]

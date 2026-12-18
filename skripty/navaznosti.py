@@ -40,6 +40,7 @@ import yaml
 KOREN = Path(__file__).resolve().parent.parent
 ADRESAR_KROKU = KOREN / "kroky"
 SLOVNIK = KOREN / "dokumenty.yaml"
+CEKAJICI_ODHADY = KOREN / "data" / "odhady-cekajici"
 
 VOLITELNY_ZACATEK = ("pripadne", "volitelne", "pokud", "je-li", "jsou-li", "u studny", "u cov")
 VOLITELNY_KDEKOLI = ("(je-li", "(jsou-li", "(pokud", ", pokud", "je-li vyzad", "jsou-li jiz",
@@ -91,6 +92,7 @@ class Polozka:
     dokumenty: list[str]
     odkazy: list[str]          # id kroků výslovně uvedená v textu
     volitelna: bool
+    volitelne_dokumenty: set[str] = field(default_factory=set)  # zmíněné až za „případně“
 
 
 @dataclass
@@ -100,6 +102,7 @@ class Krok:
     faze: str
     volitelny: bool
     zavisi_na: list[str]
+    doba: dict = field(default_factory=dict)   # odhad doby (z kroku nebo z data/odhady-cekajici)
     vstupy: list[Polozka] = field(default_factory=list)
     vystupy: list[Polozka] = field(default_factory=list)
     soubor: Path | None = None
@@ -127,17 +130,25 @@ def rozpoznej(text: str, slovnik: dict[str, Dokument], ids_kroku: set[str]) -> P
         for vzor in d.vzory:
             for m in vzor.finditer(n):
                 shody.append((m.start(), m.end(), d.id))
-    # Delší shoda pohltí kratší, která je v ní obsažená („ověřená dokumentace pro povolení“
+    # Delší shoda vyhraje nad kratší, která se s ní překrývá („ověřená dokumentace pro povolení“
     # vyhraje nad „dokumentace pro povolení“).
     vybrane = []
     for s in shody:
-        pohlcena = any(o[0] <= s[0] and s[1] <= o[1] and (o[1] - o[0]) > (s[1] - s[0]) for o in shody)
+        delka = s[1] - s[0]
+        pohlcena = any(o[0] < s[1] and s[0] < o[1] and (o[1] - o[0]) > delka for o in shody)
         if not pohlcena:
             vybrane.append(s)
     dokumenty = list(dict.fromkeys(s[2] for s in sorted(vybrane)))
+    # Dokument zmíněný až za „případně“ / „volitelně“ uprostřed položky je volitelný.
+    m = re.search(r"(?<=[ ,;(])(pripadne|volitelne|pokud|je-li)\b", n)
+    hranice = m.start() if m else len(n)
+    prvni = {}
+    for z, _, did in sorted(vybrane):
+        prvni.setdefault(did, z)
+    volitelne_dok = {d for d, z in prvni.items() if z > hranice}
     odkazy = [kid for kid in re.findall(r"[a-z0-9]+(?:-[a-z0-9]+)+", str(text)) if kid in ids_kroku]
     return Polozka(text=text, dokumenty=dokumenty, odkazy=list(dict.fromkeys(odkazy)),
-                   volitelna=je_volitelny(text))
+                   volitelna=je_volitelny(text), volitelne_dokumenty=volitelne_dok)
 
 
 def nacti_kroky(slovnik: dict[str, Dokument], adresar: Path = ADRESAR_KROKU) -> dict[str, Krok]:
@@ -150,6 +161,10 @@ def nacti_kroky(slovnik: dict[str, Dokument], adresar: Path = ADRESAR_KROKU) -> 
         data["_soubor"] = soubor
         surova[data.get("id", soubor.stem)] = data
     ids = set(surova)
+    cekajici: dict = {}
+    if CEKAJICI_ODHADY.is_dir():
+        for soubor in sorted(CEKAJICI_ODHADY.glob("*.yaml")):
+            cekajici |= yaml.safe_load(soubor.read_text(encoding="utf-8")) or {}
     kroky = {}
     for kid, d in surova.items():
         nazev = str(d.get("nazev", kid))
@@ -159,8 +174,11 @@ def nacti_kroky(slovnik: dict[str, Dokument], adresar: Path = ADRESAR_KROKU) -> 
             faze=str(d.get("faze", "")),
             volitelny=krok_je_volitelny(d),
             zavisi_na=list(d.get("zavisi_na") or []),
+            doba=d.get("doba") or (cekajici.get(kid) or {}).get("doba") or {},
             soubor=d["_soubor"],
         )
+        if k.doba.get("volitelne"):
+            k.volitelny = True
         k.vstupy = [rozpoznej(polozka_text(p), slovnik, ids) for p in d.get("vstupy") or []]
         k.vystupy = [rozpoznej(polozka_text(p), slovnik, ids) for p in d.get("vystupy") or []]
         kroky[kid] = k
@@ -211,28 +229,38 @@ def analyzuj(kroky: dict[str, Krok], slovnik: dict[str, Dokument]) -> list[Nalez
     for k in kroky.values():
         pred = predchudci(kroky, k.id)
         for p in k.vstupy:
-            kandidati = list(p.odkazy)
+            # Každý dokument ve vstupu (a každý výslovný odkaz) je samostatný požadavek:
+            # aspoň jeden jeho výrobce musí být předchůdcem kroku.
+            pozadavky: list[tuple[str, list[str], bool]] = []   # (popis, kandidáti, volitelný)
+            for o in p.odkazy:
+                pozadavky.append((o, [o], p.volitelna))
             for d in p.dokumenty:
-                v = [x for x in mapa.get(d, []) if x != k.id]
+                if k.id in mapa.get(d, []):
+                    continue   # krok dokument sám vyrábí (zmínka o vlastním výstupu)
+                v = mapa.get(d, [])
                 if not v and not slovnik[d].externi and not p.odkazy:
                     nalezy.append(Nalez("bez-vyrobce", k.id,
                                         f"„{slovnik[d].nazev}“ (vstup „{p.text}“) nevyrábí žádný krok"))
-                kandidati += v
-            kandidati = [c for c in dict.fromkeys(kandidati) if c != k.id]
-            if not kandidati or any(c in pred for c in kandidati):
-                continue
-            pozdejsi = [c for c in kandidati if k.id in predchudci(kroky, c)]
-            mozne = [c for c in kandidati if c not in pozdejsi]
-            if not mozne:
-                if not p.volitelna:
+                if not v or set(v) & set(p.odkazy):
+                    continue   # výrobce určuje výslovný odkaz
+                pozadavky.append((slovnik[d].nazev, v, p.volitelna or d in p.volitelne_dokumenty))
+            for popis_poz, kandidati, volitelny in pozadavky:
+                kandidati = [c for c in kandidati if c != k.id and c in kroky]
+                if not kandidati or any(c in pred for c in kandidati):
+                    continue
+                pozdejsi = [c for c in kandidati if k.id in predchudci(kroky, c)]
+                mozne = [c for c in kandidati if c not in pozdejsi]
+                if volitelny:
+                    continue
+                if not mozne:
                     nalezy.append(Nalez("pozdeji", k.id,
-                                        f"vstup „{p.text}“ vzniká až v následném kroku {', '.join(pozdejsi)}"))
-                continue
-            if p.volitelna:
-                continue
-            nalezy.append(Nalez("chybi-hrana", k.id,
-                                f"vstup „{p.text}“ vyrábí {' / '.join(mozne)}, který není předchůdcem",
-                                navrh=mozne[0] if len(mozne) == 1 else None))
+                                        f"„{popis_poz}“ (vstup „{p.text}“) vzniká až v následném kroku "
+                                        f"{', '.join(pozdejsi)}"))
+                    continue
+                nalezy.append(Nalez("chybi-hrana", k.id,
+                                    f"„{popis_poz}“ (vstup „{p.text}“) vyrábí {' / '.join(mozne)}, "
+                                    f"který není předchůdcem",
+                                    navrh=mozne[0] if len(mozne) == 1 else None))
         # Nadbytečné hrany: závislost dosažitelná přes jinou závislost (jen přes povinné kroky).
         for dep in k.zavisi_na:
             for jina in k.zavisi_na:
@@ -281,28 +309,39 @@ def prepis_zavislosti(soubor: Path, deps: list[str]) -> bool:
 
 # ---------------------------------------------------------------- kritická cesta
 
-def kriticka_cesta(kroky: dict[str, Krok]) -> list[str]:
-    """Nejdelší řetězec povinných kroků (počítáno v krocích) – páteř průvodce."""
-    povinne = {k for k, v in kroky.items() if not v.volitelny}
-    pamet: dict[str, list[str]] = {}
+def obvykla_doba(k: Krok) -> float:
+    d = k.doba
+    if not d:
+        return 0.0
+    if "obvykle" in d:
+        return float(d["obvykle"])
+    return (float(d.get("min", 0)) + float(d.get("max", 0))) / 2
 
-    def nejdelsi_do(kid: str) -> list[str]:
+
+def kriticka_cesta(kroky: dict[str, Krok]) -> list[str]:
+    """Páteř průvodce: řetězec povinných kroků s nejdelší obvyklou dobou trvání
+    (podle polí doba, resp. čekajících odhadů); při shodě rozhoduje počet kroků."""
+    povinne = {k for k, v in kroky.items() if not v.volitelny}
+    pamet: dict[str, tuple[tuple[float, int], list[str]]] = {}
+
+    def nejdelsi_do(kid: str) -> tuple[tuple[float, int], list[str]]:
         if kid not in pamet:
-            nejlepsi: list[str] = []
-            for dep in kroky[kid].zavisi_na:
+            nejlepsi: tuple[tuple[float, int], list[str]] = ((0.0, 0), [])
+            for dep in sorted(kroky[kid].zavisi_na):
                 if dep in povinne:
                     c = nejdelsi_do(dep)
-                    if len(c) > len(nejlepsi):
+                    if c[0] > nejlepsi[0]:
                         nejlepsi = c
-            pamet[kid] = nejlepsi + [kid]
+            (doba, pocet), cesta = nejlepsi
+            pamet[kid] = ((doba + obvykla_doba(kroky[kid]), pocet + 1), cesta + [kid])
         return pamet[kid]
 
-    cesta: list[str] = []
+    nejlepsi: tuple[tuple[float, int], list[str]] = ((0.0, 0), [])
     for kid in sorted(povinne):
         c = nejdelsi_do(kid)
-        if len(c) > len(cesta):
-            cesta = c
-    return cesta
+        if c[0] > nejlepsi[0]:
+            nejlepsi = c
+    return nejlepsi[1]
 
 
 def toky_hran(kroky: dict[str, Krok], slovnik: dict[str, Dokument]) -> dict[tuple[str, str], list[str]]:
