@@ -34,6 +34,9 @@ zdroje:
   - nazev: Zákon č. 215/2026 Sb. – novela stavebního zákona
     url: https://e-sbirka.gov.cz/sb/2026/215
     paragraf: "čl. I body 427–451; čl. II body 31, 40, 43, 47; čl. LXXXV písm. a)"
+  - nazev: "MMR – metodické sdělení k účinnosti a přechodným ustanovením novely 215/2026 Sb. (30. 11. 2026)"
+    url: https://novystavebnizakon.gov.cz/media/bikddige/metodicke-sdeleni-k-ucinnosti-a-prechodnym-ustanovenim.pdf
+    paragraf: "předsazená účinnost § 188–194a od 1. 12. 2026; čl. II body 31, 35, 47"
 planovane_zmeny:
   - popis: >
       Námitky se nepřihlíží, nejsou-li uplatněny včas (§ 190 odst. 1). Musí uvádět důvody
@@ -53,7 +56,7 @@ planovane_zmeny:
       u integrovaných agend nepoužije. Neskončená řízení převezme nový úřad (čl. II bod 35).
     ucinnost: "2028-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
-stav: rozpracovano
+stav: overeno
 ---
 
 ## Průběh a lhůty (RD, běžné řízení, stav k 1. 1. 2027)
