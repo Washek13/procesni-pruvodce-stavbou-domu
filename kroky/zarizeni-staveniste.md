@@ -10,7 +10,7 @@ popis: >
 vstupy:
   - Oznámení zahájení stavby, štítek (oznameni-zahajeni-stavby), založený stavební deník (stavebni-denik)
   - Vyjádření správců sítí k existenci sítí a podmínky ochranných pásem (vyjadreni-spravcu-siti)
-  - "Staveništní odběr elektřiny: žádost o krátkodobé připojení u distributora, trvalé připojení (pripojka-elektro), nebo náhradní zdroj"
+  - "Staveništní odběr elektřiny: žádost o krátkodobé připojení u distributora, nebo napřed trvalé připojení přes elektroměrový pilíř, nebo náhradní zdroj"
   - "Staveništní voda: odběr z vodovodu po dohodě s provozovatelem, ze studny nebo dovážená"
   - "Písemná smlouva o předání stavebního a demoličního odpadu oprávněné osobě (uzavřená před vznikem odpadu)"
 vystupy:

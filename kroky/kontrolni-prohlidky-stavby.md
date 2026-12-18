@@ -3,47 +3,56 @@ id: kontrolni-prohlidky-stavby
 nazev: Kontrolní prohlídky stavby během výstavby (volitelné)
 faze: realizace
 popis: >
-  Stavební úřad může v povolení záměru stanovit fáze výstavby, po jejichž dokončení
-  provede kontrolní prohlídku. Stavebník je povinen tyto fáze ohlásit, prohlídku umožnit
-  a zúčastnit se jí. Pokud povolení kontrolní prohlídky nestanoví, krok odpadá; stavební
-  úřad ale může provést kontrolní prohlídku i z vlastního podnětu.
+  Stavební úřad může v povolení záměru stanovit povinnost strpět kontrolní prohlídky
+  a fáze výstavby, po jejichž dokončení je stavebník ohlásí. Stavebník je povinen fáze
+  ohlásit, prohlídku umožnit a zúčastnit se jí. Pokud povolení kontrolní prohlídky nestanoví,
+  krok odpadá; stavební úřad ale může provést kontrolu i z vlastního podnětu (§ 292).
 vstupy:
-  - Podmínky povolení záměru se stanovenými fázemi výstavby
-  - Stavební deník, ověřená dokumentace, doklady o zkouškách a výrobcích
+  - Podmínky povolení záměru se stanovenými fázemi výstavby (povoleni-zameru)
+  - Stavební deník (stavebni-denik), ověřená dokumentace, doklady o zkouškách a výrobcích
 vystupy:
   - Ohlášení fáze výstavby stavebnímu úřadu
   - Protokol o kontrolní prohlídce (se skutkovými zjištěními) a zápis ve stavebním deníku
-  - "Případně výzva k odstranění závad nebo opatření k nápravě"
+  - "Případně výzva k odstranění nedostatků se lhůtou nebo opatření k nápravě"
 zavisi_na:
   - oznameni-zahajeni-stavby
 zdroje:
-  - nazev: Zákon č. 283/2021 Sb. – povinnost ohlašovat fáze výstavby
+  - nazev: Zákon č. 283/2021 Sb. – povinnost ohlašovat fáze výstavby a účastnit se prohlídky
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 160 odst. 2 písm. f)"
   - nazev: Zákon č. 283/2021 Sb. – kontrolní prohlídka
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 227"
+  - nazev: Zákon č. 283/2021 Sb. – kontrola stavebním úřadem, účast dalších osob, výzva k odstranění nedostatků
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 292 odst. 3 a 4"
   - nazev: Vyhláška č. 149/2024 Sb. – rozsah kontrolní prohlídky
     url: https://e-sbirka.gov.cz/sb/2024/149
     paragraf: "§ 19"
 planovane_zmeny:
-  - popis: "Novela 215/2026 Sb. ruší vyhlášku č. 149/2024 Sb. od 1. 1. 2027 (čl. LXXXIV); do vydání nového nařízení vlády, nejdéle do 31. 12. 2027, se podle ní dál postupuje (čl. II bod 53). Po vydání nařízení vlády odkaz aktualizovat."
+  - popis: "Novela 215/2026 Sb. ruší vyhlášku č. 149/2024 Sb. od 1. 1. 2027 (čl. LXXXIV bod 11). Do účinnosti nového nařízení vlády podle § 333 odst. 1, nejpozději do 31. 12. 2027, se podle ní dál postupuje (čl. II bod 53). Po vydání nařízení vlády odkaz aktualizovat."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
-stav: rozpracovano
+stav: overeno
 ---
 
-## Co úřad kontroluje (§ 19 vyhl. 149/2024 Sb.)
-Soulad s povolením a ověřenou dokumentací, zda je stavba prováděna v souladu s § 159 (stavbyvedoucí),
-řádné vedení stavebního deníku, bezpečnost a vliv na okolí, prováděné zkoušky a měření a plnění
-povinností stavebníka (§ 160, § 161), zhotovitele (§ 163) a stavbyvedoucího (§ 164).
+## Co úřad kontroluje (§ 19 odst. 1 vyhl. 149/2024 Sb.)
+Soulad s povolením a ověřenou dokumentací a s § 159 (stavbyvedoucí), řádné vedení stavebního deníku,
+zda stavba neohrožuje život, zdraví, bezpečnost a životní prostředí a neobtěžuje okolí nad přípustnou míru,
+bezpečnost provádění, zabezpečení výkopů na plochách pro chodce, provádění předepsaných zkoušek a měření
+a plnění povinností stavebníka (§ 160 odst. 2, § 161 odst. 1 až 3), zhotovitele (§ 163) a stavbyvedoucího
+nebo stavebního dozoru (§ 164, 165). Podkladem je ověřená dokumentace, předložené doklady, zápisy v deníku,
+případně dokumentace pro provádění stavby (§ 19 odst. 2).
 
 ## Postup
 1. V povolení najít podmínky s fázemi pro kontrolní prohlídky (typicky po základech, po hrubé stavbě).
 2. Po dokončení fáze ji ohlásit stavebnímu úřadu (forma ani lhůta nejsou předepsány; doporučeno
    s předstihem, aby se nezdržela navazující práce).
-3. Prohlídky se účastní stavebník, na výzvu i zhotovitel a stavbyvedoucí (§ 227 odst. 2, § 292 odst. 3).
-4. Úřad pořídí protokol, který dostanou všichni účastníci (§ 227 odst. 3).
+3. Prohlídky se účastní stavebník. Na písemnou výzvu doručenou nejméně 5 dnů předem i další osoby, je-li to
+   nezbytné: vlastník, projektant, zhotovitel, stavbyvedoucí (§ 227 odst. 2, § 292 odst. 3).
+4. Úřad pořídí protokol se skutkovými zjištěními, který dostanou všichni účastníci (§ 227 odst. 3).
+   Zjištěné nedostatky může ústně nařídit odstranit v přiměřené lhůtě a zapíše to do protokolu (§ 292 odst. 4).
+   Výsledek se zapisuje i do stavebního deníku.
 
 Závěrečná kontrolní prohlídka v rámci kolaudace je samostatný krok zaverecna-kontrolni-prohlidka.
 
