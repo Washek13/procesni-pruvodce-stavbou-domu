@@ -202,6 +202,23 @@ dokumenty:
     nazev: Doklady o předání odpadů
     vzory: [doklady o předání odpadů, zajištění nakládání se stavebním odpadem]
 
+  # volitelné větve realizace (OZE, vedlejší stavby) – viz data/varianty.yaml
+  provedena-fve:
+    nazev: Provedená FVE a bateriové úložiště
+  potvrzeni-pds-vyrobna:
+    nazev: Potvrzení PDS o připojení výrobny a úložiště
+    vzory: [výrobna připojena a uvedena do provozu]
+  provedene-tc:
+    nazev: Provedená instalace tepelného čerpadla
+  souhlas-vodopravniho-uradu-vrty:
+    nazev: Souhlas vodoprávního úřadu k vrtům
+  doklady-tc:
+    nazev: Doklady o instalaci TČ
+  provedene-vedlejsi-stavby:
+    nazev: Provedené vedlejší stavby a oplocení
+  ohlaseni-drobne-stavby-katastr:
+    nazev: Ohlášení dokončení drobné stavby do katastru
+    koncovy: true
   # ------------------------------------------------------------------ 5. Dokončení a kolaudace
   revize:
     nazev: Revizní zprávy a protokoly o zkouškách
