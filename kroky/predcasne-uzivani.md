@@ -24,6 +24,9 @@ zdroje:
   - nazev: Zákon č. 283/2021 Sb. – náležitosti rozhodnutí, doba trvání, prodloužení, odvolání
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 238"
+  - nazev: Zákon č. 283/2021 Sb. (znění od 1. 1. 2027) – lhůta 30 dnů pro rozhodnutí, použití na předčasné užívání
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 196 odst. 1 písm. a), § 200a"
   - nazev: Vyhláška č. 149/2024 Sb. – formulář žádosti o povolení předčasného užívání
     url: https://e-sbirka.gov.cz/sb/2024/149
     paragraf: "§ 12, příloha č. 11"
@@ -49,10 +52,10 @@ a vlastník stavby (§ 236 odst. 4). Po dokončení se postupuje podle § 230–
 (§ 236 odst. 5) – tj. normální kolaudace.
 
 ## Lhůty
-- Rozhodnutí je prvním úkonem v řízení (§ 236 odst. 1). Otevřená otázka: zda se uplatní lhůta
-  30 dnů podle § 196 odst. 1 písm. a) (od 1. 1. 2027 výslovně i pro rozhodnutí vydávané jako první
-  úkon, ale ustanovení je v hlavě o povolení záměru; odkaz dosavadního § 246 na procesní ustanovení
-  novela od 1. 1. 2027 zrušila).
+- Rozhodnutí je prvním úkonem v řízení (§ 236 odst. 1). Vlastní lhůtu předčasné užívání nemá, proto
+  se od 1. 1. 2027 přes § 200a uplatní obecná lhůta 30 dnů podle § 196 odst. 1 písm. a), která výslovně
+  zahrnuje i rozhodnutí vydávané jako první úkon. Do 31. 12. 2026 § 200a neexistuje a lhůta tak zákonem
+  výslovně stanovena není.
 - Doba trvání max. 3 roky včetně prodloužení (§ 238 odst. 2 a 3). Žádost o prodloužení se podává
   před uplynutím doby.
 - Podáním žádosti o kolaudaci před koncem doby se předčasné užívání prodlužuje do vykonatelnosti

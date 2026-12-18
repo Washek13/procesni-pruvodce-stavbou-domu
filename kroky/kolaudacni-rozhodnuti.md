@@ -21,6 +21,12 @@ zdroje:
   - nazev: Zákon č. 283/2021 Sb. – kolaudační rozhodnutí
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 235"
+  - nazev: Zákon č. 283/2021 Sb. (znění od 1. 1. 2027) – použití obecných ustanovení na kolaudaci; odvolací řízení
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 200a; § 225 odst. 1, 2"
+  - nazev: Zákon č. 500/2004 Sb., správní řád – lhůta pro odvolání
+    url: https://e-sbirka.gov.cz/sb/2004/500
+    paragraf: "§ 83 odst. 1"
   - nazev: Zákon č. 283/2021 Sb. – posouzení žádosti, nepodstatné odchylky
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 233"
@@ -50,8 +56,15 @@ stav: overeno
 - 15 dnů od závěrečné kontrolní prohlídky (§ 235 odst. 1).
 - Bez prohlídky: jako první úkon do 15 dnů od podání žádosti (§ 235 odst. 4).
 - Prohlídka sama do 15 dnů od úplné žádosti (§ 234 odst. 1) – celkem tedy zhruba do 30 dnů od úplné žádosti.
+- Od 1. 1. 2027 nový § 200a použije obecná ustanovení o povolení záměru (díl 1 vč. § 196, díl 6 a hlavu IV)
+  i na kolaudaci, „není-li uvedeno jinak“. Kolaudace má vlastní 15denní lhůty (§ 234 odst. 1, § 235 odst. 1 a 4),
+  proto se obecná lhůta 30 dnů podle § 196 na kolaudační rozhodnutí neuplatní. Osvobození od poplatku při
+  nedodržení lhůty (čl. LVII bod 7 novely) se tak váže na 15 dnů.
 
 ## Užívání a odvolání
+- Odvolání se podává do 15 dnů od oznámení (§ 83 odst. 1 správního řádu). Odvolací orgán rozhodnutí
+  změní, zrušit a vrátit ho nesmí (§ 225 odst. 1), a rozhodne ve lhůtě podle § 196 (§ 225 odst. 2).
+  V roce 2027 rozhoduje krajský úřad, od 2028 úřad rozvoje území kraje.
 - Odvolání nemá odkladný účinek (§ 235 odst. 6) – užívat lze od oznámení rozhodnutí, není nutné čekat
   na právní moc.
 - O odvolání proti rozhodnutí autorizovaného inspektora rozhoduje od 1. 1. 2027 stavební úřad, který vydal
@@ -62,12 +75,12 @@ stav: overeno
 - Starší kolaudační souhlas se považuje za kolaudační rozhodnutí (§ 330 odst. 10).
 
 ## Otevřené otázky
-- Zda se na kolaudační řízení od 1. 1. 2027 uplatní obecná lhůta § 196 (30 dnů; od 1. 1. 2027 § 196
-  odst. 1 písm. a) výslovně i „v případech, kdy je rozhodnutí prvním úkonem stavebního úřadu v řízení“,
-  ale stojí v části o povolení záměru) – výslovný odkaz dosavadního § 246 na procesní ustanovení byl
-  novelou (čl. I bod 531) nahrazen; pro osvobození od
-  poplatku je pravděpodobně rozhodná lhůta § 234/§ 235, ale metodika MMR/ÚRÚ k tomu nebyla nalezena.
 - Kdo je v období 1.–31. 12. 2026 nadřízeným orgánem inspektora, který už může kolaudační rozhodnutí
   vydat (bod 507 účinný od 1. 12. 2026): nové znění § 30 odst. 4 (bod 77) je účinné až 1. 1. 2027.
 - Kdo je v roce 2027 nadřízeným orgánem inspektora, pokud stavbu nepovoloval žádný stavební úřad
   (§ 30 odst. 4 odkazuje na úřad rozvoje území kraje, který vzniká až 1. 1. 2028).
+- Poplatek u autorizovaného inspektora: podle výkladu (bez metodiky) se správní poplatek neplatí, protože
+  inspektor není správním úřadem podle § 1 zákona 634/2004 Sb. a pracuje za smluvní úplatu (§ 283 SZ).
+- Od kdy platí osvobození od poplatku: MMR v metodickém sdělení z 30. 11. 2026 vykládá „den nabytí
+  účinnosti“ v čl. II jako 1. 12. 2026 (bod 45: osvobození pro řízení zahájená po 1. 12. 2026), plánovaná
+  změna výše vychází z čl. LVIII (1. 1. 2027). Rozhodne praxe; metodiku jsme v primárním znění neověřovali.
