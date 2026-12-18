@@ -5,82 +5,107 @@ faze: priprava
 popis: >
   Na základě vyjádření správců sítí stavebník požádá o připojení odběrného místa k distribuční
   soustavě elektřiny (příp. plynu) a o připojení na vodovod a kanalizaci a uzavře smlouvy
-  o připojení. Smlouvy o připojení nejsou povinnou přílohou dokumentace pro povolení stavby,
-  ale určují příkon, jistič, podíl na nákladech a harmonogram, a proto se řeší před zahájením stavby.
+  o připojení. Smlouva o připojení není zákonnou přílohou žádosti o povolení stavby (příloha žádosti je
+  vyjádření vlastníka sítě, nikoli smlouva), ale určuje příkon, jistič, podíl na nákladech
+  a termín připojení, a proto se řeší před zahájením stavby.
 vstupy:
   - Vyjádření vlastníků a správců sítí k možnosti a způsobu napojení
   - Situace s navrženými přípojkami a umístěním elektroměrového rozvaděče / vodoměrné šachty
   - Návrh příkonu a hlavního jističe (od projektanta elektro; ohřev vody, tepelné čerpadlo, nabíjení EV, FVE)
-  - Doklad o právu k pozemku (výpis z katastru), případně plná moc
-  - Rozhodnutí nebo souhlas k připojení v případě sítí v cizích pozemcích (věcná břemena)
+  - Souhlas vlastníka dotčené nemovitosti s připojením (výpis z katastru, příp. plná moc)
+  - Souhlas/smlouva o zřízení věcného břemene, vede-li přípojka přes cizí pozemek
 vystupy:
-  - Smlouva o připojení k distribuční soustavě elektřiny (příp. plynu) a zaplacený podíl na nákladech
-  - Smlouva / souhlas provozovatele vodovodu a kanalizace s připojením
+  - Smlouva o připojení k distribuční soustavě elektřiny (příp. plynu) a zaplacená záloha na podíl na nákladech
+  - Smlouva / souhlas provozovatele vodovodu a kanalizace s připojením (později smlouva o dodávce vody a odvádění odpadních vod)
   - Rozhodnutí o variantě likvidace odpadních vod a zásobování vodou (kanalizace vs. ČOV/žumpa; vodovod vs. studna)
 zavisi_na:
   - vyjadreni-spravcu-siti
 zdroje:
-  - nazev: Vyhláška č. 16/2016 Sb., o podmínkách připojení k elektrizační soustavě (podíl žadatele, rezervace příkonu)
-    url: https://www.zakonyprolidi.cz/cs/2016-16
-    paragraf: "§ 9, § 12, příloha č. 2"
-  - nazev: Zákon č. 458/2000 Sb., energetický zákon – právo na připojení
-    url: https://www.zakonyprolidi.cz/cs/2000-458
-    paragraf: ""
-  - nazev: Zákon č. 274/2001 Sb., o vodovodech a kanalizacích – přípojky a smlouvy
-    url: https://www.zakonyprolidi.cz/cs/2001-274
-    paragraf: "§ 3 odst. 6, § 8 odst. 5, § 36"
-  - nazev: Vyhláška č. 131/2024 Sb. – dokladová část dokumentace pro povolení stavby
-    url: https://www.zakonyprolidi.cz/cs/2024-131
-    paragraf: "příloha č. 1, dokladová část"
-stav: rozpracovano
+  - nazev: Zákon č. 458/2000 Sb., energetický zákon – právo zákazníka na připojení a povinnost podílet se na nákladech (elektřina)
+    url: https://e-sbirka.gov.cz/sb/2000/458
+    paragraf: "§ 28 odst. 1 písm. a), § 28 odst. 2 písm. g), § 25 odst. 10 písm. a)"
+  - nazev: Zákon č. 458/2000 Sb., energetický zákon – právo zákazníka na připojení a podíl na nákladech (plyn)
+    url: https://e-sbirka.gov.cz/sb/2000/458
+    paragraf: "§ 62 odst. 1 písm. a), § 62 odst. 2 písm. a)"
+  - nazev: Vyhláška č. 16/2016 Sb., o podmínkách připojení k elektrizační soustavě
+    url: https://e-sbirka.gov.cz/sb/2016/16
+    paragraf: "§ 3, § 4, § 8 odst. 4, § 9 odst. 2–3, § 12, příloha č. 2"
+  - nazev: Vyhláška č. 62/2011 Sb., o podmínkách připojení k plynárenské soustavě
+    url: https://e-sbirka.gov.cz/sb/2011/62
+    paragraf: "§ 3, § 4 odst. 7, § 5 odst. 3, § 7 odst. 2 a 4, příloha č. 4"
+  - nazev: Zákon č. 274/2001 Sb., o vodovodech a kanalizacích – přípojky, připojení a smlouvy
+    url: https://e-sbirka.gov.cz/sb/2001/274
+    paragraf: "§ 3 odst. 1, 2, 6 a 8, § 8 odst. 5–6, 16, 17, § 36 odst. 1"
+  - nazev: Zákon č. 283/2021 Sb., stavební zákon (ve znění od 1. 1. 2027) – obsah žádosti o povolení záměru
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 184 odst. 2 písm. f)"
+  - nazev: Zákon č. 215/2026 Sb. – novela stavebního zákona, přechodná ustanovení
+    url: https://e-sbirka.gov.cz/sb/2026/215
+    paragraf: "čl. II bod 53 a 42, čl. LXXXIV"
+stav: overeno
 ---
 
 ## Postup
 ### Elektřina (povinné)
 1. Podat u distributora (ČEZ Distribuce, EG.D, PREdistribuce – dle lokality) **žádost o připojení odběrného
-   místa** (typicky přes webový formulář/portál distributora) s údaji o příkonu a jističi.
-2. Distributor posoudí žádost a zašle **návrh smlouvy o připojení**. Podle vyhlášky 16/2016 Sb. zaniká
-   rezervace, pokud žadatel návrh nepřijme do 30 dnů (NN) / 60 dnů (VN a výše) (§ 9 odst. 3; dle znění ke 4/2026).
-3. **Podíl na nákladech:** pro nízké napětí je paušál = jednotková sazba z přílohy č. 2 × rezervovaný příkon
-   (§ 12). Podle znění vyhlášky ke 4/2026 je sazba pro NN 800 Kč/A (třífázově), 320 Kč/A (jednofázově);
-   např. jistič 3×25 A = 25 × 800 = 20 000 Kč. Záloha 50 % je splatná do 15 dnů od podpisu (§ 12 odst. 6).
-   Sazby se mění – před kalkulací ověřit aktuální znění.
-4. **Příkon/jistič** dimenzovat s rezervou (tepelné čerpadlo, indukce, EV nabíjení, FVE); pozdější navýšení
-   je zpoplatněno jen přírůstkem (§ 12 odst. 4), ale může vyžadovat posílení sítě.
-5. Realizace přípojky a osazení elektroměrového rozvaděče proběhne ve fázi výstavby; na to navazuje
-   uzavření smlouvy o dodávce / distribuci s obchodníkem.
+   místa**; žádost se podává před výstavbou nebo připojením nového zařízení (§ 4 odst. 1 písm. a) vyhl. 16/2016).
+   Podmínkami připojení jsou žádost, případně studie připojitelnosti (distributor ji může vyžádat do 15
+   pracovních dnů, § 6 odst. 5; u běžného RD obvykle není potřeba) a smlouva o připojení (§ 3 odst. 1). Zákazník má na uzavření smlouvy
+   a připojení právo, splní-li podmínky a má souhlas vlastníka dotčené nemovitosti (§ 28 odst. 1 písm. a) EZ);
+   distributor musí připojit každého žadatele, ledaže prokazatelně chybí kapacita (§ 25 odst. 10 písm. a) EZ).
+2. Distributor může do 15 dnů vyzvat k doplnění údajů (§ 8 odst. 2) a **do 15 pracovních dnů od podání úplné
+   žádosti** (NN) předloží návrh smlouvy o připojení (§ 8 odst. 4). Rezervace příkonu trvá od předložení návrhu;
+   **zaniká, nepřijmete-li návrh do 30 dnů** (NN) / 60 dnů (VN a výše) od jeho předložení (§ 9 odst. 2–3).
+3. **Podíl na oprávněných nákladech:** paušál = měrný podíl z přílohy č. 2 × rezervovaný příkon (§ 12 odst. 1).
+   Pro NN **800 Kč/A (třífázové) a 320 Kč/A (jednofázové) připojení** (příloha č. 2, platí i ve znění od 1. 1. 2027);
+   např. jistič 3×25 A = 25 × 800 = 20 000 Kč. Samostatné cenové rozhodnutí ERÚ pro tento podíl se nepoužívá, sazby
+   stanoví vyhláška. **Záloha 50 %** je splatná do 15 dnů od uzavření smlouvy (§ 12 odst. 6); u NN je nevratná část podílu 0 %
+   (§ 12 odst. 8), tj. při zániku rezervace se uhrazená část nepropadá. Nadstandardní provedení hradíte plně (§ 13 odst. 1).
+   Rozsah prací a případné další náklady (např. přípojka na vašem pozemku) určí smlouva – před podpisem vyžádat rozpis.
+4. **Příkon/jistič** dimenzovat s rezervou (tepelné čerpadlo, indukce, EV nabíjení, FVE). Pozdější navýšení se
+   platí jen v rozdílu podílu (§ 12 odst. 4), ale může vyžadovat posílení sítě.
+5. Realizace přípojky a osazení elektroměrového rozvaděče proběhne ve fázi výstavby; poté smlouva o dodávce
+   elektřiny s obchodníkem. Rezervace příkonu: nebyla-li do 48 měsíců od sjednaného termínu připojení uzavřena smlouva o
+   distribuci (službě), rezervace zaniká (§ 10 odst. 1).
+6. Praxe distributorů (portály, interní lhůty, platnost žádosti) nebyla ověřena na webech distributorů – viz Nejistoty.
 
 ### Plyn (volitelné)
-Žádost o připojení u GasNet (nebo jiného provozovatele distribuční soustavy) a smlouva o připojení; tam, kde
-není plynofikace, se řeší jiný zdroj tepla. Podmínky a ceny nebyly v tomto kroku ověřovány (viz Nejistoty).
+Žádost o připojení odběrného plynového zařízení u provozovatele distribuční soustavy (GasNet, příp. PPD v Praze) podle
+přílohy č. 4 vyhl. 62/2011 (§ 4 odst. 7). Zákazník má právo na připojení při souhlasu vlastníka nemovitosti (§ 62 odst. 1
+písm. a) EZ). Návrh smlouvy předloží distributor **do 30 kalendářních dnů** od úplné žádosti (domácnost/maloodběratel;
+jinak 60 dnů), je závazný 12 měsíců a po tu dobu je rezervována kapacita (§ 5 odst. 3 a 7). **Podíl na oprávněných
+nákladech distribuce se u odběrného zařízení zákazníka neuplatňuje** (§ 7 odst. 2), ale oprávněné náklady nezahrnují
+zřízení plynovodní přípojky (§ 7 odst. 4) – tu a související poplatky stanoví distributor ve smlouvě/ceníku, ověřit.
+Není-li plynofikace, řeší se jiný zdroj tepla.
 
 ### Voda a kanalizace
-1. Provozovatel vodovodu/kanalizace musí připojení umožnit, pokud to dovolí kapacita a technické možnosti,
-   a nesmí je podmiňovat finančními či jinými plněními (§ 8 odst. 5 zákona 274/2001 Sb.).
-   Při splnění podmínek vzniká odběrateli nárok na uzavření smlouvy (§ 36).
-2. Přípojku pořizuje na své náklady odběratel, pokud se nedohodne jinak; vlastníkem je ten, kdo ji pořídil
-   (§ 3 odst. 6). Materiál odbočky a uzávěr hradí vlastník vodovodu (§ 8 odst. 5).
-3. Vyžádat si **souhlas/vyjádření provozovatele s připojením** a technické podmínky; následně **smlouva
-   o dodávce vody a odvádění odpadních vod** (§ 8 odst. 6, 16, 17) – obvykle až před zahájením odběru.
+1. Vlastník/provozovatel musí připojení umožnit, pokud to dovolí kapacitní a technické možnosti, a nesmí je podmiňovat
+   finančními či jinými plněními (§ 8 odst. 5 zákona 274/2001 Sb.); vznikne-li připojení v souladu s předpisy,
+   má odběratel nárok na písemnou smlouvu (§ 36 odst. 1).
+2. Přípojku (samostatná stavba, § 3 odst. 1 a 2) pořizuje na své náklady odběratel, není-li dohodnuto jinak; vlastníkem je ten,
+   kdo ji zaplatil (§ 3 odst. 6). Materiál na odbočení a uzávěr vodovodní přípojky hradí vlastník vodovodu/kanalizace (§ 8 odst. 5).
+3. Vyžádat si **souhlas/vyjádření provozovatele s připojením** a technické podmínky; následně **písemná smlouva
+   o dodávce vody a o odvádění odpadních vod** (§ 8 odst. 6, náležitosti odst. 16 a 17 – mj. počet trvale připojených osob,
+   limity množství, kapacita vodoměru, doba platnosti) – obvykle až před zahájením odběru.
 
 ## Varianty
 - **Zdroj vody: veřejný vodovod** (tento krok) **x studna** – hydrogeologie řeší krok hydrogeologicky-pruzkum.
-- **Odpadní vody: veřejná kanalizace** (tento krok) **x žumpa / domovní ČOV / vsak** – posouzení
-  v kroku hydrogeologicky-pruzkum, dokončení (kolaudace, kanalizační přípojka, zkoušky) v kroku voda-a-odpadni-vody.
-- Připojení na kanalizaci lze v obcích s kanalizací v některých případech uložit rozhodnutím (§ 3 odst. 8 zákona 274/2001 Sb.).
+- **Odpadní vody: veřejná kanalizace** (tento krok) **x žumpa / domovní ČOV / vsak** – posouzení v kroku
+  hydrogeologicky-pruzkum, dokončení v kroku voda-a-odpadni-vody.
+- Stavební úřad může rozhodnutím uložit připojení na kanalizaci tam, kde je to technicky možné (§ 3 odst. 8 zákona 274/2001 Sb.).
 
-## Co požaduje vyhláška č. 131/2024 Sb.
-Příloha č. 1 (dokumentace pro povolení stavby) v dokladové části vyžaduje **vyjádření** vlastníků infrastruktury
-(bod 3.1 a 3.2), nikoli smlouvy o připojení. Smlouvy o připojení v prověřeném znění přílohy uvedeny nejsou.
-Napojení (přípojky, napojovací místa) se do dokumentace promítá v situaci a technických zprávách; stavba
-přípojek může podléhat samostatnému režimu povolování dle stavebního zákona (neověřeno).
+## Jsou smlouvy o připojení přílohou žádosti o povolení stavby?
+Ne. Ve znění stavebního zákona od 1. 1. 2027 je součástí žádosti **vyjádření vlastníků veřejné dopravní nebo technické
+infrastruktury uvedených v DTM, týká-li se záměr této infrastruktury** (§ 184 odst. 2 písm. f)), nikoli smlouva o připojení.
+Dokladová část dokumentace dle přílohy č. 1 vyhl. 131/2024 Sb. (bod 3.1, 3.2) také požaduje jen vyjádření. Vyhl. 131/2024
+a 149/2024 jsou zrušeny k 1. 1. 2027 (čl. LXXXIV novely 215/2026 Sb.), ale do účinnosti nového nařízení vlády,
+nejpozději do 31. 12. 2027, se postupuje podle nich (čl. II bod 53); dokumentaci podle dosavadních předpisů lze přikládat
+3 roky (čl. II bod 42). Smlouvu o připojení tedy uzavírejte podle časového plánu stavby, ne kvůli podání žádosti.
 
 ## Nejistoty
-- Paragraf energetického zákona o právu na připojení a o podílu na nákladech neuveden (nebylo ověřeno
-  aktuální číslování ve znění po novelách).
-- Sazby podílu na nákladech a lhůty podle vyhlášky 16/2016 Sb. jsou ze znění ke 4/2026 (zakonyprolidi.cz);
-  prověřit, zda od té doby nedošlo ke změně, a ceny u konkrétního distributora (např. nadstandardní náklady na VN).
-- Plyn: podmínky GasNet a prováděcí předpisy (vyhl. o podmínkách připojení k plynárenské soustavě) nebyly ověřeny.
-- Zda a kdy je vhodné uzavřít smlouvy o připojení již před povolením stavby (platnost rezervace příkonu
-  30/60 dnů od návrhu smlouvy) – doporučení, ne zákonná povinnost; konzultovat s distributorem.
-- Povolování samotných přípojek podle stavebního zákona ve znění novely 215/2026 Sb. neověřeno.
+- Praxe a portály ČEZ Distribuce, EG.D, PREdistribuce, GasNet a PPD (interní lhůty, platnost smlouvy o připojení,
+  konkrétní ceny plynové a vodovodní přípojky) nebyla ověřena – weby distributorů jsou z prostředí nedostupné; ověřit
+  přímo u distributora a u provozovatele vodovodu (poplatky za připojení se liší).
+- Novela energetického zákona (223/2025 Sb., část sedmá, zrušená čl. LXXXIV bodem 3 novely 215/2026 Sb. až k 1. 1. 2028) –
+  dopad na podmínky připojení běžného RD nezkoumán; vyhl. 16/2016 má stejné znění ke dni 18. 12. 2026 i 1. 1. 2027.
+- Stavební povolování samotných přípojek (zda jde o stavbu bez povolení/oznámení) nebylo v tomto kroku ověřeno.
