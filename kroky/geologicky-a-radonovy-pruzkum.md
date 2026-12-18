@@ -43,7 +43,7 @@ zdroje:
     paragraf: "příloha č. 1, část B.1 písm. d), část B.3.9"
   - nazev: Zákon č. 62/1988 Sb., o geologických pracích - oprávnění, odpovědný řešitel, projekt, evidence, oznámení obci
     url: https://e-sbirka.gov.cz/sb/1988/62
-    paragraf: "§ 2 odst. 1 písm. d), § 3, § 6, § 7, § 9a odst. 3, § 12"
+    paragraf: "§ 2 odst. 1 písm. d), § 3, § 6 odst. 3, § 7, § 9a odst. 3, § 12 odst. 4, § 13 odst. 3"
   - nazev: ČSN EN 1997-1 (Eurokód 7) Navrhování geotechnických konstrukcí - obecná pravidla
     url: https://www.tzb-info.cz/normy
     paragraf: ""
@@ -51,7 +51,7 @@ zdroje:
     url: https://www.tzb-info.cz/normy
     paragraf: ""
 planovane_zmeny:
-  - popis: "Zákon č. 215/2026 Sb. (čl. XIII) mění zákon č. 62/1988 Sb.: v § 13 odst. 3 se „územní rozhodnutí“ nahrazuje „žádostí o povolení záměru“ (v územích se zvláštními podmínkami geologické stavby může stavební úřad povolit záměr jen na základě vyjádření krajského úřadu) a zrušuje se § 22a odst. 5. Atomový zákon a vyhl. 422/2016 Sb. se věcně nemění. Vyhl. 146/2024 a 131/2024 se k 1. 1. 2027 zrušují, ale do vydání nařízení vlády (nejdéle do 31. 12. 2027) se podle nich postupuje (čl. II bod 53)."
+  - popis: "Zákon č. 215/2026 Sb. (čl. XIII) mění zákon č. 62/1988 Sb.: v § 13 odst. 3 větě třetí (vojenské újezdy) se slova „územnímu rozhodnutí“ nahrazují „žádosti o povolení záměru“ a zrušuje se § 22a odst. 5 (vyjádření podle § 13 odst. 3 se nevydávalo u záměrů s JES). Pravidlo, že v územích se zvláštními podmínkami geologické stavby může stavební úřad povolit záměr jen na základě vyjádření krajského úřadu (§ 13 odst. 3 věta druhá), platí už dnes. Atomový zákon a vyhl. 422/2016 Sb. se věcně nemění. Vyhl. 146/2024 a 131/2024 se k 1. 1. 2027 zrušují, ale do vydání nařízení vlády (nejdéle do 31. 12. 2027) se podle nich postupuje (čl. II bod 53)."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
 stav: overeno
@@ -93,9 +93,9 @@ stav: overeno
    (§ 2 odst. 1 písm. d), odst. 3). Při podnikatelské činnosti a se zásahem do pozemku je smí projektovat, provádět a vyhodnocovat jen
    organizace, u níž práce řídí odpovědný řešitel s osvědčením odborné způsobilosti od MŽP (§ 3 odst. 1 a 3); ten podepisuje
    projekty a zprávy (§ 3 odst. 5). Organizace (ne stavebník) projekt eviduje u České geologické služby nejméně 30 dnů před
-   zahájením (§ 7 odst. 1), nejméně 15 dnů předem oznámí práce obci (§ 9a odst. 3) a výsledky se odevzdávají ČGS (§ 12);
-   schvalování projektu krajským úřadem se týká jen strojních vrtů hlubších než 30 m nebo delších než 100 m (§ 6 odst. 3),
-   u RD tedy zpravidla ne. Stavebník si má tedy ověřit osvědčení řešitele a zajistit přístup na pozemek.
+   zahájením (§ 7 odst. 1), nejméně 15 dnů předem oznámí práce obci (§ 9a odst. 3) a geologickou dokumentaci odevzdá ČGS
+   (§ 12 odst. 4); zaslání projektu krajskému úřadu k vyjádření (nejméně 30 dní předem) se týká jen strojních vrtů hlubších
+   než 30 m nebo s celkovou délkou nad 100 m (§ 6 odst. 3), u RD tedy zpravidla ne. Stavebník si má tedy ověřit osvědčení řešitele a zajistit přístup na pozemek.
 5. Kombinaci s měřením radonu lze často zadat jedné firmě (sondy lze sdílet); radon smí měřit jen držitel povolení SÚJB.
 6. Časově: vrty a zpráva řádově týdny; zajistěte přístup vrtné soupravy a nechte vyznačit sítě (geodet/správci).
 
