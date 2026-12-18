@@ -5,11 +5,16 @@
 ```mermaid
 flowchart TD
   subgraph faze_pozemek["1. Pozemek"]
+    deleni_sceleni_pozemku["Dělení nebo scelení pozemků (volitelné)"]
     financovani_koupe["Předschválení financování koupě"]
+    koupe_pozemku["Vklad do katastru – nabytí vlastnictví pozemku"]
+    kupni_smlouva["Kupní smlouva a úschova kupní ceny"]
     overeni_katastru["Prověření katastru a právních vad pozemku"]
     overeni_siti_a_pristupu["Ověření přístupu a dostupnosti sítí"]
     overeni_uzemniho_planu["Ověření územního plánu a regulací"]
     proverka_rizik_pozemku["Orientační prověrka rizik a omezení pozemku"]
+    rezervacni_smlouva["Rezervační smlouva nebo smlouva o smlouvě budoucí (volitelné)"]
+    uverova_a_zastavni_smlouva["Úvěrová a zástavní smlouva (při financování úvěrem)"]
     vyhledani_pozemku["Vyhledání a předvýběr pozemku"]
     zamer_a_pozadavky["Ujasnění záměru, požadavků a rozpočtu"]
   end
@@ -33,6 +38,8 @@ flowchart TD
   end
   provedeni_stavby["provedeni-stavby (zatím chybí)"]:::chybi
   classDef chybi stroke-dasharray: 5 5,fill:#f5f5f5,color:#888
+  overeni_uzemniho_planu --> deleni_sceleni_pozemku
+  overeni_siti_a_pristupu --> deleni_sceleni_pozemku
   provedeni_stavby --> dokonceni_stavby
   dokonceni_stavby --> dokumentace_skutecneho_provedeni
   zamereni_a_geometricky_plan --> dokumentace_skutecneho_provedeni
@@ -44,6 +51,13 @@ flowchart TD
   stanoviska_a_souvisejici_povoleni --> kolaudace_autorizovanym_inspektorem
   voda_a_odpadni_vody --> kolaudace_autorizovanym_inspektorem
   zaverecna_kontrolni_prohlidka --> kolaudacni_rozhodnuti
+  kupni_smlouva --> koupe_pozemku
+  overeni_uzemniho_planu --> kupni_smlouva
+  overeni_katastru --> kupni_smlouva
+  overeni_siti_a_pristupu --> kupni_smlouva
+  proverka_rizik_pozemku --> kupni_smlouva
+  financovani_koupe --> kupni_smlouva
+  uverova_a_zastavni_smlouva --> kupni_smlouva
   vyhledani_pozemku --> overeni_katastru
   vyhledani_pozemku --> overeni_siti_a_pristupu
   vyhledani_pozemku --> overeni_uzemniho_planu
@@ -52,7 +66,11 @@ flowchart TD
   vyhledani_pozemku --> proverka_rizik_pozemku
   overeni_katastru --> proverka_rizik_pozemku
   dokonceni_stavby --> revize_a_zkousky
+  vyhledani_pozemku --> rezervacni_smlouva
+  overeni_katastru --> rezervacni_smlouva
   revize_a_zkousky --> stanoviska_a_souvisejici_povoleni
+  financovani_koupe --> uverova_a_zastavni_smlouva
+  overeni_katastru --> uverova_a_zastavni_smlouva
   revize_a_zkousky --> voda_a_odpadni_vody
   zamer_a_pozadavky --> vyhledani_pozemku
   revize_a_zkousky --> zadost_o_kolaudaci
@@ -65,11 +83,14 @@ flowchart TD
   kolaudacni_rozhodnuti --> zapis_do_katastru
   zadost_o_kolaudaci --> zaverecna_kontrolni_prohlidka
   dokonceni_stavby --> zkusebni_provoz
+  click deleni_sceleni_pozemku "kroky/deleni-sceleni-pozemku.md"
   click dokonceni_stavby "kroky/dokonceni-stavby.md"
   click dokumentace_skutecneho_provedeni "kroky/dokumentace-skutecneho-provedeni.md"
   click financovani_koupe "kroky/financovani-koupe.md"
   click kolaudace_autorizovanym_inspektorem "kroky/kolaudace-autorizovanym-inspektorem.md"
   click kolaudacni_rozhodnuti "kroky/kolaudacni-rozhodnuti.md"
+  click koupe_pozemku "kroky/koupe-pozemku.md"
+  click kupni_smlouva "kroky/kupni-smlouva.md"
   click overeni_katastru "kroky/overeni-katastru.md"
   click overeni_siti_a_pristupu "kroky/overeni-siti-a-pristupu.md"
   click overeni_uzemniho_planu "kroky/overeni-uzemniho-planu.md"
@@ -77,7 +98,9 @@ flowchart TD
   click predcasne_uzivani "kroky/predcasne-uzivani.md"
   click proverka_rizik_pozemku "kroky/proverka-rizik-pozemku.md"
   click revize_a_zkousky "kroky/revize-a-zkousky.md"
+  click rezervacni_smlouva "kroky/rezervacni-smlouva.md"
   click stanoviska_a_souvisejici_povoleni "kroky/stanoviska-a-souvisejici-povoleni.md"
+  click uverova_a_zastavni_smlouva "kroky/uverova-a-zastavni-smlouva.md"
   click voda_a_odpadni_vody "kroky/voda-a-odpadni-vody.md"
   click vyhledani_pozemku "kroky/vyhledani-pozemku.md"
   click zadost_o_kolaudaci "kroky/zadost-o-kolaudaci.md"
