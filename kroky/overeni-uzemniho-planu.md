@@ -3,60 +3,107 @@ id: overeni-uzemniho-planu
 nazev: Ověření územního plánu a regulací
 faze: pozemek
 popis: >
-  Klíčová prověrka: zda územní plán (případně regulační plán nebo územní studie) dovoluje
-  na pozemku postavit rodinný dům a za jakých podmínek. Zjišťuje se funkční využití plochy,
-  prostorové regulativy a omezení jako stavební uzávěra. Nejjistější je písemná předběžná
-  informace stavebního úřadu nebo územně plánovací informace úřadu územního plánování.
+  Klíčová prověrka: zda územní plán (případně regulační plán, územní studie nebo vymezení
+  zastavitelného území) dovoluje na pozemku postavit rodinný dům a za jakých podmínek.
+  Zjišťuje se, zda pozemek leží v zastavitelné ploše, jaké jsou prostorové regulativy
+  a zda neplatí stavební uzávěra. Nejjistější je písemná předběžná informace stavebního
+  úřadu (§ 174 SZ), od 1. 1. 2027 i předběžná informace pořizovatele územního plánu.
 vstupy:
   - Parcelní číslo a katastrální území
-  - Hrubá představa o domě (zastavěná plocha, výška, počet podlaží)
+  - Hrubá představa o domě (zastavěná plocha, výška, počet podlaží, umístění na pozemku)
 vystupy:
-  - Výřez územního plánu s vyznačeným pozemkem a regulativy plochy
-  - Případně písemná předběžná informace stavebního úřadu (§ 174 SZ)
+  - Výřez územního plánu s vyznačeným pozemkem, zařazením do plochy a jejími regulativy
+  - Zjištění, zda pozemek leží v zastavitelném území a zastavitelné ploše, a zda neplatí stavební uzávěra
+  - Případně písemná předběžná informace stavebního úřadu (§ 174 odst. 2 SZ) nebo pořizovatele (§ 174 odst. 5 SZ, od 2027)
   - Závěr, zda a jaký dům lze na pozemku postavit
 zavisi_na:
   - vyhledani-pozemku
 zdroje:
-  - nazev: Zákon č. 283/2021 Sb., stavební zákon – předběžná informace
-    url: https://www.zakonyprolidi.cz/cs/2021-283
+  - nazev: Zákon č. 283/2021 Sb., stavební zákon (znění od 1. 1. 2027) – konzultace a předběžné informace stavebního úřadu, dotčených orgánů, obce, kraje a pořizovatele
+    url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 174"
-  - nazev: Zákon č. 283/2021 Sb. – stavební uzávěra, územní opatření
-    url: https://www.zakonyprolidi.cz/cs/2021-283
-    paragraf: "§ 27 odst. 2"
-  - nazev: Zákon č. 283/2021 Sb. – požadavky na vymezení stavebního pozemku
-    url: https://www.zakonyprolidi.cz/cs/2021-283
-    paragraf: "§ 140"
-  - nazev: MMR – metodické sdělení Územně plánovací informace (MMR-49430/2024-81)
+  - nazev: Zákon č. 283/2021 Sb. (znění od 1. 1. 2027) – pojmy zastavitelné území, zastavitelná plocha, nestavební plocha, nezastavitelné území
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 12 písm. h)–k)"
+  - nazev: Zákon č. 283/2021 Sb. (znění od 1. 1. 2027) – vymezení zastavitelného území v obci bez územního plánu; co lze povolit v nezastavitelném území
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 116–121, § 122"
+  - nazev: Zákon č. 283/2021 Sb. – územní opatření o stavební uzávěře
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 123–124"
+  - nazev: Zákon č. 283/2021 Sb. – vydání a účinnost územně plánovací dokumentace (vložení do geoportálu, veřejná vyhláška)
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 105, § 108"
+  - nazev: Zákon č. 283/2021 Sb. – obecné požadavky na vymezování pozemků (obec bez ÚP) a stavebních pozemků
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 139, § 140"
+  - nazev: Zákon č. 215/2026 Sb., novela stavebního zákona – čl. I body 21–23 (§ 12), 387–395 (§ 174), čl. II body 9–12, 24 a 56
+    url: https://e-sbirka.gov.cz/sb/2026/215
+    paragraf: "čl. I, čl. II"
+  - nazev: Zákon č. 634/2004 Sb., o správních poplatcích – vydání předběžné informace 1 000 Kč
+    url: https://e-sbirka.gov.cz/sb/2004/634
+    paragraf: "příloha, položka 17 bod 3"
+  - nazev: MMR – metodické sdělení Územně plánovací informace na úseku ÚP po 30. 6. 2024 (MMR-49430/2024-81)
     url: http://www.uur.cz/media/dx0pmmwk/03-mmr-49430_2024_81-uzemne-planovaci-informace-na-useku-up-2024-07-01.pdf
     paragraf: ""
   - nazev: Národní geoportál územního plánování
     url: https://uzemniplanovani.gov.cz/
     paragraf: ""
 planovane_zmeny:
-  - popis: "Novela 215/2026 Sb. přepracovává § 12 (pojmy zastavitelné území, nestavební plocha, nezastavitelné území místo zastavěného území), územní plán nabývá účinnosti vložením do geoportálu a vznikají nové postupy změn ÚP. U pozemku mimo zastavitelné plochy počítejte s tím, že stavba RD nebude možná."
+  - popis: "Novela 215/2026 Sb. přepracovává § 12: místo zastavěného území a nezastavěného území zavádí zastavitelné území (vymezené územním plánem, obsahuje zastavitelné a nestavební plochy, nebo vymezené samostatně podle § 116–121) a nezastavitelné území. Dosavadní pojmy v ÚP se čtou jako nové (čl. II bod 24); pro účely § 194, příloh 1 a 2 SZ, ochrany přírody a ZPF platí nové pojmy už od prvního dne měsíce po vyhlášení novely (čl. II bod 56). V nezastavitelném území nelze povolit rodinný dům (§ 122)."
     ucinnost: "2027-01-01"
-    zdroj: https://www.zakonyprolidi.cz/cs/2026-215
-  - popis: "Agendu stavebních úřadů přebírá státní stavební správa (Úřad pro rozvoj území, krajské úřady pro rozvoj území); předběžnou informaci tak bude od 2028 vydávat jiný úřad."
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
+  - popis: "§ 174 nově: neformální konzultace (odst. 1), předběžná informace stavebního úřadu i o souladu záměru s ÚPD (odst. 2 písm. a), předběžná informace obce a kraje (odst. 4) a pořizovatele o požadavcích z nástrojů územního plánování, které pořídil (odst. 5); vše do 30 dnů. Od předběžné informace se lze odchýlit jen při nových skutečnostech, změně okolností nebo předpisů nebo při její nesprávnosti (odst. 7)."
+    ucinnost: "2027-01-01"
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
+  - popis: "Obecní a krajské stavební úřady zanikají 31. 12. 2027; jejich působnost (včetně předběžné informace stavebního úřadu) přebírají úřady rozvoje území krajů a jejich územní pracoviště (čl. II body 9–10). Pořizování ÚP pro jiné obce obcemi s rozšířenou působností přechází na úřad rozvoje území kraje (čl. II bod 12)."
     ucinnost: "2028-01-01"
-    zdroj: https://www.zakonyprolidi.cz/cs/2026-215
-stav: rozpracovano
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
+stav: overeno
 ---
 
 ## Postup
-1. Najděte platný územní plán obce (web obce, úřad územního plánování na obci s rozšířenou
-   působností, geoportál). Zkontrolujte i rozpracované změny ÚP.
-2. Zjistěte, do jaké plochy pozemek patří (např. bydlení v rodinných domech) a regulativy:
-   minimální velikost pozemku, koeficient zastavění, výšková hladina, tvar střechy, uliční
-   čára, odstupy.
-3. Ověřte, zda pro plochu není nutný regulační plán nebo územní studie a zda neplatí
-   stavební uzávěra.
-4. U nejasností požádejte o předběžnou informaci stavební úřad (§ 174 SZ, do 30 dnů) nebo
-   o územně plánovací informaci úřad územního plánování. Informace je podkladem, ne
-   povolením, ale výrazně snižuje riziko.
-5. Výhradu, že pozemek musí být zastavitelný, můžete dát do kupní nebo rezervační smlouvy
-   jako podmínku.
+1. **Najděte platný územní plán** v Národním geoportálu územního plánování, na webu obce
+   nebo u pořizovatele. Územně plánovací dokumentace je platná vložením do geoportálu
+   a účinná dnem doručení veřejné vyhlášky (§ 105 SZ), stejně jako její změny (§ 108).
+   Zkontrolujte i rozpracované změny ÚP.
+2. **Zastavitelnost**: od 2027 rozhoduje, zda pozemek leží v zastavitelném území
+   a zastavitelné ploše (§ 12 písm. h) a i). V nestavební ploše (§ 12 písm. j) ani
+   v nezastavitelném území (§ 122) rodinný dům postavit nelze. Obec bez územního plánu
+   má samostatně vymezené zastavitelné území (§ 116–121); v něm lze vymezovat pozemky
+   a povolovat stavby pro bydlení (§ 139 odst. 2).
+3. **Regulativy plochy**: minimální velikost pozemku, koeficient zastavění, výšková
+   hladina, tvar střechy, uliční a stavební čára (§ 12 písm. n) a p), odstupy.
+4. **Regulační plán, územní studie, stavební uzávěra**: zjistěte, zda plocha vyžaduje
+   regulační plán nebo územní studii a zda neplatí územní opatření o stavební uzávěře
+   (§ 123–124; uzávěra kvůli připravované ÚPD nejvýše na 4 roky).
+5. **Písemné ověření** (do 30 dnů od žádosti, § 174):
+   - **stavební úřad** – předběžná informace o podmínkách využívání území a od 2027 i
+     o souladu záměru s ÚPD (§ 174 odst. 2 písm. a); správní poplatek 1 000 Kč
+     (položka 17 bod 3 zákona 634/2004 Sb.). V roce 2027 ji vydává obecní stavební úřad,
+     od 2028 územní pracoviště úřadu rozvoje území kraje;
+   - **pořizovatel** územního plánu (od 2027) – předběžná informace o požadavcích
+     z nástrojů územního plánování, které pořídil (§ 174 odst. 5);
+   - **obec** – předběžná informace o svém stanovisku k záměru (§ 174 odst. 4).
+   V žádosti uveďte konkrétní otázky a údaje o záměru: umístění, účel, technické provedení
+   (§ 174 odst. 6). Předběžná informace není povolením, ale úřad se od ní může odchýlit
+   jen z důvodů v § 174 odst. 7.
+6. Podmínku, že pozemek musí být zastavitelný rodinným domem, dejte do rezervační nebo
+   kupní smlouvy.
 
-## Nejistoty
-- Územně plánovací informace: přesné ustanovení v zákoně 283/2021 Sb. ve znění novely
-  215/2026 Sb., lhůta a poplatek. Metodika MMR z roku 2024 to popisuje, znění po novele ověřit.
-- Čísla paragrafů se mohou novelou 215/2026 Sb. posunout.
+## Územně plánovací informace
+- Institut „územně plánovací informace“ (§ 21 zákona 183/2006 Sb.) nový stavební zákon
+  nepřevzal. Od 1. 7. 2024 ji orgány územního plánování nevydávají, výjimkou jsou žádosti
+  doručené do 30. 6. 2024 (metodické sdělení MMR-49430/2024-81). Do 31. 12. 2026 tak
+  informace o podmínkách využití území poskytuje jen stavební úřad jako předběžnou
+  informaci (§ 174 odst. 1 písm. a) ve znění do 2026).
+- Od 1. 1. 2027 plní obdobnou roli předběžná informace pořizovatele (§ 174 odst. 5).
+  Výraz „územně plánovací informace“ se v zákoně ani v novele 215/2026 Sb. nevyskytuje.
+
+## Otevřená otázka
+- Správní poplatek za předběžnou informaci pořizovatele (§ 174 odst. 5) a obce (§ 174
+  odst. 4). Položka 17 bod 3 zákona 634/2004 Sb. zní obecně „Vydání předběžné informace
+  1 000 Kč“, ale pořizovatelem je od 2027 typicky obec v samostatné působnosti, kde se
+  správní poplatky podle tohoto zákona nevybírají. Ověřit praxi a metodiku ÚRÚ.
+- Kdo v roce 2027 odpovídá podle § 174 odst. 5 za územní plán, který pro obec pořídila
+  obec s rozšířenou působností (čl. II bod 12 zákona 215/2026 Sb.). Ověřit metodiku ÚRÚ.

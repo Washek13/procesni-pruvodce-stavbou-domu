@@ -16,31 +16,58 @@ vystupy:
 zavisi_na:
   - vyhledani-pozemku
 zdroje:
-  - nazev: ČÚZK – Nahlížení do katastru nemovitostí
+  - nazev: "ČÚZK – Nahlížení do katastru nemovitostí (nástroj)"
     url: https://nahlizenidokn.cuzk.gov.cz/
     paragraf: ""
-  - nazev: Zákon č. 256/2013 Sb., katastrální zákon
+  - nazev: "Zákon č. 256/2013 Sb., katastrální zákon – právo nahlížet, plomba, poznámky, poznámka spornosti"
     url: https://e-sbirka.gov.cz/sb/2013/256
-    paragraf: ""
-  - nazev: Zákon č. 89/2012 Sb., občanský zákoník – právní vady
+    paragraf: "§ 9 odst. 1, § 22–24, § 52 odst. 1"
+  - nazev: "Vyhláška č. 357/2013 Sb., o katastru nemovitostí – členění listu vlastnictví (části A, B, B1, C, D)"
+    url: https://e-sbirka.gov.cz/sb/2013/357
+    paragraf: "§ 23 odst. 2"
+  - nazev: "Zákon č. 89/2012 Sb., občanský zákoník – právní vady"
     url: https://e-sbirka.gov.cz/sb/2012/89
-    paragraf: "§ 1920 a násl."
-  - nazev: Insolvenční rejstřík
+    paragraf: "§ 1920, § 1917, § 1921"
+  - nazev: "Insolvenční rejstřík (nástroj)"
     url: https://isir.justice.cz/
     paragraf: ""
-  - nazev: Centrální evidence exekucí
+  - nazev: "Centrální evidence exekucí (nástroj)"
     url: https://www.ceecr.cz/
     paragraf: ""
-stav: rozpracovano
+stav: overeno
 ---
 
 ## Na co se dívat
-- Část B1 listu vlastnictví: věcná břemena ve prospěch pozemku (např. právo cesty).
-- Část C: zástavní práva, věcná břemena (vedení sítí, cesta pro souseda), předkupní práva,
-  zákazy zcizení, exekuce.
-- Poznámky a plomba: probíhající řízení o změně práv. S plombou kupovat jen s právníkem.
-- Druh pozemku (orná půda, zahrada, trvalý travní porost = zemědělský půdní fond) a kód
-  BPEJ, viz [proverka-rizik-pozemku](proverka-rizik-pozemku.md).
-- Shodu hranic v mapě se skutečností. U nepřesné mapy může být třeba vytyčení.
+- Nahlížet do katastru může každý (§ 52 odst. 1 zákona 256/2013 Sb.); výpis z LV lze získat dálkově.
+  Správní poplatek za vydání výpisu z katastru je položka 119 sazebníku (zákon 634/2004 Sb.), viz
+  [koupe-pozemku](koupe-pozemku.md) pro poplatek za vklad.
+- Členění listu vlastnictví (§ 23 odst. 2 vyhlášky 357/2013 Sb.): část A vlastník, část B nemovitosti
+  (a plomby vyznačené „P“ před označením nemovitosti), část B1 práva ve prospěch nemovitosti (např. právo
+  cesty), část C věcná práva k věci cizí, která nemovitost zatěžují (zástavní právo, věcné břemeno,
+  předkupní právo) včetně poznámek a upozornění, které se k nim přímo vážou, část D omezení převodu,
+  ostatní poznámky (např. o exekučním příkazu k prodeji nemovitosti, o zákazu nakládání), plomby
+  a upozornění. Exekuce a návrhy na výkon rozhodnutí proto hledejte zejména v části D (poznámky podle
+  § 23 zákona 256/2013 Sb.).
+- Plomba: dojde-li katastru návrh na zápis práva, vyznačí u dotčených nemovitostí nejpozději následující
+  pracovní den, že práva jsou dotčena změnou (§ 9 odst. 1). Každý má právo nahlédnout do přehledu
+  doručených návrhů. Pořadí zápisů se řídí okamžikem doručení návrhu a právní účinky zápisu nastávají
+  k tomuto okamžiku (§ 9 odst. 2, § 10). S plombou kupovat jen s právníkem: dřívější návrh může
+  změnit vlastníka nebo zatížit pozemek.
+- Poznámka spornosti zápisu (§ 24): zapíše se, když někdo u soudu tvrdí, že zápis v katastru neodpovídá
+  skutečnému právnímu stavu. Je to vážné varování před koupí.
+- Právní vada: pozemek má právní vadu, pokud k němu uplatňuje právo třetí osoba (§ 1920 odst. 1 OZ).
+  Vada zjistitelná z veřejného seznamu jde k tíži nabyvatele (§ 1917 OZ), proto je důležité LV skutečně
+  číst a zatížení vypořádat ve smlouvě (výmaz zástavy z kupní ceny, souhlas oprávněného). Práva z vadného
+  plnění je třeba vytknout bez zbytečného odkladu, nejpozději do 6 měsíců od převzetí (§ 1921 odst. 1 OZ).
+- Druh pozemku (orná půda, zahrada, trvalý travní porost = zemědělský půdní fond) a kód BPEJ, viz
+  [proverka-rizik-pozemku](proverka-rizik-pozemku.md).
+- Insolvenční rejstřík a Centrální evidence exekucí: ověřte prodávajícího mimo katastr (nezapsaná
+  exekuce nebo insolvence se v LV nemusí objevit okamžitě). Jde o pomocné nástroje, ne o zdroj práva.
+- Shodu hranic v mapě se skutečností. U nepřesné mapy může být třeba vytyčení hranic pozemků
+  (zeměměřická činnost, § 49 zákona 256/2013 Sb.).
 - Přístupová cesta: čí je pozemek, přes který se na parcelu jezdí (viz
   [overeni-siti-a-pristupu](overeni-siti-a-pristupu.md)).
+
+## Otevřené otázky
+- Lhůty pro zápis exekučních poznámek a insolvenčních vyznačení v praxi (zpoždění mezi rozhodnutím
+  a zápisem) nejsou v zákoně ověřeny; proto před podpisem i před vkladem zkontrolujte LV znovu.

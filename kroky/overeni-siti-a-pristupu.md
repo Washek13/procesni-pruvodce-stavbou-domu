@@ -3,55 +3,80 @@ id: overeni-siti-a-pristupu
 nazev: Ověření přístupu a dostupnosti sítí
 faze: pozemek
 popis: >
-  Ověří se, zda je pozemek napojen na veřejně přístupnou pozemní komunikaci a zda a za kolik
-  lze připojit elektřinu, vodu, kanalizaci, případně plyn a datové sítě. Kde síť chybí,
-  připadá v úvahu vlastní řešení (studna, žumpa, domovní ČOV, vsak), které je třeba
-  prověřit dřív, než se pozemek koupí.
+  Ověří se, zda je pozemek napojen na veřejně přístupnou pozemní komunikaci (nebo zda je
+  k němu přístup zajištěn věcným právem) a zda a za kolik lze připojit elektřinu, vodu,
+  kanalizaci, případně plyn a datové sítě. Kde síť chybí, připadá v úvahu vlastní řešení
+  (studna, žumpa, domovní ČOV, vsak), které je třeba prověřit dřív, než se pozemek koupí.
 vstupy:
-  - Parcelní číslo, katastrální mapa
+  - Parcelní číslo, katastrální mapa, výpis z katastru (vlastník přístupové cesty, věcná břemena)
   - Zamýšlená poloha domu na pozemku
 vystupy:
-  - Informace o vzdálenosti a kapacitě sítí od jejich správců (předběžná vyjádření, mapy sítí)
-  - Ověřený přístup z veřejně přístupné komunikace (vlastnictví cesty, věcné břemeno, smlouva)
-  - Volba varianty vody a odpadních vod pro další fáze
+  - Informace o vzdálenosti a kapacitě sítí od jejich vlastníků a provozovatelů (mapy sítí, předběžná vyjádření)
+  - Ověřený přístup z veřejně přístupné pozemní komunikace, nebo zapsaná služebnost cesty
+  - Představa o připojení sjezdu na místní komunikaci nebo silnici (povolení podle § 10 zákona o pozemních komunikacích, při povolení domu)
+  - Volba varianty vody (vodovod × studna), odpadních vod (kanalizace × ČOV × žumpa) a srážkových vod (vsak, akumulace, odvod)
 zavisi_na:
   - vyhledani-pozemku
 zdroje:
-  - nazev: Zákon č. 283/2021 Sb. – stavební pozemek musí být dopravně napojen na veřejně přístupnou komunikaci
-    url: https://www.zakonyprolidi.cz/cs/2021-283
-    paragraf: "§ 140 odst. 2"
-  - nazev: Vyhláška č. 146/2024 Sb., o požadavcích na výstavbu – veřejný prostor a komunikace k pozemku RD
-    url: https://www.zakonyprolidi.cz/cs/2024-146
-    paragraf: "§ 9, § 12"
-  - nazev: Zákon č. 13/1997 Sb., o pozemních komunikacích (připojení sjezdu)
+  - nazev: Zákon č. 283/2021 Sb., stavební zákon (znění od 1. 1. 2027) – stavební pozemek dopravně napojený na veřejně přístupnou komunikaci nebo s přístupem přes věcné právo; parkování, odpadní a srážkové vody
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 140 odst. 2 a 3"
+  - nazev: Vyhláška č. 146/2024 Sb., o požadavcích na výstavbu (ve znění vyhlášky 97/2026 Sb.) – šířka veřejného prostranství s komunikací k pozemku RD; technická infrastruktura pod terénem
+    url: https://e-sbirka.gov.cz/sb/2024/146
+    paragraf: "§ 9 odst. 1, § 12"
+  - nazev: Zákon č. 215/2026 Sb. – zrušení vyhlášky 146/2024 Sb. a přechodné použití zrušených prováděcích předpisů
+    url: https://e-sbirka.gov.cz/sb/2026/215
+    paragraf: "čl. II body 31 a 53, čl. LXXXIV bod 10"
+  - nazev: Zákon č. 13/1997 Sb., o pozemních komunikacích – připojení sousední nemovitosti (sjezd)
     url: https://e-sbirka.gov.cz/sb/1997/13
     paragraf: "§ 10"
-  - nazev: Zákon č. 274/2001 Sb., o vodovodech a kanalizacích (přípojky)
+  - nazev: Zákon č. 274/2001 Sb., o vodovodech a kanalizacích – přípojka jako samostatná stavba; povinnost umožnit připojení v mezích kapacity
     url: https://e-sbirka.gov.cz/sb/2001/274
-    paragraf: ""
-  - nazev: Zákon č. 458/2000 Sb., energetický zákon (připojení k distribuční soustavě)
+    paragraf: "§ 3, § 8 odst. 5"
+  - nazev: Zákon č. 458/2000 Sb., energetický zákon – povinnost provozovatele distribuční soustavy stanovit místo, způsob, termín a podmínky připojení
     url: https://e-sbirka.gov.cz/sb/2000/458
-    paragraf: ""
+    paragraf: "§ 25 odst. 10 písm. a)"
 planovane_zmeny:
-  - popis: "Novela 215/2026 Sb. ruší vyhlášku 146/2024 Sb.; do vydání nového prováděcího předpisu se podle sekundárních zdrojů postupuje podle dosavadních požadavků. Ověřit nástupnický předpis."
+  - popis: "§ 140 odst. 2 SZ: k napojení na kapacitně vyhovující veřejně přístupnou komunikaci přibývá alternativa „nebo k němu byl zajištěn přístup prostřednictvím věcného práva“; slovo „vždy“ se vypouští. Nový § 140 odst. 3 písm. d) chce na pozemku řešit i zelenou infrastrukturu (ekosystémové funkce)."
     ucinnost: "2027-01-01"
-    zdroj: https://www.zakonyprolidi.cz/cs/2026-215
-stav: rozpracovano
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
+  - popis: "Novela 215/2026 Sb. ruší vyhlášku 146/2024 Sb. (čl. LXXXIV bod 10). Podrobné požadavky na výstavbu (§ 152 odst. 1) má nově stanovit nařízení vlády (§ 333 odst. 1). Do jeho účinnosti, nejpozději do 31. 12. 2027, se postupuje podle zrušené vyhlášky (čl. II bod 53). V řízeních zahájených před 1. 1. 2027 stačí splnit dosavadní požadavky, je-li to pro stavebníka příznivější (čl. II bod 31)."
+    ucinnost: "2027-01-01"
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
+stav: overeno
 ---
 
 ## Postup
-- Přístup: cesta k pozemku musí být veřejně přístupná pozemní komunikace, nebo musí být
-  přístup zajištěn přes vlastní pozemek či věcným břemenem (služebností cesty) zapsaným
-  v katastru. Polní cesta v soukromém vlastnictví bez břemene je velké riziko.
-- Elektřina: u distributora (ČEZ Distribuce, EG.D, PREdistribuce podle regionu) zjistit
-  možnost připojení; žádost o připojení se podává až v přípravě, ale vzdálenost a kapacitu
-  sítě lze zjistit předem.
-- Voda a kanalizace: provozovatel vodovodu a kanalizace v obci. Pokud nejsou, prověřit
-  podmínky pro studnu, žumpu nebo ČOV (viz krok [voda-a-odpadni-vody](voda-a-odpadni-vody.md)
-  a [proverka-rizik-pozemku](proverka-rizik-pozemku.md)).
-- Pokud musí sítě nebo komunikaci prodloužit obec či správce, zjistit plán a kdo to platí
+- **Přístup**: stavební pozemek musí být dopravně napojen na kapacitně vyhovující veřejně
+  přístupnou pozemní komunikaci (§ 140 odst. 2 SZ). Od 1. 1. 2027 stačí i přístup
+  zajištěný věcným právem, typicky služebností cesty zapsanou v katastru. Polní cesta
+  v soukromém vlastnictví bez služebnosti je velké riziko.
+- **Šířka ulice**: nově vymezované veřejné prostranství, jehož součástí je komunikace
+  k pozemku rodinného domu, musí být široké nejméně 8 m, při jednosměrném provozu
+  6,5 m (§ 9 odst. 1 vyhlášky 146/2024 Sb.). Požadavek se týká nově vymezovaných
+  prostranství (nové ulice v lokalitě), ne stávajících cest.
+- **Sjezd**: souvisí-li připojení pozemku na silnici nebo místní komunikaci se záměrem
+  podle stavebního zákona, rozhodne o něm stavební úřad v povolení záměru. K žádosti se
+  přikládá vyjádření vlastníka komunikace a Policie ČR; když vlastník nereaguje do 30 dnů,
+  platí, že s připojením souhlasí (§ 10 odst. 4 a 5 zákona 13/1997 Sb.).
+- **Elektřina**: provozovatel distribuční soustavy (ČEZ Distribuce, EG.D, PREdistribuce
+  podle regionu) stanoví místo, způsob, termín a podmínky připojení (§ 25 odst. 10
+  písm. a) energetického zákona). Žádost o připojení se podává až v přípravě, vzdálenost
+  a kapacitu sítě ale zjistíte předem.
+- **Voda a kanalizace**: vlastník nebo provozovatel vodovodu a kanalizace musí umožnit
+  připojení, pokud to dovolují kapacitní a technické možnosti (§ 8 odst. 5 zákona
+  274/2001 Sb.). Přípojka je samostatná stavba (§ 3). Pokud síť chybí, prověřte studnu,
+  žumpu nebo ČOV (viz [voda-a-odpadni-vody](voda-a-odpadni-vody.md)
+  a [proverka-rizik-pozemku](proverka-rizik-pozemku.md)). Na pozemku musí být vyřešeno
+  zneškodňování odpadních vod a hospodaření se srážkovými vodami (§ 140 odst. 3 SZ).
+- **Sítě pod terénem**: v zastavitelné ploše a zastavěném území se sítě umisťují pod terén
+  (§ 12 vyhlášky 146/2024 Sb.).
+- Pokud musí sítě nebo komunikaci prodloužit obec či správce, zjistěte plán a kdo to platí
   (často plánovací smlouva s obcí).
 
-## Nejistoty
-- Konkrétní minimální šířka přístupové cesty k jednomu RD (údaj 3,5 m z praxe) – ověřit
-  v předpisu po novele.
+## Otevřená otázka
+- Nařízení vlády podle § 333 odst. 1 SZ, které má nahradit vyhlášku 146/2024 Sb.,
+  zatím nebylo nalezeno ve Sbírce zákonů (stav k 18. 12. 2026). Až vyjde, ověřte
+  parametry veřejného prostranství (dnes § 9 vyhlášky).
+- Minimální šířka soukromé přístupové cesty (služebnosti) k jednomu RD předpis přímo
+  nestanoví. Údaj 3,5 m z praxe vychází z požárních předpisů a není ověřen.

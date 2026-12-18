@@ -4,45 +4,110 @@ nazev: Dělení nebo scelení pozemků (volitelné)
 faze: pozemek
 popis: >
   Volitelný krok, pokud se kupuje jen část parcely nebo se má více parcel spojit do jednoho
-  stavebního pozemku. Dělení nebo scelení povoluje stavební úřad na žádost vlastníků
-  dotčených pozemků. Podkladem je situace se zakreslením dělení a přímým přístupem
-  z veřejné komunikace ke všem novým pozemkům; zápis do katastru umožní geometrický plán.
+  stavebního pozemku. Od 1. 1. 2027 už dělení ani scelení pozemků není záměrem podle
+  stavebního zákona a stavební úřad ho nepovoluje: pozemek se rozdělí geometrickým plánem
+  a listinou (kupní smlouvou, prohlášením vlastníka) zapsanou do katastru. Hmotné požadavky
+  na vymezení stavebního pozemku (účelné využití, přístup z komunikace) ale platí dál a
+  stavební úřad je posoudí až při povolení domu.
 vstupy:
-  - Souhlas vlastníků všech dotčených pozemků (žádost podává prodávající nebo s jeho souhlasem kupující)
-  - Celková situace v měřítku katastrální mapy s návrhem dělení a přístupem z veřejné komunikace
-  - Soulad dělení s územním plánem (minimální velikost pozemku)
+  - Souhlas vlastníka (vlastníků) dělených nebo scelovaných pozemků; kupující jen s jeho součinností
+  - Návrh nových hranic ověřený proti územnímu plánu (minimální výměra, plocha, uliční čára) a § 140 SZ
+  - Zajištěný přístup každého nového pozemku z veřejně přístupné pozemní komunikace nebo věcným právem (služebnost)
+  - Objednávka geodeta (úředně oprávněný zeměměřický inženýr) na geometrický plán
 vystupy:
-  - Povolení dělení nebo scelení pozemků
-  - Geometrický plán pro rozdělení pozemku potvrzený katastrálním úřadem
-  - Nová parcelní čísla pro kupní smlouvu
+  - Geometrický plán pro rozdělení (scelení) pozemku, ověřený a potvrzený katastrálním úřadem
+  - Listina o rozdělení/převodu (kupní smlouva nebo prohlášení vlastníka) s odkazem na geometrický plán
+  - Zápis nových parcel do katastru nemovitostí (vklad, správní poplatek 2 000 Kč za návrh na vklad)
+  - Případně zřízená služebnost cesty k nově vzniklému pozemku
 zavisi_na:
   - overeni-uzemniho-planu
   - overeni-siti-a-pristupu
 zdroje:
-  - nazev: Zákon č. 283/2021 Sb. – dělení nebo scelení pozemků, podmínky
-    url: https://www.zakonyprolidi.cz/cs/2021-283
+  - nazev: Zákon č. 283/2021 Sb., stavební zákon (znění od 1. 1. 2027) – pojem záměru už nezahrnuje dělení a scelování pozemků
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 4 odst. 1"
+  - nazev: Zákon č. 283/2021 Sb. (znění od 1. 1. 2027) – požadavky na vymezování stavebních pozemků (zákaz dělení vylučujícího účelné využití, napojení na komunikaci nebo věcné právo)
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 139, § 140"
+  - nazev: Zákon č. 283/2021 Sb. (znění do 31. 12. 2026) – povolení dělení nebo scelení pozemků
+    url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 216–217"
-  - nazev: Zákon č. 283/2021 Sb. – požadavky na vymezování stavebních pozemků
-    url: https://www.zakonyprolidi.cz/cs/2021-283
-    paragraf: "§ 140"
-  - nazev: Vyhláška č. 357/2013 Sb., katastrální vyhláška (geometrický plán)
+  - nazev: Zákon č. 215/2026 Sb., novela stavebního zákona – čl. I body 9, 452 a 476 (zrušení oddílu o dělení a scelení), čl. II bod 46
+    url: https://e-sbirka.gov.cz/sb/2026/215
+    paragraf: "čl. I bod 476, čl. II bod 46"
+  - nazev: Zákon č. 256/2013 Sb., katastrální zákon – přílohy návrhu na vklad (souhlas orgánu s dělením jen tehdy, vyplývá-li z jiného předpisu)
+    url: https://e-sbirka.gov.cz/sb/2013/256
+    paragraf: "§ 15 odst. 1 písm. d)"
+  - nazev: Vyhláška č. 357/2013 Sb., katastrální vyhláška – označování nových parcel, potvrzení geometrického plánu katastrálním úřadem
     url: https://e-sbirka.gov.cz/sb/2013/357
-    paragraf: ""
+    paragraf: "§ 36, § 85"
+  - nazev: Zákon č. 634/2004 Sb., o správních poplatcích – položka 17 (povolení dělení 1 000 Kč do 31. 12. 2026, od 2027 zrušeno) a položka 120 (návrh na vklad)
+    url: https://e-sbirka.gov.cz/sb/2004/634
+    paragraf: "příloha, položka 17 bod 1 písm. b)"
+  - nazev: Zákon č. 139/2002 Sb., o pozemkových úpravách (znění od 1. 1. 2027)
+    url: https://e-sbirka.gov.cz/sb/2002/139
+    paragraf: "§ 12 odst. 3"
 planovane_zmeny:
-  - popis: "Novela 215/2026 Sb. vypouští dělení a scelování pozemků z výčtu záměrů v § 4 odst. 1. Jak se dělení pozemků povoluje od roku 2027, je třeba ověřit v novém znění (§ 216–217)."
+  - popis: "Novela 215/2026 Sb. vypouští dělení a scelování pozemků z pojmu záměr (§ 4 odst. 1), ruší oddíl 2 dílu 3 hlavy III části šesté (§ 216–217, povolení dělení nebo scelení) a z výroku povolení záměru vypouští podmínky pro dělení (§ 197 odst. 1 písm. b). Zároveň ruší správní poplatek za povolení dělení (položka 17 bod 1 písm. b) zákona 634/2004 Sb.). Ověřeno v textu novely i v konsolidovaném znění k 1. 1. 2027."
     ucinnost: "2027-01-01"
-    zdroj: https://www.zakonyprolidi.cz/cs/2026-215
-stav: rozpracovano
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
+  - popis: "§ 140 odst. 2 SZ: stavební pozemek nemusí být přímo napojen na veřejně přístupnou komunikaci, pokud je přístup zajištěn věcným právem (např. služebností); slovo „vždy“ vypuštěno. Doplněn § 140 odst. 3 písm. d) (zelená infrastruktura)."
+    ucinnost: "2027-01-01"
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
+stav: overeno
 ---
 
-## Postup
-1. Ověřit v územním plánu minimální výměru stavebního pozemku a přístup.
-2. Geodet připraví návrh dělení, vlastník (nebo kupující s jeho souhlasem) podá žádost
-   o povolení dělení stavebnímu úřadu (§ 216).
-3. Po povolení geodet vyhotoví geometrický plán a katastrální úřad ho potvrdí.
-4. Kupní smlouva pak odkazuje na nově vzniklou parcelu podle geometrického plánu.
-Povolení se nevydává, pokud dělení schválily pozemkové úpravy. Pokud dělení řeší až
-povolení stavby (§ 197 odst. 1 písm. b), může tento krok odpadnout.
+## Postup od 1. 1. 2027
+1. **Ověřit územní plán** – minimální výměru stavebního pozemku, druh plochy a další
+   regulativy (krok [overeni-uzemniho-planu](overeni-uzemniho-planu.md)). Nově vzniklý
+   pozemek musí umožnit umístění domu (§ 140 odst. 2 SZ), nesmí být dělen tak, aby se
+   vyloučilo jeho účelné využití, ani tak, aby se oddělila část stavby, kterou nelze
+   samostatně užívat (§ 140 odst. 1).
+2. **Zajistit přístup** – každý nový pozemek napojit na kapacitně vyhovující veřejně
+   přístupnou pozemní komunikaci, nebo k němu zřídit věcné právo (služebnost cesty)
+   (§ 140 odst. 2 ve znění od 2027). Služebnost se zapisuje do katastru.
+3. **Geometrický plán** – geodet vyhotoví geometrický plán pro rozdělení pozemku, ověří ho
+   úředně oprávněný zeměměřický inženýr a katastrální úřad ho potvrdí (§ 85 katastrální
+   vyhlášky 357/2013 Sb.; nové parcely se očíslují podle § 36).
+4. **Listina a vklad** – kupní smlouva (nebo prohlášení vlastníka o rozdělení při dělení bez
+   změny vlastníka) odkáže na geometrický plán; návrh na vklad se podá katastrálnímu úřadu.
+   Povolení stavebního úřadu se od 2027 nepřikládá, protože ho stavební zákon nevyžaduje
+   (katastrální zákon § 15 odst. 1 písm. d) chce souhlas orgánu s dělením jen tehdy,
+   „vyplývá-li jeho potřeba z jiného právního předpisu“).
+5. **Riziko přesouvá na stavebníka** – nikdo dělení předem neprověří. Pokud nový pozemek
+   nesplní § 139–140 SZ nebo územní plán, zjistí se to až v řízení o povolení domu. Proto
+   před podpisem smlouvy zvažte [předběžnou informaci](predbezna-informace.md) stavebního
+   úřadu nebo pořizovatele (§ 174 odst. 2 písm. a) a odst. 5 SZ ve znění od 2027).
 
-## Nejistoty
-- Postup po novele 215/2026 Sb. (účinnost 1. 1. 2027).
+Pokud je dělení nebo scelení součástí schváleného návrhu pozemkových úprav, povolení podle
+stavebního zákona se nevyžaduje (§ 12 odst. 3 zákona 139/2002 Sb.).
+
+## Stav do 31. 12. 2026
+- Dělení a scelování pozemků bylo záměrem (§ 4 odst. 1 SZ) a povoloval ho stavební úřad
+  jako nestavební záměr (§ 216–217 SZ).
+- Žádost podávali vlastníci všech dotčených pozemků, nebo jeden z nich se souhlasem ostatních
+  (§ 216 odst. 1). Místo projektové dokumentace se přikládala celková situace v měřítku
+  katastrální mapy s parcelními čísly, se zakreslením dělení a přímého přístupu z veřejné
+  komunikace ke všem pozemkům, přes pozemek stejného vlastníka, nebo na základě věcného
+  práva (§ 216 odst. 2).
+- Pokud podmínky dělení stanovil územní nebo regulační plán, bylo povolení prvním úkonem
+  v řízení (§ 216 odst. 3, § 217 odst. 2). Povolení platilo na dobu neurčitou (§ 217 odst. 4).
+- Správní poplatek 1 000 Kč (zákon 634/2004 Sb., položka 17 bod 1 písm. b).
+- Dělení mohlo být vyřešeno i přímo v povolení stavby (§ 197 odst. 1 písm. b) ve znění do 2026).
+
+## Přechod
+- Starší územní rozhodnutí o dělení nebo scelování se považují za povolení nestavebního
+  záměru (§ 330 odst. 8 SZ).
+- Řízení a postupy zahájené přede dnem účinnosti novely, které se týkají záměrů, u nichž není
+  vyžadováno povolení záměru, stavební úřad usnesením zastaví a odvolání není přípustné
+  (čl. II bod 46 zákona 215/2026 Sb.).
+
+## Otevřená otázka
+- Čl. II bod 46 mluví o „záměrech, u nichž není vyžadováno povolení“. Dělení od 2027 vůbec
+  není záměrem. Že se rozpracovaná řízení o dělení zastaví podle tohoto bodu, je výklad,
+  který zatím nemáme potvrzený metodikou MMR ani ÚRÚ.
+- Zákon o pozemkových úpravách ve znění od 2027 (§ 12 odst. 3) dál mluví o tom, že dělení
+  zahrnuté do pozemkových úprav „nevyžaduje povolení záměru“. Vyplývá to z nekonzistence
+  předpisů, ne z nové povinnosti, ale praxe katastrálních úřadů není ověřená.
+- Jestli katastrální úřady od 2027 nebudou chtít pro vklad žádný doklad stavebního úřadu
+  (například ke kontrole § 140 SZ), ověřte u ČÚZK.
