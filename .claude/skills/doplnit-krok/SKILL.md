@@ -37,8 +37,9 @@ Pokud push neprojde: `git pull --rebase origin main`, znovu spusť `dalsi_krok.p
 python skripty/dalsi_krok.py --odemknout <id>
 python skripty/generuj_diagram.py --kontrola
 python skripty/generuj_diagram.py
-git add -A kroky DIAGRAM.md .vcelky
+python skripty/generuj_web.py
+git add -A kroky DIAGRAM.md docs/index.html .vcelky
 git commit -m "Doplnit krok <id>: <co se změnilo>"
 git pull --rebase origin main && git push origin main
 ```
-Při konfliktu v `DIAGRAM.md` ho po rebase jen přegeneruj. Při konfliktu v kroku zachovej obě změny věcně.
+Při konfliktu v `DIAGRAM.md` nebo `docs/index.html` je po rebase jen přegeneruj. Při konfliktu v kroku zachovej obě změny věcně.
