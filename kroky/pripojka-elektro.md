@@ -48,6 +48,10 @@ zdroje:
   - nazev: Zákon č. 283/2021 Sb. – elektrická přípojka NN zřizovaná distributorem jako drobná stavba
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "příloha č. 1 odst. 1 písm. a) bod 30; příloha č. 2 odst. 1 písm. g)"
+planovane_zmeny:
+  - popis: "Novela 215/2026 Sb., čl. XLIII body 34 a 36: v § 45 odst. 2 energetického zákona se „zastavěné území“ nahrazuje „zastavitelným územím“; distributor zřizuje přípojku NN v zastavitelném území i mimo ně do 50 m včetně, žadatel mimo zastavitelné území nad 50 m."
+    ucinnost: "2027-01-01"
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
 stav: overeno
 ---
 
@@ -66,7 +70,9 @@ stav: overeno
    Podíl je paušální částka: měrný podíl × rezervovaný příkon (§ 12 odst. 1). Pro NN je 800 Kč/A u třífázového
    a 320 Kč/A u jednofázového připojení (příloha č. 2), pro 3×25 A tedy 20 000 Kč.
 4. Přípojku NN zřizuje na své náklady distributor v zastavěném území a mimo ně do 50 m; mimo zastavěné území nad
-   50 m ji zřizuje žadatel (§ 45 odst. 2 energetického zákona). Vlastníkem je ten, kdo ji uhradil (§ 45 odst. 4);
+   50 m ji zřizuje žadatel (§ 45 odst. 2 energetického zákona). Od 1. 1. 2027 rozhoduje „zastavitelné“ místo „zastavěného“
+   území: distributor v zastavitelném území i mimo ně do 50 m včetně, žadatel mimo zastavitelné území nad 50 m
+   (§ 45 odst. 2 ve znění čl. XLIII bodů 34 a 36 zák. 215/2026 Sb.). Vlastníkem je ten, kdo ji uhradil (§ 45 odst. 4);
    vlastník může písemně požádat distributora, aby ji za úplatu provozoval (§ 45 odst. 6). Přípojka končí hlavní
    domovní pojistkovou skříní (venkovní vedení) nebo kabelovou skříní (kabel), které jsou její součástí a umisťují
    se na objektu, na hranici nebo v blízkosti hranice nemovitosti (§ 45 odst. 8).
@@ -82,8 +88,10 @@ stav: overeno
 Staveništní odběr viz krok zarizeni-staveniste (krátkodobé připojení, § 15 vyhl. 16/2016 Sb.).
 
 ## Otevřené otázky
-- Pozemek „na zelené louce“ v zastavitelné ploše nemusí být v zastavěném území, což mění, kdo platí přípojku nad
-  50 m (§ 45 odst. 2). Ověřit výklad u distributora.
+- Pozemek „na zelené louce“ v zastavitelné ploše nemusí být v zastavěném území, což do 31. 12. 2026 mění, kdo platí
+  přípojku nad 50 m (§ 45 odst. 2). Od 1. 1. 2027 nové znění § 45 odst. 2 písm. a) pokrývá v zastavitelném území jen
+  přípojku do 50 m a písm. c) jen území mimo zastavitelné; kdo zřizuje přípojku nad 50 m v zastavitelném území, text
+  výslovně neřeší. Ověřit výklad u distributora.
 - Zda se podíl na oprávněných nákladech fakturuje s DPH, žádný z přečtených primárních zdrojů neuvádí.
 - Postup EG.D (portál, podmínky pilíře, připojovací podmínky) ověřit ručně v prohlížeči; ČEZ a PRE ověřeny z jejich
   dokumentů (18. 12. 2026), zákon a vyhláška v e-Sbírce.

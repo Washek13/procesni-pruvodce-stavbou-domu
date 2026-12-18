@@ -34,7 +34,7 @@ zdroje:
     paragraf: "§ 28 odst. 1"
   - nazev: Zákon č. 254/2001 Sb., vodní zákon – povolení k nakládání s vodami (studna, ČOV)
     url: https://e-sbirka.gov.cz/sb/2001/254
-    paragraf: "§ 8"
+    paragraf: "§ 8 odst. 1 písm. b) a c), odst. 3 písm. i)"
   - nazev: Zákon č. 283/2021 Sb. – přípojky do 100 m jako drobné stavby, jinak jednoduché; studny a ČOV do 50 EO jako jednoduché stavby
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "příloha č. 1 odst. 1 písm. a) bod 32; příloha č. 2 odst. 1 písm. g), o), p)"
@@ -45,7 +45,7 @@ zdroje:
     url: https://e-sbirka.gov.cz/sb/2006/591
     paragraf: "příloha č. 5 bod 7"
 planovane_zmeny:
-  - popis: "Novela 215/2026 Sb.: stavby vodních děl nelze od 1. 1. 2027 provádět svépomocí (nové znění § 159 odst. 2 písm. b). Týká se studny, ČOV a vsakovacích objektů; vodovodní a kanalizační přípojka vodním dílem není (§ 3 odst. 1 a 2 zák. 274/2001 Sb.)."
+  - popis: "Novela 215/2026 Sb.: stavby vodních děl nelze od 1. 1. 2027 provádět svépomocí (nové znění § 159 odst. 2 písm. b). Týká se studny a ČOV (vodní díla podle § 55 odst. 1 písm. c) a j) vodního zákona); vodovodní a kanalizační přípojka ani bezodtoková jímka vodním dílem nejsou (§ 3 odst. 1 a 2 zák. 274/2001 Sb., § 55 odst. 3 vodního zákona). U vsakovacího objektu viz Otevřené otázky."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
 stav: overeno
@@ -66,12 +66,18 @@ stav: overeno
    písemná smlouva o dodávce vody, resp. o odvádění odpadních vod (§ 8 odst. 6, náležitosti odst. 16 a 17).
 
 ## Varianty B, D, E, F
-Vodní díla (studna, ČOV, vsak) vyžadují kromě povolení stavby i povolení k nakládání s vodami
-(§ 8 vodního zákona). Studna do 6 000 m³/rok a ČOV do 50 EO jsou jednoduché stavby (příloha č. 2 odst. 1
+Studna (odběr podzemních vod) a ČOV (vypouštění odpadních vod do vod povrchových nebo podzemních) vyžadují kromě
+povolení stavby i povolení k nakládání s vodami (§ 8 odst. 1 písm. b) bod 1 a písm. c) vodního zákona). K vsakování
+srážkové vody ani k její akumulaci a využití povolení k nakládání s vodami třeba není (§ 8 odst. 3 písm. i) a j)).
+Studna do 6 000 m³/rok (nebo 500 m³ v každém měsíci) a ČOV do 50 EO jsou jednoduché stavby (příloha č. 2 odst. 1
 písm. o) a p) stavebního zákona). Vrtání studny je práce, pro kterou se zpracovává plán BOZP (příloha č. 5 bod 7
 NV 591/2006 Sb.). Doklady ke kolaudaci řeší krok voda-a-odpadni-vody.
 
 ## Otevřené otázky
 - Zkoušky přípojek nestanoví zákon č. 274/2001 Sb.; řídí se normami (ČSN EN 805, ČSN EN 1610, ČSN 75 6909)
   a podmínkami provozovatele. Aktuální vydání norem neověřeno.
+- Zda je vsakovací objekt pro srážkovou vodu vodním dílem (a tedy od 1. 1. 2027 nejde stavět svépomocí), z textu
+  jednoznačně neplyne: vsakování srážkové vody nevyžaduje povolení k nakládání s vodami (§ 8 odst. 3 písm. i) vodního
+  zákona), takže nespadá pod § 55 odst. 1 písm. l); může jít o „jednoduché zařízení … k zachycení vody“ (§ 55 odst. 3).
+  V pochybnostech rozhoduje vodoprávní úřad (§ 55 odst. 4).
 - Zda je jedna smlouva pro vodu i odvádění odpadních vod, nebo dvě, záleží na provozovateli (zákon počítá s oběma, § 8 odst. 16 a 17).
