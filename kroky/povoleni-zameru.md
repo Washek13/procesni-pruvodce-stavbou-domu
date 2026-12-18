@@ -7,65 +7,122 @@ popis: >
   umístění a prostorové řešení domu a stanoví podmínky pro provedení, případně užívání.
   Po uplynutí 15denní lhůty pro odvolání, nebo po rozhodnutí o odvolání, povolení nabude
   právní moci. Úřad pak stavebníkovi zašle oznámení o ověření dokumentace pro povolení
-  stavby a štítek „stavba povolena“. Povolení platí 2 roky; pokud se v té době začne stavět,
-  prodlužuje se na 10 let.
+  stavby a štítek „stavba povolena“. Ve zrychleném řízení je povolení prvním úkonem bez
+  možnosti odvolání; od 1. 1. 2027 při nečinnosti úřadu nastává povolení uplynutím lhůty.
+  Povolení platí 2 roky; pokud se v té době začne stavět, prodlužuje se na 10 let.
 vstupy:
   - Podklady z řízení o povolení stavby (vypořádané námitky, stanoviska)
-  - Případně souhlasy účastníků (zrychlené řízení)
+  - Případně souhlasy všech účastníků (zrychlené řízení)
 vystupy:
-  - Rozhodnutí o povolení záměru s podmínkami (pro provedení, kontrolní prohlídky, případně zkušební provoz)
+  - Rozhodnutí o povolení záměru s podmínkami (umístění, prostorové řešení, podmínky provedení a užívání, fáze pro kontrolní prohlídky, případně zkušební provoz až 3 roky)
   - Doložka právní moci (vykonatelnost)
   - Oznámení o ověření dokumentace pro povolení stavby (ověřená dokumentace v EED)
   - Štítek s identifikačními údaji o povolené stavbě (vyvěsit na stavbě)
-  - "Varianta od 1. 1. 2027: osvědčení o povolení uplynutím lhůty (zrychlené řízení, úřad nerozhodl do 30 dnů)"
+  - "Varianta od 1. 1. 2027: osvědčení o povolení záměru uplynutím lhůty (zrychlené řízení, úřad nerozhodl do 30 dnů, § 212a)"
 zavisi_na:
   - povolovaci-rizeni
 zdroje:
   - nazev: Zákon č. 283/2021 Sb. – rozhodnutí, obsah povolení, ověření dokumentace a štítek
-    url: https://www.zakonyprolidi.cz/cs/2021-283
+    url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 195, § 197, § 211"
   - nazev: Zákon č. 283/2021 Sb. – platnost povolení, prodloužení, přechod na nástupce
-    url: https://www.zakonyprolidi.cz/cs/2021-283
+    url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 198, § 199"
-  - nazev: Zákon č. 283/2021 Sb. – zrychlené řízení
-    url: https://www.zakonyprolidi.cz/cs/2021-283
-    paragraf: "§ 212"
-  - nazev: Zákon č. 500/2004 Sb., správní řád – odvolání (15 dnů), právní moc
-    url: https://www.zakonyprolidi.cz/cs/2004-500
-    paragraf: "§ 73, § 81–83"
-  - nazev: Zákon č. 215/2026 Sb. – § 212a povolení uplynutím lhůty, § 195a–195b lhůty přezkumu a obnovy
-    url: https://www.zakonyprolidi.cz/cs/2026-215
-    paragraf: "čl. I body 448–455, 473"
+  - nazev: Zákon č. 283/2021 Sb. – zrychlené řízení, povolení uplynutím lhůty
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 212, § 212a, § 311 odst. 4 a 5"
+  - nazev: Zákon č. 283/2021 Sb. – odvolací řízení, přezkum, obnova, soudní přezkum
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 195a, § 195b, § 225, § 226, § 306, § 308"
+  - nazev: Zákon č. 500/2004 Sb., správní řád – právní moc, odvolací lhůta, odkladný účinek, nadřízený orgán
+    url: https://e-sbirka.gov.cz/sb/2004/500
+    paragraf: "§ 73, § 83 odst. 1, § 85 odst. 1, § 178 odst. 2"
+  - nazev: Zákon č. 634/2004 Sb., o správních poplatcích
+    url: https://e-sbirka.gov.cz/sb/2004/634
+    paragraf: "příloha, položka 18 (bod 1 písm. a), bod 3, osvobození)"
+  - nazev: Zákon č. 215/2026 Sb. – změny § 195–198, § 211–212a, § 225–226, přechodná ustanovení
+    url: https://e-sbirka.gov.cz/sb/2026/215
+    paragraf: "čl. I body 448–459, 464–473, 490–492; čl. II body 40, 45; čl. LVII body 3 a 7; čl. LVIII"
 planovane_zmeny:
   - popis: >
       Povolení záměru uplynutím lhůty (§ 212a): požádal-li stavebník o zrychlené řízení a úřad
-      o jednoduché stavbě nerozhodne včas, považuje se záměr za povolený; úřad do 15 dnů vydá
-      osvědčení. Účastník může do 15 dnů podat podnět k přezkumu, nadřízený úřad může do 3 měsíců
-      rozhodnout, že záměr povolen není. Přezkumné řízení lze zahájit nejpozději do 3 měsíců
-      a obnovu řízení žádat do 3 měsíců od právní moci (§ 195a, § 195b).
+      o jednoduché stavbě nerozhodne ve lhůtě podle § 196 (30 dnů), považuje se záměr za
+      povolený dnem uplynutí lhůty. Úřad do 15 dnů vydá osvědčení a zveřejní je na 15 dnů na
+      úřední desce. Účastník může do 15 dnů od zveřejnění podat podnět. Nadřízený úřad může
+      do 3 měsíců od zveřejnění v přezkumném řízení rozhodnout, že záměr povolen není.
+      Čl. I bod 473.
     ucinnost: "2027-01-01"
-    zdroj: https://www.zakonyprolidi.cz/cs/2026-215
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: >
-      Oznámení o ověření potvrzuje soulad dokumentace pro povolení s povolením; při rozporu
-      mezi povolením a ověřenou dokumentací má přednost ověřená dokumentace (ověřit přesné znění § 197 odst. 3).
+      Přezkumné řízení lze zahájit nejpozději do 3 měsíců a obnovu řízení žádat nejpozději do
+      3 měsíců od právní moci (§ 195a, § 195b). Použije se až od 31. dne účinnosti novely
+      (čl. II bod 40). Odvolací orgán napadené rozhodnutí změní, nesmí ho zrušit a vrátit
+      (§ 225 odst. 1). Rozhoduje ve lhůtě podle § 196. K neodůvodněnému odvolání se odvolatel
+      nevyzývá (§ 226). Oznámení o ověření potvrzuje soulad dokumentace s povolením; při
+      rozporu má přednost ověřená dokumentace (§ 197 odst. 3). Čl. I body 449, 455, 490–492.
     ucinnost: "2027-01-01"
-    zdroj: https://www.zakonyprolidi.cz/cs/2026-215
-  - popis: Od 1. 1. 2028 vydává povolení územní pracoviště úřadu rozvoje území kraje, o odvolání rozhoduje úřad rozvoje území kraje (ověřit odvolací instanci).
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
+  - popis: >
+      Nerozhodne-li úřad ve lhůtě, je vydání povolení osvobozeno od poplatku. Platí pro řízení
+      zahájená po 1. 1. 2027 (čl. LVII bod 7, čl. LVIII, čl. II bod 45).
+    ucinnost: "2027-01-01"
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
+  - popis: >
+      Od 1. 1. 2028 vydává povolení územní pracoviště úřadu rozvoje území kraje. O odvolání
+      rozhoduje úřad rozvoje území kraje jako nadřízený orgán svých územních pracovišť (§ 30
+      odst. 3 SZ ve znění od 1. 1. 2028; čl. II body 9, 10). Povolení zahrne i podmínky
+      k ochraně veřejných zájmů podle § 1b (§ 195 odst. 2).
     ucinnost: "2028-01-01"
-    zdroj: https://www.zakonyprolidi.cz/cs/2026-215
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
 stav: rozpracovano
 ---
 
+## Obsah povolení stavby (§ 197, § 211)
+Výrok obsahuje:
+- druh a účel stavby,
+- katastrální území a parcely,
+- umístění na pozemku (zejména minimální vzdálenosti od hranic a sousedních staveb),
+- prostorové řešení (půdorys, maximální výšku, tvar, kapacitu),
+- podmínky provedení a případně užívání.
+
+Podle okolností úřad stanoví také fáze výstavby pro kontrolní prohlídky, opatření na sousedním
+pozemku a další podmínky. Zkušební provoz může uložit nejvýše na 3 roky (§ 211 odst. 3).
+
 ## Po vydání povolení
-- **Odvolání:** účastníci 15 dnů od doručení (správní řád). Lze se ho vzdát, a tím urychlit
-  právní moc. Žalobu proti povolení lze podat ke krajskému soudu; odkladný účinek jen na
-  návrh podaný spolu se žalobou.
-- **Právní moc a štítek:** úřad po právní moci zašle oznámení o ověření dokumentace a štítek;
-  stavět lze až po právní moci (a po splnění podmínek povolení).
-- **Platnost:** 2 roky od právní moci (úřad může stanovit delší, nejvýše 7 let). Zahájením
-  stavby v této době se prodlužuje na 10 let. Prodloužení lze žádat před uplynutím, vždy
-  nejvýše o 2 roky (poplatek do konce 2026 2 000 Kč; od 2027 novela položku přeformulovává, ověřit).
-- **Prodej pozemku:** práva z povolení přecházejí na nástupce, který to oznámí úřadu (§ 199).
+- **Odvolání (běžné řízení):** účastníci mohou podat odvolání do 15 dnů od oznámení (§ 83
+  odst. 1 správního řádu). Včasné odvolání má odkladný účinek (§ 85 odst. 1). Ve skutkových
+  námitkách je odvolatel omezen stejně jako v prvním stupni (§ 226 odst. 2).
+  - V roce 2027 rozhoduje o odvolání proti obecnímu stavebnímu úřadu krajský úřad (§ 178
+    odst. 2 správního řádu).
+  - Od 2028 rozhoduje úřad rozvoje území kraje.
+- **Zrychlené řízení (§ 212):** obec musí mít územní plán, nesmí jít o záměr EIA a stavebník
+  musí doložit souhlasy všech účastníků.
+  - Povolení je prvním úkonem a obsahuje jen výrok a poučení. Odvolání proti němu není
+    přípustné.
+  - Právní moci nabývá dnem doručení stavebníkovi (§ 311 odst. 4 a 5).
+  - Přezkumné řízení lze zahájit do 2 měsíců od právní moci (§ 311 odst. 4).
+- **Žaloba:** ke krajskému soudu do 1 měsíce od oznámení rozhodnutí (§ 306). Odkladný účinek
+  lze navrhnout jen spolu se žalobou (§ 308 odst. 1). Žalobní body, které žalobce mohl, ale
+  neuplatnil v odvolání, jsou nepřípustné (§ 307).
+- **Právní moc a štítek:** po právní moci úřad zašle oznámení o ověření dokumentace pro
+  povolení stavby a štítek (§ 197 odst. 3). Ověřenou dokumentaci vloží do EED (§ 271 odst. 3).
+- **Platnost (§ 198):**
+  - Povolení platí 2 roky od právní moci. Úřad může v odůvodněných případech stanovit delší
+    dobu, nejvýše 7 let.
+  - Zahájením stavby v době platnosti se platnost prodlužuje na 10 let od právní moci.
+  - Prodloužení lze žádat před uplynutím platnosti, i opakovaně, vždy nejvýše o 2 roky.
+    Platnost nezanikne, dokud o žádosti není pravomocně rozhodnuto. Úřad zkoumá jen změnu
+    podmínek.
+  - Povolení pozbývá platnosti i oznámením, že stavebník od záměru upouští.
+- **Poplatek za prodloužení platnosti:** do 31. 12. 2026 ho zpoplatňovala položka 18 bod 3
+  (2 000 Kč). Od 1. 1. 2027 se bod 3 týká změny povolení (čl. LVII bod 3) a prodloužení platnosti
+  už sazebník výslovně neuvádí. To platí pro řízení zahájená po 1. 1. 2027 (čl. LVIII).
+- **Prodej pozemku:** práva z povolení přecházejí na nástupce, který to oznámí úřadu. Na
+  žádost dostane nový štítek (§ 199).
 
 Navazuje fáze realizace (zajištění zhotovitele, oznámení zahájení stavby, provádění stavby).
 Změna stavby před dokončením: krok zmena-povoleni.
+
+## Otevřená otázka
+- Zda úřady od 2027 za prodloužení platnosti povolení přestanou vybírat poplatek. Bod 3
+  položky 18 se nově týká „změny povolení“. Metodika ÚRÚ nebyla ověřena.
