@@ -127,6 +127,7 @@ Kroky jsou seřazené po fázích a v nich v pořadí, v jakém na sebe navazuj�
 - [ ] **[Závazná stanoviska a vyjádření dotčených orgánů](../kroky/zavazna-stanoviska-dotcenych-organu.md)** – obvykle 45 dnů, poplatky 0 Kč – 5 000 Kč
   - Mít připraveno: Dokumentace pro povolení stavby; Předběžná informace stavebního úřadu
   - [ ] Získat: **Závazná stanoviska dotčených orgánů** – Dotčené orgány (např. obecní úřad ORP – JES, HZS kraje, KHS, silniční správní úřad, památková péče)
+  - [ ] Získat: **Rozhodnutí o povolení záměru** – Stavební úřad (od 1. 1. 2028 územní pracoviště úřadu rozvoje území kraje)
 - [ ] **[Podání žádosti o povolení stavby](../kroky/zadost-o-povoleni-stavby.md)** – obvykle 3 dny, poplatky 5 000 Kč
   - Mít připraveno: Dokumentace pro povolení stavby; Vyjádření vlastníků technické infrastruktury; Výsledek ověření územního plánu; Povolení k nakládání s vodami
   - [ ] Získat: **Žádost o povolení záměru** – Stavebník (nebo projektant na základě plné moci); podává se na formuláři, od 1. 1. 2027 elektronicky přes Portál stavebníka
@@ -191,6 +192,21 @@ Kroky jsou seřazené po fázích a v nich v pořadí, v jakém na sebe navazuj�
   - [ ] Získat: **Seznam nepodstatných odchylek** – Zhotovitel a stavbyvedoucí vedou evidenci; stavebník předkládá; posoudí je stavební úřad až při kolaudaci
   - [ ] Získat: **Prohlášení o vlastnostech výrobků** – Výrobce (prohlášení o vlastnostech výrobků, certifikáty), předává je zhotovitel
   - [ ] Získat: **Revizní zprávy a protokoly o zkouškách** – Revizní technik s příslušným oprávněním (elektro, plyn, spalinová cesta), zhotovitel (tlakové zkoušky, vodotěsnost)
+- [ ] **[Fotovoltaická elektrárna a baterie (volitelné)](../kroky/fotovoltaika.md)** – *volitelné*, obvykle 45 dnů, poplatky 0 Kč
+  - Mít připraveno: Dokumentace pro povolení stavby; Smlouva o dílo; Smlouva o připojení; Provedené konstrukce a rozvody
+  - [ ] Získat: **Provedená FVE a bateriové úložiště**
+  - [ ] Získat: **Revizní zprávy a protokoly o zkouškách** – Revizní technik s příslušným oprávněním (elektro, plyn, spalinová cesta), zhotovitel (tlakové zkoušky, vodotěsnost)
+  - [ ] Získat: **Potvrzení PDS o připojení výrobny a úložiště**
+- [ ] **[Tepelné čerpadlo (volitelné)](../kroky/tepelne-cerpadlo.md)** – *volitelné*, obvykle 30 dnů
+  - Mít připraveno: Dokumentace pro povolení stavby; Smlouva o dílo; Smlouva o připojení; Provedené konstrukce a rozvody; Povolení k nakládání s vodami
+  - [ ] Získat: **Provedená instalace tepelného čerpadla**
+  - [ ] Získat: **Souhlas vodoprávního úřadu k vrtům**
+  - [ ] Získat: **Revizní zprávy a protokoly o zkouškách** – Revizní technik s příslušným oprávněním (elektro, plyn, spalinová cesta), zhotovitel (tlakové zkoušky, vodotěsnost)
+  - [ ] Získat: **Doklady o instalaci TČ**
+- [ ] **[Garáž, vedlejší stavby, oplocení a zpevněné plochy (volitelné)](../kroky/vedlejsi-stavby-a-oploceni.md)** – *volitelné*, obvykle 30 dnů
+  - Mít připraveno: Dokumentace pro povolení stavby; Rozhodnutí o povolení záměru; Výsledek ověření územního plánu
+  - [ ] Získat: **Provedené vedlejší stavby a oplocení**
+  - [ ] Získat: **Ohlášení dokončení drobné stavby do katastru**
 
 ## 5. Dokončení a kolaudace
 

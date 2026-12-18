@@ -52,6 +52,7 @@ flowchart TD
   end
   subgraph faze_realizace["4. Realizace"]
     dokonceni_stavby["Dokončení stavebních prací a převzetí díla"]
+    fotovoltaika["Fotovoltaická elektrárna a baterie (volitelné)"]
     kontrolni_prohlidky_stavby["Kontrolní prohlídky stavby během výstavby (volitelné)"]
     oznameni_zahajeni_stavby["Oznámení zahájení stavby a štítek na staveništi"]
     pripojka_elektro["Připojení k distribuční soustavě elektřiny"]
@@ -60,6 +61,8 @@ flowchart TD
     provedeni_stavby["Provedení stavby (zemní práce, hrubá stavba, dokončovací práce)"]
     stavbyvedouci_a_dozor["Stavbyvedoucí, dozory a BOZP před nástupem na stavbu"]
     stavebni_denik["Založení a vedení stavebního deníku"]
+    tepelne_cerpadlo["Tepelné čerpadlo (volitelné)"]
+    vedlejsi_stavby_a_oploceni["Garáž, vedlejší stavby, oplocení a zpevněné plochy (volitelné)"]
     vytyceni_stavby["Vytyčení prostorové polohy stavby"]
     zarizeni_staveniste["Předání a zařízení staveniště"]
   end
@@ -97,6 +100,8 @@ flowchart TD
   architektonicka_studie --> energeticke_hodnoceni_v_projektu
   zamer_a_pozadavky --> financovani_koupe
   vyber_zhotovitele --> financovani_stavby
+  provedeni_stavby -.-> fotovoltaika
+  smlouvy_o_pripojeni -.-> fotovoltaika
   koupe_pozemku --> geologicky_a_radonovy_pruzkum
   architektonicka_studie -.-> hydrogeologicky_pruzkum
   penb -.-> kolaudace_autorizovanym_inspektorem
@@ -139,8 +144,11 @@ flowchart TD
   smlouva_o_dilo --> stavbyvedouci_a_dozor
   povoleni_zameru --> stavbyvedouci_a_dozor
   oznameni_zahajeni_stavby --> stavebni_denik
+  provedeni_stavby -.-> tepelne_cerpadlo
+  smlouvy_o_pripojeni -.-> tepelne_cerpadlo
   financovani_koupe -.-> uverova_a_zastavni_smlouva
   overeni_katastru -.-> uverova_a_zastavni_smlouva
+  provedeni_stavby -.-> vedlejsi_stavby_a_oploceni
   revize_a_zkousky --> voda_a_odpadni_vody
   zamer_a_zadani --> vyber_projektanta
   rozpocet_stavby --> vyber_zhotovitele
@@ -165,8 +173,8 @@ flowchart TD
   classDef kriticka fill:#fff3cd,stroke:#d39e00,stroke-width:2px
   class zamer_a_pozadavky,vyhledani_pozemku,overeni_katastru,overeni_siti_a_pristupu,kupni_smlouva,koupe_pozemku,zamer_a_zadani,vyber_projektanta,architektonicka_studie,vyjadreni_spravcu_siti,dokumentace_pro_povoleni_stavby,rozpocet_stavby,vyber_zhotovitele,financovani_stavby,smlouva_o_dilo,stavbyvedouci_a_dozor,oznameni_zahajeni_stavby,stavebni_denik,zarizeni_staveniste,vytyceni_stavby,provedeni_stavby,dokonceni_stavby,zamereni_a_geometricky_plan,dokumentace_skutecneho_provedeni,penb,zadost_o_kolaudaci,zaverecna_kontrolni_prohlidka,kolaudacni_rozhodnuti,zapis_do_katastru kriticka
   classDef volitelny fill:#f8f9fa,stroke:#999,stroke-dasharray: 3 3
-  class deleni_sceleni_pozemku,dotace_nzu,hydrogeologicky_pruzkum,kolaudace_autorizovanym_inspektorem,kontrolni_prohlidky_stavby,povoleni_nakladani_s_vodami,predbezna_informace,predcasne_uzivani,pripojka_plynu,provadeci_dokumentace,rezervacni_smlouva,souhlasy_ucastniku_rizeni,uverova_a_zastavni_smlouva,zkusebni_provoz,zmena_povoleni volitelny
-  linkStyle 0,4,11,14,18,24,26,27,31,32,34,35,47,52,54,58,60,64,65,66,67,68,69,75,76,78,79,81 stroke:#d39e00,stroke-width:3px
+  class deleni_sceleni_pozemku,dotace_nzu,fotovoltaika,hydrogeologicky_pruzkum,kolaudace_autorizovanym_inspektorem,kontrolni_prohlidky_stavby,povoleni_nakladani_s_vodami,predbezna_informace,predcasne_uzivani,pripojka_plynu,provadeci_dokumentace,rezervacni_smlouva,souhlasy_ucastniku_rizeni,tepelne_cerpadlo,uverova_a_zastavni_smlouva,vedlejsi_stavby_a_oploceni,zkusebni_provoz,zmena_povoleni volitelny
+  linkStyle 0,4,11,14,18,26,28,29,33,34,36,37,49,54,56,60,62,69,70,71,72,73,74,80,81,83,84,86 stroke:#d39e00,stroke-width:3px
   click architektonicka_studie "kroky/architektonicka-studie.md"
   click deleni_sceleni_pozemku "kroky/deleni-sceleni-pozemku.md"
   click dokonceni_stavby "kroky/dokonceni-stavby.md"
@@ -176,6 +184,7 @@ flowchart TD
   click energeticke_hodnoceni_v_projektu "kroky/energeticke-hodnoceni-v-projektu.md"
   click financovani_koupe "kroky/financovani-koupe.md"
   click financovani_stavby "kroky/financovani-stavby.md"
+  click fotovoltaika "kroky/fotovoltaika.md"
   click geologicky_a_radonovy_pruzkum "kroky/geologicky-a-radonovy-pruzkum.md"
   click hydrogeologicky_pruzkum "kroky/hydrogeologicky-pruzkum.md"
   click kolaudace_autorizovanym_inspektorem "kroky/kolaudace-autorizovanym-inspektorem.md"
@@ -208,7 +217,9 @@ flowchart TD
   click stanoviska_a_souvisejici_povoleni "kroky/stanoviska-a-souvisejici-povoleni.md"
   click stavbyvedouci_a_dozor "kroky/stavbyvedouci-a-dozor.md"
   click stavebni_denik "kroky/stavebni-denik.md"
+  click tepelne_cerpadlo "kroky/tepelne-cerpadlo.md"
   click uverova_a_zastavni_smlouva "kroky/uverova-a-zastavni-smlouva.md"
+  click vedlejsi_stavby_a_oploceni "kroky/vedlejsi-stavby-a-oploceni.md"
   click voda_a_odpadni_vody "kroky/voda-a-odpadni-vody.md"
   click vyber_projektanta "kroky/vyber-projektanta.md"
   click vyber_zhotovitele "kroky/vyber-zhotovitele.md"

@@ -23,11 +23,11 @@ Scénáře počítají s tím, že kroky bez vzájemné závislosti běží soub
 | Druh nákladů | Základ min | Základ max | Volitelné min | Volitelné max |
 |---|---:|---:|---:|---:|
 | Cena pozemku | 700 000 Kč | 10 000 000 Kč | 0 Kč | 0 Kč |
-| Stavba (zhotovitel) | 4 575 000 Kč | 7 110 000 Kč | 150 000 Kč | 620 000 Kč |
-| Služby (projekce, geodet, právník, revize…) | 199 500 Kč | 803 500 Kč | 320 000 Kč | 1 182 900 Kč |
+| Stavba (zhotovitel) | 4 575 000 Kč | 7 110 000 Kč | 1 037 000 Kč | 2 690 000 Kč |
+| Služby (projekce, geodet, právník, revize…) | 199 500 Kč | 803 500 Kč | 517 000 Kč | 1 572 900 Kč |
 | Správní a jiné poplatky | 23 850 Kč | 46 940 Kč | 12 500 Kč | 347 500 Kč |
 | Ostatní | 0 Kč | 194 500 Kč | 10 000 Kč | 103 000 Kč |
-| **Celkem** | **5 498 350 Kč** | **18 154 940 Kč** | **492 500 Kč** | **2 253 400 Kč** |
+| **Celkem** | **5 498 350 Kč** | **18 154 940 Kč** | **1 576 500 Kč** | **4 713 400 Kč** |
 
 Vedlejší náklady bez ceny pozemku a stavby (základ): **223 350 Kč až 1 044 940 Kč**.
 
@@ -177,6 +177,9 @@ gantt
 | [Vytyčení prostorové polohy stavby](../kroky/vytyceni-stavby.md) | 4. Realizace | 1–5–14 |  | 8 000 Kč – 25 000 Kč | kritická cesta, odhad čeká na vložení |
 | [Provedení stavby (zemní práce, hrubá stavba, dokončovací práce)](../kroky/provedeni-stavby.md) | 4. Realizace | 180–365–720 |  | 4 560 000 Kč – 7 050 000 Kč | kritická cesta, odhad čeká na vložení |
 | [Dokončení stavebních prací a převzetí díla](../kroky/dokonceni-stavby.md) | 4. Realizace | 7–21–60 |  | 0 Kč – 50 000 Kč | kritická cesta, odhad čeká na vložení |
+| [Fotovoltaická elektrárna a baterie (volitelné)](../kroky/fotovoltaika.md) | 4. Realizace | 14–45–120 |  | 190 000 Kč – 380 000 Kč | volitelný |
+| [Tepelné čerpadlo (volitelné)](../kroky/tepelne-cerpadlo.md) | 4. Realizace | 7–30–150 |  | 844 000 Kč – 1 280 000 Kč | volitelný |
+| [Garáž, vedlejší stavby, oplocení a zpevněné plochy (volitelné)](../kroky/vedlejsi-stavby-a-oploceni.md) | 4. Realizace | 0–30–120 |  | 50 000 Kč – 800 000 Kč | volitelný |
 | [Revize, zkoušky a měření technických zařízení](../kroky/revize-a-zkousky.md) | 5. Dokončení a kolaudace | 7–21–45 |  | 7 000 Kč – 26 500 Kč | odhad čeká na vložení |
 | [Zaměření stavby, geometrický plán a údaje do DTM](../kroky/zamereni-a-geometricky-plan.md) | 5. Dokončení a kolaudace | 14–30–60 |  | 3 000 Kč – 14 000 Kč | kritická cesta, odhad čeká na vložení |
 | [Zkušební provoz (jen je-li nařízen nebo potřeba)](../kroky/zkusebni-provoz.md) | 5. Dokončení a kolaudace | 30–180–365 |  | 1 000 Kč – 2 000 Kč | volitelný, odhad čeká na vložení |
