@@ -16,14 +16,13 @@ import re
 import sys
 from pathlib import Path
 
-from generuj_diagram import FAZE, KOREN, nacti_kroky, zkontroluj
+import navaznosti
+from generuj_diagram import FAZE, KOREN, je_volitelny, nacti_kroky, zkontroluj
 
 VYSTUP = KOREN / "docs" / "index.html"
 SABLONA = Path(__file__).resolve().parent / "web_sablona.html"
 REPO_URL = "https://github.com/Washek13/procesni-pruvodce-stavbou-domu"
 
-# Krok je volitelná větev, pokud to říká pole `volitelne`, nebo má v názvu „volitelné“.
-VOLITELNE_V_NAZVU = re.compile(r"\bvoliteln", re.IGNORECASE)
 # Závorka s „volitelné“ se z názvu v uzlu odstraní, protože ji nahradí štítek.
 ZAVORKA_VOLITELNE = re.compile(r"\s*\((?:[^()]*,\s*)?volitelné(?:\s*[–-]\s*([^()]*))?\)", re.IGNORECASE)
 
@@ -40,13 +39,10 @@ def telo_kroku(soubor: str) -> str:
     return text.split("---", 2)[2].strip()
 
 
-def priprav_data(kroky: list[dict]) -> dict:
+def priprav_data(kroky: list[dict], kriticka: list[str]) -> dict:
     vystup = []
     for k in kroky:
         nazev = str(k.get("nazev", k["id"]))
-        volitelne = k.get("volitelne")
-        if volitelne is None:
-            volitelne = bool(VOLITELNE_V_NAZVU.search(nazev))
         vystup.append({
             "id": k["id"],
             "nazev": nazev,
@@ -67,13 +63,14 @@ def priprav_data(kroky: list[dict]) -> dict:
                 for z in k.get("planovane_zmeny") or [] if isinstance(z, dict)
             ],
             "stav": str(k.get("stav") or "rozpracovano"),
-            "volitelne": bool(volitelne),
+            "volitelne": je_volitelny(k),
             "telo": telo_kroku(k["_soubor"]),
             "soubor": k["_soubor"],
         })
     return {
         "faze": [{"id": f, "nazev": n} for f, n in FAZE.items()],
         "kroky": vystup,
+        "kriticka": kriticka,
         "repo": REPO_URL,
     }
 
@@ -96,7 +93,8 @@ def main() -> int:
         print("Nalezené chyby (oprav je, nebo spusť generuj_diagram.py --kontrola):",
               *chyby, sep="\n  - ", file=sys.stderr)
         return 1
-    html = vygeneruj_html(priprav_data(kroky))
+    kriticka = navaznosti.kriticka_cesta(navaznosti.nacti_kroky(navaznosti.nacti_slovnik()))
+    html = vygeneruj_html(priprav_data(kroky, kriticka))
     args.vystup.parent.mkdir(parents=True, exist_ok=True)
     args.vystup.write_text(html, encoding="utf-8")
     try:

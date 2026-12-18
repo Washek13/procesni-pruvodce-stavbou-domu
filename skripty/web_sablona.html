@@ -50,6 +50,8 @@ main { flex: 1; display: flex; min-height: 0; position: relative; }
 .stitek.ok { background: #e6f4ea; color: #1e6b30; border-color: #b6dfc0; }
 .stitek.vol { background: #fff7e6; color: #8a5a00; border-color: #f2d79b; }
 .stitek.zmena { background: #f1ecfb; color: #5f3dc4; border-color: #d4c7f2; }
+.kriticka-zap .uzel.kriticky { background: #fff8db; border-top-color: #e0b000; border-right-color: #e0b000; border-bottom-color: #e0b000; }
+.kriticka-zap path.hrana.kriticka { stroke: #d39e00; stroke-width: 2.4; opacity: .85; stroke-dasharray: none; }
 .uzel.chybi { background: #f3f4f6; color: #8b929e; border: 1.5px dashed #b7bec9; border-left: 5px dashed #b7bec9; cursor: default; }
 .uzel.ztlumeny { opacity: .22; }
 .uzel.odfiltrovany { opacity: .12; }
@@ -100,13 +102,14 @@ aside .paticka { margin-top: 22px; font-size: 12.5px; color: var(--muted); }
 @media print { header .ovladani, .legenda { display: none; } }
 </style>
 </head>
-<body>
+<body class="kriticka-zap">
 <header>
   <h1>Procesní průvodce stavbou rodinného domu</h1>
   <span class="souhrn" id="souhrn"></span>
   <div class="ovladani">
     <input type="search" id="hledat" placeholder="Hledat krok…" aria-label="Hledat krok">
     <label><input type="checkbox" id="volitelne" checked> volitelné větve</label>
+    <label title="Nejdelší řetězec povinných kroků"><input type="checkbox" id="kriticka" checked> kritická cesta</label>
     <label>stav <select id="stav" aria-label="Stav ověření">
       <option value="">vše</option>
       <option value="overeno">ověřené</option>
@@ -122,6 +125,7 @@ aside .paticka { margin-top: 22px; font-size: 12.5px; color: var(--muted); }
 <div class="legenda" id="legenda">
   <span><i style="border-color:var(--anc);background:#eef4ff"></i>předchůdci vybraného kroku</span>
   <span><i style="border-color:var(--desc);background:#fff3ec"></i>následníci</span>
+  <span><i style="border-color:#e0b000;background:#fff8db"></i>kritická cesta (nejdelší řetězec povinných kroků)</span>
   <span><i style="border-color:#c5cbd5;border-style:dashed"></i>volitelná větev</span>
   <span><i style="border-color:#b7bec9;border-style:dashed;background:#f3f4f6"></i>krok zatím chybí</span>
   <span><b class="stitek ok">ověřeno</b> ověřeno v primárních zdrojích</span>
@@ -158,7 +162,9 @@ for (const k of DATA.kroky) {
 }
 const uzelDat = (id) => KROKY.get(id) || CHYBI.get(id);
 
-const stavUI = { volitelne: true, stav: "", hledat: "", vybrany: null, zoom: 1 };
+const KRITICKA = new Set(DATA.kriticka || []);
+const HRANY_KRITICKE = new Set((DATA.kriticka || []).slice(1).map((id, i) => DATA.kriticka[i] + ">" + id));
+const stavUI = { kriticka: true, volitelne: true, stav: "", hledat: "", vybrany: null, zoom: 1 };
 
 // ---------- Markdown a vkládání textu ----------
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -353,7 +359,7 @@ function vykresli() {
       if (!VIDITELNE.has(d)) continue;
       const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
       path.setAttribute("d", cesta(d, id));
-      path.setAttribute("class", "hrana" + (uzelDat(d).faze !== uzelDat(id).faze ? " mezi" : "") + (CHYBI.has(d) ? " chybi" : ""));
+      path.setAttribute("class", "hrana" + (uzelDat(d).faze !== uzelDat(id).faze ? " mezi" : "") + (CHYBI.has(d) ? " chybi" : "") + (HRANY_KRITICKE.has(d + ">" + id) ? " kriticka" : ""));
       path.setAttribute("marker-end", "url(#m-s)");
       svg.append(path);
       HRANY_EL.push({ z: d, do: id, el: path });
@@ -363,7 +369,7 @@ function vykresli() {
   UZLY_EL = new Map();
   for (const id of VIDITELNE) {
     const k = uzelDat(id), pos = POZICE.get(id);
-    const u = el("div", "uzel" + (k.chybi ? " chybi" : "") + (k.volitelne ? " volitelny" : ""));
+    const u = el("div", "uzel" + (k.chybi ? " chybi" : "") + (k.volitelne ? " volitelny" : "") + (KRITICKA.has(id) ? " kriticky" : ""));
     u.style.left = pos.x + "px"; u.style.top = pos.y + "px";
     u.style.setProperty("--fc", barvaFaze(k.faze));
     u.dataset.id = id;
@@ -478,6 +484,7 @@ function vykresliDetail() {
       <span class="stitek faze">${esc(NAZEV_FAZE.get(k.faze) || k.faze)}</span>
       ${k.stav === "overeno" ? '<span class="stitek ok">ověřeno</span>' : '<span class="stitek">rozpracováno</span>'}
       ${k.volitelne ? '<span class="stitek vol">volitelná větev</span>' : ""}
+      ${KRITICKA.has(k.id) ? '<span class="stitek" style="background:#fff8db;border-color:#e0b000;color:#7a5a00">kritická cesta</span>' : ""}
       <code style="font-size:12px;color:var(--muted)">${esc(k.id)}</code>
     </div>
     <div class="popis">${inline(k.popis)}</div>
@@ -585,6 +592,7 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "Escape" && stavUI.vybrany) vyber(null);
 });
 $("#volitelne").addEventListener("change", (e) => { stavUI.volitelne = e.target.checked; vykresli(); });
+$("#kriticka").addEventListener("change", (e) => { stavUI.kriticka = e.target.checked; document.body.classList.toggle("kriticka-zap", stavUI.kriticka); });
 $("#stav").addEventListener("change", (e) => { stavUI.stav = e.target.value; zvyrazni(); });
 $("#hledat").addEventListener("input", (e) => { stavUI.hledat = e.target.value.trim(); zvyrazni(); });
 $("#hledat").addEventListener("keydown", (e) => {

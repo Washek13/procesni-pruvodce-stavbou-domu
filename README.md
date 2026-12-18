@@ -47,7 +47,6 @@ planovane_zmeny:              # nepovinné: schválené nebo připravované změ
     ucinnost: "2027-01-01"    # datum účinnosti (ISO), pokud je známé
     zdroj: https://...
 stav: rozpracovano            # rozpracovano | overeno
-volitelne: true               # nepovinné: volitelná větev (jinak podle slova „volitelné“ v názvu)
 ---
 
 Volný text v Markdownu: podrobný postup, lhůty, tipy, otevřené otázky.
@@ -77,6 +76,7 @@ takže stačí ho otevřít v prohlížeči (i offline). Obsahuje:
 - procesní diagram rozdělený do pásů podle fází, uvnitř fáze zleva doprava podle závislostí,
 - detail kroku po kliknutí: popis, vstupy, výstupy, předchozí a navazující kroky, zdroje,
   plánované změny předpisů (s rozlišením, zda už jsou účinné) a podrobnosti z těla souboru,
+- zvýraznění kritické cesty (nejdelší řetězec povinných kroků, stejná jako v `DIAGRAM.md`),
 - zvýraznění všech předchůdců (modře) a následníků (oranžově) vybraného kroku,
 - vypínání volitelných větví, filtr stavu ověření a fulltextové hledání (bez ohledu na diakritiku),
 - odkaz na konkrétní krok přes adresu, např. `index.html#penb`.
