@@ -22,6 +22,8 @@ flowchart TD
   dokumentace-skutecneho-provedeni --> zadost-o-kolaudaci
   stanoviska-a-souvisejici-povoleni --> zadost-o-kolaudaci
   zkusebni-provoz -.-> zadost-o-kolaudaci
+  revize-a-zkousky --> voda-a-odpadni-vody
+  voda-a-odpadni-vody --> zadost-o-kolaudaci
   zadost-o-kolaudaci --> zaverecna-kontrolni-prohlidka
   zaverecna-kontrolni-prohlidka --> kolaudacni-rozhodnuti
   revize-a-zkousky -.-> kolaudace-autorizovanym-inspektorem
@@ -36,7 +38,7 @@ Plné šipky = běžná cesta, čárkované = volitelné / alternativní.
    odvolání bez odkladného účinku, předčasné užívání až 3 roky, kolaudace u inspektora)
    jsou ze sekundárních zdrojů.
 2. Kdy je u RD povinná úplná DSPS (vs. jen vyznačení odchylek) podle vyhlášky 131/2024 Sb.
-3. Kolaudace vodních děl (studna, ČOV) – zvlášť u vodoprávního úřadu, nebo společně?
+3. Kolaudace vodních děl (studna, ČOV): kdo kolauduje a zda vůbec po novele (krok voda-a-odpadni-vody).
 4. Zda stavební úřad sám předává údaje do katastru (pak odpadá návrh na zápis).
 5. Stav české transpozice směrnice EPBD IV (PENB).
 6. Čísla paragrafů pro stavební deník a autorizovaného inspektora po novele.

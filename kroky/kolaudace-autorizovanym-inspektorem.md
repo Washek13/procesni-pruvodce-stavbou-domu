@@ -19,6 +19,7 @@ zavisi_na:
   - zamereni-a-geometricky-plan
   - dokumentace-skutecneho-provedeni
   - stanoviska-a-souvisejici-povoleni
+  - voda-a-odpadni-vody
 zdroje:
   - nazev: Zákon č. 215/2026 Sb. (novela stavebního zákona)
     url: https://e-sbirka.gov.cz/sb/2026/215

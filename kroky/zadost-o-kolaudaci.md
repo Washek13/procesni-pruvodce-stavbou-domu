@@ -26,6 +26,7 @@ zavisi_na:
   - zamereni-a-geometricky-plan
   - dokumentace-skutecneho-provedeni
   - stanoviska-a-souvisejici-povoleni
+  - voda-a-odpadni-vody
 zdroje:
   - nazev: Zákon č. 283/2021 Sb. – povinnost kolaudace
     url: https://e-sbirka.gov.cz/sb/2021/283

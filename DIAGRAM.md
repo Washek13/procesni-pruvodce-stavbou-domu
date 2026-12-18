@@ -15,6 +15,7 @@ flowchart TD
     predcasne_uzivani["Povolení předčasného užívání (volitelné)"]
     revize_a_zkousky["Revize, zkoušky a měření technických zařízení"]
     stanoviska_a_souvisejici_povoleni["Stanoviska dotčených orgánů, přípojky a vodní díla"]
+    voda_a_odpadni_vody["Zásobování vodou a odpadní vody – dokončení a doklady"]
     zadost_o_kolaudaci["Podání žádosti o kolaudační rozhodnutí"]
     zamereni_a_geometricky_plan["Zaměření stavby, geometrický plán a údaje do DTM"]
     zapis_do_katastru["Zápis budovy do katastru a navazující povinnosti"]
@@ -31,16 +32,19 @@ flowchart TD
   zamereni_a_geometricky_plan --> kolaudace_autorizovanym_inspektorem
   dokumentace_skutecneho_provedeni --> kolaudace_autorizovanym_inspektorem
   stanoviska_a_souvisejici_povoleni --> kolaudace_autorizovanym_inspektorem
+  voda_a_odpadni_vody --> kolaudace_autorizovanym_inspektorem
   zaverecna_kontrolni_prohlidka --> kolaudacni_rozhodnuti
   dokonceni_stavby --> penb
   revize_a_zkousky --> predcasne_uzivani
   dokonceni_stavby --> revize_a_zkousky
   revize_a_zkousky --> stanoviska_a_souvisejici_povoleni
+  revize_a_zkousky --> voda_a_odpadni_vody
   revize_a_zkousky --> zadost_o_kolaudaci
   penb --> zadost_o_kolaudaci
   zamereni_a_geometricky_plan --> zadost_o_kolaudaci
   dokumentace_skutecneho_provedeni --> zadost_o_kolaudaci
   stanoviska_a_souvisejici_povoleni --> zadost_o_kolaudaci
+  voda_a_odpadni_vody --> zadost_o_kolaudaci
   dokonceni_stavby --> zamereni_a_geometricky_plan
   kolaudacni_rozhodnuti --> zapis_do_katastru
   zadost_o_kolaudaci --> zaverecna_kontrolni_prohlidka
@@ -53,6 +57,7 @@ flowchart TD
   click predcasne_uzivani "kroky/predcasne-uzivani.md"
   click revize_a_zkousky "kroky/revize-a-zkousky.md"
   click stanoviska_a_souvisejici_povoleni "kroky/stanoviska-a-souvisejici-povoleni.md"
+  click voda_a_odpadni_vody "kroky/voda-a-odpadni-vody.md"
   click zadost_o_kolaudaci "kroky/zadost-o-kolaudaci.md"
   click zamereni_a_geometricky_plan "kroky/zamereni-a-geometricky-plan.md"
   click zapis_do_katastru "kroky/zapis-do-katastru.md"

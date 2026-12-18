@@ -49,4 +49,4 @@ stav: rozpracovano
 ## Nejistoty
 - Normy pro zkoušky (ČSN 33 2000-6 elektro, ČSN EN 806-4 vodovod, ČSN EN 1610 / ČSN 75 6909 kanalizace) uvádím z obecné praxe, zatím neověřeno z primárního zdroje.
 - Povinnost autonomního hlásiče požáru v RD vychází z vyhlášky č. 23/2008 Sb.; ověřit, zda platí i vedle vyhlášky č. 146/2024 Sb. o požadavcích na výstavbu.
-- Domovní ČOV se vsakem/vypouštěním a studna jsou vodní díla – kolaudují se zvlášť u vodoprávního úřadu (viz krok stanoviska-a-souvisejici-povoleni).
+- Domovní ČOV se vsakem/vypouštěním a studna jsou vodní díla – kolaudují se zvlášť u vodoprávního úřadu (viz krok voda-a-odpadni-vody).
