@@ -26,13 +26,22 @@ zdroje:
     paragraf: "§ 8 odst. 1 písm. b) bod 1, písm. c); odst. 3 písm. i), j); odst. 5"
   - nazev: Zákon č. 254/2001 Sb. - podkladem povolení k nakládání s podzemními vodami je vyjádření osoby s odbornou způsobilostí; domovní ČOV do 50 EO s výrobkem CE od 1. 1. 2027
     url: https://e-sbirka.gov.cz/sb/2001/254
-    paragraf: "§ 9 odst. 1; § 9 odst. 10 a 11 (ve znění od 1. 1. 2027)"
+    paragraf: "§ 9 odst. 1; § 9a odst. 2 písm. d), h); § 9 odst. 10 a 11 (ve znění od 1. 1. 2027)"
+  - nazev: Zákon č. 254/2001 Sb. - souhlas vodoprávního úřadu ke geologickým pracím, jejichž cílem je následné využití průzkumného díla na stavbu k jímání podzemní vody (a stavbám v ochranných pásmech vodních zdrojů)
+    url: https://e-sbirka.gov.cz/sb/2001/254
+    paragraf: "§ 17 odst. 1 písm. e), i); § 17a odst. 2"
+  - nazev: Zákon č. 254/2001 Sb. - studny a čistírny odpadních vod jsou vodní díla; stanovisko správce povodí se pro studny individuálního zásobování a ČOV do 50 EO pro domácnosti nevyžaduje
+    url: https://e-sbirka.gov.cz/sb/2001/254
+    paragraf: "§ 55 odst. 1 písm. c), j); § 55a odst. 1"
   - nazev: Zákon č. 254/2001 Sb. - vypouštění odpadních vod do podzemních vod (souhlasné vyjádření osoby s odbornou způsobilostí, max. 15 m3/den)
     url: https://e-sbirka.gov.cz/sb/2001/254
-    paragraf: "§ 38 odst. 8"
+    paragraf: "§ 38 odst. 8; § 38 odst. 15 (od 1. 1. 2027)"
+  - nazev: Nařízení vlády č. 401/2015 Sb. - minimální účinnost čištění pro kategorie výrobků označovaných CE (domovní ČOV)
+    url: https://e-sbirka.gov.cz/sb/2015/401
+    paragraf: "§ 14 odst. 3; příloha č. 1 tabulka 1c"
   - nazev: Nařízení vlády č. 57/2016 Sb., o ukazatelích a hodnotách přípustného znečištění odpadních vod a náležitostech povolení k vypouštění do vod podzemních
     url: https://e-sbirka.gov.cz/sb/2016/57
-    paragraf: "§ 2, § 3, příloha č. 1 a 2"
+    paragraf: "§ 1 odst. 2, § 2, § 3, příloha č. 1 a 2"
   - nazev: Zákon č. 283/2021 Sb., stavební zákon - hospodaření se srážkovými vodami na stavebním pozemku; studny a ČOV do 50 EO jako jednoduché stavby
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 140 odst. 3 písm. c); příloha č. 2 odst. 1 písm. o), p)"
@@ -46,7 +55,7 @@ zdroje:
     url: https://www.tzb-info.cz/normy/csn-75-9010-2012-02
     paragraf: ""
 planovane_zmeny:
-  - popis: "Zákon č. 215/2026 Sb. (čl. XLVII – změna vodního zákona): již účinné (první den měsíce po vyhlášení) je, že vsakování srážkové vody a její akumulace s využitím nebo řízeným odvedením do kanalizace nevyžadují povolení k nakládání s vodami (§ 8 odst. 3 písm. i), j)) a že odvádění vod do kanalizace není nakládání s vodami (§ 8 odst. 5). Od 1. 1. 2027: domovní ČOV do 50 EO s výrobkem CE – nakládání s vodami se považuje za povolené dnem právní moci povolení záměru podle stavebního zákona, § 38 odst. 8 se použije obdobně (§ 9 odst. 10), žádost o povolení záměru musí obsahovat i náležitosti podle § 9a odst. 2 písm. e) nebo h) (§ 9 odst. 11); povinná technická revize ČOV do 6 měsíců od zprovoznění a pak jednou za 2 roky (§ 59 odst. 1 písm. l)). Vyjádření vodoprávního úřadu k záměrům povolovaným podle stavebního zákona jako podklad rozhodnutí stavebního úřadu (§ 104 odst. 4); působnost stavebních úřadů ve věcech vodních děl (§ 107a). Obecní a krajské stavební úřady zanikají 31. 12. 2027, od 1. 1. 2028 působí úřady rozvoje území krajů (215/2026, čl. II body 9 a 10)."
+  - popis: "Zákon č. 215/2026 Sb. (čl. XLVII – změna vodního zákona): již účinné (první den měsíce po vyhlášení) je, že vsakování srážkové vody a její akumulace s využitím nebo řízeným odvedením do kanalizace nevyžadují povolení k nakládání s vodami (§ 8 odst. 3 písm. i), j)) a že odvádění vod do kanalizace není nakládání s vodami (§ 8 odst. 5). Od 1. 1. 2027: domovní ČOV do 50 EO s výrobkem CE – nakládání s vodami se považuje za povolené dnem právní moci povolení záměru podle stavebního zákona, § 38 odst. 8 se použije obdobně (§ 9 odst. 10), žádost o povolení záměru musí obsahovat i náležitosti podle § 9a odst. 2 písm. e) nebo h) (§ 9 odst. 11); povinná technická revize ČOV do 6 měsíců od zprovoznění a pak jednou za 2 roky (§ 59 odst. 1 písm. l)). Vyjádření vodoprávního úřadu k záměrům povolovaným podle stavebního zákona jako podklad rozhodnutí stavebního úřadu (§ 104 odst. 4); působnost stavebních úřadů ve věcech vodních děl (§ 107a). Obecní a krajské stavební úřady zanikají 31. 12. 2027, od 1. 1. 2028 působí úřady rozvoje území krajů (215/2026, čl. II body 9 a 10). Účinnost: zákon č. 215/2026 Sb. byl vyhlášen 18. 11. 2026 (částka 215; metadata e-Sbírky) a podle čl. LXXXV písm. a) nabývá čl. XLVII body 2–4 účinnosti 1. 12. 2026 (první den měsíce po vyhlášení) – vodní zákon je v e-Sbírce od 1. 12. 2026 ve znění s § 8 odst. 3 písm. i), j) a odst. 5; ostatní body čl. XLVII (včetně § 9 odst. 10, 11, § 38 odst. 15, § 59 odst. 1 písm. l), § 104 odst. 4, § 107a) 1. 1. 2027."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
 stav: rozpracovano
@@ -59,11 +68,17 @@ bez vsaku. Dělá se podle variant (viz též kroky povoleni-nakladani-s-vodami 
 ## Varianty
 - **A. Vlastní studna** - hydrogeolog posoudí zdroj (vydatnost, jakost, ochrana). Odběr podzemní vody je nakládání s vodami
   podléhající povolení (§ 8 odst. 1 písm. b) bod 1 vodního zákona) a podkladem povolení je vyjádření osoby s odbornou způsobilostí
-  (§ 9 odst. 1). Stavba studny (do 6 000 m3/rok a 500 m3/měsíc) je jednoduchá stavba (příloha č. 2 odst. 1 písm. o) stavebního
+  (§ 9 odst. 1, součást žádosti podle § 9a odst. 2 písm. h)); vodoprávní úřad může ve výjimečných případech rozhodnout jinak (§ 9 odst. 1).
+  Povolení **vyžaduje i odběr pro jednu domácnost**: § 8 odst. 3 (výčet případů bez povolení) výjimku pro domácnosti neobsahuje – ani ve znění od 1. 1. 2027 – a § 9a odst. 2 písm. d)
+  s odběrem „pro potřeby domácností" počítá (u nich odpadá jen stanovisko správce povodí, stejně § 55a odst. 1 u studen individuálního zásobování).
+  Samostatný souhlas podle § 17 se pro studnu nevyžaduje (výčet v § 17 odst. 1); týká se jen staveb v ochranných pásmech vodních zdrojů (písm. e)
+  a geologických prací s cílem následně využít průzkumné dílo jako studnu (písm. i) – žádost podle § 17a odst. 2 nese projekt geologických prací, ne dokumentaci). Stavba studny (do 6 000 m3/rok a 500 m3/měsíc) je jednoduchá stavba (příloha č. 2 odst. 1 písm. o) stavebního
   zákona) – povolení stavby i vodoprávní povolení se tedy řeší přes vodoprávní úřad/stavební úřad (fáze povolení). Konstrukce
   a vzdálenosti od zdrojů znečištění: § 79 vyhl. 146/2024 Sb., příloha č. 8 část 10 (od žumpy, ČOV do 50 EO a kanalizační přípojky
   12 m v málo propustném a 30 m v propustném prostředí; veřejná komunikace 12 / 30 m). Rozbor pitné vody se dělá až po realizaci.
-  Ustanovení § 15 vodního zákona v platném znění neexistuje (zrušeno), proto se o něj nelze opírat.
+  Ustanovení § 15 vodního zákona v platném znění neexistuje (zrušeno), proto se o něj nelze opírat. Studna je vodní dílo (§ 55 odst. 1 písm. j)); povolení
+  nakládání s vodami, které lze vykonávat jen užíváním vodního díla, je podmínkou vykonatelnosti povolení záměru vodního díla a po 3 letech od právní moci
+  pozbývá platnosti, nenabude-li právní moci povolení záměru (§ 9 odst. 9).
 - **B. Vsak dešťové vody** - § 5 odst. 3 vodního zákona ukládá stavebníkovi omezit odtok srážkových vod (akumulace a využití, vsak,
   výpar, případně zadržení a řízený odvod). Stavební zákon požaduje vyřešit hospodaření se srážkovými vodami už při vymezení
   stavebního pozemku, vsak jen „pokud to hydrogeologické poměry, velikost pozemku a jeho výhledové využití umožňují a nejsou ohroženy
@@ -78,6 +93,7 @@ bez vsaku. Dělá se podle variant (viz též kroky povoleni-nakladani-s-vodami 
   tabulka 1 A), povinné náležitosti povolení včetně souřadnic S-JTSK místa vypouštění (§ 2), minimální četnost měření 2x ročně
   (§ 2 odst. 2) a při hrozbě mikrobiologické kontaminace i limity E. coli a enterokoků na základě vyjádření hydrogeologa (§ 3 odst. 3;
   tabulka 1 C). Od 1. 1. 2027 pro domovní ČOV do 50 EO s CE výrobkem platí zjednodušení podle § 9 odst. 10 (viz plánované změny).
+  Výčet a klasifikace CE výrobků má od 1. 1. 2027 stanovit vláda nařízením (§ 38 odst. 15); dosud platí příloha č. 2 NV 57/2016 Sb. (např. „domovní čistírna odpadních vod - PZV“: CHSKCr 90 %, BSK5 95 %, Ncelk 50 %, Pcelk 40 %).
 
 ## Postup
 1. Po architektonické studii rozhodněte, které varianty chcete (a zda jsou s dispozicí pozemku reálné).
@@ -90,12 +106,13 @@ bez vsaku. Dělá se podle variant (viz též kroky povoleni-nakladani-s-vodami 
 4. Souběh s geologickým průzkumem snižuje cenu (sdílené sondy a mobilizace).
 
 ## Nejistoty
-- Zda je pro studnu na zásobování jedné domácnosti v praxi vyžadováno samostatné povolení podle § 8 odst. 1 písm. b) bodu 1
-  (text zákona výjimku pro domácnosti v § 8 odst. 3 neobsahuje) – ověřit u vodoprávního úřadu; řeší krok povoleni-nakladani-s-vodami.
-- Přesné datum účinnosti částí čl. XLVII 215/2026 (body 2–4 dříve než 1. 1. 2027) – z textu e-Sbírky k 18. 12. 2026 jsou již
-  zapracované, datum vyhlášení jsem neověřil.
+- Zda se po 1. 1. 2027 vyjádření vodoprávního úřadu podle § 104 odst. 4 (podklad pro rozhodnutí stavebního úřadu) a povolení k nakládání s vodami podle § 8
+  budou v praxi vyřizovat jako jeden společný postup, nebo dvěma samostatnými úkony – zákon v § 9 odst. 9 pouze váže vykonatelnost povolení záměru na povolení
+  k nakládání s vodami; postup ověřit u příslušného úřadu (do 31. 12. 2027 obecní stavební úřady, od 1. 1. 2028 úřady rozvoje území krajů).
+- Nařízení vlády podle § 38 odst. 15 vodního zákona (výčet a klasifikace výrobků CE pro domovní ČOV do 50 EO) – k 18. 12. 2026 jsem v e-Sbírce nenašel nové; NV 57/2016 Sb.
+  (příloha č. 2) i NV 401/2015 Sb. (příloha č. 1 tabulka 1c) jsou stále v aktuálním znění bez budoucí verze a odkazují na již neexistující § 15a vodního zákona.
+  Jak se klasifikace CE uplatní od 1. 1. 2027, než vláda nařízení vydá, není z textu zřejmé – ověřit u vodoprávního úřadu.
 - Prezentace MZe/MŽP odkazuje na „§ 8 vyhl. 146/2024“ o srážkových vodách; v textu vyhlášky je § 8 o parkování kol, proto se neuvádí.
   Hospodaření se srážkovými vodami je ve stavebním zákoně (§ 140 odst. 3 písm. c)) a vodním zákoně (§ 5 odst. 3).
 - Ustanovení § 20 odst. 5 vyhl. 501/2006 Sb. není ověřeno (vyhláška nahrazena novou úpravou) – neuvádí se.
-- Výčet a klasifikace CE výrobků pro domovní ČOV (§ 38 odst. 15 – má stanovit vláda nařízením) – zda a kdy vyjde nové nařízení, neověřeno;
-  prozatím platí příloha č. 2 NV 57/2016 Sb. Hranice vsaku (ČSN 75 9010) a ceny nejsou uvedeny; text normy je placený.
+- Hranice vsaku (ČSN 75 9010) a ceny nejsou uvedeny; text normy je placený.

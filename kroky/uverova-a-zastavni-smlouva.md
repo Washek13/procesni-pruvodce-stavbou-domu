@@ -38,11 +38,21 @@ zdroje:
     paragraf: "příloha, položka 120"
 planovane_zmeny:
   - popis: >
-      Znění zákona č. 257/2016 Sb. k 1. 1. 2027 v e-Sbírce se liší od současného; dotčený
-      předpis a dopad na úvěry na bydlení se nepodařilo ověřit (viz Otevřená otázka).
+      Zákon č. 159/2026 Sb. doplňuje do § 94 zákona 257/2016 Sb. odst. 6 (na předsmluvní informace
+      se nepoužijí § 1843–1845 občanského zákoníku o finančních službách na dálku). Pro hypotéku
+      věcně bez dopadu.
     ucinnost: "2027-01-01"
-    zdroj: https://e-sbirka.gov.cz/sb/2016/257
-stav: rozpracovano
+    zdroj: https://e-sbirka.gov.cz/sb/2026/159
+  - popis: >
+      Zákon č. 217/2026 Sb. mění zákon 257/2016 Sb. U úvěru na bydlení mimo jiné: § 111 nově výslovně
+      vylučuje odstoupení podle občanského zákoníku u smluv uzavřených na dálku či mimo obchodní
+      prostory; nová práva při automatizovaném posouzení úvěruschopnosti (§ 86 odst. 5–6); pokud banka
+      nesdělí novou sazbu 3 měsíce před koncem fixace, platí do účinnosti změny repo sazba ČNB
+      (§ 102 odst. 3) a lze bez náhrady předčasně splatit (§ 117 odst. 3 písm. d) bod 2). Smlouvy
+      uzavřené před 1. 2. 2027 se řídí dosavadním zněním, § 102 odst. 3 se použije i na ně (čl. II).
+    ucinnost: "2027-02-01"
+    zdroj: https://e-sbirka.gov.cz/sb/2026/217
+stav: overeno
 ---
 
 ## Postup a lhůty
@@ -68,7 +78,13 @@ stav: rozpracovano
 - Lhůty bank na čerpání bývají navázané na podání návrhu na vklad. Sladit s kupní smlouvou
   a úschovou (krok [kupni-smlouva](kupni-smlouva.md)).
 
+## Změny od roku 2027
+- Od 1. 1. 2027 jen technická změna § 94 (zákon č. 159/2026 Sb.).
+- Od 1. 2. 2027 novela zákonem č. 217/2026 Sb. (viz plánované změny). Doba na rozmyšlenou 14 dní
+  (§ 111), forma zajištění jen zástavním právem (§ 113 odst. 2) a nemožnost odstoupit podle § 118
+  u úvěru na bydlení zůstávají beze změny. Smlouva uzavřená do 31. 1. 2027 se řídí dosavadním
+  zněním (čl. II bod 1 zák. 217/2026 Sb.).
+
 ## Otevřená otázka
 - Interní podmínky čerpání (např. kdy banka uvolní peníze do úschovy) jsou věcí smlouvy
   s konkrétní bankou, nejsou z předpisu ověřitelné.
-- Co mění znění zákona 257/2016 Sb. k 1. 1. 2027 (např. § 5, § 95 odst. 1 písm. i)).

@@ -40,23 +40,35 @@ zdroje:
     paragraf: "§ 2099 a násl., § 2106"
   - nazev: Zákon č. 256/2013 Sb., o katastru nemovitostí – vklad
     url: https://e-sbirka.gov.cz/sb/2013/256
-    paragraf: "§ 7 odst. 2, § 11, § 12, § 18"
-  - nazev: Zákon č. 634/2004 Sb., o správních poplatcích – poplatek za návrh na vklad
+    paragraf: "§ 7 odst. 2 a 3, § 11, § 12, § 14, § 18"
+  - nazev: Zákon č. 634/2004 Sb., o správních poplatcích – poplatek za návrh na vklad a za ověření podpisu
     url: https://e-sbirka.gov.cz/sb/2004/634
-    paragraf: "příloha, položka 120"
-  - nazev: Zákon č. 85/1996 Sb., o advokacii – advokátní úschova peněžních prostředků a Garanční fond
+    paragraf: "příloha, položka 120 písm. a), položka 5 písm. a), položka 4 písm. a)"
+  - nazev: Zákon č. 85/1996 Sb., o advokacii – advokátní úschova peněžních prostředků, Garanční fond, prohlášení o pravosti podpisu
     url: https://e-sbirka.gov.cz/sb/1996/85
-    paragraf: "§ 52e–52g, § 29a"
-  - nazev: Zákon č. 358/1992 Sb., notářský řád – notářská úschova
+    paragraf: "§ 52e–52g, § 29a, § 25a odst. 1"
+  - nazev: Zákon č. 358/1992 Sb., notářský řád – notářská úschova, legalizace
     url: https://e-sbirka.gov.cz/sb/1992/358
-    paragraf: "§ 81"
+    paragraf: "§ 81, § 74"
+  - nazev: Vyhláška č. 196/2001 Sb., notářský tarif – odměna za úschovu a ověření podpisu
+    url: https://e-sbirka.gov.cz/sb/2001/196
+    paragraf: "§ 3, § 4 odst. 1 a 5, příloha položky A, C a H"
+  - nazev: Vyhláška č. 177/1996 Sb., advokátní tarif – smluvní a mimosmluvní odměna, prohlášení o pravosti podpisu
+    url: https://e-sbirka.gov.cz/sb/1996/177
+    paragraf: "§ 1 odst. 1, § 4 odst. 3, § 6 odst. 3"
+  - nazev: Zákon č. 21/2006 Sb., o ověřování shody opisu nebo kopie s listinou a o ověřování pravosti podpisu
+    url: https://e-sbirka.gov.cz/sb/2006/21
+    paragraf: "§ 1 odst. 1, § 10"
+  - nazev: Zákon č. 21/1992 Sb., o bankách – pojištění pohledávek z vkladů (limit, zvýšená náhrada, účty úschov)
+    url: https://e-sbirka.gov.cz/sb/1992/21
+    paragraf: "§ 41c odst. 1, § 41e odst. 1–3 a 6, § 41ea odst. 1 písm. a) a odst. 3, § 41f odst. 1, 4 a 5"
   - nazev: Zákon č. 39/2020 Sb., o realitním zprostředkování – úschova při zprostředkování
     url: https://e-sbirka.gov.cz/sb/2020/39
     paragraf: "§ 4"
   - nazev: Zákon č. 386/2020 Sb. – zrušení zákonného opatření Senátu č. 340/2013 Sb. o dani z nabytí nemovitých věcí
     url: https://e-sbirka.gov.cz/sb/2020/386
     paragraf: "čl. I, čl. II, čl. IX"
-stav: rozpracovano
+stav: overeno
 ---
 
 ## Co má smlouva obsahovat
@@ -92,19 +104,52 @@ stav: rozpracovano
 - Notářská úschova: notář přijímá do úschovy peníze a listiny za účelem jejich vydání dalším
   osobám a úschovou lze zajistit dluh (§ 81 odst. 1 písm. c), odst. 2 notářského řádu).
 - Advokátní úschova: na základě písemné smlouvy, na zvláštním účtu úschovy, jedna úschova
-  na jednom účtu (§ 52g zák. 85/1996 Sb.; obecně § 52e). Z Garančního fondu Komory se při
-  trestné činnosti advokáta vyplácí náhrada do 2 500 000 Kč, u kupní ceny nemovitosti
-  sloužící k bydlení podle evidence v katastru do 5 000 000 Kč (§ 29a odst. 2). Pro pozemek
-  určený k zastavění tedy počítejte s obecným limitem 2 500 000 Kč, viz Otevřená otázka.
+  na jednom účtu (§ 52g zák. 85/1996 Sb.; obecně § 52e).
 - Bankovní úschova: podmínky určuje smlouva s bankou.
 - Realitní zprostředkovatel smí nabízet úschovu jen přes banku, notáře, advokáta (resp. exekutora),
   nebo vlastní úschovu za zákonných podmínek (§ 4 zák. 39/2020 Sb.).
 
+### Ochrana peněz v úschově
+- **Garanční fond České advokátní komory** kryje jen škodu způsobenou *trestnou činností advokáta*
+  v souvislosti s úschovou: do 2 500 000 Kč na jednu úschovu, u kupní ceny z prodeje nemovité věci,
+  která „slouží k bydlení podle evidence v katastru nemovitostí“, do 5 000 000 Kč; náhrady se vyplácejí
+  jednou ročně a při nedostatku prostředků poměrně (§ 29a odst. 2 zák. 85/1996 Sb.). Nezastavěný pozemek
+  (orná půda, zahrada, trvalý travní porost) takový údaj v katastru nemá, proto u koupě pozemku počítejte
+  s limitem 2 500 000 Kč. Notářská ani bankovní úschova obdobný fond ze zákona nemá.
+- **Pojištění vkladů** (zákon 21/1992 Sb. o bankách) kryje úpadek *banky*, u níž je účet úschovy veden.
+  Pojištěny jsou pohledávky z vkladů evidované na účtech (§ 41c odst. 1). Na účtu, kde jsou peníze jiné
+  osoby (úschova), se náhrada poskytne skutečnému vlastníkovi peněz, jako by je měl na vlastním účtu
+  (§ 41f odst. 1, 4 a 5); sčítá se se všemi jeho ostatními vklady u téže banky (§ 41e odst. 1) a limit je
+  ekvivalent 100 000 EUR na osobu a banku (§ 41e odst. 2). Fyzická osoba může do 3 měsíců od připsání
+  kupní ceny z prodeje nemovité věci sloužící k bydlení podle katastru získat zvýšenou náhradu až o dalších
+  100 000 EUR (§ 41e odst. 3, § 41ea odst. 1 písm. a)); u peněz v notářské nebo advokátní úschově běží
+  lhůta až od chvíle, kdy s nimi oprávněný smí nakládat (§ 41ea odst. 3), a zvýšená náhrada je u úschov
+  výslovně zachována (§ 41e odst. 6). Pojištění vkladů nekryje zpronevěru uschovatelem.
+
+### Kolik to stojí
+- **Notářská úschova** (notářský tarif 196/2001 Sb., příloha položka C; tarifní hodnotou je přijatá
+  částka, § 4 odst. 5): 1,2 % z prvních 100 000 Kč, 0,6 % do 500 000 Kč, 0,4 % do 1 000 000 Kč,
+  0,2 % do 10 000 000 Kč, 0,1 % do 30 000 000 Kč, nejméně 1 000 Kč. Příklad pro kupní cenu 2 000 000 Kč:
+  1 200 + 2 400 + 2 000 + 2 000 = **7 600 Kč** (k tarifní odměně se případně připočte DPH). Sepisuje-li tentýž notář i kupní smlouvu
+  notářským zápisem, platí se za úschovu jen desetina (položka C, poslední věta); za notářský zápis
+  o kupní smlouvě se platí dvě třetiny odměny podle položky A (tarifní hodnotou je kupní cena, § 4 odst. 1).
+- **Advokátní úschova a sepsání smlouvy:** odměna advokáta se řídí smlouvou s klientem (§ 1 odst. 1
+  advokátního tarifu 177/1996 Sb.) a musí být přiměřená (§ 4 odst. 3); pevný tarif pro úschovu vyhláška
+  nestanoví.
+- **Ověření podpisu (legalizace):** u notáře 70 Kč za podpis jedné osoby na listině (notářský tarif,
+  položka H bod 2), prohlášení advokáta o pravosti podpisu 70 Kč (§ 6 odst. 3 advokátního tarifu, nebylo-li
+  sjednáno jinak; má stejné účinky jako úřední ověření, § 25a odst. 1 zák. 85/1996 Sb.), na úřadu
+  (obecní a krajský úřad, legalizaci provádí i držitel poštovní licence a Hospodářská komora – § 1 odst. 1
+  zák. 21/2006 Sb.) správní poplatek 50 Kč za podpis (zák. 634/2004 Sb., příloha, položka 5 písm. a)).
+  Vidimace (ověření kopie) na úřadu 30 Kč za stránku (položka 4 písm. a)), u notáře 30 Kč za stránku
+  (položka H bod 1).
+- **Rozdělení pozemku:** kupuje-li se část parcely, musí být s kupní smlouvou spojen geometrický plán,
+  který se považuje za součást listiny (§ 7 odst. 3 zák. 256/2013 Sb.). Od 1. 1. 2027 se k tomu
+  nepředkládá povolení dělení stavebním úřadem, viz [deleni-sceleni-pozemku](deleni-sceleni-pozemku.md).
+
 ## Otevřená otázka
-- Výše odměny za úschovu a ověření podpisu (notářský tarif, advokátní tarif) nebyla ověřena
-  v primárním zdroji; odměna se sjednává se zvoleným advokátem, notářem či bankou.
-- Kde přesně končí ochrana Garančního fondu u pozemku (zda „slouží k bydlení podle evidence
-  v katastru“ při druhu pozemku zahrada/orná půda) se nepodařilo ověřit.
+- Konkrétní odměnu advokáta za sepsání smlouvy a úschovu a poplatek banky za bankovní úschovu je třeba
+  zjistit nabídkou; vyhlášky je nestanoví.
 - Povinnosti prodávající obce (zveřejnění záměru prodeje, zpětná koupě) se řídí zákonem
   o obcích a jsou mimo rozsah tohoto kroku.
 

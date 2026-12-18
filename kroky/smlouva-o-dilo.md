@@ -34,13 +34,16 @@ zdroje:
     paragraf: "§ 2610, § 2611, § 2612"
   - nazev: "Zákon č. 89/2012 Sb. – ochrana spotřebitele (zneužívající ujednání, smlouvy mimo obchodní prostory / na dálku, odstoupení)"
     url: https://e-sbirka.gov.cz/sb/2012/89
-    paragraf: "§ 1810–1813, § 1818, § 1829, § 1837, § 1858"
+    paragraf: "§ 1810–1813, § 1818, § 1829, § 1837, § 1840 písm. e)"
   - nazev: "Zákon č. 283/2021 Sb. – povinnosti zhotovitele, oznámení zhotovitele stavebnímu úřadu, svépomoc se stavbyvedoucím"
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 159 odst. 1 a 2; § 160 odst. 2 písm. c); § 163"
-  - nazev: "Zákon č. 235/2004 Sb., o DPH – snížená sazba 12 % u stavebních prací při výstavbě RD do 350 m2"
+  - nazev: "Zákon č. 235/2004 Sb., o DPH – sazby daně (21 % a 12 %), snížená sazba 12 % u stavebních prací při výstavbě RD do 350 m2, dokončení stavby"
     url: https://e-sbirka.gov.cz/sb/2004/235
-    paragraf: "§ 48a odst. 1 písm. b), § 49 odst. 1"
+    paragraf: "§ 47 odst. 1; § 48 odst. 3, 6; § 48a odst. 1 písm. b), odst. 6; § 49 odst. 1"
+  - nazev: "Vyhláška č. 163/2025 Sb., o způsobu výpočtu podlahové plochy pro účely daně z přidané hodnoty (účinná od 1. 7. 2025)"
+    url: https://e-sbirka.gov.cz/sb/2025/163
+    paragraf: "§ 1 až 4"
 stav: rozpracovano
 ---
 
@@ -58,7 +61,7 @@ stav: rozpracovano
      může při navýšení o více než 10 % odstoupit.
    - *Cena odhadem* (§ 2612) – pro stavebníka nejrizikovější.
    - Ujednat inflační doložku (pokud vůbec), postup u změn a víceprací (jen písemný dodatek před
-     provedením) a DPH (snížená sazba u RD dle zákona o DPH – ověřit aktuální znění).
+     provedením) a DPH (12 % u RD do 350 m2 podlahové plochy – viz sekce DPH).
 3. **Harmonogram a platby:** termíny etap (hrubá stavba, střecha, okna, TZB, dokončení) s vazbou na
    fakturaci po skutečně provedených částech (právo na zaplacení vzniká provedením díla, při přejímání po částech za každou část – § 2610) a na čerpání
    úvěru. Neujednají-li strany zálohy, může zhotovitel při provádění díla po částech nebo se značnými náklady žádat přiměřenou část odměny podle
@@ -90,15 +93,30 @@ stav: rozpracovano
 ## Spotřebitelská práva stavebníka
 - Je-li stavebník fyzická osoba mimo podnikání a zhotovitel podnikatel, jde o spotřebitelskou smlouvu (§ 1810). Ujednání zakládající významnou
   nerovnováhu v neprospěch spotřebitele jsou zneužívající (§ 1813).
-- Uzavřete-li smlouvu **mimo obchodní prostory zhotovitele** (např. doma, na stavbě) nebo **na dálku**, můžete odstoupit do 14 dnů (§ 1829 odst. 1) bez uvedení
-  důvodu a postihu (§ 1818); ujednání o právu odstoupit a o zákazu záloh v průběhu lhůty podepisujete každé zvlášť (§ 1858). Právo odstoupit zaniká
-  u služeb, které byly v plném rozsahu poskytnuty, a u plnění zahájeného s vaším výslovným souhlasem po poučení (§ 1837 písm. a)); u zboží vyrobeného
-  podle vašich požadavků nelze odstoupit (§ 1837 písm. d)). Použití u smlouvy o dílo na dům zvažte individuálně.
-- Při jednání v kanceláři zhotovitele toto zákonné právo nevzniká; odstoupení pak jen dle smlouvy nebo zákona (např. § 2612, § 2622 odst. 3, § 2627).
+- **Právo odstoupit do 14 dnů podle § 1829 se na smlouvu o dílo na výstavbu nového domu nevztahuje.** Pododdíl o smlouvách uzavíraných distančním způsobem
+  a mimo obchodní prostory (§ 1820–1840, v něm i § 1829 a § 1837) se podle **§ 1840 písm. e)** nepoužije na smlouvu, jejímž předmětem je výstavba nové budovy
+  a podstatná přestavba budovy. Platí to i když smlouvu podepíšete doma nebo na stavbě. Občanský zákoník tak využívá výjimku pro výstavbu nových budov
+  ze směrnice 2011/83/EU (čl. 3 odst. 3 písm. f); text směrnice jsem neověřoval, jde o výklad shody).
+- Ustanovení § 1829, § 1837 písm. a), d) (služby poskytnuté v plném rozsahu; zboží vyrobené podle požadavků spotřebitele) a § 1818 se tedy uplatní jen na
+  **menší zakázky**, které nejsou výstavbou nové budovy ani podstatnou přestavbou (např. dílčí stavební práce na hotovém domě, samostatná dodávka oken nebo kuchyně
+  s montáží) uzavřené mimo obchodní prostory nebo na dálku. U nich lze odstoupit do 14 dnů (§ 1829 odst. 1) bez uvedení důvodu a postihu (§ 1818); právo zaniká u služeb
+  v plném rozsahu poskytnutých (§ 1837 písm. a), u plnění za úplatu jen při předchozím výslovném souhlasu a poučení) a u zboží vyrobeného podle vašich požadavků (§ 1837 písm. d)).
+  Od 1. 1. 2027 přibude u smluv uzavřených on-line povinnost tlačítka pro odstoupení (§ 1830a, v textu k 1. 1. 2027).
+- Ustanovení § 1858 (zvláštní podpis ujednání o odstoupení a zákazu záloh) patří k úpravě dočasného užívání ubytovacího zařízení a rekreačních služeb (§ 1852 a násl.),
+  ne ke smlouvě o dílo, proto se neuvádí.
+- Při jednání v kanceláři zhotovitele ani u výstavby nového domu toto zákonné právo nevzniká; odstoupení pak jen dle smlouvy nebo zákona (např. § 2612, § 2622 odst. 3, § 2627).
+
+## DPH
+- Sazby daně jsou 21 % (základní) a 12 % (snížená) (§ 47 odst. 1); stejné znění platí i od 1. 1. 2027 (porovnáno s verzí k tomuto dni).
+- Snížená sazba 12 % se uplatní na stavební a montážní práce spojené s výstavbou stavby pro sociální bydlení (§ 49 odst. 1), kterou je rodinný dům s podlahovou plochou
+  nejvýše 350 m2 (§ 48a odst. 1 písm. b)); rodinným domem je stavba zapsaná v registru územní identifikace se způsobem využití rodinný dům, nebo u nezapsané stavby
+  taková, u níž lze důvodně předpokládat takový zápis (§ 48 odst. 3).
+- Podlahová plocha se počítá podle vyhlášky č. 163/2025 Sb. (§ 48a odst. 6): součet ploch místností a prostorů uvnitř obvodové konstrukce, bez půdy, lodžií, schodišť a výtahových
+  šachet (§ 2), místnost měřená po vnitřním líci stěn, u šikmých stropů ve výšce 1,2 m nad podlahou (§ 3 odst. 1), galerie od světlé výšky 2,3 m se počítá (§ 3 odst. 2).
+  Plochu proto nechte vypočítat projektantem před podpisem smlouvy a doložte ji v ní.
 
 ## Nejistoty
 - Obvyklá výše zádržného, záruky a smluvních pokut je jen smluvní praxe, bez zákonného základu; konkrétní čísla neuvádíme.
-- Zda se na konkrétní smlouvu o dílo na dům uplatní právo odstoupit podle § 1829 a výjimky podle § 1837 (zejména u domu „na míru“), je právní
-  výklad, který záleží na okolnostech uzavření smlouvy; v případě sporu doporučujeme právníka. Spotřebitelská pravidla o smlouvách na dálku jsem
-  v judikatuře neověřoval.
-- Sazba DPH 12 % platí pro RD do 350 m² podlahové plochy; metoda výpočtu plochy je ve vyhlášce MF (§ 48a odst. 6), kterou jsem nečetl.
+- Kde přesně končí „výstavba nové budovy a podstatná přestavba budovy“ (§ 1840 písm. e)) u hraničních zakázek (přístavba, rozsáhlá rekonstrukce, dodávka montované konstrukce bez stavby) je
+  právní výklad; judikaturu jsem neověřoval, v případě pochybností doporučujeme právníka.
+- Zda zhotovitel u konkrétní stavby správně uplatní 12 % (hranice 350 m2 podle vyhlášky 163/2025 Sb.) je věcí smlouvy a posouzení plochy; ujednejte, kdo nese riziko doměření daně.
