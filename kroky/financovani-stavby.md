@@ -20,20 +20,32 @@ zavisi_na:
   - zamer-a-zadani
   - rozpocet-stavby
 zdroje:
-  - nazev: ČNB – tisková zpráva, ČNB doporučuje přísnější limity pro investiční hypotéky (od 1. 4. 2026; LTV 80 %/90 % do 36 let u vlastního bydlení beze změny)
+  - nazev: "ČNB – záznam z jednání bankovní rady o finanční stabilitě 4. 6. 2026 (LTV 80 %/90 % ponecháno, DTI a DSTI zůstávají deaktivované)"
+    url: https://www.cnb.cz/cs/financni-stabilita/rozhodnuti-bankovni-rady-cnb/Rozhodnuti-bankovni-rady-CNB-v-oblasti-financni-stability-1780578000000/?tab=record
+    paragraf: ""
+  - nazev: "ČNB – Stanovení horní hranice úvěrových ukazatelů LTV, DSTI a DTI (aktuální nastavení)"
+    url: https://www.cnb.cz/cs/financni-stabilita/makroobezretnostni-politika/stanoveni-horni-hranice-uverovych-ukazatelu/
+    paragraf: ""
+  - nazev: "ČNB – tisková zpráva z 27. 11. 2025, doporučení k investičním hypotékám od 1. 4. 2026 (LTV 70 %, DTI 7); vlastní bydlení beze změny"
     url: https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/CNB-doporucuje-prisnejsi-limity-pro-investicni-hypoteky.-Kapitalove-rezervy-se-nemeni/
     paragraf: ""
-  - nazev: ČNB – tisková zpráva z 1. 6. 2023 (DSTI deaktivováno od 1. 7. 2023, LTV 80 %/90 %)
-    url: https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/CNB-ponechala-zavazne-limity-pro-hypotecni-uvery-s-vyjimkou-DSTI-a-snizila-proticyklickou-kapitalovou-rezervu-na225
-    paragraf: ""
-  - nazev: KB – Hypotéka na stavbu domu (podklady a čerpání)
+  - nazev: "Zákon č. 6/1993 Sb., o České národní bance – závazné horní hranice úvěrových ukazatelů"
+    url: https://e-sbirka.gov.cz/sb/1993/6
+    paragraf: "§ 45a, § 45b"
+  - nazev: "Zákon č. 257/2016 Sb., o spotřebitelském úvěru – úvěr na bydlení (výstavba), ocenění zajištění, doba na rozmyšlenou, předčasné splacení"
+    url: https://e-sbirka.gov.cz/sb/2016/257
+    paragraf: "§ 2 odst. 2 písm. b); § 83; § 111; § 113 odst. 3; § 117, § 117a"
+  - nazev: "Zákon č. 586/1992 Sb., o daních z příjmů – odpočet úroků z úvěru na bytové potřeby (limit 150 000 Kč)"
+    url: https://e-sbirka.gov.cz/sb/1992/586
+    paragraf: "§ 15 odst. 3 a 4"
+  - nazev: "Zákon č. 96/1993 Sb., o stavebním spoření a státní podpoře stavebního spoření – bytové potřeby, státní podpora, výplata"
+    url: https://e-sbirka.gov.cz/sb/1993/96
+    paragraf: "§ 5, § 6 odst. 1 písm. a), § 10 odst. 2, § 12 odst. 2"
+  - nazev: "KB – Hypotéka na stavbu domu (podklady a čerpání) – bankovní praxe, sekundární zdroj"
     url: https://www.kb.cz/cs/clanky/hypoteky/hypoteka-na-stavbu-domu
     paragraf: ""
-  - nazev: Banky.cz – Hypotéka na stavbu domu
+  - nazev: "Banky.cz – Hypotéka na stavbu domu – bankovní praxe, sekundární zdroj"
     url: https://www.banky.cz/clanky/hypoteka-na-stavbu-domu/
-    paragraf: ""
-  - nazev: Finance.cz – státní podpora stavebního spoření (5 % z vkladu, max. 1 000 Kč ročně od 2024)
-    url: https://www.finance.cz/aktuality/do-kdy-vlozit-penize-na-stavebni-sporeni-abyste-stihli-ziskat-statni-podporu-za-rok-2025
     paragraf: ""
 stav: rozpracovano
 ---
@@ -42,37 +54,61 @@ stav: rozpracovano
 
 ## Postup
 1. **Spočítat vlastní zdroje a splácení.** Z rozpočtu (včetně rezervy) odečtěte vlastní peníze, zbytek je potřeba úvěr.
-   Odhad ověřte u více bank a nezávislého poradce; porovnávejte RPSN a poplatky za čerpání a nečerpání.
-2. **Limity ČNB (stav 12/2026).** Jde o doporučení pro banky, ne zákon, banky je ale dodržují.
-   - **LTV pro vlastní bydlení:** max. 80 %, žadatelé do 36 let max. 90 % (beze změny; potvrzeno při zpřísnění investičních hypoték od 1. 4. 2026).
-   - **DSTI:** horní limit deaktivován od 1. 7. 2023. **DTI:** podle novějších zpráv také deaktivován, v dostupných zdrojích je to
-     nejednoznačné (viz Nejistoty). Banky mají vlastní interní limity, ve výpočtu bonity proto počítejte s konzervativním DSTI.
-   - **Investiční nemovitost** (rodinný dům pro pronájem, třetí a další nemovitost): doporučení LTV max. 70 %, DTI max. 7 od 1. 4. 2026.
-     RD pro vlastní bydlení se těchto limitů netýká, ale zástava se hodnotí podle odhadní ceny (u rozestavěné stavby podle stavu).
+   Odhad ověřte u více bank a nezávislého poradce; porovnávejte RPSN a poplatky za čerpání a nečerpání. Úvěr na výstavbu domu zajištěný
+   nemovitostí je spotřebitelský úvěr na bydlení (§ 2 odst. 2 písm. a), b) bod 2 zákona 257/2016 Sb.).
+2. **Limity ČNB (stav k 12/2026).** LTV, DTI a DSTI jsou makroobezřetnostní nástroje ČNB: horní hranice stanovené ČNB opatřením obecné povahy podle § 45b jsou pro poskytovatele závazné (§ 45a odst. 1 zákona č. 6/1993 Sb., nesmí úvěr s jejich překročením poskytnout; výjimka do 5 % objemu úvěrů za čtvrtletí), vedle toho ČNB vydává nezávazná doporučení (např. pro investiční hypotéky).
+   - **LTV pro vlastní bydlení:** max. 80 %, žadatelé do 36 let max. 90 %, s 5% objemovou výjimkou (stránka ČNB k úvěrovým ukazatelům).
+     Bankovní rada to na jednání 4. 6. 2026 ponechala beze změny.
+   - **DTI a DSTI:** zůstávají deaktivované (záznam z jednání 4. 6. 2026: „Zákonné horní hranice DTI a DSTI zůstávají nadále deaktivované“;
+     tisková zpráva z 27. 11. 2025 totéž). Banky mají vlastní interní limity, ve výpočtu bonity proto počítejte s konzervativním DSTI.
+   - **Investiční nemovitost** (třetí a další nemovitost, nemovitost k pronájmu): doporučení LTV max. 70 %, DTI max. 7 od 1. 4. 2026
+     (tisková zpráva 27. 11. 2025). RD pro vlastní bydlení se netýká. Zástava se hodnotí cenou obvyklou nebo tržní hodnotou (§ 113 odst. 3
+     zákona 257/2016 Sb.); u rozestavěné stavby podle stavu.
+   - Zasedání ČNB 10. 9. a 25. 11. 2026: výsledek jsem v primárním zdroji nenašel (viz Nejistoty).
 3. **Hypotéka na výstavbu (čerpání podle postupu stavby).**
    - Banka vyžaduje kromě běžných dokladů (ID, příjmy, účel) **podrobný položkový rozpočet** (obvykle s rezervou), **harmonogram prací,
-     projektovou dokumentaci a stavební povolení** (KB, Banky.cz). Smlouvu o dílo banka často chce při čerpání a platby jdou přímo zhotoviteli.
+     projektovou dokumentaci a stavební povolení** (KB, Banky.cz – sekundární zdroje, praxe bank se liší). Smlouvu o dílo banka často chce
+     při čerpání a platby jdou přímo zhotoviteli.
    - Peníze se uvolňují postupně: na faktury / dílčí protokoly zhotovitele nebo u svépomoci podle protokolů o stavu stavby, které vypracuje
-     technik či odhadce banky (orientačně jednotky tisíc Kč za protokol, dle sekundárních zdrojů cca 1 500 Kč; ověřte v bance).
+     technik či odhadce banky (poplatek orientačně jednotky tisíc Kč, dle sekundárních zdrojů cca 1 500 Kč; ověřte v bance).
    - Úrok se obvykle platí jen z načerpané části; po konci čerpání začíná plné splácení. Doba čerpání bývá až cca 24 měsíců s možností
      prodloužení (sekundární zdroj). Při nedočerpání mohou být sankce, při změně rozpočtu informujte banku.
    - Pozemek obvykle slouží jako zástava; pokud už je zaplacen z vlastních zdrojů, je to výhodné pro LTV.
-4. **Stavební spoření.** Státní podpora od roku 2024 činí 5 % z ročního vkladu, max. z 20 000 Kč, tedy max. 1 000 Kč ročně; nárok vyžaduje
-   spoření min. 6 let. Smysl má hlavně jako doplněk (předúvěr či úvěr ze stavebního spoření na část stavby, rekonstrukci nebo splacení hypotéky),
-   nikoli jako hlavní zdroj. Úvěr lze čerpat bez ukončení smlouvy.
-5. **Dotace.** Pro novostavbu RD na zelené louce NZÚ nelze počítat (viz krok dotace-nzu); s dotací do rozpočtu nepočítejte.
-6. **Načasování.** Hypotéku řešte před podpisem smlouvy o dílo (smlouva o dílo na financování navazuje) a tak, aby čerpání odpovídalo
+   - **Práva spotřebitele při sjednání:** před podpisem musí banka poskytnout předsmluvní informace (§ 94–100), návrh smluvních podmínek úvěru na bydlení
+     nesmí během 14 dní změnit ani odvolat (doba na rozmyšlenou, § 111). Platí-li banka za ocenění nemovitosti, musíte dostat jeho výsledek
+     a odůvodnění (§ 83 odst. 2); před podpisem smlouvy nemá banka nárok na odměnu kromě nákladů na ocenění a poplatků (§ 83 odst. 1).
+     Zákonné 14denní odstoupení po uzavření smlouvy (§ 118) se na úvěr na bydlení nevztahuje (§ 118 je jen pro úvěr jiný než na bydlení).
+   - **Předčasné splacení (§ 117):** spotřebitel může úvěr zcela nebo zčásti splatit kdykoli (odst. 1). Banka nesmí požadovat náhradu nákladů mimo jiné,
+     pokud se splácí v období bez fixace, do 3 měsíců po oznámení nové sazby, při úmrtí, dlouhodobé nemoci či invaliditě, při prodeji nemovitosti
+     či vypořádání SJM po 24 měsících od uzavření smlouvy, nebo do 25 % jistiny během 1 měsíce před výročím smlouvy (odst. 3). Jinak je náhrada
+     u úvěru na bydlení omezena na účelně vynaložené náklady (správní náklad max. 1 000 Kč plus úrokový rozdíl, § 117a) a nejvýše 0,25 % z předčasně
+     splacené částky za každý započatý rok do konce fixace, max. 1 % (odst. 4–5). Banka musí na žádost vyčíslit dlužnou částku a náhradu (odst. 6).
+4. **Odpočet úroků z daně z příjmů (§ 15 odst. 3, 4 zákona 586/1992 Sb.).** Zaplacené úroky z hypotéky nebo z úvěru ze stavebního spoření,
+   použité na bytové potřeby, lze odečíst od základu daně; limit je 150 000 Kč ročně za všechny úvěry poplatníků v téže společně hospodařící
+   domácnosti, při placení jen část roku nejvýše 1/12 za měsíc (odst. 4). U výstavby lze odpočet uplatnit za roky, kdy poplatník dům (po splnění
+   povinností podle stavebního zákona) užívá k vlastnímu trvalému bydlení (nebo k bydlení manžela, potomků, rodičů, prarodičů obou manželů);
+   výstavba musí být zahájena do 4 let od nabytí pozemku, jinak nárok zaniká a dosud uplatněné odpočty se doplatí (odst. 4). Úroky se snižují o státní
+   příspěvek; nelze při použití pro činnost zakládající příjem ze samostatné činnosti nebo pro nájem (odst. 3). V platném znění k 18. 12. 2026
+   i k 1. 1. 2027 je limit stále 150 000 Kč. Pro účely daňového přiznání si vyžádejte od banky potvrzení o zaplacených úrocích.
+5. **Stavební spoření.** Státní podpora činí 5 % z uspořené částky za rok, max. z 20 000 Kč, tedy max. 1 000 Kč ročně (§ 10 odst. 2 zákona
+   96/1993 Sb.); zálohy se vyplatí, pokud účastník 6 let nenakládal s uspořenou částkou, nebo do 6 let uzavřel smlouvu o úvěru ze stavebního spoření
+   a použil uspořené peníze, úvěr i zálohy na bytové potřeby (§ 12 odst. 2). Výstavba rodinného domu je bytová potřeba (§ 6 odst. 1 písm. a)).
+   Čekací doba na úvěr min. 24 měsíců od počátku spoření (§ 5 odst. 4), nebo úvěr do cílové částky bez nároku (§ 5 odst. 5, tzv. překlenovací).
+   Smysl má hlavně jako doplněk, nikoli hlavní zdroj. Případná změna podpory pro 2027 mi v primárních zdrojích nevyšla.
+6. **Dotace.** Pro novostavbu RD na zelené louce NZÚ nelze počítat (viz krok dotace-nzu); s dotací do rozpočtu nepočítejte.
+7. **Načasování.** Hypotéku řešte před podpisem smlouvy o dílo (smlouva o dílo na financování navazuje) a tak, aby čerpání odpovídalo
    platebnímu kalendáři zhotovitele. Platnost schválení úvěru bývá omezená, hlídejte ji vůči termínu stavebního povolení.
 
 ## Varianty
-- **Vlastní zdroje:** žádné úroky, ale kapitál vázán; ponechte rezervu mimo stavbu.
+- **Vlastní zdroje:** žádné úroky, ale kapitál vázán; ponechte rezervu mimo stavbu. Odpočet úroků odpadá.
 - **Hypotéka na výstavbu:** nejčastější; čerpání podle postupu prací, zajištění pozemkem a rozestavěnou stavbou.
 - **Stavební spoření / úvěr ze SS:** doplněk; dlouhé spoření, nižší objemy.
 - **Kombinace:** typicky vlastní zdroje + hypotéka + ze SS část.
 
 ## Nejistoty
-- Přesný text aktuálního doporučení ČNB (stav DTI pro vlastní bydlení) jsem v primárním zdroji nepotvrdil; sekundární zdroje (ČTK) uvádějí
-  DTI a DSTI jako deaktivované; tisková zpráva ČNB z června 2023 ještě uvádí DTI 8,5/9,5. Ověřte na cnb.cz (rozhodnutí bankovní rady).
-- Informace o dokumentech a čerpání vycházejí z bankovních a zprostředkovatelských webů; konkrétní banky se liší.
-- Poplatek za protokol a doba čerpání jsou ze sekundárních zdrojů.
+- Výsledek zasedání bankovní rady ČNB 10. 9. a 25. 11. 2026 jsem v primárním zdroji nenašel (stránka s rozhodnutími ve výpisu prázdná); poslední
+  ověřený stav je 4. 6. 2026. Před žádostí ověřte na cnb.cz.
+- Informace o dokumentech, čerpání, délce čerpání a poplatku za protokol vycházejí z bankovních a zprostředkovatelských webů; banky se liší.
 - Sazby úroků a nabídky stavebních spořitelen k 12/2026 jsem neověřoval.
+- Případná změna státní podpory stavebního spoření nebo odpočtu úroků od roku 2027: v e-Sbírce k 1. 1. 2027 beze změny, další návrhy jsem nenašel.
+- Podmínky daňového odpočtu u konkrétní situace (spoluvlastnictví, společná domácnost) konzultujte s poradcem; výše je výklad textu zákona.
