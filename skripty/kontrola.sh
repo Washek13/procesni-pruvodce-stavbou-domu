@@ -3,7 +3,8 @@
 #   1. validace kroků (generuj_diagram.py --kontrola --prisne),
 #   2. návaznosti vstupů a výstupů (navaznosti.py --prisne),
 #   3. testy skriptů (pytest),
-#   4. aktuálnost vygenerovaných souborů (DIAGRAM.md, docs/index.html, docs/casova-osa.md).
+#   4. aktuálnost vygenerovaných souborů (DIAGRAM.md, docs/index.html, docs/casova-osa.md,
+#      přehledy pro stavebníka z generuj_seznamy.py).
 # Použití: skripty/kontrola.sh            # vše
 #          skripty/kontrola.sh --bez-testu  # bez pytestu
 # Zastaralé vygenerované soubory opravíš: skripty/pushni.sh (přegeneruje a pushne).
@@ -24,13 +25,14 @@ if [ "${1:-}" != "--bez-testu" ]; then
 fi
 
 echo "::group::Aktuálnost vygenerovaných souborů"
-GENEROVANE=(DIAGRAM.md docs/index.html docs/casova-osa.md)
+GENEROVANE=(DIAGRAM.md docs/index.html docs/casova-osa.md docs/kontrolni-seznam.md
+  docs/registr-dokumentu.md docs/lhuty-a-poplatky.md docs/pozor-na.md)
 python3 skripty/generuj_diagram.py >/dev/null && python3 skripty/generuj_web.py >/dev/null \
-  && python3 skripty/casova_osa.py >/dev/null || selhalo+=("generování")
+  && python3 skripty/casova_osa.py >/dev/null && python3 skripty/generuj_seznamy.py --tise >/dev/null || selhalo+=("generování")
 if ! git diff --quiet -- "${GENEROVANE[@]}"; then
   git --no-pager diff --stat -- "${GENEROVANE[@]}"
   echo "Vygenerované soubory nejsou aktuální. Spusť skripty/pushni.sh, nebo:"
-  echo "  python3 skripty/generuj_diagram.py && python3 skripty/generuj_web.py && python3 skripty/casova_osa.py"
+  echo "  python3 skripty/generuj_diagram.py && python3 skripty/generuj_web.py && python3 skripty/casova_osa.py && python3 skripty/generuj_seznamy.py"
   selhalo+=("vygenerované soubory nejsou aktuální")
 else
   echo "OK"

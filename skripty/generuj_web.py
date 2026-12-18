@@ -16,6 +16,7 @@ import re
 import sys
 from pathlib import Path
 
+import generuj_seznamy
 import navaznosti
 from generuj_diagram import FAZE, KOREN, je_volitelny, nacti_kroky, zkontroluj
 
@@ -72,7 +73,16 @@ def priprav_data(kroky: list[dict], kriticka: list[str]) -> dict:
         "kroky": vystup,
         "kriticka": kriticka,
         "repo": REPO_URL,
+        "seznamy": priprav_seznamy(),
     }
+
+
+def priprav_seznamy() -> list[dict]:
+    """Přehledy pro stavebníka (kontrolní seznam, registr dokumentů…) jako Markdown pro záložky."""
+    texty, _ = generuj_seznamy.vygeneruj_vse()
+    return [{"id": sid, "nazev": generuj_seznamy.SEZNAMY[sid],
+             "md": text.replace(generuj_seznamy.HLAVICKA, "", 1).strip()}
+            for sid, text in texty.items()]
 
 
 def vygeneruj_html(data: dict) -> str:

@@ -70,12 +70,19 @@ dokumenty.yaml             slovník dokumentů, které si kroky předávají (je
 DIAGRAM.md                 vygenerovaný Mermaid diagram s kritickou cestou (needitovat ručně)
 docs/index.html            vygenerovaná webová verze (needitovat ručně)
 docs/casova-osa.md         vygenerovaná časová osa a náklady
+docs/kontrolni-seznam.md   vygenerované přehledy pro stavebníka (také registr-dokumentu.md,
+                           lhuty-a-poplatky.md, pozor-na.md)
 skripty/generuj_diagram.py generátor diagramu a kontrola dat
 skripty/navaznosti.py      kontrola souladu vstupů, výstupů a závislostí
 skripty/kontrola_odkazu.py kontrola dostupnosti odkazů (URL), u e-Sbírky existence předpisu
 skripty/kontroly.sh        spustí všechny kontroly najednou
 skripty/generuj_web.py     generátor webové verze (šablona skripty/web_sablona.html)
 skripty/casova_osa.py      kritická cesta podle doby, celková doba a náklady -> docs/casova-osa.md
+skripty/generuj_seznamy.py přehledy pro stavebníka (kontrolní seznam, registr dokumentů, lhůty
+                           a poplatky, pozor na) -> docs/*.md a záložky webu
+data/registr-dokumentu.yaml kdo dokument vydává a jak dlouho platí (k id z dokumenty.yaml)
+data/lhuty.yaml            zákonné a smluvní lhůty (s krokem a paragrafem)
+data/pozor-na.yaml         časté chyby a pasti (s krokem)
 skripty/dopln_odhady.py    vloží odhady doby a nákladů z YAML souboru do kroků
 data/odhady-cekajici/      odhady doby a nákladů, které ještě čekají na vložení do kroků
 skripty/dalsi_krok.py      výběr dalšího kroku k doplnění a zámky proti souběhu
@@ -231,6 +238,26 @@ takže stačí ho otevřít v prohlížeči (i offline). Obsahuje:
 
 ```bash
 python skripty/generuj_web.py      # přegeneruje docs/index.html
+```
+
+### Přehledy pro stavebníka
+
+Záložky v záhlaví webu (a soubory v `docs/`) nabízejí praktické přehledy, které se generují
+z kroků a dat skriptem `skripty/generuj_seznamy.py`:
+
+- [Kontrolní seznam](docs/kontrolni-seznam.md) – kroky po fázích s dokumenty, které mít připravené
+  a které získat (kdo je vydává), obvyklou dobou a poplatky; na webu se zaškrtnutí ukládá v prohlížeči,
+- [Registr dokumentů](docs/registr-dokumentu.md) – kdo dokument vydává, kde vzniká, kde se použije, platnost,
+- [Lhůty a poplatky](docs/lhuty-a-poplatky.md) – zákonné a smluvní lhůty a správní poplatky,
+- [Pozor na](docs/pozor-na.md) – časté chyby a plánované změny předpisů podle data účinnosti.
+
+Každý přehled jde na webu vytisknout nebo uložit do PDF (tlačítko „Tisknout / PDF“).
+Ručně doplňované údaje jsou v `data/registr-dokumentu.yaml`, `data/lhuty.yaml` a `data/pozor-na.yaml`;
+skript vypíše nesoulady (neznámý krok, dokument bez údajů, dokument bez výrobce nebo spotřebitele).
+
+```bash
+python skripty/generuj_seznamy.py           # přegeneruje docs/*.md, vypíše varování v datech
+python skripty/generuj_seznamy.py --prisne  # varování = chyba
 ```
 
 Vzhled a chování se mění v šabloně `skripty/web_sablona.html`, ne ve vygenerovaném souboru.

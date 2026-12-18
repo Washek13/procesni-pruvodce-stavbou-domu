@@ -99,13 +99,46 @@ aside .paticka { margin-top: 22px; font-size: 12.5px; color: var(--muted); }
   .ovladani { margin-left: 0; }
   .legenda { display: none; }
 }
-@media print { header .ovladani, .legenda { display: none; } }
+.zalozky { display: flex; flex-wrap: wrap; gap: 4px; }
+.zalozky button { font: inherit; font-size: 13px; border: 1px solid var(--line); background: #fff; border-radius: 6px; padding: 4px 10px; cursor: pointer; }
+.zalozky button:hover { background: #eef1f5; }
+.zalozky button.aktivni { background: var(--sel); color: #fff; border-color: var(--sel); }
+#seznam { flex: 1; overflow-y: auto; background: var(--panel); padding: 18px 24px 40px; }
+#seznam[hidden], main[hidden], .legenda[hidden] { display: none; }
+#seznam .obsah { max-width: 1150px; margin: 0 auto; }
+#seznam .nastroje { display: flex; gap: 10px; align-items: center; justify-content: flex-end; color: var(--muted); font-size: 12.5px; }
+#seznam .nastroje button { font: inherit; border: 1px solid var(--line); background: #fff; border-radius: 6px; padding: 4px 10px; cursor: pointer; }
+#seznam h2 { font-size: 22px; margin: 6px 0 10px; }
+#seznam h3 { font-size: 17px; margin: 22px 0 8px; padding-bottom: 3px; border-bottom: 2px solid var(--line); }
+#seznam h4 { font-size: 15px; margin: 16px 0 6px; }
+#seznam table { border-collapse: collapse; font-size: 13px; margin: 6px 0 12px; width: 100%; }
+#seznam th, #seznam td { border: 1px solid var(--line); padding: 4px 7px; vertical-align: top; text-align: left; }
+#seznam th { background: #f3f5f8; position: sticky; top: -18px; }
+#seznam blockquote { margin: 8px 0; padding: 4px 12px; border-left: 3px solid #e0b000; background: #fffbea; color: var(--muted); }
+#seznam ul { padding-left: 22px; }
+#seznam li { margin: 3px 0; }
+#seznam li.ukol { list-style: none; margin-left: -20px; }
+#seznam li.ukol input { margin: 0 6px 0 0; vertical-align: -2px; }
+#seznam li.ukol.hotovo > span { color: var(--muted); text-decoration: line-through; }
+#seznam a.krok { color: inherit; text-decoration: none; border-bottom: 1px dotted currentColor; cursor: pointer; }
+#seznam a.krok:hover { color: #1c5fc8; }
+@media print {
+  header .ovladani, .legenda, .zalozky, #seznam .nastroje { display: none !important; }
+  body { display: block; height: auto; background: #fff; }
+  body.rezim-seznam header { display: none; }
+  #seznam { overflow: visible; padding: 0; }
+  #seznam th { position: static; }
+  #seznam table { font-size: 10.5px; }
+  #seznam tr, #seznam li { break-inside: avoid; }
+  #seznam a { color: inherit; text-decoration: none; border: 0; }
+}
 </style>
 </head>
 <body class="kriticka-zap">
 <header>
   <h1>Procesní průvodce stavbou rodinného domu</h1>
   <span class="souhrn" id="souhrn"></span>
+  <nav class="zalozky" id="zalozky" aria-label="Pohledy"></nav>
   <div class="ovladani">
     <input type="search" id="hledat" placeholder="Hledat krok…" aria-label="Hledat krok">
     <label><input type="checkbox" id="volitelne" checked> volitelné větve</label>
@@ -136,6 +169,12 @@ aside .paticka { margin-top: 22px; font-size: 12.5px; color: var(--muted); }
   <div id="pohled"><div id="obal"><div id="platno"><svg id="hrany" xmlns="http://www.w3.org/2000/svg"></svg></div></div></div>
   <aside id="detail" aria-live="polite"></aside>
 </main>
+<section id="seznam" hidden>
+  <div class="obsah">
+    <div class="nastroje"><span>Zaškrtnutí se ukládá jen v tomto prohlížeči.</span><button id="tisk">Tisknout / PDF</button></div>
+    <div id="seznam-text"></div>
+  </div>
+</section>
 <script>
 "use strict";
 const DATA = /*__DATA__*/null;
@@ -162,6 +201,7 @@ for (const k of DATA.kroky) {
 }
 const uzelDat = (id) => KROKY.get(id) || CHYBI.get(id);
 
+const SEZNAMY = new Map((DATA.seznamy || []).map((s) => [s.id, s]));
 const KRITICKA = new Set(DATA.kriticka || []);
 const HRANY_KRITICKE = new Set((DATA.kriticka || []).slice(1).map((id, i) => DATA.kriticka[i] + ">" + id));
 const stavUI = { kriticka: true, volitelne: true, stav: "", hledat: "", vybrany: null, zoom: 1 };
@@ -177,6 +217,11 @@ function inline(text) {
   let s = String(text);
   s = s.replace(/`([^`]+)`/g, (_, c) => uloz("<code>" + esc(c) + "</code>"));
   s = s.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, t, u) => {
+    const k = u.match(/(?:^|\/)kroky\/([\w-]+)\.md$/);
+    if (k && KROKY.has(k[1])) return uloz(`<a class="krok" data-krok="${k[1]}" href="#${k[1]}">${esc(t)}</a>`);
+    const sz = u.match(/^([\w-]+)\.md(#[\w-]+)?$/);
+    if (sz && SEZNAMY.has(sz[1])) return uloz(`<a href="#seznam=${sz[1]}">${esc(t)}</a>`);
+    if (sz) u = `${DATA.repo}/blob/main/docs/${u}`;
     const url = bezpecnaUrl(u);
     return url ? uloz(`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(t)}</a>`) : m;
   });
@@ -186,6 +231,17 @@ function inline(text) {
   s = s.replace(/(^|[\s(])\*([^*\s][^*]*)\*/g, "$1<em>$2</em>");
   s = s.replace(ID_VZOR, (m, pred, id) => `${pred}<a class="krok" data-krok="${id}" title="${esc(KROKY.get(id).nazev)}">${id}</a>`);
   return s.replace(/\u0000(\d+)\u0000/g, (_, i) => ulozene[+i]);
+}
+
+function slug(t) {
+  return String(t).normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+}
+
+function polozkaSeznamu(p) {
+  const m = p.text.match(/^\[([ xX])\]\s+(.*)$/);
+  const styl = p.odsazeni >= 2 ? ' style="margin-left:18px"' : "";
+  if (!m) return `<li${styl}>${inline(p.text)}</li>`;
+  return `<li class="ukol"${styl}><label><input type="checkbox" data-ukol="${esc(m[2])}"${m[1] !== " " ? " checked" : ""}><span>${inline(m[2])}</span></label></li>`;
 }
 
 function markdown(src) {
@@ -199,7 +255,7 @@ function markdown(src) {
     let m;
     if ((m = r.match(/^(#{1,6})\s+(.*)$/))) {
       const u = Math.min(m[1].length + 1, 4);
-      out.push(`<h${u}>${inline(m[2])}</h${u}>`); i++; continue;
+      out.push(`<h${u} id="${slug(m[2])}">${inline(m[2])}</h${u}>`); i++; continue;
     }
     if (/^\s*\|/.test(r)) {
       const tab = [];
@@ -224,7 +280,7 @@ function markdown(src) {
         i++;
       }
       const tag = cislovany ? "ol" : "ul";
-      out.push(`<${tag}>` + polozky.map((p) => `<li${p.odsazeni >= 2 ? ' style="margin-left:18px"' : ""}>${inline(p.text)}</li>`).join("") + `</${tag}>`);
+      out.push(`<${tag}>` + polozky.map(polozkaSeznamu).join("") + `</${tag}>`);
       continue;
     }
     if (/^>\s?/.test(r)) {
@@ -601,11 +657,85 @@ $("#hledat").addEventListener("keydown", (e) => {
   const prvni = DATA.kroky.find((k) => VIDITELNE.has(k.id) && odpovidaFiltru(k));
   if (prvni) vyber(prvni.id, true);
 });
-window.addEventListener("hashchange", () => vyber(decodeURIComponent(location.hash.slice(1)) || null, true));
+// ---------- Přehledy pro stavebníka (záložky) ----------
+let aktivniSeznam = null;
+const ULOZISTE = "ppsd-ukoly";
+const nactiUkoly = () => { try { return JSON.parse(localStorage.getItem(ULOZISTE) || "{}"); } catch { return {}; } };
+
+function zalozky() {
+  const nav = $("#zalozky");
+  nav.innerHTML = "";
+  const tl = (id, nazev) => {
+    const b = el("button", aktivniSeznam === id ? "aktivni" : "", nazev);
+    b.addEventListener("click", () => { location.hash = id ? "seznam=" + id : (stavUI.vybrany || ""); if (!id && !stavUI.vybrany) rezim(null); });
+    nav.append(b);
+  };
+  tl(null, "Diagram");
+  for (const s of SEZNAMY.values()) tl(s.id, s.nazev);
+}
+
+function rezim(id) {
+  aktivniSeznam = id && SEZNAMY.has(id) ? id : null;
+  const seznam = !!aktivniSeznam;
+  document.body.classList.toggle("rezim-seznam", seznam);
+  $("main").hidden = seznam; $("#legenda").hidden = seznam; $("#seznam").hidden = !seznam;
+  $(".ovladani").style.display = seznam ? "none" : "";
+  if (seznam) {
+    const s = SEZNAMY.get(aktivniSeznam), hotove = nactiUkoly()[aktivniSeznam] || {};
+    $("#seznam-text").innerHTML = markdown(s.md);
+    for (const c of $("#seznam-text").querySelectorAll("input[data-ukol]")) {
+      c.checked = !!hotove[c.dataset.ukol];
+      c.closest("li").classList.toggle("hotovo", c.checked);
+    }
+    $("#seznam").scrollTop = 0;
+    document.title = s.nazev + " – průvodce stavbou rodinného domu";
+  } else {
+    document.title = "Procesní průvodce stavbou rodinného domu";
+  }
+  zalozky();
+}
+
+function podleHashe() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (h.startsWith("seznam=")) return rezim(h.slice(7));
+  const bylSeznam = !!aktivniSeznam;
+  rezim(null);
+  if (bylSeznam) prizpusobPrvni();
+  vyber(h || null, true);
+}
+
+let prizpusobeno = false;
+function prizpusobPrvni() {
+  if (prizpusobeno || $("main").hidden) return;
+  prizpusobeno = true;
+  if ($("#pohled").clientWidth < parseFloat($("#platno").style.width)) prizpusob();
+}
+
+$("#seznam").addEventListener("change", (e) => {
+  const c = e.target.closest("input[data-ukol]");
+  if (!c) return;
+  const vse = nactiUkoly(), s = (vse[aktivniSeznam] ||= {});
+  if (c.checked) s[c.dataset.ukol] = 1; else delete s[c.dataset.ukol];
+  c.closest("li").classList.toggle("hotovo", c.checked);
+  try { localStorage.setItem(ULOZISTE, JSON.stringify(vse)); } catch { /* bez úložiště */ }
+});
+$("#seznam").addEventListener("click", (e) => {
+  const a = e.target.closest("a");
+  if (!a) return;
+  if (a.classList.contains("krok")) { e.preventDefault(); location.hash = a.dataset.krok; return; }
+  const h = a.getAttribute("href") || "";
+  if (h.startsWith("#") && !h.startsWith("#seznam=")) {
+    e.preventDefault();
+    const cil = document.getElementById(h.slice(1));
+    if (cil) cil.scrollIntoView({ behavior: "smooth" });
+  }
+});
+$("#tisk").addEventListener("click", () => window.print());
+window.addEventListener("hashchange", podleHashe);
 
 vykresli();
-if ($("#pohled").clientWidth < parseFloat($("#platno").style.width)) prizpusob();
-if (location.hash.length > 1) vyber(decodeURIComponent(location.hash.slice(1)), true);
+podleHashe();
+prizpusobPrvni();
 </script>
 </body>
 </html>

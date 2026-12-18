@@ -127,3 +127,32 @@ def test_web_obsahuje_vsechny_kroky():
     assert html.lstrip().lower().startswith("<!doctype html")
     for k in kroky:
         assert k["id"] in html
+
+
+# --- generuj_seznamy -----------------------------------------------------------
+
+def test_seznamy_pro_stavebnika():
+    import generuj_seznamy as gs
+    texty, _ = gs.vygeneruj_vse()
+    assert set(texty) == set(gs.SEZNAMY)
+    kroky = gd.nacti_kroky()
+    for k in kroky:  # každý krok je v kontrolním seznamu
+        assert f"(../kroky/{k['id']}.md)" in texty["kontrolni-seznam"]
+    assert "| Dokument | Kdo vydává |" in texty["registr-dokumentu"]
+    assert "Kč" in texty["lhuty-a-poplatky"]
+
+
+def test_seznamy_odkazy_na_kroky_existuji():
+    import re
+    import generuj_seznamy as gs
+    texty, _ = gs.vygeneruj_vse()
+    ids = {k["id"] for k in gd.nacti_kroky()}
+    for text in texty.values():
+        for kid in re.findall(r"\(\.\./kroky/([\w-]+)\.md\)", text):
+            assert kid in ids
+
+
+def test_web_obsahuje_seznamy():
+    kroky = gd.nacti_kroky()
+    data = gw.priprav_data(kroky, [])
+    assert [s["id"] for s in data["seznamy"]] == ["kontrolni-seznam", "registr-dokumentu", "lhuty-a-poplatky", "pozor-na"]

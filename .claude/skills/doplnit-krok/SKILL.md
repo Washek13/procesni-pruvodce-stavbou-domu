@@ -41,7 +41,8 @@ python skripty/generuj_diagram.py --kontrola
 python skripty/generuj_diagram.py
 python skripty/generuj_web.py
 python skripty/casova_osa.py
-git add -A kroky DIAGRAM.md docs/index.html docs/casova-osa.md .vcelky
+python skripty/generuj_seznamy.py
+git add -A kroky DIAGRAM.md docs .vcelky
 git commit -m "Doplnit krok <id>: <co se změnilo>"
 git pull --rebase origin main && git push origin main
 ```

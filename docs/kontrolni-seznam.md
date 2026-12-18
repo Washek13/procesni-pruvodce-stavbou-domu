@@ -1,0 +1,243 @@
+<!-- Vygenerováno skriptem skripty/generuj_seznamy.py z kroků a dat v data/. Needitujte ručně. -->
+
+# Kontrolní seznam stavebníka
+
+> Orientační přehled sestavený z kroků průvodce (stav předpisů k přelomu 2026/2027 včetně novely stavebního zákona č. 215/2026 Sb.). Nenahrazuje právní poradenství; podrobnosti a zdroje najdete v jednotlivých krocích.
+
+Kroky jsou seřazené po fázích a v nich v pořadí, v jakém na sebe navazují. U každého kroku je, co musíte mít připravené (vstupy) a co má z kroku vzejít (výstupy) včetně toho, kdo dokument vydává. Kroky označené *volitelné* se týkají jen některých staveb (např. studna, domovní ČOV, úvěr). Podrobný [registr dokumentů](registr-dokumentu.md), [lhůty a poplatky](lhuty-a-poplatky.md) a [na co si dát pozor](pozor-na.md) jsou v samostatných přehledech.
+
+## 1. Pozemek
+
+- [ ] **[Ujasnění záměru, požadavků a rozpočtu](../kroky/zamer-a-pozadavky.md)** – obvykle 30 dnů
+  - [ ] Získat: **Seznam požadavků na pozemek** – Stavebník sám (spolu s rodinou)
+  - [ ] Získat: **Celkový rozpočet** – Stavebník sám (rozpočet rozdělený na pozemek, přípojky, projekt, stavbu a rezervu)
+- [ ] **[Předschválení financování koupě](../kroky/financovani-koupe.md)** – *volitelné*, obvykle 21 dnů
+  - Mít připraveno: Celkový rozpočet
+  - [ ] Získat: **Předběžný příslib úvěru** – Banka (poskytovatel úvěru)
+- [ ] **[Vyhledání a předvýběr pozemku](../kroky/vyhledani-pozemku.md)** – obvykle 4 měs.
+  - Mít připraveno: Seznam požadavků na pozemek; Celkový rozpočet
+  - [ ] Získat: **Užší výběr pozemků** – Stavebník sám (podle nabídek realitních serverů, obcí, prodávajících)
+- [ ] **[Prověření katastru a právních vad pozemku](../kroky/overeni-katastru.md)** – obvykle 3 dny, poplatky 0 Kč – 300 Kč
+  - Mít připraveno: Užší výběr pozemků
+  - [ ] Získat: **Výpis z listu vlastnictví** – Katastrální úřad (nahlížení do katastru, dálkový přístup; správní poplatek za výpis podle položky 119 sazebníku)
+- [ ] **[Ověření přístupu a dostupnosti sítí](../kroky/overeni-siti-a-pristupu.md)** – obvykle 21 dnů
+  - Mít připraveno: Užší výběr pozemků; Katastrální mapa; Výpis z listu vlastnictví
+  - [ ] Získat: **Výsledek ověření sítí a přístupu** – Stavebník sám na základě informací vlastníků a provozovatelů sítí a vlastníka komunikace
+  - [ ] Získat: **Volba varianty vody a odpadních vod** – Stavebník s projektantem (případně s hydrogeologem)
+- [ ] **[Ověření územního plánu a regulací](../kroky/overeni-uzemniho-planu.md)** – obvykle 7 dnů
+  - Mít připraveno: Užší výběr pozemků
+  - [ ] Získat: **Výsledek ověření územního plánu** – Stavebník sám z územního plánu (geoportál, web obce, pořizovatel); nejjistější je písemná předběžná informace stavebního úřadu nebo od 1. 1. 2027 pořizovatele ÚP (§ 174)
+  - [ ] Získat: **Předběžná informace stavebního úřadu** – Stavební úřad, dotčený orgán, od 1. 1. 2027 i pořizovatel územního plánu (§ 174 SZ)
+- [ ] **[Dělení nebo scelení pozemků (volitelné)](../kroky/deleni-sceleni-pozemku.md)** – *volitelné*, obvykle 2 měs.
+  - [ ] Získat: **Geometrický plán pro vyznačení budovy** – Autorizovaný zeměměřický inženýr vyhotoví, katastrální úřad potvrdí
+  - [ ] Získat: **Kupní smlouva** – Prodávající a kupující (smluvní strany), zpravidla s advokátem nebo notářem
+  - [ ] Získat: **Návrh na vklad** – Kupující (účastník) podává katastrálnímu úřadu; poplatek 2 000 Kč (položka 120 sazebníku)
+- [ ] **[Orientační prověrka rizik a omezení pozemku](../kroky/proverka-rizik-pozemku.md)** – obvykle 7 dnů
+  - Mít připraveno: Užší výběr pozemků; Výsledek ověření územního plánu
+  - [ ] Získat: **Seznam omezení a rizik** – Stavebník sám z veřejných map a podkladů (ZPF, záplavy, ochranná pásma, radon, příroda, les, archeologie)
+- [ ] **[Rezervační smlouva nebo smlouva o smlouvě budoucí (volitelné)](../kroky/rezervacni-smlouva.md)** – *volitelné*, obvykle 5 dnů
+  - Mít připraveno: Užší výběr pozemků; Seznam omezení a rizik
+  - [ ] Získat: **Rezervační smlouva** – Kupující a prodávající (příp. realitní kancelář); smlouva o smlouvě budoucí s vlastníkem
+- [ ] **[Úvěrová a zástavní smlouva (při financování úvěrem)](../kroky/uverova-a-zastavni-smlouva.md)** – *volitelné*, obvykle 30 dnů, poplatky 2 000 Kč
+  - Mít připraveno: Předběžný příslib úvěru; Návrh kupní smlouvy; Výpis z listu vlastnictví
+  - [ ] Získat: **Úvěrová smlouva na koupi pozemku** – Banka a stavebník (smluvní strany); zástavní smlouva k pozemku samostatně
+  - [ ] Získat: **Návrh na vklad** – Kupující (účastník) podává katastrálnímu úřadu; poplatek 2 000 Kč (položka 120 sazebníku)
+- [ ] **[Kupní smlouva a úschova kupní ceny](../kroky/kupni-smlouva.md)** – obvykle 21 dnů, poplatky 100 Kč – 1 000 Kč
+  - Mít připraveno: Seznam omezení a rizik; Úvěrová smlouva na koupi pozemku; Geometrický plán pro rozdělení pozemku
+  - [ ] Získat: **Kupní smlouva** – Prodávající a kupující (smluvní strany), zpravidla s advokátem nebo notářem
+  - [ ] Získat: **Návrh na vklad** – Kupující (účastník) podává katastrálnímu úřadu; poplatek 2 000 Kč (položka 120 sazebníku)
+- [ ] **[Vklad do katastru – nabytí vlastnictví pozemku](../kroky/koupe-pozemku.md)** – obvykle 30 dnů, poplatky 2 000 Kč
+  - Mít připraveno: Kupní smlouva; Návrh na vklad
+  - [ ] Získat: **Pozemek ve vlastnictví stavebníka** – Katastrální úřad zápisem vkladu (listu vlastnictví)
+
+## 2. Příprava a projekt
+
+- [ ] **[Inženýrskogeologický průzkum a radonový index pozemku](../kroky/geologicky-a-radonovy-pruzkum.md)** – obvykle 21 dnů
+  - Mít připraveno: Pozemek ve vlastnictví stavebníka; Polohopisné a výškopisné zaměření pozemku
+  - [ ] Získat: **Zpráva o inženýrskogeologickém průzkumu** – Geolog / geotechnik (zpracovatel průzkumu)
+  - [ ] Získat: **Protokol o stanovení radonového indexu pozemku** – Držitel povolení SÚJB ke stanovení radonového indexu pozemku
+- [ ] **[Stavební záměr a zadání pro projektanta](../kroky/zamer-a-zadani.md)** – obvykle 21 dnů
+  - Mít připraveno: Pozemek ve vlastnictví stavebníka; Výpis z listu vlastnictví; Výsledek ověření sítí a přístupu
+  - [ ] Získat: **Zadání stavby (stavební program)** – Stavebník sám (stavební program)
+  - [ ] Získat: **Výsledek ověření územního plánu** – Stavebník sám z územního plánu (geoportál, web obce, pořizovatel); nejjistější je písemná předběžná informace stavebního úřadu nebo od 1. 1. 2027 pořizovatele ÚP (§ 174)
+  - [ ] Získat: **Rozhodnutí o způsobu realizace** – Stavebník sám (generální dodavatel, dům na klíč, nebo svépomoc s dílčími dodavateli)
+- [ ] **[Výběr projektanta a smlouva o projektových službách](../kroky/vyber-projektanta.md)** – obvykle 30 dnů
+  - Mít připraveno: Zadání stavby (stavební program)
+  - [ ] Získat: **Smlouva s projektantem** – Stavebník a hlavní projektant (autorizovaná osoba podle zák. 360/1992 Sb.)
+- [ ] **[Zaměření pozemku (polohopis, výškopis, hranice)](../kroky/zamereni-pozemku.md)** – obvykle 21 dnů
+  - Mít připraveno: Kupní smlouva; Výpis z listu vlastnictví; Katastrální mapa; Geometrický plán pro vyznačení budovy
+  - [ ] Získat: **Polohopisné a výškopisné zaměření pozemku** – Geodet (odborně způsobilá osoba); jako geodetický podklad pro výstavbu ověřuje autorizovaný zeměměřický inženýr
+- [ ] **[Architektonická studie domu](../kroky/architektonicka-studie.md)** – obvykle 45 dnů
+  - Mít připraveno: Zadání stavby (stavební program); Výsledek ověření územního plánu; Smlouva s projektantem; Polohopisné a výškopisné zaměření pozemku; Zpráva o inženýrskogeologickém průzkumu; Protokol o stanovení radonového indexu pozemku; Údaje z digitální technické mapy
+  - [ ] Získat: **Architektonická studie** – Projektant (autorizovaný architekt nebo inženýr)
+- [ ] **[Energetické hodnocení a PENB v projektu](../kroky/energeticke-hodnoceni-v-projektu.md)** – obvykle 14 dnů
+  - Mít připraveno: Architektonická studie
+  - [ ] Získat: **Projektový PENB** – Energetický specialista s oprávněním MPO (od 1. 1. 2027 Ministerstvo hospodářství)
+- [ ] **[Dotace Nová zelená úsporám (volitelné)](../kroky/dotace-nzu.md)** – *volitelné*, obvykle 3 dny
+  - Mít připraveno: Projektový PENB
+  - [ ] Získat: **Rozhodnutí o dostupnosti dotace NZÚ** – Stavebník sám ověřuje podle závazných pokynů SFŽP (žádosti posuzuje SFŽP)
+- [ ] **[Hydrogeologický průzkum (volitelné)](../kroky/hydrogeologicky-pruzkum.md)** – *volitelné*, obvykle 30 dnů
+  - Mít připraveno: Architektonická studie; Volba varianty vody a odpadních vod; Zpráva o inženýrskogeologickém průzkumu
+  - [ ] Získat: **Hydrogeologický posudek** – Hydrogeolog (osoba s odbornou způsobilostí podle zákona o geologických pracích)
+  - [ ] Získat: **Povolení k nakládání s vodami** – Vodoprávní úřad obce s rozšířenou působností (§ 104 odst. 2 písm. c), § 106 VZ)
+- [ ] **[Vyjádření vlastníků a správců technické infrastruktury](../kroky/vyjadreni-spravcu-siti.md)** – obvykle 30 dnů, poplatky 0 Kč – 5 000 Kč
+  - Mít připraveno: Architektonická studie; Polohopisné a výškopisné zaměření pozemku; Údaje z digitální technické mapy
+  - [ ] Získat: **Vyjádření vlastníků technické infrastruktury** – Vlastníci a správci technické a dopravní infrastruktury zapsaní v DTM (elektřina, plyn, voda, kanalizace, telekomunikace)
+- [ ] **[Dokumentace pro povolení stavby (DPP)](../kroky/dokumentace-pro-povoleni-stavby.md)** – obvykle 2 měs.
+  - Mít připraveno: Architektonická studie; Polohopisné a výškopisné zaměření pozemku; Zpráva o inženýrskogeologickém průzkumu; Protokol o stanovení radonového indexu pozemku; Hydrogeologický posudek; Vyjádření vlastníků technické infrastruktury; Smlouva o připojení; Dokumentace pro povolení stavby; Projektový PENB; Předběžná informace stavebního úřadu
+  - [ ] Získat: **Dokumentace pro povolení stavby** – Projektant (autorizovaná osoba) podle § 158 SZ a přílohy č. 1 vyhl. 131/2024 Sb.; vkládá se do EED přes Portál stavebníka
+  - [ ] Získat: **Závazná stanoviska dotčených orgánů** – Dotčené orgány (např. obecní úřad ORP – JES, HZS kraje, KHS, silniční správní úřad, památková péče)
+- [ ] **[Dokumentace pro provádění stavby (DPS)](../kroky/provadeci-dokumentace.md)** – *volitelné*, obvykle 2 měs.
+  - Mít připraveno: Dokumentace pro povolení stavby; Ověřená dokumentace pro povolení stavby; Rozhodnutí o povolení záměru; Smlouva s projektantem; Zpráva o inženýrskogeologickém průzkumu; Protokol o stanovení radonového indexu pozemku; Hydrogeologický posudek; Projektový PENB
+  - [ ] Získat: **Dokumentace pro provádění stavby** – Projektant (vodítko příloha č. 9 vyhl. 131/2024 Sb.)
+  - [ ] Získat: **Rozpočet stavby** – Rozpočtář nebo projektant, případně zhotovitel (nabídkový rozpočet); stavebník ho schvaluje
+  - [ ] Získat: **Odborný posudek autorizovaného inspektora** – Autorizovaný inspektor (§ 284 odst. 1 a 2)
+- [ ] **[Rozpočet stavby](../kroky/rozpocet-stavby.md)** – obvykle 21 dnů
+  - Mít připraveno: Dokumentace pro povolení stavby; Dokumentace pro provádění stavby
+  - [ ] Získat: **Rozpočet stavby** – Rozpočtář nebo projektant, případně zhotovitel (nabídkový rozpočet); stavebník ho schvaluje
+- [ ] **[Žádosti a smlouvy o připojení k sítím (elektřina, voda, kanalizace, plyn)](../kroky/smlouvy-o-pripojeni.md)** – obvykle 45 dnů
+  - Mít připraveno: Vyjádření vlastníků technické infrastruktury; Výpis z listu vlastnictví
+  - [ ] Získat: **Smlouva o připojení** – Distributor elektřiny (příp. plynu), provozovatel vodovodu a kanalizace; druhou stranou je stavebník
+  - [ ] Získat: **Volba varianty vody a odpadních vod** – Stavebník s projektantem (případně s hydrogeologem)
+- [ ] **[Výběr zhotovitele a způsobu realizace stavby](../kroky/vyber-zhotovitele.md)** – obvykle 2 měs.
+  - Mít připraveno: Dokumentace pro provádění stavby; Rozpočet stavby; Rozhodnutí o povolení záměru
+  - [ ] Získat: **Rozhodnutí o způsobu realizace** – Stavebník sám (generální dodavatel, dům na klíč, nebo svépomoc s dílčími dodavateli)
+  - [ ] Získat: **Vybraný zhotovitel** – Zhotovitel (stavební podnikatel s oprávněním ke stavební činnosti)
+  - [ ] Získat: **Stavbyvedoucí** – Autorizovaná osoba (ČKAIT nebo ČKA) – stavbyvedoucí; stavebník s ním uzavírá smlouvu, zejména při svépomoci
+- [ ] **[Financování stavby (hypotéka, stavební spoření, vlastní zdroje)](../kroky/financovani-stavby.md)** – obvykle 45 dnů
+  - Mít připraveno: Zadání stavby (stavební program); Rozpočet stavby; Výpis z listu vlastnictví; Rozhodnutí o povolení záměru; Vybraný zhotovitel
+  - [ ] Získat: **Úvěrová smlouva na stavbu** – Banka a stavebník (smluvní strany)
+- [ ] **[Smlouva o dílo se zhotovitelem stavby](../kroky/smlouva-o-dilo.md)** – obvykle 21 dnů
+  - Mít připraveno: Vybraný zhotovitel; Dokumentace pro provádění stavby; Dokumentace pro povolení stavby; Rozpočet stavby; Rozhodnutí o povolení záměru; Úvěrová smlouva na stavbu
+  - [ ] Získat: **Smlouva o dílo** – Stavebník a zhotovitel (smluvní strany), § 2586 a násl. a § 2623–2630 OZ
+  - [ ] Získat: **Oznámení zahájení stavby** – Stavebník (podává stavebnímu úřadu)
+  - [ ] Získat: **Stavbyvedoucí** – Autorizovaná osoba (ČKAIT nebo ČKA) – stavbyvedoucí; stavebník s ním uzavírá smlouvu, zejména při svépomoci
+
+## 3. Povolení stavby
+
+- [ ] **[Povolení vodního díla a nakládání s vodami (volitelné – studna, ČOV, vsak)](../kroky/povoleni-nakladani-s-vodami.md)** – *volitelné*, obvykle 2 měs.
+  - Mít připraveno: Dokumentace pro povolení stavby; Rozhodnutí o povolení záměru; Hydrogeologický posudek; Zpráva o inženýrskogeologickém průzkumu
+  - [ ] Získat: **Povolení k nakládání s vodami** – Vodoprávní úřad obce s rozšířenou působností (§ 104 odst. 2 písm. c), § 106 VZ)
+  - [ ] Získat: **Rozhodnutí o povolení záměru** – Stavební úřad (od 1. 1. 2028 územní pracoviště úřadu rozvoje území kraje)
+- [ ] **[Předběžná informace stavebního úřadu a dotčených orgánů (volitelné)](../kroky/predbezna-informace.md)** – *volitelné*, obvykle 20 dnů
+  - [ ] Získat: **Předběžná informace stavebního úřadu** – Stavební úřad, dotčený orgán, od 1. 1. 2027 i pořizovatel územního plánu (§ 174 SZ)
+- [ ] **[Souhlasy sousedů a dalších účastníků pro zrychlené řízení (volitelné)](../kroky/souhlasy-ucastniku-rizeni.md)** – *volitelné*, obvykle 21 dnů
+  - Mít připraveno: Dokumentace pro povolení stavby
+  - [ ] Získat: **Souhlasy účastníků řízení** – Účastníci řízení (vlastníci sousedních pozemků a staveb, obec, případně vlastník pozemku) – podepisují je sami
+- [ ] **[Závazná stanoviska a vyjádření dotčených orgánů](../kroky/zavazna-stanoviska-dotcenych-organu.md)** – obvykle 45 dnů, poplatky 0 Kč – 5 000 Kč
+  - Mít připraveno: Dokumentace pro povolení stavby; Předběžná informace stavebního úřadu
+  - [ ] Získat: **Závazná stanoviska dotčených orgánů** – Dotčené orgány (např. obecní úřad ORP – JES, HZS kraje, KHS, silniční správní úřad, památková péče)
+- [ ] **[Podání žádosti o povolení stavby](../kroky/zadost-o-povoleni-stavby.md)** – obvykle 3 dny, poplatky 5 000 Kč
+  - Mít připraveno: Dokumentace pro povolení stavby; Vyjádření vlastníků technické infrastruktury; Výsledek ověření územního plánu; Povolení k nakládání s vodami
+  - [ ] Získat: **Žádost o povolení záměru** – Stavebník (nebo projektant na základě plné moci); podává se na formuláři, od 1. 1. 2027 elektronicky přes Portál stavebníka
+- [ ] **[Řízení o povolení stavby (vyrozumění, námitky, posouzení)](../kroky/povolovaci-rizeni.md)** – obvykle 30 dnů
+  - Mít připraveno: Žádost o povolení záměru
+  - [ ] Získat: **Podklady pro rozhodnutí** – Stavební úřad (vyrozumění o zahájení řízení, vypořádání námitek); námitky podávají účastníci
+  - [ ] Získat: **Výsledek ověření územního plánu** – Stavebník sám z územního plánu (geoportál, web obce, pořizovatel); nejjistější je písemná předběžná informace stavebního úřadu nebo od 1. 1. 2027 pořizovatele ÚP (§ 174)
+- [ ] **[Rozhodnutí o povolení stavby a nabytí právní moci](../kroky/povoleni-zameru.md)** – obvykle 20 dnů
+  - Mít připraveno: Podklady pro rozhodnutí
+  - [ ] Získat: **Rozhodnutí o povolení záměru** – Stavební úřad (od 1. 1. 2028 územní pracoviště úřadu rozvoje území kraje)
+  - [ ] Získat: **Ověřená dokumentace pro povolení stavby** – Stavební úřad (oznámení o ověření dokumentace po právní moci povolení, uložení v EED)
+  - [ ] Získat: **Štítek o povolení stavby** – Stavební úřad (zasílá po právní moci spolu s oznámením o ověření dokumentace, § 197 odst. 3)
+- [ ] **[Změna povolení (změna stavby před dokončením, volitelné)](../kroky/zmena-povoleni.md)** – *volitelné*, obvykle 30 dnů
+  - Mít připraveno: Rozhodnutí o povolení záměru; Ověřená dokumentace pro povolení stavby; Dokumentace skutečného provedení
+  - [ ] Získat: **Rozhodnutí o změně povolení** – Úřad, který stavbu povolil (stavební úřad)
+
+## 4. Realizace
+
+- [ ] **[Stavbyvedoucí, dozory a BOZP před nástupem na stavbu](../kroky/stavbyvedouci-a-dozor.md)** – obvykle 14 dnů
+  - Mít připraveno: Smlouva o dílo; Rozhodnutí o způsobu realizace; Rozhodnutí o povolení záměru; Štítek o povolení stavby; Ověřená dokumentace pro povolení stavby
+  - [ ] Získat: **Stavbyvedoucí** – Autorizovaná osoba (ČKAIT nebo ČKA) – stavbyvedoucí; stavebník s ním uzavírá smlouvu, zejména při svépomoci
+  - [ ] Získat: **Oznámení zahájení stavby** – Stavebník (podává stavebnímu úřadu)
+  - [ ] Získat: **Stavební deník** – Zhotovitel vede od předání staveniště do dokončení stavby (v českém jazyce), poté předá originál stavebníkovi
+- [ ] **[Oznámení zahájení stavby a štítek na staveništi](../kroky/oznameni-zahajeni-stavby.md)** – obvykle 3 dny, poplatky 0 Kč
+  - Mít připraveno: Rozhodnutí o povolení záměru; Štítek o povolení stavby; Ověřená dokumentace pro povolení stavby; Stavbyvedoucí; Dokumentace pro provádění stavby
+  - [ ] Získat: **Oznámení zahájení stavby** – Stavebník (podává stavebnímu úřadu)
+  - [ ] Získat: **Štítek o povolení stavby** – Stavební úřad (zasílá po právní moci spolu s oznámením o ověření dokumentace, § 197 odst. 3)
+- [ ] **[Založení a vedení stavebního deníku](../kroky/stavebni-denik.md)** – obvykle 1 den
+  - Mít připraveno: Rozhodnutí o povolení záměru; Stavbyvedoucí; Oznámení zahájení stavby
+  - [ ] Získat: **Stavební deník** – Zhotovitel vede od předání staveniště do dokončení stavby (v českém jazyce), poté předá originál stavebníkovi
+- [ ] **[Kontrolní prohlídky stavby během výstavby (volitelné)](../kroky/kontrolni-prohlidky-stavby.md)** – *volitelné*, obvykle 3 dny
+  - Mít připraveno: Rozhodnutí o povolení záměru; Stavební deník; Ověřená dokumentace pro povolení stavby
+  - [ ] Získat: **Protokol o kontrolní prohlídce** – Stavební úřad (protokol o prohlídce)
+- [ ] **[Předání a zařízení staveniště](../kroky/zarizeni-staveniste.md)** – obvykle 10 dnů
+  - Mít připraveno: Oznámení zahájení stavby; Štítek o povolení stavby; Stavební deník; Vyjádření vlastníků technické infrastruktury
+  - [ ] Získat: **Předané staveniště** – Stavebník předává, zhotovitel přejímá (zápis ve stavebním deníku)
+- [ ] **[Připojení k distribuční soustavě elektřiny](../kroky/pripojka-elektro.md)** – obvykle 4 měs., poplatky 15 750 Kč – 24 640 Kč
+  - Mít připraveno: Smlouva o připojení; Předané staveniště
+  - [ ] Získat: **Přípojka elektřiny a elektroměr** – Distributor elektřiny (přípojka NN, osazení elektroměru); přívod do domu a rozvaděč zajišťuje stavebník
+  - [ ] Získat: **Revizní zprávy a protokoly o zkouškách** – Revizní technik s příslušným oprávněním (elektro, plyn, spalinová cesta), zhotovitel (tlakové zkoušky, vodotěsnost)
+- [ ] **[Připojení k plynárenské distribuční soustavě (volitelné)](../kroky/pripojka-plynu.md)** – *volitelné*, obvykle 2 měs.
+  - Mít připraveno: Smlouva o připojení; Předané staveniště
+  - [ ] Získat: **Plynovodní přípojka** – Distributor plynu (smlouva o připojení, osazení plynoměru); přípojku staví odborná firma na náklady stavebníka
+  - [ ] Získat: **Revizní zprávy a protokoly o zkouškách** – Revizní technik s příslušným oprávněním (elektro, plyn, spalinová cesta), zhotovitel (tlakové zkoušky, vodotěsnost)
+- [ ] **[Provedení přípojek vody a kanalizace, případně studny, jímky nebo ČOV](../kroky/pripojky-vody-a-kanalizace.md)** – obvykle 30 dnů
+  - Mít připraveno: Rozhodnutí o povolení záměru; Povolení k nakládání s vodami; Vyjádření vlastníků technické infrastruktury; Předané staveniště
+  - [ ] Získat: **Vodovodní přípojka nebo studna** – Provozovatel vodovodu (vodoměr); u studny vodoprávní úřad (povolení k odběru)
+  - [ ] Získat: **Kanalizační přípojka, jímka nebo domovní ČOV** – Provozovatel kanalizace (kontrola před zásypem); jímka nebo ČOV podle povolení vodoprávního úřadu a stavebního úřadu
+- [ ] **[Vytyčení prostorové polohy stavby](../kroky/vytyceni-stavby.md)** – obvykle 5 dnů
+  - Mít připraveno: Ověřená dokumentace pro povolení stavby; Dokumentace pro provádění stavby; Předané staveniště
+  - [ ] Získat: **Protokol o vytyčení stavby** – Geodet; dokumentaci o vytyčení musí ověřit autorizovaný zeměměřický inženýr (zajišťuje zhotovitel)
+- [ ] **[Provedení stavby (zemní práce, hrubá stavba, dokončovací práce)](../kroky/provedeni-stavby.md)** – obvykle 12 měs.
+  - Mít připraveno: Ověřená dokumentace pro povolení stavby; Dokumentace pro provádění stavby; Protokol o vytyčení stavby; Předané staveniště; Stavební deník; Smlouva o dílo; Stavbyvedoucí; Rozhodnutí o povolení záměru
+  - [ ] Získat: **Provedené konstrukce a rozvody** – Zhotovitel (stavbyvedoucí) – provádí a zapisuje do stavebního deníku
+  - [ ] Získat: **Prohlášení o vlastnostech výrobků** – Výrobce (prohlášení o vlastnostech výrobků, certifikáty), předává je zhotovitel
+  - [ ] Získat: **Seznam nepodstatných odchylek** – Zhotovitel a stavbyvedoucí vedou evidenci; stavebník předkládá; posoudí je stavební úřad až při kolaudaci
+  - [ ] Získat: **Doklady o předání odpadů** – Oprávněná osoba přebírající odpad a zeminu (smlouva a evidence); původce je stavebník (i nepodnikající)
+- [ ] **[Dokončení stavebních prací a převzetí díla](../kroky/dokonceni-stavby.md)** – obvykle 21 dnů
+  - Mít připraveno: Rozhodnutí o povolení záměru; Ověřená dokumentace pro povolení stavby; Dokumentace pro provádění stavby; Stavební deník
+  - [ ] Získat: **Dokončená stavba** – Zhotovitel dokončí a zapíše do stavebního deníku (u svépomoci stavebník)
+  - [ ] Získat: **Předávací protokol díla** – Zhotovitel a stavebník (smluvní dokument podle smlouvy o dílo)
+  - [ ] Získat: **Seznam nepodstatných odchylek** – Zhotovitel a stavbyvedoucí vedou evidenci; stavebník předkládá; posoudí je stavební úřad až při kolaudaci
+  - [ ] Získat: **Prohlášení o vlastnostech výrobků** – Výrobce (prohlášení o vlastnostech výrobků, certifikáty), předává je zhotovitel
+  - [ ] Získat: **Revizní zprávy a protokoly o zkouškách** – Revizní technik s příslušným oprávněním (elektro, plyn, spalinová cesta), zhotovitel (tlakové zkoušky, vodotěsnost)
+
+## 5. Dokončení a kolaudace
+
+- [ ] **[Revize, zkoušky a měření technických zařízení](../kroky/revize-a-zkousky.md)** – obvykle 21 dnů
+  - [ ] Získat: **Revizní zprávy a protokoly o zkouškách** – Revizní technik s příslušným oprávněním (elektro, plyn, spalinová cesta), zhotovitel (tlakové zkoušky, vodotěsnost)
+  - [ ] Získat: **Prohlášení o vlastnostech výrobků** – Výrobce (prohlášení o vlastnostech výrobků, certifikáty), předává je zhotovitel
+- [ ] **[Povolení předčasného užívání (volitelné)](../kroky/predcasne-uzivani.md)** – *volitelné*, obvykle 30 dnů
+  - Mít připraveno: Revizní zprávy a protokoly o zkouškách
+  - [ ] Získat: **Povolení předčasného užívání** – Stavební úřad nebo autorizovaný inspektor (rozhodnutí prvním úkonem v řízení)
+- [ ] **[Stanoviska dotčených orgánů a splnění podmínek povolení](../kroky/stanoviska-a-souvisejici-povoleni.md)** – *volitelné*, obvykle 7 dnů
+  - Mít připraveno: Rozhodnutí o povolení záměru; Revizní zprávy a protokoly o zkouškách; Přípojka elektřiny a elektroměr; Plynovodní přípojka; Smlouva o připojení
+  - [ ] Získat: **Doklady o splnění podmínek povolení** – Distributoři a provozovatelé sítí, obec, příslušné úřady (podle podmínek povolení)
+- [ ] **[Zásobování vodou a odpadní vody – dokončení a doklady](../kroky/voda-a-odpadni-vody.md)** – obvykle 21 dnů
+  - Mít připraveno: Volba varianty vody a odpadních vod; Dokumentace pro povolení stavby; Vodovodní přípojka nebo studna; Kanalizační přípojka, jímka nebo domovní ČOV; Rozhodnutí o povolení záměru; Povolení k nakládání s vodami
+  - [ ] Získat: **Vyhodnocení zkušebního provozu** – Stavební úřad nebo autorizovaný inspektor povolí či nařídí; vyhodnocení zpracovává stavebník, zhotovitel nebo odborná osoba
+  - [ ] Získat: **Revizní zprávy a protokoly o zkouškách** – Revizní technik s příslušným oprávněním (elektro, plyn, spalinová cesta), zhotovitel (tlakové zkoušky, vodotěsnost)
+  - [ ] Získat: **Kolaudační rozhodnutí** – Stavební úřad (od 1. 1. 2028 územní pracoviště úřadu rozvoje území kraje) nebo autorizovaný inspektor
+- [ ] **[Zaměření stavby, geometrický plán a údaje do DTM](../kroky/zamereni-a-geometricky-plan.md)** – obvykle 30 dnů
+  - Mít připraveno: Dokončená stavba; Rozhodnutí o povolení záměru; Ověřená dokumentace pro povolení stavby
+  - [ ] Získat: **Geometrický plán pro vyznačení budovy** – Autorizovaný zeměměřický inženýr vyhotoví, katastrální úřad potvrdí
+  - [ ] Získat: **Identifikátor záznamu v digitální technické mapě** – Editor DTM kraje (vlastník nebo provozovatel sítě; u budovy stavebník podle § 4b odst. 9 zák. 200/1994 Sb.)
+  - [ ] Získat: **Definiční bod a adresní místo** – Stavební úřad zapisuje údaje o stavbě do RÚIAN, adresní místo zapisuje obec; polohu určuje geodet
+  - [ ] Získat: **Dokumentace skutečného provedení** – Projektant a zhotovitel (vyznačení odchylek), zaměření dokončené stavby autorizovaný zeměměřický inženýr; stavebník předkládá
+- [ ] **[Dokumentace skutečného provedení / vyznačení odchylek](../kroky/dokumentace-skutecneho-provedeni.md)** – obvykle 7 dnů
+  - Mít připraveno: Ověřená dokumentace pro povolení stavby; Dokumentace pro provádění stavby; Seznam nepodstatných odchylek
+  - [ ] Získat: **Dokumentace skutečného provedení** – Projektant a zhotovitel (vyznačení odchylek), zaměření dokončené stavby autorizovaný zeměměřický inženýr; stavebník předkládá
+  - [ ] Získat: **Ověřená dokumentace pro povolení stavby** – Stavební úřad (oznámení o ověření dokumentace po právní moci povolení, uložení v EED)
+  - [ ] Získat: **Dokumentace pro provádění stavby** – Projektant (vodítko příloha č. 9 vyhl. 131/2024 Sb.)
+- [ ] **[Průkaz energetické náročnosti budovy (PENB)](../kroky/penb.md)** – obvykle 7 dnů
+  - Mít připraveno: Dokončená stavba; Dokumentace pro provádění stavby; Projektový PENB; Seznam nepodstatných odchylek; Dokumentace skutečného provedení
+  - [ ] Získat: **PENB podle skutečného provedení** – Energetický specialista s oprávněním MPO (od 1. 1. 2027 Ministerstvo hospodářství)
+- [ ] **[Kolaudace u autorizovaného inspektora (alternativa)](../kroky/kolaudace-autorizovanym-inspektorem.md)** – *volitelné*, obvykle 30 dnů
+  - Mít připraveno: Dokumentace skutečného provedení; Geometrický plán pro vyznačení budovy; PENB podle skutečného provedení; Závazná stanoviska dotčených orgánů; Smlouva s autorizovaným inspektorem
+  - [ ] Získat: **Kolaudační rozhodnutí** – Stavební úřad (od 1. 1. 2028 územní pracoviště úřadu rozvoje území kraje) nebo autorizovaný inspektor
+- [ ] **[Podání žádosti o kolaudační rozhodnutí](../kroky/zadost-o-kolaudaci.md)** – obvykle 3 dny, poplatky 1 000 Kč – 2 000 Kč
+  - Mít připraveno: Seznam nepodstatných odchylek; Dokumentace skutečného provedení; Definiční bod a adresní místo; Geometrický plán pro vyznačení budovy; Revizní zprávy a protokoly o zkouškách; Vyhodnocení zkušebního provozu; Identifikátor záznamu v digitální technické mapě; PENB podle skutečného provedení; Odborný posudek autorizovaného inspektora
+  - [ ] Získat: **Žádost o kolaudační rozhodnutí** – Stavebník nebo vlastník stavby (podává stavebnímu úřadu nebo od 1. 12. 2026 autorizovanému inspektorovi)
+- [ ] **[Závěrečná kontrolní prohlídka](../kroky/zaverecna-kontrolni-prohlidka.md)** – obvykle 15 dnů
+  - Mít připraveno: Žádost o kolaudační rozhodnutí; Dokončená stavba; Odborný posudek autorizovaného inspektora
+  - [ ] Výsledek: Provedená prohlídka – datum a výsledek se uvádějí ve výroku kolaudačního rozhodnutí (§ 235 odst. 2 písm. e)
+- [ ] **[Vydání kolaudačního rozhodnutí](../kroky/kolaudacni-rozhodnuti.md)** – obvykle 15 dnů
+  - Mít připraveno: Výsledek ověření územního plánu
+  - [ ] Získat: **Kolaudační rozhodnutí** – Stavební úřad (od 1. 1. 2028 územní pracoviště úřadu rozvoje území kraje) nebo autorizovaný inspektor
+  - [ ] Získat: **Číslo popisné** – Obecní úřad přidělí na výzvu stavebního úřadu nebo autorizovaného inspektora (§ 31a zák. 128/2000 Sb., § 246 SZ)
+- [ ] **[Zápis budovy do katastru a navazující povinnosti](../kroky/zapis-do-katastru.md)** – obvykle 30 dnů, poplatky 0 Kč – 2 000 Kč
+  - Mít připraveno: Kolaudační rozhodnutí; Geometrický plán pro vyznačení budovy; Číslo popisné
+  - [ ] Získat: **Budova zapsaná v katastru nemovitostí** – Katastrální úřad (zápis jiných údajů na ohlášení vlastníka, § 28–32 zák. 256/2013 Sb.)
+- [ ] **[Zkušební provoz (jen je-li nařízen nebo potřeba)](../kroky/zkusebni-provoz.md)** – *volitelné*, obvykle 6 měs.
+  - Mít připraveno: Dokončená stavba; Rozhodnutí o povolení záměru
+  - [ ] Získat: **Vyhodnocení zkušebního provozu** – Stavební úřad nebo autorizovaný inspektor povolí či nařídí; vyhodnocení zpracovává stavebník, zhotovitel nebo odborná osoba
