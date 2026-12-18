@@ -3,50 +3,86 @@ id: revize-a-zkousky
 nazev: Revize, zkoušky a měření technických zařízení
 faze: dokonceni
 popis: >
-  Před užíváním se musí provést a vyhodnotit zkoušky a měření podle jiných předpisů.
-  Stavební zákon je nevyjmenovává, ale ke kolaudaci se dokládá jejich vyhodnocení
-  (§ 232 odst. 2 písm. e). U rodinného domu jde typicky o výchozí revize vyhrazených
-  zařízení (elektro, plyn), revizi spalinové cesty a tlakové/těsnostní zkoušky rozvodů.
-  Které doklady konkrétně jsou potřeba, záleží na skutečně instalovaném vybavení.
+  Ke kolaudaci se dokládá „vyhodnocení zkoušek a měření stanovených jinými právními předpisy“
+  (§ 232 odst. 2 písm. e SZ); jejich provedení a vyhodnocení zajišťuje zhotovitel (§ 163 odst. 1 písm. f).
+  U rodinného domu jde zejména o výchozí revizi elektroinstalace (a hromosvodu), u plynu o zkoušku a výchozí
+  revizi plynového zařízení, o revizi spalinové cesty (komína) před uvedením do provozu a o doklady
+  k vodě, kanalizaci a požární bezpečnosti (hlásič kouře). Konkrétní sada záleží na instalovaných zařízeních.
 vstupy:
-  - Dokončené rozvody a instalovaná zařízení
-  - Projektová dokumentace profesí (elektro, ZTI, plyn, vytápění, PBŘ)
+  - Dokončené rozvody a instalovaná zařízení (elektro, plyn, spalinová cesta, voda, kanalizace)
+  - Projektová dokumentace profesí (elektro, ZTI, plyn, vytápění, PBŘ) a průvodní dokumentace výrobců
+  - Smlouvy se zhotoviteli / revizními techniky s příslušným oprávněním
 vystupy:
-  - Zpráva o výchozí revizi elektrické instalace (vč. hromosvodu, je-li)
-  - Zpráva o výchozí revizi plynového zařízení a tlaková zkouška plynovodu (je-li plyn)
+  - Zpráva o výchozí revizi vyhrazeného elektrického zařízení (vč. hromosvodu, je-li) – případně souhrnná zpráva
+  - Zpráva o zkoušce a výchozí revizi vyhrazeného plynového zařízení (je-li plyn)
   - Zpráva o revizi spalinové cesty před uvedením do provozu (je-li komín / kouřovod)
-  - Protokol o tlakové zkoušce vodovodu
-  - Protokol o zkoušce těsnosti kanalizace (vč. přípojky, jímky nebo domovní ČOV)
+  - Protokol o tlakové zkoušce vodovodu a o zkoušce těsnosti kanalizace / přípojek (podle projektu a ČSN – viz otevřené otázky)
   - Rozbor vody (je-li zdrojem vlastní studna)
-  - Doklady k požární bezpečnosti (hlásiče požáru, hasicí přístroj, prohlášení o vlastnostech výrobků z PBŘ)
+  - Doklady k požární bezpečnosti (autonomní hlásič kouře, prohlášení o vlastnostech výrobků, PBŘ je-li)
 zavisi_na:
   - dokonceni-stavby
 zdroje:
-  - nazev: Zákon č. 283/2021 Sb. – zkoušky a měření zajišťuje zhotovitel
+  - nazev: Zákon č. 283/2021 Sb. – povinnosti zhotovitele (zkoušky a měření)
     url: https://e-sbirka.gov.cz/sb/2021/283
-    paragraf: "§ 163"
+    paragraf: "§ 163 odst. 1 písm. f)"
   - nazev: Zákon č. 283/2021 Sb. – příloha žádosti o kolaudaci
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 232 odst. 2 písm. e)"
+  - nazev: Zákon č. 250/2021 Sb., o bezpečnosti práce v souvislosti s provozem vyhrazených technických zařízení
+    url: https://e-sbirka.gov.cz/sb/2021/250
+    paragraf: "§ 2 písm. a), c); § 20 odst. 1–3"
   - nazev: Nařízení vlády č. 190/2022 Sb., o vyhrazených technických elektrických zařízeních
     url: https://e-sbirka.gov.cz/sb/2022/190
-    paragraf: ""
+    paragraf: "§ 3, § 6 odst. 2–3, § 9, § 10"
   - nazev: Nařízení vlády č. 191/2022 Sb., o vyhrazených technických plynových zařízeních
     url: https://e-sbirka.gov.cz/sb/2022/191
-    paragraf: ""
+    paragraf: "§ 5, § 17, § 18, § 19 odst. 2"
   - nazev: Vyhláška č. 34/2016 Sb., o čištění, kontrole a revizi spalinové cesty
     url: https://e-sbirka.gov.cz/sb/2016/34
-    paragraf: ""
+    paragraf: "§ 3 odst. 1 písm. a), příl. 1, příl. 4"
+  - nazev: Vyhláška č. 23/2008 Sb., o technických podmínkách požární ochrany staveb
+    url: https://e-sbirka.gov.cz/sb/2008/23
+    paragraf: "§ 15 odst. 5, příl. 5"
   - nazev: HZS ČR – Přehled dokladů k závěrečné kontrolní prohlídce
     url: https://hzscr.gov.cz/soubor/prehled-dokladu-k-zaverecne-kontrolni-prohlidce-stavby-doc.aspx
     paragraf: ""
-  - nazev: České stavby – Kolaudace RD, převzetí stavby a doklady (1. 8. 2026)
-    url: https://www.ceskestavby.cz/clanky/kolaudace-rodinneho-domu-prevzeti-stavby-doklady-36539.html
-    paragraf: ""
+planovane_zmeny:
+  - popis: Novela 215/2026 Sb., čl. VI bod 2 přechodných ustanovení k zákonu o požární ochraně – vyhláška 23/2008 Sb. se použije do účinnosti nového nařízení vlády podle § 26a zákona 133/1985 Sb., nejpozději do 31. 12. 2028. Požadavek na autonomní hlásič v RD (§ 15 odst. 5) tak zatím platí.
+    ucinnost: "2028-12-31"
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
 stav: rozpracovano
 ---
 
-## Nejistoty
-- Normy pro zkoušky (ČSN 33 2000-6 elektro, ČSN EN 806-4 vodovod, ČSN EN 1610 / ČSN 75 6909 kanalizace) uvádím z obecné praxe, zatím neověřeno z primárního zdroje.
-- Povinnost autonomního hlásiče požáru v RD vychází z vyhlášky č. 23/2008 Sb.; ověřit, zda platí i vedle vyhlášky č. 146/2024 Sb. o požadavcích na výstavbu.
-- Domovní ČOV se vsakem/vypouštěním a studna jsou vodní díla – kolaudují se zvlášť u vodoprávního úřadu (viz krok voda-a-odpadni-vody).
+## Zákonný rámec
+- **SZ:** zhotovitel zajistí „provedení a vyhodnocení zkoušek a měření stanovených jinými právními předpisy“ (§ 163 odst. 1 písm. f)); žádost o kolaudaci obsahuje jejich vyhodnocení (§ 232 odst. 2 písm. e)), předkládá se nejpozději k závěrečné kontrolní prohlídce. SZ samotný zkoušky nevyjmenovává. Zkoušky provedené při stavbě patří také do stavebního deníku.
+
+## Elektro (zákon 250/2021 Sb., NV 190/2022 Sb.)
+- Elektrická instalace staveb je **vyhrazené technické elektrické zařízení** (NV 190/2022 § 3 odst. 1 písm. a)); hromosvod / ochrana před bleskem a přepětím rovněž (písm. b)). RD s běžnými prostředími spadá do **II. třídy** (§ 4 odst. 2); I. třída (osvědčení pověřené organizace – § 6 odst. 6) jen např. při prostředí s výbuchem, extrémními vlivy nebo > 200 osobách.
+- **Výchozí revize** je nutná před uvedením zařízení do provozu (§ 6 odst. 2 písm. c), d) NV; revize po dokončení montáže „vždy“). Montáž musí provést osoba s oprávněním (§ 5, příl. 3) a revizi vypracuje **revizní technik** s osvědčením (§ 9, příl. 5). Zpráva má náležitosti § 10 (identifikace, rozsah, naměřené hodnoty, závady, zhodnocení schopnosti provozu, doporučená lhůta další revize); při revizi po částech se vystaví **souhrnná zpráva o výchozí revizi** (§ 10 odst. 2).
+- Dodavatel montáže předá objednateli spolu se zařízením průvodní dokumentaci odpovídající skutečnému provedení a **zprávu o výchozí revizi** (§ 6 odst. 3 NV), pokud není sjednán jiný způsob zajištění revize.
+- **Kdo je povinen:** povinnosti „provozovatele“ (zákon § 20 odst. 1: provozovatel = právnická osoba nebo podnikající fyzická osoba) dopadají na podnikatele; soukromý majitel RD užívající dům k bydlení provozovatelem není, proto **pravidelné revize elektro v RD zákon nevyžaduje** (výklad textu zákona; periodické revize bývají požadovány smlouvou/pojišťovnou, ČSN). Výchozí revizi však musí zajistit podnikatel provádějící montáž (zákon § 20 odst. 2 písm. a), c)) a bez zprávy ji stavební úřad nepřijme jako „vyhodnocení zkoušek a měření“; distributor ji také požaduje k zahájení odběru (viz `pripojka-elektro`).
+- Normy (ČSN 33 2000-6, ČSN 33 1500, ČSN 62305) jsou technickým způsobem plnění; odkaz na ně nelze z primárního textu ověřit v tomto kroku.
+
+## Plyn (NV 191/2022 Sb.)
+- Odběrné plynové zařízení domu (rozvod plynu a spotřebiče spalující plyn) patří mezi vyhrazená plynová zařízení skupin F (rozvod) a G (spotřeba) (§ 5 odst. 1). Samostatně pracující hořáky do 10 kW jsou vyňaty (§ 5 odst. 2 písm. k)).
+- **Zkouška** po dokončení montáže (§ 17): zajistí ji právnická nebo podnikající fyzická osoba, která montáž prováděla; podle písemného technologického postupu zkoušky; platnost zkoušky 6 měsíců (§ 17 odst. 7). Rozvody do 0,05 bar a spotřebiče < 50 kW může samostatně zkoušet zkušební technik (§ 10 odst. 2 NV 191/2022; revizní technik obdobně § 8 odst. 2).
+- **Výchozí revize** před uvedením do provozu (§ 18): zajistí ji firma, která montáž provedla; zpráva je nedílnou součástí dodávky; zařízení nesmí být uvedeno do provozu, dokud nejsou odstraněny závady ze zprávy. Revizní technik při ní prověřuje mj. i to, že byly provedeny revize spalinových cest (§ 18 odst. 6 písm. i)).
+- **Provozní** kontroly (ročně) a revize (po 3 letech) se **nevztahují na zařízení v užívání uživatelů bytů a vlastníků RD** (§ 19 odst. 2) – u RD tedy jen výchozí zkouška a revize.
+- Tlaková zkouška „plynovodu“ je součástí zkoušky podle § 17; na síti před hlavním uzávěrem (přípojka) ji řeší distributor – viz `pripojka-plynu`.
+
+## Komín / spalinová cesta (vyhláška 34/2016 Sb.)
+- **Revize spalinové cesty se provádí před uvedením nové spalinové cesty do provozu** (§ 3 odst. 1 písm. a)); způsob revize v příloze 1 (shoda s dokumentací, identifikační štítek, prohlášení výrobce o stálosti vlastností, prohlídka, měření, na podezření zkouška těsnosti a funkčnosti), vzor zprávy příl. 4. Vyhláška je prováděcí předpis k zákonu 133/1985 Sb. (§ 44–47). Revizi dělá oprávněný revizní technik spalinových cest (kominík s odbornou způsobilostí).
+- Čištění a kontrolu v provozu (příl. 2, lhůty podle paliva a výkonu) po kolaudaci zajišťuje provozovatel.
+
+## Voda a kanalizace
+- **Tlaková zkouška vodovodu a zkouška těsnosti kanalizace** v primárních předpisech v rozsahu tohoto kroku **nejsou stanoveny jako zákonná povinnost s konkrétním postupem**; vyplývají z projektu, ČSN (ČSN EN 806-4, ČSN EN 1610, ČSN 75 6909) a smlouvy o dílo. Kolaudační úřad je typicky vyžaduje jako vyhodnocení zkoušek (§ 232 odst. 2 písm. e)). Otevřená otázka.
+- Přípojky vodovodu a kanalizace přejímá vlastník sítě (zkoušky, kontrola před zásypem) – krok `pripojky-vody-a-kanalizace`.
+- **Studna** (rozbor vody pro pitné účely) a **domovní ČOV / jímka / vsakování** jsou vodní díla – povolení a kolaudace u vodoprávního úřadu, viz `voda-a-odpadni-vody` a `povoleni-nakladani-s-vodami`.
+
+## Požární bezpečnost
+- **Rodinný dům musí být vybaven zařízením autonomní detekce a signalizace** (autonomní hlásič kouře ČSN EN 14604 nebo hlásič řady EN 54) umístěným v části vedoucí k východu z bytu; u bytů nad 150 m² / vícepodlažních další hlásič (vyhl. 23/2008 § 15 odst. 5, příl. 5). Vyhláška se podle čl. VI bodu 2 novely 215/2026 Sb. použije do účinnosti nového nařízení vlády, nejpozději do 31. 12. 2028.
+- Prohlášení o vlastnostech použitých výrobků (komín, požární ucpávky, dveře apod.) a případné požárně bezpečnostní řešení – viz `stanoviska-a-souvisejici-povoleni`.
+
+## Otevřené otázky
+- Tlaková zkouška vodovodu a těsnost kanalizace: není ověřeno, zda existuje závazný předpis s postupem (ověřit u vodoprávního úřadu a ve smlouvě s provozovatelem sítě). ČSN jsou jen odkazem.
+- Lhůty periodických revizí elektro (příl. 4 NV 190/2022 Sb.) pro RD neověřeny, protože se na nepodnikajícího vlastníka nevztahují (viz výše).
