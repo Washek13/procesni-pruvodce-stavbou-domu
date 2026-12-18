@@ -58,7 +58,7 @@ zdroje:
     paragraf: ""
   - nazev: Zákon č. 215/2026 Sb., novela stavebního zákona
     url: https://e-sbirka.gov.cz/sb/2026/215
-    paragraf: "čl. I body 351, 352, 366, 442; čl. XX"
+    paragraf: "čl. I body 351, 352, 355, 366, 370, 442; čl. XX"
 planovane_zmeny:
   - popis: "Novela č. 215/2026 Sb. (čl. I bod 351): dokumentaci jednoduchých staveb (s výjimkou staveb pro bydlení a rodinnou rekreaci a vodních děl) a pasport stavby může zpracovat i osoba se SŠ stavebního směru pro pozemní stavby a 5 lety praxe (dosud 3 roky). Pro RD se nic nemění, DPP smí zpracovat jen projektant."
     ucinnost: "2027-01-01"
@@ -123,8 +123,10 @@ stav: overeno
 5. **Odpovědnost za vady:** skryté vady projektové dokumentace lze vytknout nejpozději do 5 let
    od převzetí stavby (§ 2629 odst. 1 OZ). Kdo dodal stavební dokumentaci, ručí za vady stavby
    společně a nerozdílně se zhotovitelem, ledaže prokáže, že vadu nezpůsobila chyba v dokumentaci
-   (§ 2630 odst. 1 písm. b)). Projektant odpovídá za soulad dokumentace s právními předpisy
-   (§ 162 odst. 4 stavebního zákona).
+   (§ 2630 odst. 1 písm. b)). Projektant je povinen zpracovat projektovou dokumentaci v souladu
+   s právními předpisy (§ 162 odst. 2 písm. b) stavebního zákona); od 1. 1. 2027 zákon výslovně
+   stanoví, že za tento soulad odpovídá (§ 162 odst. 4 věta první ve znění novely 215/2026 Sb.,
+   čl. I bod 370).
 
 ## Varianty
 - **Typový projekt:** smlouva s prodejcem projektu (licence) a smlouva s místním autorizovaným

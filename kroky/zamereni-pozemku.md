@@ -40,12 +40,12 @@ zdroje:
     paragraf: "§ 155 písm. c); § 158 odst. 4"
   - nazev: Vyhláška č. 131/2024 Sb., o dokumentaci staveb - koordinační situační výkres (stávající výškopis a polohopis, výška ±0,00)
     url: https://e-sbirka.gov.cz/sb/2024/131
-    paragraf: "příloha č. 1, část C.3 písm. e), f), část A.1.1 písm. b)"
+    paragraf: "příloha č. 1, část C.3 písm. e), f); příloha č. 4, část A.1.1 písm. b)"
   - nazev: ČÚZK - geodetické referenční systémy S-JTSK a výškový systém Bpv
     url: https://www.cuzk.gov.cz/
     paragraf: ""
 planovane_zmeny:
-  - popis: "Zákon č. 215/2026 Sb. (čl. XXI) doplňuje do § 4b odst. 8 zákona č. 200/1994 Sb. větu, že podkladem pro zápis údajů o objektech a zařízeních dopravní a technické infrastruktury do digitální technické mapy kraje je dokumentace o zaměření dokončené stavby (týká se staveb dokončených po 1. 1. 2027 – čl. XXII). Pro zaměření pozemku před stavbou se nic nemění. Vyhl. 131/2024 se k 1. 1. 2027 zrušuje, ale do vydání nařízení vlády (nejdéle do 31. 12. 2027) se podle ní postupuje (čl. II bod 53)."
+  - popis: "Zákon č. 215/2026 Sb. (čl. XXI) doplňuje do § 4b odst. 8 zákona č. 200/1994 Sb. větu, že podkladem pro zápis údajů o objektech a zařízeních dopravní a technické infrastruktury do digitální technické mapy kraje je dokumentace o zaměření dokončené stavby (týká se staveb dokončených počínaje 1. 1. 2027 – čl. XXII). Pro zaměření pozemku před stavbou se nic nemění. Vyhl. 131/2024 se k 1. 1. 2027 zrušuje, ale do vydání nařízení vlády (nejdéle do 31. 12. 2027) se podle ní postupuje (čl. II bod 53)."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
 stav: overeno
@@ -64,7 +64,8 @@ stav: overeno
    1:1000 a technickou zprávu (§ 13a odst. 1 vyhl. 31/1995 Sb.). Dokumentace pro povolení pak vyžaduje koordinační situační
    výkres v měřítku nejvýše 1:200 se stávajícím výškopisem a polohopisem a výškou ±0,00 (vyhl. 131/2024, příloha č. 1, C.3).
 3. Souřadnice a výšky nechte vždy v systému **S-JTSK** a výškovém **Bpv** – jsou to závazné geodetické referenční systémy
-   (§ 2 odst. 1 NV 159/2023 Sb.); polohu stavby v dokumentaci uvádíte souřadnicemi X, Y v S-JTSK (vyhl. 131/2024, příloha č. 1, A.1.1).
+   (§ 2 odst. 1 NV 159/2023 Sb.). Orientační polohu stavby souřadnicemi X, Y v S-JTSK výslovně vyžaduje průvodní list dokumentace
+   pro soubor staveb (vyhl. 131/2024, příloha č. 4, A.1.1 písm. b)); příloha č. 1 pro samostatnou stavbu to v A.1.1 neuvádí.
 4. Pokud nejsou na místě mezníky nebo si nejste jisti hranicemi, objednejte **vytyčení hranic pozemku**. Vytyčení znamená přenesení
    hranice z katastru do terénu (dokumentace o vytyčení hranice pozemku je činnost ve veřejném zájmu – § 4 odst. 1 písm. c) a ověřuje ji
    AZI s autorizací pro katastr nemovitostí – § 16f odst. 1 písm. a)); není to totéž co zaměření. Pokud se hranice v katastru liší od
