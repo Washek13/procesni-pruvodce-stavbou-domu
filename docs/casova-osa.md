@@ -11,9 +11,9 @@
 
 | Scénář | Dní | Měsíců |
 |---|---:|---:|
-| optimistický | 448 | 14,7 |
-| obvyklý | 1088 | 35,8 |
-| pesimistický | 2501 | 82,3 |
+| optimistický | 449 | 14,8 |
+| obvyklý | 1091 | 35,9 |
+| pesimistický | 2509 | 82,5 |
 
 Volitelné kroky (např. změna povolení, plynová přípojka, zkušební provoz) nejsou v základním odhadu započteny.
 Scénáře počítají s tím, že kroky bez vzájemné závislosti běží souběžně.
@@ -39,34 +39,33 @@ Kroky, jejichž zdržení posune dokončení celé stavby.
 |---:|---|---|---:|---:|---:|
 | 1 | [Ujasnění záměru, požadavků a rozpočtu](../kroky/zamer-a-pozadavky.md) | 1. Pozemek | 30 | 0,0 | 1,0 |
 | 2 | [Vyhledání a předvýběr pozemku](../kroky/vyhledani-pozemku.md) | 1. Pozemek | 120 | 1,0 | 4,9 |
-| 3 | [Ověření přístupu a dostupnosti sítí](../kroky/overeni-siti-a-pristupu.md) | 1. Pozemek | 21 | 4,9 | 5,6 |
-| 4 | [Kupní smlouva a úschova kupní ceny](../kroky/kupni-smlouva.md) | 1. Pozemek | 21 | 5,6 | 6,3 |
-| 5 | [Vklad do katastru – nabytí vlastnictví pozemku](../kroky/koupe-pozemku.md) | 1. Pozemek | 30 | 6,3 | 7,3 |
-| 6 | [Stavební záměr a zadání pro projektanta](../kroky/zamer-a-zadani.md) | 2. Příprava a projekt | 21 | 7,3 | 8,0 |
-| 7 | [Výběr projektanta a smlouva o projektových službách](../kroky/vyber-projektanta.md) | 2. Příprava a projekt | 30 | 8,0 | 9,0 |
-| 8 | [Architektonická studie domu](../kroky/architektonicka-studie.md) | 2. Příprava a projekt | 45 | 9,0 | 10,5 |
-| 9 | [Vyjádření vlastníků a správců technické infrastruktury](../kroky/vyjadreni-spravcu-siti.md) | 2. Příprava a projekt | 30 | 10,5 | 11,4 |
-| 10 | [Dokumentace pro povolení stavby (DPP)](../kroky/dokumentace-pro-povoleni-stavby.md) | 2. Příprava a projekt | 75 | 11,4 | 13,9 |
-| 11 | [Dokumentace pro provádění stavby (DPS)](../kroky/provadeci-dokumentace.md) | 2. Příprava a projekt | 60 | 13,9 | 15,9 |
-| 12 | [Výběr zhotovitele a způsobu realizace stavby](../kroky/vyber-zhotovitele.md) | 2. Příprava a projekt | 60 | 15,9 | 17,9 |
-| 13 | [Smlouva o dílo se zhotovitelem stavby](../kroky/smlouva-o-dilo.md) | 2. Příprava a projekt | 21 | 17,9 | 18,6 |
-| 14 | [Stavbyvedoucí, dozory a BOZP před nástupem na stavbu](../kroky/stavbyvedouci-a-dozor.md) | 4. Realizace | 14 | 18,6 | 19,0 |
-| 15 | [Oznámení zahájení stavby a štítek na staveništi](../kroky/oznameni-zahajeni-stavby.md) | 4. Realizace | 3 | 19,0 | 19,1 |
-| 16 | [Založení a vedení stavebního deníku](../kroky/stavebni-denik.md) | 4. Realizace | 1 | 19,1 | 19,1 |
-| 17 | [Předání a zařízení staveniště](../kroky/zarizeni-staveniste.md) | 4. Realizace | 10 | 19,1 | 19,5 |
-| 18 | [Vytyčení prostorové polohy stavby](../kroky/vytyceni-stavby.md) | 4. Realizace | 5 | 19,5 | 19,6 |
-| 19 | [Provedení stavby (zemní práce, hrubá stavba, dokončovací práce)](../kroky/provedeni-stavby.md) | 4. Realizace | 365 | 19,6 | 31,6 |
-| 20 | [Dokončení stavebních prací a převzetí díla](../kroky/dokonceni-stavby.md) | 4. Realizace | 21 | 31,6 | 32,3 |
-| 21 | [Revize, zkoušky a měření technických zařízení](../kroky/revize-a-zkousky.md) | 5. Dokončení a kolaudace | 21 | 32,3 | 33,0 |
-| 22 | [Zásobování vodou a odpadní vody – dokončení a doklady](../kroky/voda-a-odpadni-vody.md) | 5. Dokončení a kolaudace | 21 | 33,0 | 33,7 |
-| 23 | [Podání žádosti o kolaudační rozhodnutí](../kroky/zadost-o-kolaudaci.md) | 5. Dokončení a kolaudace | 3 | 33,7 | 33,8 |
-| 24 | [Závěrečná kontrolní prohlídka](../kroky/zaverecna-kontrolni-prohlidka.md) | 5. Dokončení a kolaudace | 15 | 33,8 | 34,3 |
-| 25 | [Vydání kolaudačního rozhodnutí](../kroky/kolaudacni-rozhodnuti.md) | 5. Dokončení a kolaudace | 15 | 34,3 | 34,8 |
-| 26 | [Zápis budovy do katastru a navazující povinnosti](../kroky/zapis-do-katastru.md) | 5. Dokončení a kolaudace | 30 | 34,8 | 35,8 |
+| 3 | [Prověření katastru a právních vad pozemku](../kroky/overeni-katastru.md) | 1. Pozemek | 3 | 4,9 | 5,0 |
+| 4 | [Ověření přístupu a dostupnosti sítí](../kroky/overeni-siti-a-pristupu.md) | 1. Pozemek | 21 | 5,0 | 5,7 |
+| 5 | [Kupní smlouva a úschova kupní ceny](../kroky/kupni-smlouva.md) | 1. Pozemek | 21 | 5,7 | 6,4 |
+| 6 | [Vklad do katastru – nabytí vlastnictví pozemku](../kroky/koupe-pozemku.md) | 1. Pozemek | 30 | 6,4 | 7,4 |
+| 7 | [Stavební záměr a zadání pro projektanta](../kroky/zamer-a-zadani.md) | 2. Příprava a projekt | 21 | 7,4 | 8,1 |
+| 8 | [Výběr projektanta a smlouva o projektových službách](../kroky/vyber-projektanta.md) | 2. Příprava a projekt | 30 | 8,1 | 9,1 |
+| 9 | [Architektonická studie domu](../kroky/architektonicka-studie.md) | 2. Příprava a projekt | 45 | 9,1 | 10,6 |
+| 10 | [Vyjádření vlastníků a správců technické infrastruktury](../kroky/vyjadreni-spravcu-siti.md) | 2. Příprava a projekt | 30 | 10,6 | 11,5 |
+| 11 | [Dokumentace pro povolení stavby (DPP)](../kroky/dokumentace-pro-povoleni-stavby.md) | 2. Příprava a projekt | 75 | 11,5 | 14,0 |
+| 12 | [Dokumentace pro provádění stavby (DPS)](../kroky/provadeci-dokumentace.md) | 2. Příprava a projekt | 60 | 14,0 | 16,0 |
+| 13 | [Výběr zhotovitele a způsobu realizace stavby](../kroky/vyber-zhotovitele.md) | 2. Příprava a projekt | 60 | 16,0 | 18,0 |
+| 14 | [Smlouva o dílo se zhotovitelem stavby](../kroky/smlouva-o-dilo.md) | 2. Příprava a projekt | 21 | 18,0 | 18,7 |
+| 15 | [Stavbyvedoucí, dozory a BOZP před nástupem na stavbu](../kroky/stavbyvedouci-a-dozor.md) | 4. Realizace | 14 | 18,7 | 19,1 |
+| 16 | [Oznámení zahájení stavby a štítek na staveništi](../kroky/oznameni-zahajeni-stavby.md) | 4. Realizace | 3 | 19,1 | 19,2 |
+| 17 | [Založení a vedení stavebního deníku](../kroky/stavebni-denik.md) | 4. Realizace | 1 | 19,2 | 19,2 |
+| 18 | [Předání a zařízení staveniště](../kroky/zarizeni-staveniste.md) | 4. Realizace | 10 | 19,2 | 19,6 |
+| 19 | [Vytyčení prostorové polohy stavby](../kroky/vytyceni-stavby.md) | 4. Realizace | 5 | 19,6 | 19,7 |
+| 20 | [Provedení stavby (zemní práce, hrubá stavba, dokončovací práce)](../kroky/provedeni-stavby.md) | 4. Realizace | 365 | 19,7 | 31,7 |
+| 21 | [Dokončení stavebních prací a převzetí díla](../kroky/dokonceni-stavby.md) | 4. Realizace | 21 | 31,7 | 32,4 |
+| 22 | [Revize, zkoušky a měření technických zařízení](../kroky/revize-a-zkousky.md) | 5. Dokončení a kolaudace | 21 | 32,4 | 33,1 |
+| 23 | [Zásobování vodou a odpadní vody – dokončení a doklady](../kroky/voda-a-odpadni-vody.md) | 5. Dokončení a kolaudace | 21 | 33,1 | 33,8 |
+| 24 | [Podání žádosti o kolaudační rozhodnutí](../kroky/zadost-o-kolaudaci.md) | 5. Dokončení a kolaudace | 3 | 33,8 | 33,9 |
+| 25 | [Závěrečná kontrolní prohlídka](../kroky/zaverecna-kontrolni-prohlidka.md) | 5. Dokončení a kolaudace | 15 | 33,9 | 34,4 |
+| 26 | [Vydání kolaudačního rozhodnutí](../kroky/kolaudacni-rozhodnuti.md) | 5. Dokončení a kolaudace | 15 | 34,4 | 34,9 |
+| 27 | [Zápis budovy do katastru a navazující povinnosti](../kroky/zapis-do-katastru.md) | 5. Dokončení a kolaudace | 30 | 34,9 | 35,9 |
 
-V optimistickým scénáři vede kritická cesta jinudy: Ujasnění záměru, požadavků a rozpočtu → Vyhledání a předvýběr pozemku → Ověření přístupu a dostupnosti sítí → Kupní smlouva a úschova kupní ceny → Vklad do katastru – nabytí vlastnictví pozemku → Stavební záměr a zadání pro projektanta → Výběr projektanta a smlouva o projektových službách → Architektonická studie domu → Vyjádření vlastníků a správců technické infrastruktury → Dokumentace pro povolení stavby (DPP) → Dokumentace pro provádění stavby (DPS) → Výběr zhotovitele a způsobu realizace stavby → Smlouva o dílo se zhotovitelem stavby → Stavbyvedoucí, dozory a BOZP před nástupem na stavbu → Oznámení zahájení stavby a štítek na staveništi → Založení a vedení stavebního deníku → Předání a zařízení staveniště → Vytyčení prostorové polohy stavby → Provedení stavby (zemní práce, hrubá stavba, dokončovací práce) → Dokončení stavebních prací a převzetí díla → Zaměření stavby, geometrický plán a údaje do DTM → Dokumentace skutečného provedení / vyznačení odchylek → Podání žádosti o kolaudační rozhodnutí → Závěrečná kontrolní prohlídka → Vydání kolaudačního rozhodnutí → Zápis budovy do katastru a navazující povinnosti.
-
-V pesimistickým scénáři vede kritická cesta jinudy: Ujasnění záměru, požadavků a rozpočtu → Vyhledání a předvýběr pozemku → Ověření územního plánu a regulací → Orientační prověrka rizik a omezení pozemku → Kupní smlouva a úschova kupní ceny → Vklad do katastru – nabytí vlastnictví pozemku → Stavební záměr a zadání pro projektanta → Výběr projektanta a smlouva o projektových službách → Architektonická studie domu → Vyjádření vlastníků a správců technické infrastruktury → Dokumentace pro povolení stavby (DPP) → Dokumentace pro provádění stavby (DPS) → Výběr zhotovitele a způsobu realizace stavby → Smlouva o dílo se zhotovitelem stavby → Stavbyvedoucí, dozory a BOZP před nástupem na stavbu → Oznámení zahájení stavby a štítek na staveništi → Založení a vedení stavebního deníku → Předání a zařízení staveniště → Vytyčení prostorové polohy stavby → Provedení stavby (zemní práce, hrubá stavba, dokončovací práce) → Dokončení stavebních prací a převzetí díla → Revize, zkoušky a měření technických zařízení → Zásobování vodou a odpadní vody – dokončení a doklady → Podání žádosti o kolaudační rozhodnutí → Závěrečná kontrolní prohlídka → Vydání kolaudačního rozhodnutí → Zápis budovy do katastru a navazující povinnosti.
+V optimistickým scénáři vede kritická cesta jinudy: Ujasnění záměru, požadavků a rozpočtu → Vyhledání a předvýběr pozemku → Prověření katastru a právních vad pozemku → Ověření přístupu a dostupnosti sítí → Kupní smlouva a úschova kupní ceny → Vklad do katastru – nabytí vlastnictví pozemku → Stavební záměr a zadání pro projektanta → Výběr projektanta a smlouva o projektových službách → Architektonická studie domu → Vyjádření vlastníků a správců technické infrastruktury → Dokumentace pro povolení stavby (DPP) → Dokumentace pro provádění stavby (DPS) → Výběr zhotovitele a způsobu realizace stavby → Smlouva o dílo se zhotovitelem stavby → Stavbyvedoucí, dozory a BOZP před nástupem na stavbu → Oznámení zahájení stavby a štítek na staveništi → Založení a vedení stavebního deníku → Předání a zařízení staveniště → Vytyčení prostorové polohy stavby → Provedení stavby (zemní práce, hrubá stavba, dokončovací práce) → Dokončení stavebních prací a převzetí díla → Zaměření stavby, geometrický plán a údaje do DTM → Dokumentace skutečného provedení / vyznačení odchylek → Podání žádosti o kolaudační rozhodnutí → Závěrečná kontrolní prohlídka → Vydání kolaudačního rozhodnutí → Zápis budovy do katastru a navazující povinnosti.
 
 ## Ganttův diagram (obvyklý scénář)
 
@@ -80,52 +79,52 @@ gantt
   section 1. Pozemek
   Ujasnění záměru, požadavků a rozpočtu :crit, zamer_a_pozadavky, 2027-01-01, 30d
   Vyhledání a předvýběr pozemku :crit, vyhledani_pozemku, 2027-01-31, 120d
-  Prověření katastru a právních vad pozemku :overeni_katastru, 2027-05-31, 3d
-  Ověření přístupu a dostupnosti sítí :crit, overeni_siti_a_pristupu, 2027-05-31, 21d
+  Prověření katastru a právních vad pozemku :crit, overeni_katastru, 2027-05-31, 3d
   Ověření územního plánu a regulací :overeni_uzemniho_planu, 2027-05-31, 7d
+  Ověření přístupu a dostupnosti sítí :crit, overeni_siti_a_pristupu, 2027-06-03, 21d
   Orientační prověrka rizik a omezení pozemku :proverka_rizik_pozemku, 2027-06-07, 7d
-  Kupní smlouva a úschova kupní ceny :crit, kupni_smlouva, 2027-06-21, 21d
-  Vklad do katastru – nabytí vlastnictví pozemku :crit, koupe_pozemku, 2027-07-12, 30d
+  Kupní smlouva a úschova kupní ceny :crit, kupni_smlouva, 2027-06-24, 21d
+  Vklad do katastru – nabytí vlastnictví pozemku :crit, koupe_pozemku, 2027-07-15, 30d
   section 2. Příprava a projekt
-  Inženýrskogeologický průzkum a radonový index pozemku :geologicky_a_radonovy_pruzkum, 2027-08-11, 21d
-  Stavební záměr a zadání pro projektanta :crit, zamer_a_zadani, 2027-08-11, 21d
-  Zaměření pozemku (polohopis, výškopis, hranice) :zamereni_pozemku, 2027-08-11, 21d
-  Výběr projektanta a smlouva o projektových službách :crit, vyber_projektanta, 2027-09-01, 30d
-  Architektonická studie domu :crit, architektonicka_studie, 2027-10-01, 45d
-  Energetické hodnocení a PENB v projektu :energeticke_hodnoceni_v_projektu, 2027-11-15, 14d
-  Vyjádření vlastníků a správců technické infrastruktury :crit, vyjadreni_spravcu_siti, 2027-11-15, 30d
-  Dokumentace pro povolení stavby (DPP) :crit, dokumentace_pro_povoleni_stavby, 2027-12-15, 75d
-  Žádosti a smlouvy o připojení k sítím (elektřina, voda, kanalizace, plyn) :smlouvy_o_pripojeni, 2027-12-15, 45d
-  Dokumentace pro provádění stavby (DPS) :crit, provadeci_dokumentace, 2028-02-28, 60d
-  Rozpočet stavby :rozpocet_stavby, 2028-02-28, 21d
-  Financování stavby (hypotéka, stavební spoření, vlastní zdroje) :financovani_stavby, 2028-03-20, 45d
-  Výběr zhotovitele a způsobu realizace stavby :crit, vyber_zhotovitele, 2028-04-28, 60d
-  Smlouva o dílo se zhotovitelem stavby :crit, smlouva_o_dilo, 2028-06-27, 21d
+  Inženýrskogeologický průzkum a radonový index pozemku :geologicky_a_radonovy_pruzkum, 2027-08-14, 21d
+  Stavební záměr a zadání pro projektanta :crit, zamer_a_zadani, 2027-08-14, 21d
+  Zaměření pozemku (polohopis, výškopis, hranice) :zamereni_pozemku, 2027-08-14, 21d
+  Výběr projektanta a smlouva o projektových službách :crit, vyber_projektanta, 2027-09-04, 30d
+  Architektonická studie domu :crit, architektonicka_studie, 2027-10-04, 45d
+  Energetické hodnocení a PENB v projektu :energeticke_hodnoceni_v_projektu, 2027-11-18, 14d
+  Vyjádření vlastníků a správců technické infrastruktury :crit, vyjadreni_spravcu_siti, 2027-11-18, 30d
+  Dokumentace pro povolení stavby (DPP) :crit, dokumentace_pro_povoleni_stavby, 2027-12-18, 75d
+  Žádosti a smlouvy o připojení k sítím (elektřina, voda, kanalizace, plyn) :smlouvy_o_pripojeni, 2027-12-18, 45d
+  Dokumentace pro provádění stavby (DPS) :crit, provadeci_dokumentace, 2028-03-02, 60d
+  Rozpočet stavby :rozpocet_stavby, 2028-03-02, 21d
+  Financování stavby (hypotéka, stavební spoření, vlastní zdroje) :financovani_stavby, 2028-03-23, 45d
+  Výběr zhotovitele a způsobu realizace stavby :crit, vyber_zhotovitele, 2028-05-01, 60d
+  Smlouva o dílo se zhotovitelem stavby :crit, smlouva_o_dilo, 2028-06-30, 21d
   section 3. Povolení stavby
-  Závazná stanoviska a vyjádření dotčených orgánů :zavazna_stanoviska_dotcenych_organu, 2028-02-28, 45d
-  Podání žádosti o povolení stavby :zadost_o_povoleni_stavby, 2028-04-13, 3d
-  Řízení o povolení stavby (vyrozumění, námitky, posouzení) :povolovaci_rizeni, 2028-04-16, 30d
-  Rozhodnutí o povolení stavby a nabytí právní moci :povoleni_zameru, 2028-05-16, 20d
+  Závazná stanoviska a vyjádření dotčených orgánů :zavazna_stanoviska_dotcenych_organu, 2028-03-02, 45d
+  Podání žádosti o povolení stavby :zadost_o_povoleni_stavby, 2028-04-16, 3d
+  Řízení o povolení stavby (vyrozumění, námitky, posouzení) :povolovaci_rizeni, 2028-04-19, 30d
+  Rozhodnutí o povolení stavby a nabytí právní moci :povoleni_zameru, 2028-05-19, 20d
   section 4. Realizace
-  Stavbyvedoucí, dozory a BOZP před nástupem na stavbu :crit, stavbyvedouci_a_dozor, 2028-07-18, 14d
-  Oznámení zahájení stavby a štítek na staveništi :crit, oznameni_zahajeni_stavby, 2028-08-01, 3d
-  Založení a vedení stavebního deníku :crit, stavebni_denik, 2028-08-04, 1d
-  Předání a zařízení staveniště :crit, zarizeni_staveniste, 2028-08-05, 10d
-  Připojení k distribuční soustavě elektřiny :pripojka_elektro, 2028-08-15, 120d
-  Provedení přípojek vody a kanalizace, případně studny, jímky nebo ČOV :pripojky_vody_a_kanalizace, 2028-08-15, 30d
-  Vytyčení prostorové polohy stavby :crit, vytyceni_stavby, 2028-08-15, 5d
-  Provedení stavby (zemní práce, hrubá stavba, dokončovací práce) :crit, provedeni_stavby, 2028-08-20, 365d
-  Dokončení stavebních prací a převzetí díla :crit, dokonceni_stavby, 2029-08-20, 21d
+  Stavbyvedoucí, dozory a BOZP před nástupem na stavbu :crit, stavbyvedouci_a_dozor, 2028-07-21, 14d
+  Oznámení zahájení stavby a štítek na staveništi :crit, oznameni_zahajeni_stavby, 2028-08-04, 3d
+  Založení a vedení stavebního deníku :crit, stavebni_denik, 2028-08-07, 1d
+  Předání a zařízení staveniště :crit, zarizeni_staveniste, 2028-08-08, 10d
+  Připojení k distribuční soustavě elektřiny :pripojka_elektro, 2028-08-18, 120d
+  Provedení přípojek vody a kanalizace, případně studny, jímky nebo ČOV :pripojky_vody_a_kanalizace, 2028-08-18, 30d
+  Vytyčení prostorové polohy stavby :crit, vytyceni_stavby, 2028-08-18, 5d
+  Provedení stavby (zemní práce, hrubá stavba, dokončovací práce) :crit, provedeni_stavby, 2028-08-23, 365d
+  Dokončení stavebních prací a převzetí díla :crit, dokonceni_stavby, 2029-08-23, 21d
   section 5. Dokončení a kolaudace
-  Průkaz energetické náročnosti budovy (PENB) :penb, 2029-09-10, 7d
-  Revize, zkoušky a měření technických zařízení :crit, revize_a_zkousky, 2029-09-10, 21d
-  Zaměření stavby, geometrický plán a údaje do DTM :zamereni_a_geometricky_plan, 2029-09-10, 30d
-  Zásobování vodou a odpadní vody – dokončení a doklady :crit, voda_a_odpadni_vody, 2029-10-01, 21d
-  Dokumentace skutečného provedení / vyznačení odchylek :dokumentace_skutecneho_provedeni, 2029-10-10, 7d
-  Podání žádosti o kolaudační rozhodnutí :crit, zadost_o_kolaudaci, 2029-10-22, 3d
-  Závěrečná kontrolní prohlídka :crit, zaverecna_kontrolni_prohlidka, 2029-10-25, 15d
-  Vydání kolaudačního rozhodnutí :crit, kolaudacni_rozhodnuti, 2029-11-09, 15d
-  Zápis budovy do katastru a navazující povinnosti :crit, zapis_do_katastru, 2029-11-24, 30d
+  Průkaz energetické náročnosti budovy (PENB) :penb, 2029-09-13, 7d
+  Revize, zkoušky a měření technických zařízení :crit, revize_a_zkousky, 2029-09-13, 21d
+  Zaměření stavby, geometrický plán a údaje do DTM :zamereni_a_geometricky_plan, 2029-09-13, 30d
+  Zásobování vodou a odpadní vody – dokončení a doklady :crit, voda_a_odpadni_vody, 2029-10-04, 21d
+  Dokumentace skutečného provedení / vyznačení odchylek :dokumentace_skutecneho_provedeni, 2029-10-13, 7d
+  Podání žádosti o kolaudační rozhodnutí :crit, zadost_o_kolaudaci, 2029-10-25, 3d
+  Závěrečná kontrolní prohlídka :crit, zaverecna_kontrolni_prohlidka, 2029-10-28, 15d
+  Vydání kolaudačního rozhodnutí :crit, kolaudacni_rozhodnuti, 2029-11-12, 15d
+  Zápis budovy do katastru a navazující povinnosti :crit, zapis_do_katastru, 2029-11-27, 30d
 ```
 
 ## Přehled kroků
@@ -135,9 +134,9 @@ gantt
 | [Ujasnění záměru, požadavků a rozpočtu](../kroky/zamer-a-pozadavky.md) | 1. Pozemek | 7–30–90 |  | – | kritická cesta, odhad čeká na vložení |
 | [Předschválení financování koupě](../kroky/financovani-koupe.md) | 1. Pozemek | 7–21–45 |  | 0 Kč – 0 Kč | volitelný, odhad čeká na vložení |
 | [Vyhledání a předvýběr pozemku](../kroky/vyhledani-pozemku.md) | 1. Pozemek | 14–120–365 |  | – | kritická cesta, odhad čeká na vložení |
-| [Prověření katastru a právních vad pozemku](../kroky/overeni-katastru.md) | 1. Pozemek | 1–3–14 |  | 0 Kč – 5 300 Kč | odhad čeká na vložení |
-| [Ověření přístupu a dostupnosti sítí](../kroky/overeni-siti-a-pristupu.md) | 1. Pozemek | 7–21–60 |  | 2 000 Kč – 15 000 Kč | kritická cesta, odhad čeká na vložení |
+| [Prověření katastru a právních vad pozemku](../kroky/overeni-katastru.md) | 1. Pozemek | 1–3–14 |  | 0 Kč – 5 300 Kč | kritická cesta, odhad čeká na vložení |
 | [Ověření územního plánu a regulací](../kroky/overeni-uzemniho-planu.md) | 1. Pozemek | 1–7–45 | Předběžná informace stavebního úřadu do 30 dnů (§ 174 stavebního zákona č. 283/2021 Sb.); od 2028 ji bude vydávat státní stavební správa (novela 215/2026 Sb.) | 0 Kč – 2 000 Kč | odhad čeká na vložení |
+| [Ověření přístupu a dostupnosti sítí](../kroky/overeni-siti-a-pristupu.md) | 1. Pozemek | 7–21–60 |  | 2 000 Kč – 15 000 Kč | kritická cesta, odhad čeká na vložení |
 | [Rezervační smlouva nebo smlouva o smlouvě budoucí (volitelné)](../kroky/rezervacni-smlouva.md) | 1. Pozemek | 1–5–14 |  | 13 000 Kč – 110 000 Kč | volitelný, odhad čeká na vložení |
 | [Úvěrová a zástavní smlouva (při financování úvěrem)](../kroky/uverova-a-zastavni-smlouva.md) | 1. Pozemek | 14–30–60 |  | 2 000 Kč – 13 900 Kč | volitelný, odhad čeká na vložení |
 | [Orientační prověrka rizik a omezení pozemku](../kroky/proverka-rizik-pozemku.md) | 1. Pozemek | 2–7–21 |  | 0 Kč – 308 000 Kč | odhad čeká na vložení |
