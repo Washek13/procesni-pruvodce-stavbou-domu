@@ -45,6 +45,12 @@ zdroje:
   - nazev: PREdistribuce – podniková norma MM 501 (elektroměrové rozvaděče)
     url: https://www.predistribuce.cz/cs/potrebuji-zaridit/spolupracujici-firmy/podnikove-normy/podnikove-normy/mereni/mm501/
     paragraf: ""
+  - nazev: EG.D – Nové připojení elektřiny (nízké napětí) – online žádost se zákresem do mapy, lhůty, výpis z revizní zprávy
+    url: https://www.egd.cz/nove-pripojeni-elektriny-nizke-napeti
+    paragraf: "Jak dlouho připojení trvá; Krok za krokem 1–7 (načteno 19. 12. 2026)"
+  - nazev: EG.D – Připojovací podmínky NN (umístění a zapojení měřicích souprav), platnost od 1. 1. 2026
+    url: https://www.egd.cz/predpisy-smlouvy-pro-elektrinu#pozadavky-na-odberna-mista
+    paragraf: "Aktuální požadavky na odběrná místa (seznam načten 19. 12. 2026, PDF z cloudu nedostupné)"
   - nazev: Zákon č. 283/2021 Sb. – elektrická přípojka NN zřizovaná distributorem jako drobná stavba
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "příloha č. 1 odst. 1 písm. a) bod 30; příloha č. 2 odst. 1 písm. g)"
@@ -90,7 +96,11 @@ stav: overeno
    - **ČEZ Distribuce**: online přes Distribuční portál (dip.cezdistribuce.cz); počet fází a hlavní jistič, druh
      odběru, spotřebiče, katastrální mapa se zákresem stavby.
    - **PREdistribuce**: formulář F2 se situací 1:500 nebo 1:1000, podání na zákaznickém centru PRE.
-   - **EG.D**: online formulář se zákresem do mapy (ověřeno jen sekundárně, web EG.D blokuje automatický přístup).
+   - **EG.D**: online formulář; situační plánek se zakreslí přímo do mapy ve formuláři. Potřeba: jistič a počet fází,
+     druh odběru, plánované spotřebiče a příkon. Návrh smlouvy do 15 pracovních dnů (e-mailem s el. podpisem nebo poštou),
+     podpis do 30 dnů, první část poplatku do 15 dnů; smlouva je zároveň daňovým dokladem. Elektrikář připraví rozvaděč
+     podle smlouvy a Připojovacích podmínek NN EG.D a vystaví výpis z revizní zprávy, který jde dodavateli nebo EG.D
+     online formulářem (ověřeno na egd.cz 19. 12. 2026).
 2. Distributor může do 15 dnů vyzvat k doplnění (§ 8 odst. 2) a návrh smlouvy o připojení na NN předloží do
    15 pracovních dnů od úplné žádosti (§ 8 odst. 4). Od předložení návrhu je příkon rezervován (§ 9 odst. 2).
    Návrh je třeba přijmout do 30 dnů, jinak rezervace zaniká (§ 9 odst. 3).
@@ -121,5 +131,6 @@ Staveništní odběr viz krok zarizeni-staveniste (krátkodobé připojení, § 
   přípojku do 50 m a písm. c) jen území mimo zastavitelné; kdo zřizuje přípojku nad 50 m v zastavitelném území, text
   výslovně neřeší. Ověřit výklad u distributora.
 - Zda se podíl na oprávněných nákladech fakturuje s DPH, žádný z přečtených primárních zdrojů neuvádí.
-- Postup EG.D (portál, podmínky pilíře, připojovací podmínky) ověřit ručně v prohlížeči; ČEZ a PRE ověřeny z jejich
-  dokumentů (18. 12. 2026), zákon a vyhláška v e-Sbírce.
+- Postup EG.D ověřen na egd.cz 19. 12. 2026; konkrétní požadavky EG.D na umístění rozvaděče (PDF Připojovací podmínky NN
+  od 1. 1. 2026) se z cloudu nepodařilo stáhnout. ČEZ a PRE ověřeny z jejich dokumentů (18. 12. 2026), zákon a vyhláška
+  v e-Sbírce.

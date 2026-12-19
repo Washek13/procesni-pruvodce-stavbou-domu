@@ -30,9 +30,15 @@ zdroje:
   - nazev: Vyhláška č. 16/2016 Sb., o podmínkách připojení k elektrizační soustavě
     url: https://e-sbirka.gov.cz/sb/2016/16
     paragraf: "§ 3, § 4, § 8 odst. 4, § 9 odst. 2–3, § 12, příloha č. 2"
-  - nazev: Vyhláška č. 62/2011 Sb., o podmínkách připojení k plynárenské soustavě
-    url: https://e-sbirka.gov.cz/sb/2011/62
-    paragraf: "§ 3, § 4 odst. 7, § 5 odst. 3, § 7 odst. 2 a 4, příloha č. 4"
+  - nazev: Vyhláška č. 488/2021 Sb., o podmínkách připojení k plynárenské soustavě (od 1. 1. 2022, zrušila vyhl. 62/2011 Sb.)
+    url: https://e-sbirka.gov.cz/sb/2021/488
+    paragraf: "§ 3 odst. 1, § 4 odst. 1 a 4, § 5 odst. 2, § 7 odst. 1 písm. b), odst. 4 a 5, § 10 odst. 1 a 7, § 16, příloha č. 5"
+  - nazev: EG.D – Nové připojení elektřiny (nízké napětí), postup a doby připojení
+    url: https://www.egd.cz/nove-pripojeni-elektriny-nizke-napeti
+    paragraf: "Jak dlouho připojení trvá; Krok za krokem 1–7 (načteno 19. 12. 2026)"
+  - nazev: GasNet – Připojení nového odběratele (domácnost)
+    url: https://www.gasnet.cz/pripojeni-k-plynu/nove-pripojeni/pripojeni-noveho-odberatele
+    paragraf: "Jak to probíhá; Jak dlouho to trvá (načteno 19. 12. 2026)"
   - nazev: Zákon č. 274/2001 Sb., o vodovodech a kanalizacích – přípojky, připojení a smlouvy
     url: https://e-sbirka.gov.cz/sb/2001/274
     paragraf: "§ 3 odst. 1, 2, 6 a 8, § 8 odst. 5–6, 16, 17, § 36 odst. 1"
@@ -80,15 +86,21 @@ stav: overeno
 5. Realizace přípojky a osazení elektroměrového rozvaděče proběhne ve fázi výstavby; poté smlouva o dodávce
    elektřiny s obchodníkem. Rezervace příkonu: nebyla-li do 48 měsíců od sjednaného termínu připojení uzavřena smlouva o
    distribuci (službě), rezervace zaniká (§ 10 odst. 1).
-6. Praxe distributorů (portály, interní lhůty, platnost žádosti) nebyla ověřena na webech distributorů – viz Nejistoty.
+6. Praxe EG.D (ověřeno na webu 19. 12. 2026): žádost online se zákresem situace do mapy, návrh smlouvy do 15 pracovních
+   dnů, podpis do 30 dnů, první část poplatku do 15 dnů; smlouva o připojení je zároveň daňovým dokladem. Celková doba
+   u zcela nového připojení 5–19 měsíců, u znovupřipojení 1,5–3 měsíce. Praxe ČEZ a PRE viz krok pripojka-elektro.
 
 ### Plyn (volitelné)
-Žádost o připojení odběrného plynového zařízení u provozovatele distribuční soustavy (GasNet, příp. PPD v Praze) podle
-přílohy č. 4 vyhl. 62/2011 (§ 4 odst. 7). Zákazník má právo na připojení při souhlasu vlastníka nemovitosti (§ 62 odst. 1
-písm. a) EZ). Návrh smlouvy předloží distributor **do 30 kalendářních dnů** od úplné žádosti (domácnost/maloodběratel;
-jinak 60 dnů), je závazný 12 měsíců a po tu dobu je rezervována kapacita (§ 5 odst. 3 a 7). **Podíl na oprávněných
-nákladech distribuce se u odběrného zařízení zákazníka neuplatňuje** (§ 7 odst. 2), ale oprávněné náklady nezahrnují
-zřízení plynovodní přípojky (§ 7 odst. 4) – tu a související poplatky stanoví distributor ve smlouvě/ceníku, ověřit.
+Žádost o připojení odběrného plynového zařízení u provozovatele distribuční soustavy (od 1. 1. 2027 GasNet v celé ČR
+kromě Prahy, kde je PPD; plynová Gas Distribution, dříve EG.D, se k 31. 12. 2026 sloučila s GasNet) s náležitostmi podle
+přílohy č. 5 vyhl. 488/2021 Sb. (§ 4 odst. 4; dřívější vyhl. 62/2011 Sb. je od 1. 1. 2022 zrušená, § 16). Zákazník má právo
+na připojení při souhlasu vlastníka nemovitosti (§ 62 odst. 1 písm. a) EZ). Neúplnou žádost distributor vrátí k doplnění
+do 12 dnů (§ 5 odst. 2). Návrh smlouvy předloží **do 30 dnů** od úplné žádosti (domácnost/maloodběratel; střední a velký
+odběr 60 dnů, § 7 odst. 1). Návrh je **závazný 60 dnů** od doručení a po tu dobu je kapacita vyhrazena (§ 7 odst. 4 a 5).
+**Podíl na oprávněných nákladech se u odběrného plynového zařízení neuplatňuje** (§ 10 odst. 1) a oprávněné náklady
+nezahrnují zřízení plynovodní přípojky (§ 10 odst. 7) – přípojku si stavebník projektuje a staví sám (postup GasNet viz
+krok pripojka-plynu). GasNet posílá návrh smlouvy e-mailem a potvrzuje se elektronicky; u nové přípojky uvádí celkovou
+dobu několik měsíců až 1 rok.
 Není-li plynofikace, řeší se jiný zdroj tepla.
 
 ### Voda a kanalizace
@@ -116,9 +128,8 @@ nejpozději do 31. 12. 2027, se postupuje podle nich (čl. II bod 53); dokumenta
 3 roky (čl. II bod 42). Smlouvu o připojení tedy uzavírejte podle časového plánu stavby, ne kvůli podání žádosti.
 
 ## Nejistoty
-- Praxe a portály ČEZ Distribuce, EG.D, PREdistribuce, GasNet a PPD (interní lhůty, platnost smlouvy o připojení,
-  konkrétní ceny plynové a vodovodní přípojky) nebyla ověřena – weby distributorů jsou z prostředí nedostupné; ověřit
-  přímo u distributora a u provozovatele vodovodu (poplatky za připojení se liší).
+- Postupy EG.D, GasNet a PPD ověřeny 19. 12. 2026 v prohlížeči. Konkrétní ceny plynové a vodovodní přípojky a poplatky
+  provozovatelů vodovodů se liší; ověřit přímo u distributora a provozovatele vodovodu.
 - Novela energetického zákona (223/2025 Sb., část sedmá, zrušená čl. LXXXIV bodem 3 novely 215/2026 Sb. až k 1. 1. 2028) –
   dopad na podmínky připojení běžného RD nezkoumán; vyhl. 16/2016 má stejné znění ke dni 18. 12. 2026 i 1. 1. 2027.
 - Stavební povolování samotných přípojek (zda jde o stavbu bez povolení/oznámení) nebylo v tomto kroku ověřeno.

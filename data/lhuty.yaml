@@ -203,18 +203,18 @@ lhuty:
     url: "https://e-sbirka.gov.cz/sb/2016/16"
 
   - co: "Žádost o připojení k plynu – výzva k doplnění a předložení návrhu smlouvy o připojení"
-    lhuta: "výzva k doplnění do 14 dnů; návrh smlouvy do 30 kalendářních dnů od úplné žádosti"
+    lhuta: "výzva k doplnění do 12 dnů; návrh smlouvy domácnosti do 30 dnů od úplné žádosti"
     kdo: "provozovatel distribuční soustavy"
     krok: pripojka-plynu
-    paragraf: "§ 5 odst. 2 a 3 vyhl. 62/2011 Sb."
-    url: "https://e-sbirka.gov.cz/sb/2011/62"
+    paragraf: "§ 5 odst. 2, § 7 odst. 1 písm. b) vyhl. 488/2021 Sb."
+    url: "https://e-sbirka.gov.cz/sb/2021/488"
 
   - co: "Závaznost návrhu smlouvy o připojení k plynu (kapacita vyhrazena)"
-    lhuta: "12 měsíců"
+    lhuta: "60 dnů od doručení návrhu"
     kdo: "žadatel (stavebník) – rozhodnout o přijetí; distributor drží kapacitu"
     krok: pripojka-plynu
-    paragraf: "§ 5 odst. 3 a 7 vyhl. 62/2011 Sb."
-    url: "https://e-sbirka.gov.cz/sb/2011/62"
+    paragraf: "§ 7 odst. 4 a 5 vyhl. 488/2021 Sb."
+    url: "https://e-sbirka.gov.cz/sb/2021/488"
     poznamka: "Totéž v kroku smlouvy-o-pripojeni."
 
   - co: "Zjištění skrytých vad projektové dokumentace – vytknutí vad"

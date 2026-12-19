@@ -140,7 +140,7 @@ pripojka-plynu:
     max: 180
     obvykle: 60
     poznamka: "Smlouva do 30 dnů od úplné žádosti, pak výstavba přípojky, tlaková zkouška, revize a osazení plynoměru; závisí na vzdálenosti plynovodu a vytížení firem."
-    zdroj: https://e-sbirka.gov.cz/sb/2011/62
+    zdroj: https://e-sbirka.gov.cz/sb/2021/488
     volitelne: true
   naklady:
     - polozka: "Plynovodní přípojka vč. výkopu a dokumentace"

@@ -37,6 +37,9 @@ zdroje:
   - nazev: ČEZ Distribuce – Připojovací podmínky NN (prozatímní rozvaděč, kap. 3.8)
     url: https://www.cezdistribuce.cz/file/edee/distribuce/ppnn/2026/pripojovaci_podminky_nn.pdf
     paragraf: "kap. 3.8"
+  - nazev: EG.D – Krátkodobé připojení (nízké napětí), např. staveništní přípojka
+    url: https://www.egd.cz/zadost/kratkodobe-pripojeni-nn
+    paragraf: "1. Co je to krátkodobé připojení; 3. Jak probíhá (načteno 19. 12. 2026)"
   - nazev: Zákon č. 13/1997 Sb., o pozemních komunikacích – zvláštní užívání
     url: https://e-sbirka.gov.cz/sb/1997/13
     paragraf: "§ 25 odst. 1 a 2"
@@ -91,8 +94,10 @@ stav: overeno
      pracovníkem a účtuje podle ceníku; prozatímní rozvaděč musí být do 3 m od místa připojení na kabelové síti
      (do 10 m u venkovního vedení) a přívod nesmí vést přes zásuvku (PPNN ČEZ kap. 3.8).
    - **Trvalé připojení napřed**: často se nejdřív postaví pilíř s elektroměrovým rozvaděčem a staveništní
-     rozvaděč se připojí na něj (viz pripojka-elektro). EG.D na svém webu doporučuje žádat nejdřív o trvalé
-     připojení (ověřeno jen sekundárně).
+     rozvaděč se připojí na něj (viz pripojka-elektro). EG.D krátkodobé připojení u stavby RD nabízí jen výjimečně
+     (trvalou přípojku nelze hned zřídit nebo je potřeba vyšší jistič) a jinak vždy doporučuje žádat nejdřív o trvalé
+     připojení. Krátkodobé připojení EG.D: příprava zpravidla 1,5–2,5 měsíce, nejvýše 12 měsíců, pak přechod na trvalé;
+     všechny náklady hradí zákazník; výrobnu krátkodobě připojit nelze (egd.cz, ověřeno 19. 12. 2026).
 4. Zvláštní užívání komunikace (skládka, kontejner, výkop přípojky v silnici) povoluje silniční správní úřad
    rozhodnutím na písemnou žádost, na dobu určitou, s předchozím souhlasem vlastníka komunikace a případně
    Policie ČR (§ 25 odst. 1 a 2 zák. 13/1997 Sb.). Zvláštním užíváním je podle § 25 odst. 6 písm. c) umístění
@@ -109,7 +114,7 @@ stav: overeno
 
 ## Otevřené otázky
 - Místní poplatek za užívání veřejného prostranství (zák. 565/1990 Sb.) a sazby obce neověřeny.
-- Podmínky krátkodobého připojení u EG.D a PREdistribuce neověřeny (weby EG.D blokují automatický přístup).
+- Podmínky krátkodobého připojení u PREdistribuce neověřeny (EG.D ověřeno 19. 12. 2026).
 - Zda výkop přípojky v silnici vyžaduje povolení zvláštního užívání: podle § 25 odst. 6 písm. c) bodu 3
   zák. 13/1997 Sb. jsou stavební práce zvláštním užíváním, jen nepodléhají-li povolení záměru; přípojky
   povolené spolu s RD tedy možná ne, zábor pro skládku a mechanizaci ano. Praxe silničních úřadů neověřena.
