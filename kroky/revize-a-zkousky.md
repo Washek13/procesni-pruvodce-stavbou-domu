@@ -43,9 +43,9 @@ zdroje:
   - nazev: Vyhláška č. 23/2008 Sb., o technických podmínkách požární ochrany staveb
     url: https://e-sbirka.gov.cz/sb/2008/23
     paragraf: "§ 15 odst. 5, příl. 5"
-  - nazev: HZS ČR – Přehled dokladů k závěrečné kontrolní prohlídce
-    url: https://hzscr.gov.cz/soubor/prehled-dokladu-k-zaverecne-kontrolni-prohlidce-stavby-doc.aspx
-    paragraf: ""
+  - nazev: HZS ČR – Elektronické podání podle stavebního zákona (dřívější vzor „Přehled dokladů k závěrečné kontrolní prohlídce“ po přestavbě webu HZS k 19. 12. 2026 není dostupný, původní odkaz vrací 404)
+    url: https://hzscr.gov.cz/elektronicke-podani-stavebni-zakon/
+    paragraf: "1. Formy příjmu podání (načteno 19. 12. 2026)"
   - nazev: "Vyhláška č. 146/2024 Sb., o požadavcích na výstavbu – přípojky, žumpa, zkoušky vodovodní sítě"
     url: https://e-sbirka.gov.cz/sb/2024/146
     paragraf: "§ 39 odst. 1, § 40, § 41; příloha č. 8 část 3 body 3.6, 3.7"

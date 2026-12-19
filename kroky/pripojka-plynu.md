@@ -164,7 +164,9 @@ stav: rozpracovano
   (jen že požadavky se od 1. 1. 2027 vyřizují přes portály a kontakty GasNet).
 - Česká transpozice EPBD IV: MPO podle tisku poslalo návrh novely zákona č. 406/2000 Sb. do meziresortního připomínkového řízení
   (termín ani obsah standardu budovy s nulovými emisemi nejsou ověřené v primárním zdroji, eKLEP není veřejně dostupný). Ve Sněmovně
-  k 19. 12. 2026 žádný tisk měnící zákon č. 406/2000 Sb. není (přehled: https://www.psp.cz/sqw/tisky.sqw?idsb=657). Od kdy a zda bude
+  k 19. 12. 2026 žádný tisk transponující EPBD IV není; přehled tisků měnících zákon č. 406/2000 Sb. obsahuje jen tisk 64
+  (související s novým zákonem o účetnictví, 2. čtení) a tisk 113 (ekodesign, vyhlášen jako 220/2026 Sb.), ověřeno
+  v prohlížeči 19. 12. 2026 (https://www.psp.cz/sqw/tisky.sqw?idsb=657). Od kdy a zda bude
   plynový kotel v novém RD v ČR fakticky vyloučen, není do schválení novely jisté.
 - Ověřeno 19. 12. 2026 přes e-Sbírku: zákon č. 458/2000 Sb., vyhláška č. 488/2021 Sb., NV č. 191/2022 Sb. a zákon č. 250/2021 Sb.
   nemají vyhlášené zrušení a citovaná ustanovení energetického zákona se k 1. 1. 2027 ani k 1. 1. 2028 nemění. Krok zůstává

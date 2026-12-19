@@ -28,6 +28,7 @@ Pokud push neprojde: `git pull --rebase origin main`, znovu spusť `dalsi_krok.p
 ## 3. Práce na kroku
 - **vytvorit**: založ `kroky/<id>.md` podle formátu v README; fázi odvoď z kroků, které na něj odkazují. Nové závislosti (předchozí kroky) uveď v `zavisi_na`, i když ještě neexistují.
 - **doplnit**: řeš důvody, které vypsal skript: primární zdroj (e-Sbírka `https://e-sbirka.gov.cz/sb/<rok>/<cislo>`, zakonyprolidi.cz), ověření plánovaných změn (zejména novela 215/2026 Sb.) v primárním textu, podrobnější postup, lhůty, poplatky.
+- Weby, které cloud nenačte (egd.cz, ppdistribuce.cz, psp.cz aj.), nech na ruční vlákno s prohlížečem (skill `overit-blokovane-weby`) a zapiš je jako otevřenou otázku.
 - Každé tvrzení podlož odkazem s paragrafem. Používej web; nic nevymýšlej. Co nejde ověřit, napiš do těla jako „Otevřená otázka“.
 - `stav: overeno` nastav jen tehdy, když je každý zdroj i každá plánovaná změna ověřená v primárním zdroji.
 - Odhad doby a nákladů: pokud krok nemá pole `doba` a `naklady` (formát v README) a čeká na něj odhad v `data/odhady-cekajici/`, vlož ho `python skripty/dopln_odhady.py --beh "$BEH" --jen <id> data/odhady-cekajici/*.yaml` a ověř ho (poplatky v sazebníku zákona 634/2004 Sb., lhůty v primárním textu). Nový krok rovnou doplň o orientační `doba` a `naklady` se zdroji.
