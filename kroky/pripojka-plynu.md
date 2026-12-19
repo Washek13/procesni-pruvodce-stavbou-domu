@@ -19,27 +19,27 @@ zavisi_na:
   - smlouvy-o-pripojeni
   - zarizeni-staveniste
 zdroje:
-  - nazev: Zákon č. 458/2000 Sb. – hlavní uzávěr plynu odděluje odběrné plynové zařízení od přípojky
+  - nazev: Zákon č. 458/2000 Sb. – hlavní uzávěr plynu, odběrné plynové zařízení, plynovodní přípojka (definice)
     url: https://e-sbirka.gov.cz/sb/2000/458
-    paragraf: "§ 2 odst. 2 písm. b) bod 2"
+    paragraf: "§ 2 odst. 2 písm. b) body 2, 5 a 11 (znění k 19. 12. 2026, 1. 1. 2027 i 1. 1. 2028 shodné)"
   - nazev: Zákon č. 458/2000 Sb. – plynovodní přípojka (zřizuje a hradí ten, v jehož prospěch vzniká; provoz a údržba)
     url: https://e-sbirka.gov.cz/sb/2000/458
-    paragraf: "§ 66"
+    paragraf: "§ 66 (znění k 19. 12. 2026, 1. 1. 2027 i 1. 1. 2028 shodné)"
   - nazev: Zákon č. 458/2000 Sb. – smlouva o připojení
     url: https://e-sbirka.gov.cz/sb/2000/458
     paragraf: "§ 72 odst. 3"
   - nazev: Vyhláška č. 62/2011 Sb., o podmínkách připojení k plynárenské soustavě – žádost, lhůty, podíl na nákladech
     url: https://e-sbirka.gov.cz/sb/2011/62
     paragraf: "§ 4 odst. 1 a 7, § 5 odst. 2, 3 a 7, § 7 odst. 2 a 4, příloha č. 4 (znění beze změny i k 1. 1. 2027)"
-  - nazev: Nařízení vlády č. 191/2022 Sb., o vyhrazených technických plynových zařízeních – třída, výchozí revize
+  - nazev: Nařízení vlády č. 191/2022 Sb., o vyhrazených technických plynových zařízeních – skupina, třída, zkoušky, provoz, výchozí revize
     url: https://e-sbirka.gov.cz/sb/2022/191
-    paragraf: "§ 5, § 6, § 18, § 19 odst. 2"
+    paragraf: "§ 5 odst. 1 písm. f), g), § 6 odst. 1 písm. g), i) a odst. 2, § 10 odst. 2, § 14 odst. 1 a 3 písm. b), d), § 18 odst. 1, 2 a 6, § 19 odst. 2"
   - nazev: Zákon č. 250/2021 Sb., o bezpečnosti práce v souvislosti s provozem vyhrazených technických zařízení – oprávnění k montáži a revizím
     url: https://e-sbirka.gov.cz/sb/2021/250
     paragraf: "§ 7, § 8"
   - nazev: Zákon č. 283/2021 Sb. – plynovodní přípojka do 4 bar a 100 m jako drobná stavba
     url: https://e-sbirka.gov.cz/sb/2021/283
-    paragraf: "příloha č. 1 odst. 1 písm. a) bod 31; příloha č. 2 odst. 1 písm. g)"
+    paragraf: "příloha č. 1 odst. 1 písm. a) bod 31; příloha č. 2 odst. 1 písm. g) (znění k 19. 12. 2026 i 1. 1. 2027 shodné)"
   - nazev: Zákon č. 458/2000 Sb. – ERÚ schvaluje Řád provozovatele distribuční soustavy v plynárenství; povinnosti PDS (připojit každého, kdo splňuje podmínky; Řád PDS předložit ERÚ a zveřejnit)
     url: https://e-sbirka.gov.cz/sb/2000/458
     paragraf: "§ 17 odst. 7 písm. g); § 59 odst. 8 písm. d), w)"
@@ -91,11 +91,17 @@ stav: rozpracovano
    Provoz a údržbu musí zajistit distributorem nebo oprávněnou osobou (§ 66 odst. 3), distributor ji musí na
    písemnou žádost za úplatu provozovat (§ 66 odst. 4). Montáž smí provádět jen firma s oprávněním podle
    zák. 250/2021 Sb. (§ 7, § 8). Přípojka do 4 bar a 100 m se souhlasem distributora je drobná stavba
-   (příloha č. 1 odst. 1 písm. a) bod 31 stavebního zákona).
+   (příloha č. 1 odst. 1 písm. a) bod 31 stavebního zákona). Delší přípojka nebo přípojka bez souhlasu distributora
+   je jednoduchá stavba (příloha č. 2 odst. 1 písm. g)). Obě přílohy zůstávají po novele 215/2026 Sb. od 1. 1. 2027
+   v tomto bodě beze změny.
 4. Přípojka končí hlavním uzávěrem plynu, za ním začíná odběrné plynové zařízení (§ 2 odst. 2 písm. b) bod 2
    energetického zákona). HUP a měření bývají ve skříni na hranici pozemku, přesné umístění určí distributor.
-5. Domovní plynovod (skupina F) a kotel (skupina G) do 50 kW jsou vyhrazená plynová zařízení II. třídy
-   (§ 5 odst. 1, § 6 NV 191/2022 Sb.). Před uvedením do provozu musí mít výchozí revizi; zajišťuje ji firma, která
+5. Domovní plynovod (skupina F, rozvod plynů) a kotel (skupina G, spotřeba plynu spalováním) jsou vyhrazená plynová
+   zařízení (§ 5 odst. 1 písm. f), g) NV 191/2022 Sb.). V rodinném domě jde o II. třídu, protože I. třída začíná až u rozvodu
+   topných plynů nad 4 bary a spotřebičů nad 3,5 MW (§ 6 odst. 1 písm. g), i) a odst. 2). Hranice 50 kW je důležitá jinde:
+   u spotřebičů pod 50 kW a rozvodu do 0,05 baru smí tlakovou zkoušku samostatně provést zkušební technik (§ 10 odst. 2)
+   a pro odběrné zařízení se spotřebiči pod 50 kW se nemusí zpracovat místní provozní řád ani vést provozní deník
+   (§ 14 odst. 3 písm. b), d)). Zařízení se smí provozovat až po všech předepsaných revizích a zkouškách (§ 14 odst. 1). Před uvedením do provozu musí mít výchozí revizi; zajišťuje ji firma, která
    dělala montáž, a zpráva je nedílnou součástí dodávky (§ 18 odst. 1 a 2). Součástí revize je kontrola dokladů
    o tlakových zkouškách a revizi spalinové cesty (§ 18 odst. 6). Provozní revize u RD v užívání vlastníka
    nařízení nepředepisuje (§ 19 odst. 2).
@@ -115,5 +121,10 @@ stav: rozpracovano
 - Postupy, portály, formuláře a aktuální Řády provozovatele distribuční soustavy GasNet, EG.D a Pražské plynárenské Distribuce
   neověřeny: weby gasnet.cz, egd.cz a ppdistribuce.cz odmítají automatický přístup (18. 12. 2026). Na eru.gov.cz jsou dohledatelné
   jen návrhy změn řádů, ne konsolidované schválené znění. Ověřit ručně v prohlížeči (dokument „Řád provozovatele distribuční soustavy“).
-- Česká transpozice EPBD IV: návrh novely zákona č. 406/2000 Sb. (MPO, připomínkové řízení do 20. 10. 2026) zavádí standard budovy
-  s nulovými emisemi pro novou výstavbu; od kdy a zda bude plynový kotel v novém RD v ČR fakticky vyloučen, není do schválení novely jisté.
+- Česká transpozice EPBD IV: MPO podle tisku poslalo návrh novely zákona č. 406/2000 Sb. do meziresortního připomínkového řízení
+  (termín ani obsah standardu budovy s nulovými emisemi nejsou ověřené v primárním zdroji, eKLEP není veřejně dostupný). Ve Sněmovně
+  k 19. 12. 2026 žádný tisk měnící zákon č. 406/2000 Sb. není (přehled: https://www.psp.cz/sqw/tisky.sqw?idsb=657). Od kdy a zda bude
+  plynový kotel v novém RD v ČR fakticky vyloučen, není do schválení novely jisté.
+- Ověřeno 19. 12. 2026 přes e-Sbírku: zákon č. 458/2000 Sb., vyhláška č. 62/2011 Sb., NV č. 191/2022 Sb. a zákon č. 250/2021 Sb.
+  nemají vyhlášené zrušení a citovaná ustanovení energetického zákona se k 1. 1. 2027 ani k 1. 1. 2028 nemění. Krok zůstává
+  rozpracovaný jen kvůli neověřitelným řádům distributorů a nejisté transpozici EPBD.
