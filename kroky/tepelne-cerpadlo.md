@@ -42,6 +42,21 @@ zdroje:
   - nazev: "Zákon č. 215/2026 Sb. – novela vodního zákona (čl. XLVII bod 8: souhlas podle § 17 jako vyjádření k záměru povolovanému podle stavebního zákona)"
     url: https://e-sbirka.gov.cz/sb/2026/215
     paragraf: "čl. XLVII body 8 a 9"
+  - nazev: "Zákon č. 254/2001 Sb. – žádost o souhlas na formuláři stanoveném vyhláškou; provedení zařízení podle § 17 bez souhlasu je přestupek"
+    url: https://e-sbirka.gov.cz/sb/2001/254
+    paragraf: "§ 115b odst. 1; § 116 odst. 1 písm. e)"
+  - nazev: "Vyhláška č. 429/2024 Sb., o formulářích žádostí předkládaných vodoprávnímu úřadu – formulář žádosti o souhlas podle § 17 (od 1. 1. 2025, nahradila vyhl. 183/2018 Sb.)"
+    url: https://e-sbirka.gov.cz/sb/2024/429
+    paragraf: "§ 8, příloha č. 7, § 15, § 16"
+  - nazev: "MŽP – Metodika geologických průzkumných prací pro budování tepelných čerpadel (2020, zveřejněno 2022): vrty typu A a B, vyjádření osoby s odbornou způsobilostí jako geologická práce"
+    url: https://mzp.gov.cz/system/files/2024-08/OOHPP-MetodikaTepelnaCerpadla210312prilGP20Final-20220602.pdf
+    paragraf: "kap. 1, 3 a 3.1"
+  - nazev: "Vyhláška č. 369/2004 Sb., o projektování, provádění a vyhodnocování geologických prací – evidenční list místo projektu"
+    url: https://e-sbirka.gov.cz/sb/2004/369
+    paragraf: "§ 4 odst. 11"
+  - nazev: "Ústavní zákon č. 1/1993 Sb., Ústava ČR – lhůta prezidenta pro vrácení zákona"
+    url: https://e-sbirka.gov.cz/sb/1993/1
+    paragraf: "čl. 50 odst. 1"
   - nazev: "Zákon č. 62/1988 Sb., o geologických pracích – oprávnění, projekt, evidence, oznámení obci"
     url: https://e-sbirka.gov.cz/sb/1988/62
     paragraf: "§ 2 odst. 1 písm. d), e), § 3 odst. 1, § 6 odst. 1 a 3, § 7 odst. 1, § 9a odst. 3, § 12"
@@ -91,7 +106,7 @@ planovane_zmeny:
   - popis: "Od 1. 1. 2027 nelze drobné a jednoduché stavby využívající OZE provádět svépomocí (§ 159 odst. 2 písm. a), b) SZ ve znění 215/2026 Sb.). V platném znění do 31. 12. 2026 se výjimka z odst. 2 písm. a) týká jen bodů 11, 12, 25 a písm. f) přílohy č. 1, OZE (bod 26) mezi nimi není. Zda samostatnou stavbou OZE je i TČ jako součást technického zařízení RD, viz otevřené otázky."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2021/283
-  - popis: "Novela zákona 73/2012 Sb. k nařízení EU 2024/573 (sněmovní tisk 14): 3. čtení 14. 10. 2026, Senát vrátil 26. 11. 2026, Sněmovna zákon schválila 15. 12. 2026, prezidentovi doručen 17. 12. 2026. K 19. 12. 2026 (10:00 SEČ) není vyhlášena ve Sbírce (poslední vyhlášený předpis 283/2026 Sb. z 18. 12. 2026, e-Sbírka u zák. 73/2012 eviduje jako poslední novelu 218/2025 Sb.), číslo a účinnost nejsou známé; platný text e-Sbírky stále odkazuje na nařízení 517/2014. Nařízení 2024/573 přitom platí přímo už teď."
+  - popis: "Novela zákona 73/2012 Sb. k nařízení EU 2024/573 (sněmovní tisk 14): 3. čtení 14. 10. 2026, Senát vrátil 26. 11. 2026, Sněmovna zákon schválila 15. 12. 2026, prezidentovi doručen 17. 12. 2026. Prezident ho může vrátit do 15 dnů od postoupení (čl. 50 odst. 1 Ústavy), tj. do 1. 1. 2027. K 19. 12. 2026 (17:05 SEČ) není vyhlášena ve Sbírce (poslední vyhlášený předpis 283/2026 Sb. z 18. 12. 2026, čísla 284–290/2026 v e-Sbírce neexistují; e-Sbírka u zák. 73/2012 eviduje jako poslední novelu 218/2025 Sb.), číslo a účinnost nejsou známé; platný text e-Sbírky stále odkazuje na nařízení 517/2014. Nařízení 2024/573 přitom platí přímo už teď."
     zdroj: https://www.psp.cz/sqw/historie.sqw?o=10&t=14
   - popis: "Nařízení (EU) 2024/573, čl. 11 a příloha IV: od 1. 1. 2027 zákaz uvádění na trh samostatných (monoblokových) TČ do 12 kW s F-plyny o GWP ≥ 150 (bod 8 b), samostatných TČ 12–50 kW s GWP ≥ 150 (bod 8 d) a dělených (split) TČ vzduch–voda do 12 kW s GWP ≥ 150 (bod 9 b); výjimka, kde to vyžadují bezpečnostní požadavky v místě provozu. Od 1. 1. 2032 samostatná TČ do 12 kW bez F-plynů vůbec (bod 8 c), od 1. 1. 2035 dělené systémy do 12 kW (bod 9 d). Zákaz se týká uvádění na trh, ne provozu již instalovaných zařízení; díly pro opravu a servis jsou povoleny (čl. 11 odst. 1)."
     ucinnost: "2027-01-01"
@@ -157,10 +172,25 @@ stav: rozpracovano
 3. **Vrty (země–voda):**
    - Ověřit geologii a ochranná pásma (hydrogeologický průzkum, vodní zdroje, záplavové území). Podle MŽP metodiky jsou vrty bez odběru
      vody „typ A“; v ochranném pásmu vodního zdroje nebo záplavovém území se souhlas může nahrazovat povolením podle § 14.
+   - **Typ A × typ B (metodika MŽP 2020):** vrt bez odběru vody (typ A, země–voda) je technické zařízení – část stavby – a
+     povoluje se podle stavebního zákona se souhlasem vodoprávního úřadu; vrt s odběrem podzemní vody (typ B, voda–voda) je vodní
+     dílo (§ 55 odst. 1 písm. g) VZ) s povolením k nakládání s vodami (metodika MŽP, kap. 3).
    - **Souhlas vodoprávního úřadu** podle § 17 odst. 1 písm. g) vodního zákona (vrty pro využívání energetického potenciálu podzemních vod,
      z nichž se neodebírá voda). Žádost obsahuje popis záměru, dokumentaci, odborné posouzení vlivu na odtokové poměry je-li třeba, stanovisko
      správce povodí (pro potřeby domácností se u písm. g) nevyžaduje) (§ 17a odst. 2). Vodoprávní úřad může požadovat vyjádření odborně
      způsobilé osoby (§ 17 odst. 1 písm. g)), v ochranném pásmu lázní je povinné (§ 17 odst. 2). Může stanovit podmínky a dobu (odst. 3).
+     Žádost se podává na formuláři (§ 115b odst. 1 VZ), který od 1. 1. 2025 stanoví příloha č. 7 vyhl. 429/2024 Sb. (§ 8);
+     dřívější vyhl. 183/2018 Sb. je zrušena (§ 16), v e-Sbírce se k 1. 1. 2027 nemění. Vrtání bez souhlasu je přestupek
+     (§ 116 odst. 1 písm. e) VZ).
+   - **Vyjádření hydrogeologa:** podle Sdělení odboru geologie a legislativního odboru MŽP (Věstník MŽP, červenec 2020), na které
+     odkazuje metodika MŽP (kap. 3.1), je vyjádření osoby s odbornou způsobilostí geologickou prací – zpracovává ho hydrogeolog
+     s oprávněním podle zák. 62/1988 a přiměřeně musí splňovat vyhl. 369/2004 Sb. Pokud jsou geologické poměry lokality málo známé,
+     navrhne doplňkový průzkum při vrtání.
+   - **Varianta průzkumný vrt:** vrt lze nejdřív vyhloubit jako průzkumný vrt (geologické práce podle schváleného projektu, § 6
+     odst. 1 zák. 62/1988) se souhlasem podle § 17 odst. 1 písm. i) VZ (v záplavovém území nebo ochranném pásmu vodního zdroje
+     povolení podle § 14 odst. 1 písm. c)) a teprve na základě výsledků vydá vodoprávní úřad souhlas podle písm. g) (metodika MŽP,
+     kap. 3 a 3.1). Projekt lze nahradit evidenčním listem jen do ceny 50 000 Kč (u prací se zásahem do pozemku) (§ 4 odst. 11
+     vyhl. 369/2004 Sb.), což vrty běžně přesáhnou.
    - **Geologické práce:** vrty jsou zásah do pozemku; geologické práce smí projektovat a provádět jen oprávněná organizace s odpovědným
      řešitelem (§ 3 odst. 1 zák. 62/1988) podle schváleného projektu (§ 6 odst. 1). U strojních vrtů hlubších než 30 m nebo celkem nad 100 m
      se projekt zasílá krajskému úřadu 30 dnů před zahájením (§ 6 odst. 3), práce se eviduje u České geologické služby 30 dnů předem (§ 7 odst. 1),
@@ -215,12 +245,16 @@ stav: rozpracovano
 
 ## Otevřené otázky
 - Spadají vrty pro TČ RD pod projektování, evidenci a oznamování podle zák. 62/1988 v celém rozsahu? § 2 odst. 1 písm. e) mluví o
-  „průmyslovém využívání tepelné energie zemské kůry“, což na RD výslovně nesedí; v pochybnostech rozhoduje MŽP (§ 2 odst. 6). Zdroje
-  (MŽP odpověď, metodika 2013) jsou starší a vztahují se k zák. 183/2006; ověřit u vodoprávního úřadu a ČGS. Báňský režim (vrty nad 30 m)
-  je naproti tomu jednoznačný (§ 3 písm. f) zák. 61/1988).
+  „průmyslovém využívání tepelné energie zemské kůry“, což na RD výslovně nesedí; v pochybnostech rozhoduje MŽP (§ 2 odst. 6).
+  Částečně vyřešeno (19. 12. 2026): podle metodiky MŽP 2020 je geologickou prací vyjádření hydrogeologa a průzkumný vrt; samotné
+  vyhloubení vrtu typu A bez průzkumného režimu metodika jako geologickou práci nekvalifikuje. Metodika vychází z SZ 183/2006 a
+  zrušené vyhl. 183/2018 (příl. č. 11), aktualizace pro SZ 283/2021 a vyhl. 429/2024 nedohledána. Sdělení MŽP z Věstníku 7/2020
+  samotné nedohledáno. Báňský režim (vrty nad 30 m) je jednoznačný (§ 3 písm. f) zák. 61/1988).
+- Obsah formuláře žádosti o souhlas (příl. č. 7 vyhl. 429/2024 Sb.) je v e-Sbírce jen jako příloha (PDF), textově neprojitý –
+  zda výslovně vyžaduje vyjádření hydrogeologa u vrtů pro TČ, neověřeno.
 - Zda je TČ instalované jako součást technického zařízení novostavby RD „stavbou využívající OZE“ podle § 159 odst. 2 SZ ve znění od
   1. 1. 2027 (výjimka se vztahuje jen na drobné a jednoduché stavby, RD se svépomocí stejně staví se stavbyvedoucím), a zda a jak
   vyžaduje povolení podle příl. 1 bod 26 u novostavby. Metodiku MMR se nepodařilo dohledat.
 - Číslo a účinnost novely zákona 73/2012 Sb. (sněmovní tisk 14, k podpisu prezidentovi 17. 12. 2026) a co přesně mění pro instalaci a
-  evidenci TČ – k 19. 12. 2026 dopoledne stále nevyhlášena (Sbírka končí 283/2026 Sb.), po vyhlášení doplnit.
+  evidenci TČ – k 19. 12. 2026 17:05 SEČ stále nevyhlášena (Sbírka končí 283/2026 Sb.), lhůta prezidenta do 1. 1. 2027; po vyhlášení doplnit.
 - Cena vrtů za metr 2026 nedohledána. Bosch neuvádí, zda ceny jsou s DPH.
