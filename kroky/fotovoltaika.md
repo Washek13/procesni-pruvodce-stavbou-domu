@@ -62,6 +62,12 @@ zdroje:
   - nazev: "ČEZ Distribuce – Uvedení výrobny do provozu (mikrozdroje a výrobny do 100 kW)"
     url: https://www.cezdistribuce.cz/cs/pro-vyrobce/uvedeni-vyrobny-do-provozu/pro-mikrozdroje-a-vyrobny-do-100-kw
     paragraf: ""
+  - nazev: "Zákon č. 235/2004 Sb., o dani z přidané hodnoty – stavba pro sociální bydlení (RD do 350 m2), snížená sazba 12 % u výstavby a u prací na stavbě pro bydlení, základ daně u zabudovaných zařízení"
+    url: "https://e-sbirka.gov.cz/sb/2004/235"
+    paragraf: "§ 36 odst. 3 písm. d), § 47, § 48, § 48a odst. 1 písm. b), § 49 odst. 1 a 4"
+  - nazev: "Zákon č. 458/2000 Sb. – sdílení elektřiny: registrace skupiny sdílení u datového centra, průběhové měření, nejvýše 11 předávacích míst"
+    url: "https://e-sbirka.gov.cz/sb/2000/458"
+    paragraf: "§ 27d, § 27e odst. 2, § 27f, § 28 odst. 8 a 9"
   - nazev: "Alza / Insight Energy – nabídka FVE (orientační cena za kWp vč. DPH)"
     url: https://cdn.alza.cz/Foto/or/lp/solarni-elektrarny/pdf/Insight-Energy-Standard.pdf
     paragraf: ""
@@ -90,7 +96,10 @@ naklady:
     max: 380000
     poznamka: >
       Odvozeno z ceny cca 37 730 Kč/kWp vč. DPH u jedné nabídky malé FVE (2,52 kWp) – jde o hrubý odhad, větší systémy bývají
-      na kWp levnější. Sazbu DPH (12 % u stavby pro bydlení vs. 21 %) neověřeno.
+      na kWp levnější. DPH: 12 % u stavebních a montážních prací při výstavbě RD do 350 m2 podlahové plochy
+      (stavba pro sociální bydlení, § 48a odst. 1 písm. b), § 49 odst. 1 ZDPH) a na dokončené stavbě pro bydlení
+      (§ 49 odst. 4); zabudované zařízení je součástí základu daně (§ 36 odst. 3 písm. d)). Samotná dodávka panelů
+      bez montáže je zboží se sazbou 21 % (§ 47 odst. 3, příloha č. 3 FVE neuvádí).
     zdroj: https://cdn.alza.cz/Foto/or/lp/solarni-elektrarny/pdf/Insight-Energy-Standard.pdf
   - polozka: "Podíl na oprávněných nákladech za připojení výrobny"
     typ: poplatek
@@ -98,7 +107,11 @@ naklady:
     max: 0
     poznamka: >
       U mikrozdroje do 10,8 kW zjednodušeně je rezervovaný výkon 0 (§ 16 odst. 2 písm. d) vyhl. 16/2016), podíl se tedy nehradí.
-      U větší výrobny se podíl počítá z rezervovaného výkonu podle přílohy č. 2 (u NN u výroben sazby dohledat v příloze; zde neověřeno).
+      U větší výrobny na NN: měrný podíl za rezervaci výkonu 800 Kč/A při třífázovém (320 Kč/A při jednofázovém) připojení
+      (§ 12 odst. 1, příloha č. 2). Žádá-li se zároveň o příkon a výkon, hradí se jen vyšší z obou podílů (§ 12 odst. 3);
+      v již připojeném odběrném místě jen rozdíl nad stávající podíl (§ 12 odst. 4). Výrobna s rezervovaným výkonem
+      nepřesahujícím hlavní jistič tedy obvykle nic navíc nestojí. Záloha 50 % do 15 dnů od uzavření smlouvy (§ 12 odst. 6).
+      Vyhláška beze změn k 1. 1. 2027 (e-Sbírka, bez data zrušení).
     zdroj: https://e-sbirka.gov.cz/sb/2016/16
 stav: rozpracovano
 ---
@@ -158,7 +171,10 @@ stav: rozpracovano
     se u NN do 100 kW nepožaduje). PDS osadí obousměrný elektroměr, provede kontrolu/zkušební provoz a umožní paralelní provoz.
 11. **Smlouvy s obchodníkem:** dodávky přebytků smí zákazník prodávat jen obchodníkovi nebo na organizovaný trh (§ 28 odst. 10 EZ);
     odpovědnost za odchylku zajišťuje obchodník. Sdílení elektřiny (aktivní zákazník, Elektroenergetické datové centrum) je možné podle
-    § 28 odst. 8–9 EZ; registraci řeší obchodník / EDC (neověřeno podrobně).
+    § 28 odst. 8–9 EZ. Předpokladem je registrace přiřazení předávacích míst do skupiny sdílení u datového centra (EDC)
+    včetně způsobu alokace a průběhové měření v předávacích místech (§ 27e odst. 2, § 27f odst. 2 EZ); skupina sdílení
+    mimo společnou domovní skříň má nejvýše 11 předávacích míst (§ 27f odst. 3). Bez distribuční soustavy lze sdílet
+    jen se zákazníky za společnou hlavní domovní pojistkovou / kabelovou skříní (§ 28 odst. 9). Znění k 1. 1. 2027 beze změny.
 12. **Licence ERÚ:** nevyžaduje se pro výrobnu do 100 kW včetně určenou pro odběr v předávacím místě nebo bezúplatné sdílení
     (§ 3 odst. 4 písm. e)); vyžaduje se, pokud je v odběrném místě druhá výrobna nebo pokud pobíráte provozní podporu podle zákona
     o podporovaných zdrojích (§ 3 odst. 3 písm. b), e)). Pozor: druhá výrobna / druhé úložiště později v odběrném místě
@@ -185,7 +201,11 @@ stav: rozpracovano
 - Zjednodušený režim (§ 16 vyhl. 16/2016) a oznámení (§ 28 odst. 5 EZ) jsou dvě paralelní cesty; v praxi se liší podmínkami (přetoky, jistič).
   Podmínky EG.D a PREdistribuce nebyly ověřeny (weby blokují / nenačteny), ČEZ jen z webu.
 - Zda se baterie počítá jako další zařízení pro ukládání (licence § 3 odst. 3 písm. d)) při instalaci více baterií v odběrném místě.
-- Ceny 2026 baterií, revize, DPH 12 % – bez ověřeného zdroje. Dotace na FVE u novostavby: Nová zelená úsporám RD26+ novostavby nepodporuje
+- **Vyřešeno:** DPH 12 % platí jen pro RD do 350 m2 podlahové plochy (§ 48a odst. 1 písm. b), § 49 odst. 1 ZDPH), u většího
+  RD je výstavba v 21 % (§ 49 odst. 4 – 12 % – se týká až prací na dokončené stavbě pro bydlení). Otevřená otázka: zda FVE
+  dodaná jiným dodavatelem než zhotovitelem domu je „stavební nebo montážní práce spojená s výstavbou“ (záleží na smlouvě a
+  zařazení prací; závazné posouzení sazby u GFŘ podle § 47a–47b).
+- Ceny 2026 baterií a revizí – bez ověřeného zdroje. Dotace na FVE u novostavby: Nová zelená úsporám RD26+ novostavby nepodporuje
   (viz dotace-nzu), ověřit případné jiné programy (Modernizační fond / Light).
 - Novela EZ č. 87/2025 Sb. (účinná od 1. 8. 2025) už je promítnuta v citovaném konsolidovaném znění EZ (§ 3, § 28 ověřeny k 19. 12. 2026);
   nejde o plánovanou změnu. Další změny EZ od 1. 1. 2027 v zákoně 215/2026 Sb. se malých výroben týkají jen v § 23 odst. 3 písm. r) a § 98a
