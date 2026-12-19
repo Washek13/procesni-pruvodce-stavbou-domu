@@ -62,6 +62,12 @@ zdroje:
   - nazev: Evropská komise – výzvy všem členským státům k transpozici EPBD (15. 7. 2026)
     url: https://transition-pathways.europa.eu/construction/news/commission-urges-eu-countries-implement-reinforced-building-energy-rules
     paragraf: ""
+  - nazev: Zákon č. 406/2000 Sb. – evidence ministerstva o provedených činnostech energetických specialistů (číslo dokumentu na PENB, průběžné předávání údajů o průkazu)
+    url: https://e-sbirka.gov.cz/sb/2000/406
+    paragraf: "§ 10 odst. 7 písm. c), d); § 11 odst. 1 písm. n)"
+  - nazev: MPO – Databáze energetické náročnosti je spuštěna (15. 12. 2026)
+    url: https://mpo.gov.cz/cz/energetika/uspory-energie/aktuality/databaze-energeticke-narocnosti-je-spustena--295648/
+    paragraf: ""
   - nazev: SFŽP – Technická odstávka příjmu žádostí vyžadujících PENB (ukončení ENEX, spuštění DEN 15. 12. 2026)
     url: https://novazelenausporam.cz/technicka-odstavka-prijmu-zadosti-vyzadujicich-penb/
     paragraf: ""
@@ -132,8 +138,12 @@ stav: rozpracovano
    doporučená opatření a posouzení alternativních systémů (§ 7a odst. 4 písm. d)–f); vyhl. 264/2020 § 7–9).
 9. **Výjimky:** požadavky se nemusí plnit např. u budov do 50 m2 energeticky vztažné plochy nebo u staveb pro rodinnou
    rekreaci užívaných jen část roku (§ 7 odst. 5 písm. a), d)).
-10. **Evidence PENB:** MPO 6. 12. 2026 ukončilo systém ENEX a od 15. 12. 2026 ho nahradila Databáze energetické náročnosti (DEN)
-   (aktualita SFŽP na novazelenausporam.cz z 27. 11. 2026); průkazy se tedy evidují v DEN.
+10. **Evidence PENB:** energetický specialista průběžně předává údaje o průkazu do evidence ministerstva o provedených
+   činnostech energetických specialistů a na PENB uvádí číslo dokumentu vygenerované z této evidence (§ 10 odst. 7 písm. c), d),
+   § 11 odst. 1 písm. n) zák. 406/2000 Sb.). Tuto evidenci od 15. 12. 2026 vede MPO jako Databázi energetické náročnosti (DEN,
+   den.gov.cz), která nahradila ENEX; všechny hlášenky z ENEX byly převedeny a ponechávají si dosavadní čísla, nově vložené
+   dostávají číslo v novém formátu (MPO, aktualita 15. 12. 2026; SFŽP 27. 11. 2026). Pro stavebníka: projektový PENB
+   z doby před 15. 12. 2026 nese číslo ENEX a zůstává platný; nový nebo aktualizovaný průkaz už bude mít číslo z DEN.
 11. **Dotace:** pro Novou zelenou úsporám (krok dotace-nzu) bývá nutný vyšší standard než zákonné minimum – rozhodnout před
    dokončením dokumentace pro povolení.
 
@@ -149,4 +159,8 @@ stav: rozpracovano
 - Vyhláška č. 264/2020 Sb. byla novelizována vyhl. č. 222/2024 Sb. (účinnost 1. 9. 2024; přechodná ustanovení nemá).
   Ke 2. 1. 2027 je její text v e-Sbírce shodný s dnešním a metadata e-Sbírky neuvádějí zrušení; novela č. 215/2026 Sb.
   ji neruší. Hodnoty referenční budovy (příloha č. 1) zde neuvádíme – řeší energetický specialista.
+- Stav transpozice EPBD k 19. 12. 2026 13:05 UTC: Sbírka zákonů končí č. 283/2026 Sb. (č. 284/2026 v e-Sbírce nenalezeno),
+  MPO od tiskové zprávy z 23. 9. 2026 o novele zákona č. 406/2000 Sb. nic dalšího nezveřejnilo (přehled aktualit MPO, energetická
+  účinnost) a schválení vládou se nepodařilo dohledat. psp.cz z cloudu v tomto běhu neodpovídal. Otevřená otázka: zda a kdy vláda
+  návrh schválí a jaké datum účinnosti v něm bude.
 - Zda konkrétní stavební úřad bude projektový PENB k žádosti požadovat (zákonem výslovně nepožadován) – praktická otázka, ověřit u úřadu.
