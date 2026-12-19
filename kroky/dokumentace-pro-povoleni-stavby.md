@@ -68,7 +68,10 @@ zdroje:
     paragraf: "čl. II, čl. IV"
   - nazev: Zákon č. 215/2026 Sb., novela stavebního zákona – změny § 157, § 158, § 193, § 333; přechodná a zrušovací ustanovení
     url: https://e-sbirka.gov.cz/sb/2026/215
-    paragraf: "čl. I body 353, 357–359, 442, 630; čl. II body 31, 42, 53; čl. LXXXIV body 9–11; čl. LXXXV"
+    paragraf: "čl. I body 353, 357–359, 442, 630; čl. II body 31, 42, 53, 54; čl. LXXXIV body 9–11; čl. LXXXV"
+  - nazev: MMR – přechodná ustanovení novely č. 215/2026 Sb. (čl. II body 53–56)
+    url: https://novystavebnizakon.gov.cz/legislativa/prechodna-ustanoveni/
+    paragraf: "body 53, 54"
   - nazev: MMR – školení stavebních úřadů k novele (podzim 2026), kapitoly Prováděcí předpisy a Dokumentace
     url: https://novystavebnizakon.gov.cz/media/y3keegzx/%C5%A1kolen%C3%AD-s%C3%BA_podzim-2026_15102026.pdf
     paragraf: "snímky 6–7, 156–164"
@@ -82,7 +85,7 @@ planovane_zmeny:
   - popis: "Novela č. 215/2026 Sb. (body 398, 399, 409, 412, 413, 419): dotčený orgán posuzuje DPP jen v rozsahu nezbytném pro vyjádření či závazné stanovisko. Nevydá-li ho ve lhůtě, považuje se za souhlasné a bez podmínek. Totéž platí pro vyjádření vlastníků veřejné infrastruktury. Stanovisko a vyjádření se dokládají, jen týká-li se záměr chráněných zájmů nebo dané infrastruktury. Žádost se odloží, jen chybí-li DPP úplně."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
-  - popis: "Novela č. 215/2026 Sb. (čl. LXXXIV body 9–11; čl. II bod 53; čl. I bod 630): ruší vyhlášky č. 131/2024, 146/2024 a 149/2024 Sb. Nahradí je jednotné nařízení vlády podle § 333 odst. 1, které připravuje Úřad rozvoje území ČR. Do jeho účinnosti, nejdéle do 31. 12. 2027, se postupuje podle zrušených vyhlášek. K 18. 12. 2026 jsme návrh nařízení ve veřejných zdrojích nenašli. Podle MMR má vycházet z dosavadní vyhlášky MMR a z vybraných požadavků vyhlášek jiných resortů."
+  - popis: "Novela č. 215/2026 Sb. (čl. LXXXIV body 9–11; čl. II bod 53; čl. I bod 630): ruší vyhlášky č. 131/2024, 146/2024 a 149/2024 Sb. Nahradí je jednotné nařízení vlády podle § 333 odst. 1, které připravuje Úřad rozvoje území ČR. Do jeho účinnosti, nejdéle do 31. 12. 2027, se postupuje podle zrušených vyhlášek. K 18. 12. 2026 jsme návrh nařízení ve veřejných zdrojích (novystavebnizakon.gov.cz, mmr.gov.cz, WebSearch) nenašli; portál ODok automatický přístup blokuje. Dosavadní vyhlášky MMR vydané podle § 333 odst. 1 se do vydání vyhlášek Úřadu podle § 333 odst. 2, nejdéle do 31. 12. 2027, považují za vyhlášky Úřadu (čl. II bod 54). Podle MMR má vycházet z dosavadní vyhlášky MMR a z vybraných požadavků vyhlášek jiných resortů."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: "Přechodná ustanovení novely č. 215/2026 Sb. (čl. II bod 42): dokumentaci zpracovanou podle dosavadních předpisů lze k žádosti o povolení záměru přikládat do 3 let od účinnosti novely, tedy přibližně do konce roku 2029. Úřad ji přezkoumá podle dosavadních předpisů, ale k povolení stačí splnit požadavky na výstavbu podle nového znění. V řízeních zahájených před 1. 1. 2027 stačí splnit dosavadní požadavky na výstavbu, je-li to pro stavebníka příznivější (bod 31)."
@@ -118,7 +121,9 @@ stav: rozpracovano
      - vyjádření vlastníků veřejné infrastruktury k napojení a k ochranným pásmům,
      - posudky a průzkumy (geologie, radon, hydrogeologie),
      - projekt zeměměřických činností od autorizovaného zeměměřického inženýra,
-     - projektový PENB.
+     - ostatní stanoviska, vyjádření, posudky a studie – sem se v praxi zařazuje projektový PENB. Vyhláška
+       ani zákon č. 406/2000 Sb. (§ 7, § 7a, i ve znění od 1. 1. 2027) ho jako povinnou část DPP výslovně
+       nežádají; povinná je část B.3.7 (viz energeticke-hodnoceni-v-projektu).
    - **Od 1. 1. 2027:** pokud projekt využívá odchylné řešení (§ 137 odst. 4–8) nebo žádá o výjimku
      (§ 138 odst. 1), je jeho odůvodnění povinnou částí DPP (§ 158 odst. 1) i žádosti
      (§ 184 odst. 2 písm. h)).
@@ -154,12 +159,12 @@ stav: rozpracovano
   za úplnost žádosti.
 
 ## Nejistoty
-- **Nové nařízení vlády:** návrh nařízení podle § 333 odst. 1 (dokumentace a požadavky
-  na výstavbu) jsme k 18. 12. 2026 v eKLEP/ODok ani na webu MMR nenašli. Jeho obsah a účinnost
-  nejsou známé. Ověřit před zahájením projektu v roce 2027.
-- **Odkaz na zmocnění:** § 333 odst. 1 ve znění novely odkazuje na „§ 158 odst. 6“, ale zmocnění
-  k obsahu dokumentace je v § 158 odst. 5 (odst. 6 upravuje přiměřenost obsahu). Patrně jde
-  o legislativní nepřesnost a na praktický postup nemá vliv.
-- **Počátek 3leté lhůty:** čl. II nabyl účinnosti dříve než zbytek zákona (čl. LXXXV písm. a)).
-  Lhůta podle bodu 42 se však počítá „ode dne nabytí účinnosti tohoto zákona“. Za ten den
-  považujeme obecnou účinnost 1. 1. 2027.
+- **Nové nařízení vlády:** návrh nařízení podle § 333 odst. 1 (dokumentace a požadavky na výstavbu; připravuje Úřad rozvoje
+  území ve spolupráci s ministerstvy) jsme k 18. 12. 2026 na novystavebnizakon.gov.cz ani v dalších veřejných zdrojích nenašli;
+  eKLEP/ODok (odok.gov.cz) blokuje automatický přístup – ověřit ručně. Obsah a účinnost nejsou známé; nejpozději od 1. 1. 2028
+  se zrušené vyhlášky už použít nedají (čl. II bod 53). Ověřit před zahájením projektu v roce 2027.
+- **Odkaz na zmocnění:** § 333 odst. 1 ve znění novely odkazuje na „§ 158 odst. 6“, ale zmocnění k obsahu dokumentace je
+  v § 158 odst. 5 (odst. 6 upravuje přiměřenost obsahu) – ověřeno v textu ve znění k 1. 1. 2027. Patrně jde o legislativní
+  nepřesnost a na praktický postup nemá vliv.
+- **Počátek 3leté lhůty:** čl. II nabyl účinnosti dříve než zbytek zákona (čl. LXXXV písm. a)). Lhůta podle bodu 42 se však
+  počítá „ode dne nabytí účinnosti tohoto zákona“. Za ten den považujeme obecnou účinnost 1. 1. 2027.

@@ -44,7 +44,14 @@ zdroje:
   - nazev: "Vyhláška č. 163/2025 Sb., o způsobu výpočtu podlahové plochy pro účely daně z přidané hodnoty (účinná od 1. 7. 2025)"
     url: https://e-sbirka.gov.cz/sb/2025/163
     paragraf: "§ 1 až 4"
-stav: rozpracovano
+planovane_zmeny:
+  - popis: "Od 1. 1. 2027 přibude § 1830a občanského zákoníku: u smlouvy uzavřené distančním způsobem prostřednictvím on-line rozhraní, u níž má spotřebitel právo odstoupit, musí podnikatel nabídnout odstoupení tlačítkem „Odstoupit od smlouvy“ a potvrdit přijetí (§ 1830a odst. 1–5). Pro smlouvu o výstavbě nového domu se nepoužije (§ 1840 písm. e), v textu k 1. 1. 2027 beze změny). Ověřeno v textu k 1. 1. 2027."
+    ucinnost: "2027-01-01"
+    zdroj: https://e-sbirka.gov.cz/sb/2012/89
+  - popis: "Znění § 159 odst. 2 zákona 283/2021 k 1. 1. 2027 upravuje výjimky ze svépomoci (např. stavby využívající obnovitelné zdroje energie). Povinnost stavebníka zajistit u svépomocné stavby pro bydlení odborné vedení stavbyvedoucím zůstává (§ 159 odst. 2 věta poslední). Povinnosti zhotovitele (§ 163) i oznamovací povinnost (§ 160 odst. 2 písm. c) se nemění. Ověřeno porovnáním znění dnes a k 1. 1. 2027."
+    ucinnost: "2027-01-01"
+    zdroj: https://e-sbirka.gov.cz/sb/2021/283
+stav: overeno
 ---
 
 ## Postup
@@ -79,7 +86,7 @@ stav: rozpracovano
    Smluvní záruka (např. 60 měsíců) běží od předání (§ 2619). Nebezpečí škody nese zhotovitel do
    předání (§ 2624). Za vady ručí společně se zhotovitelem i poddodavatel, projektant a dozor (§ 2630).
 7. **Veřejnoprávní povinnosti:** kdo vede stavební deník, kdo je stavbyvedoucí, kdo zajišťuje
-   koordinátora BOZP (je-li třeba), zařízení staveniště, odpady. Uzavřít smlouvu s odkládací
+   koordinátora BOZP (je-li třeba), zařízení staveniště, odpady. Zhotovitel je ze zákona povinen zajistit stavbyvedoucího nebo stavební dozor (§ 163 odst. 1 písm. c) a vést stavební deník nebo jednoduchý záznam o stavbě (§ 163 odst. 2 písm. d); stavebník oznámí stavebnímu úřadu zhotovitele, resp. při svépomoci stavbyvedoucího (§ 160 odst. 2 písm. c)), proto je smlouva má zhotoviteli výslovně uložit. Uzavřít smlouvu s odkládací
    podmínkou nabytí právní moci povolení a schválení úvěru.
 
 ## Varianty
@@ -95,8 +102,7 @@ stav: rozpracovano
   nerovnováhu v neprospěch spotřebitele jsou zneužívající (§ 1813).
 - **Právo odstoupit do 14 dnů podle § 1829 se na smlouvu o dílo na výstavbu nového domu nevztahuje.** Pododdíl o smlouvách uzavíraných distančním způsobem
   a mimo obchodní prostory (§ 1820–1840, v něm i § 1829 a § 1837) se podle **§ 1840 písm. e)** nepoužije na smlouvu, jejímž předmětem je výstavba nové budovy
-  a podstatná přestavba budovy. Platí to i když smlouvu podepíšete doma nebo na stavbě. Občanský zákoník tak využívá výjimku pro výstavbu nových budov
-  ze směrnice 2011/83/EU (čl. 3 odst. 3 písm. f); text směrnice jsem neověřoval, jde o výklad shody).
+  a podstatná přestavba budovy. Platí to i když smlouvu podepíšete doma nebo na stavbě.).
 - Ustanovení § 1829, § 1837 písm. a), d) (služby poskytnuté v plném rozsahu; zboží vyrobené podle požadavků spotřebitele) a § 1818 se tedy uplatní jen na
   **menší zakázky**, které nejsou výstavbou nové budovy ani podstatnou přestavbou (např. dílčí stavební práce na hotovém domě, samostatná dodávka oken nebo kuchyně
   s montáží) uzavřené mimo obchodní prostory nebo na dálku. U nich lze odstoupit do 14 dnů (§ 1829 odst. 1) bez uvedení důvodu a postihu (§ 1818); právo zaniká u služeb

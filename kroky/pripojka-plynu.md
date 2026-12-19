@@ -30,7 +30,7 @@ zdroje:
     paragraf: "§ 72 odst. 3"
   - nazev: Vyhláška č. 62/2011 Sb., o podmínkách připojení k plynárenské soustavě – žádost, lhůty, podíl na nákladech
     url: https://e-sbirka.gov.cz/sb/2011/62
-    paragraf: "§ 4 odst. 1 a 7, § 5 odst. 2, 3 a 7, § 7 odst. 2, příloha č. 4"
+    paragraf: "§ 4 odst. 1 a 7, § 5 odst. 2, 3 a 7, § 7 odst. 2 a 4, příloha č. 4 (znění beze změny i k 1. 1. 2027)"
   - nazev: Nařízení vlády č. 191/2022 Sb., o vyhrazených technických plynových zařízeních – třída, výchozí revize
     url: https://e-sbirka.gov.cz/sb/2022/191
     paragraf: "§ 5, § 6, § 18, § 19 odst. 2"
@@ -40,9 +40,15 @@ zdroje:
   - nazev: Zákon č. 283/2021 Sb. – plynovodní přípojka do 4 bar a 100 m jako drobná stavba
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "příloha č. 1 odst. 1 písm. a) bod 31; příloha č. 2 odst. 1 písm. g)"
-  - nazev: ČEZ – Jaký je postup připojení plynu do domu (sekundární)
-    url: https://www.cez.cz/cs/clanky/plyn/jaky-je-postup-pripojeni-plynu-do-domu-174056
-    paragraf: ""
+  - nazev: Zákon č. 458/2000 Sb. – ERÚ schvaluje Řád provozovatele distribuční soustavy v plynárenství; povinnosti PDS (připojit každého, kdo splňuje podmínky; Řád PDS předložit ERÚ a zveřejnit)
+    url: https://e-sbirka.gov.cz/sb/2000/458
+    paragraf: "§ 17 odst. 7 písm. g); § 59 odst. 8 písm. d), w)"
+  - nazev: ERÚ – Cenový výměr č. 10/2026, kterým se stanovují regulované ceny související s dodávkou plynu (ERV 12/2026, účinnost 1. 1. 2027)
+    url: https://eru.gov.cz/energeticky-regulacni-vestnik-122026
+    paragraf: "bod (1.2), (13), (28)"
+  - nazev: Směrnice (EU) 2024/1275 (EPBD IV) – budovy s nulovými emisemi, zákaz pobídek na fosilní kotle
+    url: https://eur-lex.europa.eu/eli/dir/2024/1275/oj
+    paragraf: "čl. 7 odst. 1, čl. 11 odst. 1, čl. 17 odst. 15, čl. 35 odst. 1"
 stav: rozpracovano
 ---
 
@@ -52,7 +58,11 @@ stav: rozpracovano
    (§ 5 odst. 2) a návrh smlouvy o připojení předloží domácnosti do 30 kalendářních dnů od úplné žádosti
    (§ 5 odst. 3). Návrh je závazný 12 měsíců a po tu dobu je kapacita vyhrazena (§ 5 odst. 3 a 7).
 2. Uzavřít smlouvu o připojení. Podíl na oprávněných nákladech distributora se u připojení odběrného plynového
-   zařízení zákazníka neplatí (§ 7 odst. 2).
+   zařízení zákazníka neplatí (§ 7 odst. 2); oprávněné náklady navíc nikdy nezahrnují zřízení přípojky (§ 7 odst. 4).
+   Otázka DPH z podílu na nákladech připojení (která se řeší u elektřiny) tu proto nevzniká; DPH platíte z ceny
+   za stavbu přípojky a odběrného zařízení podle faktury zhotovitele. Distributor je povinen připojit každého, kdo
+   splňuje podmínky (§ 59 odst. 8 písm. d) energetického zákona). Vyhláška č. 62/2011 Sb. se k 1. 1. 2027 nemění
+   (znění v e-Sbírce k 18. 12. 2026 a k 1. 1. 2027 je shodné).
 3. Přípojku hradí ten, v jehož prospěch byla zřízena, a je jejím vlastníkem (§ 66 odst. 2 energetického zákona).
    Provoz a údržbu musí zajistit distributorem nebo oprávněnou osobou (§ 66 odst. 3), distributor ji musí na
    písemnou žádost za úplatu provozovat (§ 66 odst. 4). Montáž smí provádět jen firma s oprávněním podle
@@ -65,10 +75,21 @@ stav: rozpracovano
    dělala montáž, a zpráva je nedílnou součástí dodávky (§ 18 odst. 1 a 2). Součástí revize je kontrola dokladů
    o tlakových zkouškách a revizi spalinové cesty (§ 18 odst. 6). Provozní revize u RD v užívání vlastníka
    nařízení nepředepisuje (§ 19 odst. 2).
-6. Smlouva s dodavatelem plynu; o montáž plynoměru žádá zpravidla dodavatel, distributor ho osadí.
+6. Smlouva s dodavatelem plynu; o montáž plynoměru žádá zpravidla dodavatel, distributor ho osadí. Podrobná pravidla
+   (připojovací podmínky, technické požadavky na HUP a měření) stanoví Řád provozovatele distribuční soustavy, který
+   schvaluje ERÚ a distributor zveřejňuje (§ 17 odst. 7 písm. g), § 59 odst. 8 písm. w) energetického zákona). Regulované
+   ceny distribuce plynu pro rok 2027 stanoví cenový výměr ERÚ č. 10/2026 (účinnost 1. 1. 2027; ceny jsou bez DPH, bod (1.2));
+   cenu za připojení domácnosti výměr nestanoví, protože podíl na nákladech se neplatí.
+7. **Plyn v novostavbě a EPBD IV:** od 1. 1. 2030 musí být všechny nové budovy budovami s nulovými emisemi (čl. 7 odst. 1
+   směrnice 2024/1275), které „nezpůsobují na místě žádné uhlíkové emise z fosilních paliv“ (čl. 11 odst. 1) – plynový kotel
+   v domě by tento standard nesplnil. Od 1. 1. 2025 se nesmějí poskytovat finanční pobídky na samostatné kotle na fosilní paliva
+   (čl. 17 odst. 15). Pro konkrétní stavbu rozhoduje česká úprava ke dni právní moci povolení záměru (§ 7 odst. 1 zák.
+   č. 406/2000 Sb.); transpozice zatím neproběhla (viz energeticke-hodnoceni-v-projektu). Kdo povolení získá s plynovým
+   vytápěním, musí počítat s tím, že dotace na kotel nedostane.
 
 ## Otevřené otázky
-- Postupy, portály a formuláře GasNet, EG.D a Pražské plynárenské Distribuce neověřeny: jejich weby odmítají
-  automatický přístup (18. 12. 2026). Ověřit ručně v prohlížeči.
-- Dopad směrnice EU o energetické náročnosti budov (EPBD, budovy s nulovými emisemi) na plynové kotle v nových RD v ČR
-  zatím neověřen.
+- Postupy, portály, formuláře a aktuální Řády provozovatele distribuční soustavy GasNet, EG.D a Pražské plynárenské Distribuce
+  neověřeny: weby gasnet.cz, egd.cz a ppdistribuce.cz odmítají automatický přístup (18. 12. 2026). Na eru.gov.cz jsou dohledatelné
+  jen návrhy změn řádů, ne konsolidované schválené znění. Ověřit ručně v prohlížeči (dokument „Řád provozovatele distribuční soustavy“).
+- Česká transpozice EPBD IV: návrh novely zákona č. 406/2000 Sb. (MPO, připomínkové řízení do 20. 10. 2026) zavádí standard budovy
+  s nulovými emisemi pro novou výstavbu; od kdy a zda bude plynový kotel v novém RD v ČR fakticky vyloučen, není do schválení novely jisté.
