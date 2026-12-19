@@ -45,9 +45,12 @@ zdroje:
   - nazev: Zákon č. 283/2021 Sb., stavební zákon - hospodaření se srážkovými vodami na stavebním pozemku; studny a ČOV do 50 EO jako jednoduché stavby
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 140 odst. 3 písm. c); příloha č. 2 odst. 1 písm. o), p)"
-  - nazev: Zákon č. 62/1988 Sb., o geologických pracích - hydrogeologický průzkum je geologická práce
+  - nazev: Zákon č. 62/1988 Sb., o geologických pracích - hydrogeologický průzkum je geologická práce; práce se zásahem do pozemku smí projektovat, provádět a vyhodnocovat jen organizace s odpovědným řešitelem s osvědčením odborné způsobilosti; oznámení obci nejméně 15 dní předem; oznámení ČHMÚ o zdroji nad 1 l/s do 30 dnů
     url: https://e-sbirka.gov.cz/sb/1988/62
-    paragraf: "§ 2 odst. 1 písm. c), d), odst. 3; § 3; § 9a odst. 1 písm. c)"
+    paragraf: "§ 2 odst. 1 písm. c), d), odst. 3; § 3 odst. 1 písm. b); § 9a odst. 1 písm. c), odst. 2 a 3"
+  - nazev: Zákon č. 215/2026 Sb. - zrušení vyhlášek 131/2024 Sb. a 146/2024 Sb. k 1. 1. 2027 a přechodné použití zrušených prováděcích předpisů do vydání nařízení vlády, nejdéle do 31. 12. 2027
+    url: https://e-sbirka.gov.cz/sb/2026/215
+    paragraf: "čl. II bod 53; čl. LXXXIV body 9 a 10"
   - nazev: Vyhláška č. 146/2024 Sb., o požadavcích na výstavbu - studna (poloha, vzdálenosti, konstrukce)
     url: https://e-sbirka.gov.cz/sb/2024/146
     paragraf: "§ 79; příloha č. 8 část 10"
@@ -56,6 +59,9 @@ zdroje:
     paragraf: ""
 planovane_zmeny:
   - popis: "Zákon č. 215/2026 Sb. (čl. XLVII – změna vodního zákona): již účinné (první den měsíce po vyhlášení) je, že vsakování srážkové vody a její akumulace s využitím nebo řízeným odvedením do kanalizace nevyžadují povolení k nakládání s vodami (§ 8 odst. 3 písm. i), j)) a že odvádění vod do kanalizace není nakládání s vodami (§ 8 odst. 5). Od 1. 1. 2027: domovní ČOV do 50 EO s výrobkem CE – nakládání s vodami se považuje za povolené dnem právní moci povolení záměru podle stavebního zákona, § 38 odst. 8 se použije obdobně (§ 9 odst. 10), žádost o povolení záměru musí obsahovat i náležitosti podle § 9a odst. 2 písm. e) nebo h) (§ 9 odst. 11); povinná technická revize ČOV do 6 měsíců od zprovoznění a pak jednou za 2 roky (§ 59 odst. 1 písm. l)). Vyjádření vodoprávního úřadu k záměrům povolovaným podle stavebního zákona jako podklad rozhodnutí stavebního úřadu (§ 104 odst. 4); působnost stavebních úřadů ve věcech vodních děl (§ 107a). Obecní a krajské stavební úřady zanikají 31. 12. 2027, od 1. 1. 2028 působí úřady rozvoje území krajů (215/2026, čl. II body 9 a 10). Účinnost: zákon č. 215/2026 Sb. byl vyhlášen 18. 11. 2026 (částka 215; metadata e-Sbírky) a podle čl. LXXXV písm. a) nabývá čl. XLVII body 2–4 účinnosti 1. 12. 2026 (první den měsíce po vyhlášení) – vodní zákon je v e-Sbírce od 1. 12. 2026 ve znění s § 8 odst. 3 písm. i), j) a odst. 5; ostatní body čl. XLVII (včetně § 9 odst. 10, 11, § 38 odst. 15, § 59 odst. 1 písm. l), § 104 odst. 4, § 107a) 1. 1. 2027."
+    ucinnost: "2027-01-01"
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
+  - popis: "Vyhlášky č. 131/2024 Sb. (obsah dokumentace vodního díla, příloha č. 2) a č. 146/2024 Sb. (studna § 79, vzdálenosti příloha č. 8 část 10) se ruší k 1. 1. 2027 (215/2026 Sb., čl. LXXXIV body 9 a 10; metadata e-Sbírky: datum zrušení 2027-01-01). Do účinnosti nařízení vlády podle § 333 odst. 1 stavebního zákona, nejdéle do 31. 12. 2027, se podle nich dál postupuje (čl. II bod 53). Zákon č. 62/1988 Sb. a nařízení vlády 57/2016 Sb. a 401/2015 Sb. zrušení ani budoucí změnu podstatnou pro tento krok nemají (u 62/1988 jen úprava § 13 odst. 3 a vypuštění § 22a odst. 5 o JES)."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
 doba:
@@ -119,7 +125,13 @@ bez vsaku. Dělá se podle variant (viz též kroky povoleni-nakladani-s-vodami 
 
 ## Postup
 1. Po architektonické studii rozhodněte, které varianty chcete (a zda jsou s dispozicí pozemku reálné).
-2. Objednejte hydrogeologa s odpovídající odbornou způsobilostí (odpovědný řešitel s osvědčením MŽP podle § 3 zákona č. 62/1988 Sb.);
+2. Objednejte hydrogeologa s odpovídající odbornou způsobilostí: geologické práce se zásahem do pozemku smí projektovat, provádět
+   a vyhodnocovat jen organizace, u níž je řídí odpovědný řešitel s osvědčením odborné způsobilosti (§ 3 odst. 1 písm. b) zákona č. 62/1988 Sb.).
+   Organizace musí nejméně **15 dní před zahájením** prací se zásahem do pozemku oznámit obci jejich účel, rozsah a dobu (§ 9a odst. 3)
+   a zjištění zdroje podzemní vody s vydatností nad 1,0 l/s (artéské vody nad 0,5 l/s) oznámit do 30 dnů ČHMÚ (§ 9a odst. 1 písm. c), odst. 2) –
+   obojí je povinnost firmy, stavebník jen počítá s lhůtou. Má-li se průzkumný vrt rovnou stát studnou, jde o geologické práce podle § 17 odst. 1
+   písm. i) vodního zákona a je k nim potřeba souhlas vodoprávního úřadu; k žádosti se přikládá projekt geologických prací (§ 17a odst. 2 písm. e)),
+   stanovisko správce povodí se pro potřeby domácností nepřikládá (§ 17a odst. 2 písm. c));
    vsakovací zkouška se dělá v místě plánovaného vsaku (ve vrtu/sondě v hloubce budoucího objektu). Čerpací zkoušky při průzkumu
    do 14 dnů a 1 l/s povolení k nakládání s vodami nevyžadují (§ 8 odst. 3 písm. a)).
 3. Posudek předejte projektantovi; je podkladem pro dokumentaci pro povolení stavby (studna a ČOV jsou vodní díla – § 55 odst. 1
@@ -128,6 +140,10 @@ bez vsaku. Dělá se podle variant (viz též kroky povoleni-nakladani-s-vodami 
 4. Souběh s geologickým průzkumem snižuje cenu (sdílené sondy a mobilizace).
 
 ## Nejistoty
+- Otevřená otázka: nařízení vlády podle § 38 odst. 15 vodního zákona (účinného od 1. 1. 2027) nebylo k 19. 12. 2026 nalezeno (e-Sbírka, webové vyhledávání);
+  proto krok zůstává ve stavu rozpracovano. Po vydání doplnit číslo a dopad na variantu C.
+- Vzdálenosti studny (příloha č. 8 část 10 vyhl. 146/2024 Sb.) platí přechodně nejdéle do 31. 12. 2027; po vydání nařízení vlády podle § 333 odst. 1
+  stavebního zákona je ověřit znovu.
 - Zda se po 1. 1. 2027 vyjádření vodoprávního úřadu podle § 104 odst. 4 (podklad pro rozhodnutí stavebního úřadu) a povolení k nakládání s vodami podle § 8
   budou v praxi vyřizovat jako jeden společný postup, nebo dvěma samostatnými úkony – zákon v § 9 odst. 9 pouze váže vykonatelnost povolení záměru na povolení
   k nakládání s vodami; postup ověřit u příslušného úřadu (do 31. 12. 2027 obecní stavební úřady, od 1. 1. 2028 úřady rozvoje území krajů).
