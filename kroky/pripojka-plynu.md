@@ -46,6 +46,9 @@ zdroje:
   - nazev: Pražská plynárenská Distribuce – Řád provozovatele distribuční soustavy a příloha č. 2 Podmínky připojení (od 1. 7. 2024)
     url: https://www.ppdistribuce.cz/distribucni-soustava/rad-provozovatele-ds
     paragraf: "příloha č. 2"
+  - nazev: ERÚ – návrh změn přílohy č. 2 Řádu PPD „Podmínky připojení k distribuční soustavě“ (verze 1. 7. 2024 s vyznačením navrhovaných změn)
+    url: https://eru.gov.cz/sites/default/files/obsah/prilohy/priloha2-podminkypripojenikdistribucnisoustave01072024svyznacenimnavrhovanychzmen.pdf
+    paragraf: "odst. 1.1, 1.2, 2.1–2.8"
   - nazev: Nařízení vlády č. 191/2022 Sb., o vyhrazených technických plynových zařízeních – skupina, třída, zkoušky, provoz, výchozí revize
     url: https://e-sbirka.gov.cz/sb/2022/191
     paragraf: "§ 5 odst. 1 písm. f), g), § 6 odst. 1 písm. g), i) a odst. 2, § 10 odst. 2, § 14 odst. 1 a 3 písm. b), d), § 18 odst. 1, 2 a 6, § 19 odst. 2"
@@ -107,7 +110,13 @@ stav: rozpracovano
      Před jakýmikoli náklady doporučuje počkat na výsledek posouzení. Žádost může podat i projektant nebo stavební firma
      na plnou moc.
    - **PPD (Praha):** formulář „Žádost o připojení DOM“ nebo e-portál PPD; u neplynofikovaného pozemku je třeba přiložit
-     plánek nebo situaci s návrhem místa připojení a hranicí pozemku.
+     plánek nebo situaci s návrhem místa připojení a hranicí pozemku. Příloha č. 2 Řádu PPD (text s vyznačenými změnami
+     uveřejněný ERÚ) jako podmínky připojení uvádí žádost, nenarušení bezpečného provozu soustavy a smlouvu o připojení
+     (odst. 1.1, s odkazem na § 3 vyhl. 488/2021) a navíc dodržení technických podmínek ze smlouvy, platnou zprávu
+     o kladné revizi odběrného plynového zařízení a u plynárenského zařízení, které nestavěla PPD, pravomocný kolaudační
+     souhlas tam, kde se nevydává jiný doklad o oprávnění užívat stavbu (odst. 1.2). Smlouva o připojení určuje mimo jiné
+     místo připojení, předpokládaný termín, materiál přípojky, tlakovou úroveň, kapacitu, umístění HUP, typ a umístění
+     měření a majetkoprávní vypořádání nově postaveného zařízení (odst. 2.8).
    - Podrobná pravidla stanoví Řád provozovatele distribuční soustavy (GasNet účinný od 2. 4. 2026, PPD od 1. 7. 2024,
      příloha č. 2 Podmínky připojení), který odkazuje na vyhl. 488/2021 Sb.
 3. Uzavřít smlouvu o připojení. Podíl na oprávněných nákladech distributora se u připojení odběrného plynového zařízení
@@ -157,8 +166,11 @@ stav: rozpracovano
    vytápěním, musí počítat s tím, že dotace na kotel nedostane.
 
 ## Otevřené otázky
-- Řády distributorů a postupy ověřeny 19. 12. 2026 v prohlížeči (GasNet, Gas Distribution, PPD). Neověřeno: konkrétní
-  znění přílohy č. 2 Řádu PPD (soubor PDF z cloudu nešel stáhnout) a technické požadavky na umístění HUP a skříně
+- Řády distributorů a postupy ověřeny 19. 12. 2026 v prohlížeči (GasNet, Gas Distribution, PPD). Přílohu č. 2 Řádu PPD
+  se 19. 12. 2026 podařilo přečíst jen ve verzi s vyznačenými navrhovanými změnami na webu ERÚ (v textu nejde rozlišit
+  škrtnuté a nové pasáže, např. odst. 2.7 obsahuje vedle sebe 30denní lhůtu pro vrácení smlouvy podle zrušené vyhl. 62/2011
+  a 60denní závaznost návrhu podle § 7 odst. 4 vyhl. 488/2021). Neověřeno: konečné schválené znění na ppdistribuce.cz
+  (web z cloudu nedostupný) a technické požadavky na umístění HUP a skříně
   (řeší technické podmínky ve smlouvě o připojení a TPG normy, které jsou placené).
 - Jak GasNet od 1. 1. 2027 sjednotí portál a postupy na území bývalé Gas Distribution, zatím web neuvádí podrobně
   (jen že požadavky se od 1. 1. 2027 vyřizují přes portály a kontakty GasNet).
