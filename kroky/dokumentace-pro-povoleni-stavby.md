@@ -91,6 +91,20 @@ planovane_zmeny:
   - popis: "Přechodná ustanovení novely č. 215/2026 Sb. (čl. II bod 42): dokumentaci zpracovanou podle dosavadních předpisů lze k žádosti o povolení záměru přikládat do 3 let od účinnosti novely, tedy přibližně do konce roku 2029. Úřad ji přezkoumá podle dosavadních předpisů, ale k povolení stačí splnit požadavky na výstavbu podle nového znění. V řízeních zahájených před 1. 1. 2027 stačí splnit dosavadní požadavky na výstavbu, je-li to pro stavebníka příznivější (bod 31)."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 30
+  obvykle: 75
+  max: 150
+  poznamka: Zpracování DPP včetně profesí (statika, TZB, požárně bezpečnostní řešení); závisí na vytížení
+    projektantů a složitosti domu.
+naklady:
+  - polozka: Dokumentace pro povolení stavby vč. profesí
+    typ: sluzba
+    min: 100000
+    max: 350000
+    poznamka: 'Zdroj: celková projekce zhruba 10 % stavebních nákladů (např. 500 tis. Kč u domu za 5 mil.
+      Kč); DPP tvoří jen část. Závisí na ceně domu a individuálním řešení.'
+    zdroj: https://www.estav.cz/cz/6392.projektova-dokumentace-na-rodinny-dum-jak-dlouho-trva-jake-jsou-faze-a-celkova-cena
 stav: rozpracovano
 ---
 

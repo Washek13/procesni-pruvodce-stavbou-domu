@@ -31,6 +31,31 @@ zdroje:
   - nazev: Zákon č. 39/2020 Sb., o realitním zprostředkování – úschova, zákaz zavazovat spotřebitele, zálohy
     url: https://e-sbirka.gov.cz/sb/2020/39
     paragraf: "§ 4, § 14, § 19 odst. 3"
+doba:
+  min: 1
+  obvykle: 5
+  max: 14
+  volitelne: true
+  poznamka: Sepsání a podpis smlouvy; u realitní kanceláře dny, u smlouvy o smlouvě budoucí s vlastníkem
+    a právníkem déle. Volitelný krok.
+  zdroj: https://e-sbirka.gov.cz/sb/2012/89
+naklady:
+  - polozka: Rezervační záloha (započítává se do kupní ceny, jde o zálohu, ne o náklad)
+    typ: jine
+    min: 10000
+    max: 100000
+    volitelne: true
+    poznamka: Výše je dohodou; obvykle jednotky až desítky tisíc Kč nebo cca 1–5 % kupní ceny. Odhad z
+      praxe, bez konkrétního ceníku. Při neuzavření koupě může propadnout.
+    zdroj: https://e-sbirka.gov.cz/sb/2020/39
+  - polozka: Advokátní sepsání smlouvy o smlouvě budoucí kupní
+    typ: sluzba
+    min: 3000
+    max: 10000
+    volitelne: true
+    poznamka: Odhad podle ceníků advokátů na kupní smlouvy (7 000 Kč + DPH a výše); smlouva o smlouvě
+      budoucí bývá jednodušší.
+    zdroj: https://www.aksmarda.cz/rady-a-tipy/kolik-stoji-prevod-nemovitosti/
 stav: overeno
 ---
 

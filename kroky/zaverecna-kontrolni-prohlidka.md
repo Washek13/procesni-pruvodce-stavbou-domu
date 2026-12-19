@@ -43,6 +43,15 @@ planovane_zmeny:
   - popis: "Novela 215/2026 Sb., čl. I body 505–506 (od 1. 12. 2026): posudek inspektora už nemusí potvrzovat „způsobilost k užívání“; zrušen § 234 odst. 3 (výzva obci k přidělení čísla po prohlídce). Náhrada – nový § 246 (čl. I bod 531) – je účinná až od 1. 1. 2027: výzvu obci k přidělení čísla činí stavební úřad nebo autorizovaný inspektor."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 7
+  obvykle: 15
+  max: 30
+  zakonna_lhuta: prohlídka do 15 dnů od úplné žádosti, vyrozumění 5 dnů předem (§ 234 SZ po novele 215/2026
+    Sb. - dle sekundárních zdrojů)
+  poznamka: Termín prohlídky stanoví úřad; samotná prohlídka trvá hodiny, nedostatky mohou prodloužit.
+  zdroj: https://www.boldlegal.cz/kolaudace
+naklady: []
 stav: overeno
 ---
 

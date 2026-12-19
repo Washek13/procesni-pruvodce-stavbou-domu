@@ -52,6 +52,34 @@ planovane_zmeny:
   - popis: "Novela 215/2026 Sb., čl. XLIII body 34 a 36: v § 45 odst. 2 energetického zákona se „zastavěné území“ nahrazuje „zastavitelným územím“; distributor zřizuje přípojku NN v zastavitelném území i mimo ně do 50 m včetně, žadatel mimo zastavitelné území nad 50 m."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 30
+  obvykle: 120
+  max: 540
+  poznamka: 'Samotná realizace u distributora: od týdnů u běžné přípojky po 5–19 měsíců, pokud je nutné
+    rozšíření sítě (ČEZ). Závisí na distributorovi a vzdálenosti sítě.'
+  zdroj: https://www.cez.cz/cs/clanky/co-vsechno-obnasi-pripojeni-elektriny-do-novostavby-182486
+naklady:
+  - polozka: Podíl na oprávněných nákladech distributora (hlavní jistič 3×25 A až 3×32 A)
+    typ: poplatek
+    min: 15750
+    max: 24640
+    poznamka: Hodnoty ČEZ Distribuce k 8/2025 vč. DPH (3×25 A cca 15 750 Kč, 3×32 A cca 24 640 Kč); vyhl.
+      16/2016 Sb. uvádí 800 Kč/A bez DPH. Jiní distributoři a vyšší jističe jsou dražší.
+    zdroj: https://www.usetreno.cz/clanky/elektricka-pripojka/
+  - polozka: Elektroměrový rozvaděč/pilíř, přívod do domu, zemní práce
+    typ: stavba
+    min: 15000
+    max: 60000
+    poznamka: Odhad; závisí na délce přívodu a zemních pracích. U přípojky nad 50 m mimo zastavěné území
+      hradí přípojku žadatel (§ 45 energetického zákona), tedy výrazně více.
+    zdroj: https://www.usetreno.cz/clanky/elektricka-pripojka/
+  - polozka: Výchozí revize elektroinstalace
+    typ: sluzba
+    min: 3000
+    max: 8000
+    poznamka: Odhad podle rozsahu instalace; cenu revizního technika si ověřte nabídkou.
+    zdroj: https://www.cez.cz/cs/clanky/co-vsechno-obnasi-pripojeni-elektriny-do-novostavby-182486
 stav: overeno
 ---
 

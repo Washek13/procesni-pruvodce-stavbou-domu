@@ -48,6 +48,27 @@ planovane_zmeny:
   - popis: "Zákon č. 215/2026 Sb. (čl. XXI) doplňuje do § 4b odst. 8 zákona č. 200/1994 Sb. větu, že podkladem pro zápis údajů o objektech a zařízeních dopravní a technické infrastruktury do digitální technické mapy kraje je dokumentace o zaměření dokončené stavby (týká se staveb dokončených počínaje 1. 1. 2027 – čl. XXII). Pro zaměření pozemku před stavbou se nic nemění. Vyhl. 131/2024 se k 1. 1. 2027 zrušuje, ale do vydání nařízení vlády (nejdéle do 31. 12. 2027) se podle ní postupuje (čl. II bod 53)."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 7
+  obvykle: 21
+  max: 45
+  poznamka: Objednávka a terénní práce trvají dny, zpracování a případné ověření ÚOZI až týdny; závisí
+    na vytížení geodeta a ročním období.
+naklady:
+  - polozka: Geodetické zaměření pozemku (polohopis a výškopis)
+    typ: sluzba
+    min: 5000
+    max: 25000
+    poznamka: Inzeráty z poptávkového portálu uvádějí cca 2 200 až 8 700 Kč a část cen je bez DPH; horní
+      mez zahrnuje větší pozemek, svah a ověření. Nejde o ceník 2026, vyžádejte více nabídek.
+    zdroj: https://www.nejremeslnici.cz/t/5358-polohopis/praha
+  - polozka: Vytyčení hranic pozemku
+    typ: sluzba
+    min: 4000
+    max: 20000
+    volitelne: true
+    poznamka: Odhad bez přesného zdroje; závisí na počtu lomových bodů a kvalitě katastrální mapy.
+    zdroj: https://www.nejremeslnici.cz/t/5358-polohopis/praha
 stav: overeno
 ---
 

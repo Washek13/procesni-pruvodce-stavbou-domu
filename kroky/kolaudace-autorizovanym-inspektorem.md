@@ -49,6 +49,23 @@ planovane_zmeny:
   - popis: "Novela 215/2026 Sb.: čl. I bod 576 (již od 1. 12. 2026) snížil požadovanou praxi pro udělení oprávnění z 15 na 7 let; čl. I body 61, 102 a 577–582 (od 1. 1. 2027) – oprávnění uděluje, ruší a kontroluje Úřad rozvoje území ČR místo MMR, podmínka osvědčení o zvláštní odborné způsobilosti nebo úřednické zkoušce znovu zavedena jako samostatné § 277 odst. 1 písm. e) (bod 576 ji k 1. 12. 2026 z písm. d) vypustil)."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 15
+  obvykle: 30
+  max: 60
+  volitelne: true
+  poznamka: Alternativa ke stavebnímu úřadu (od 1. 12. 2026); lhůty inspektora neověřeny, předpokládáno
+    srovnatelné s úřadem. Starší varianta (odborný posudek) trvá týdny.
+  zdroj: https://www.boldlegal.cz/kolaudace
+naklady:
+  - polozka: Odměna autorizovaného inspektora za kolaudaci / odborný posudek
+    typ: sluzba
+    min: 15000
+    max: 60000
+    volitelne: true
+    poznamka: Odměna je smluvní, ceník jsem nenašel; hrubý odhad, určitě si vyžádejte nabídky. Správní
+      poplatek se u inspektora může lišit.
+    zdroj: https://www.boldlegal.cz/kolaudace
 stav: overeno
 ---
 

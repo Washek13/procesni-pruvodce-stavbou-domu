@@ -35,6 +35,22 @@ planovane_zmeny:
   - popis: "Od 1. 1. 2027 se § 167 člení na odstavce; povinnost uchovávat deník 10 let je v § 167 odst. 1 písm. c) beze změny obsahu."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 1
+  obvykle: 1
+  max: 3
+  poznamka: Samotné založení deníku trvá hodiny až dny; vedení probíhá souběžně s celou výstavbou (hrubá
+    doba stavby je v kroku provedeni-stavby).
+  zdroj: https://e-sbirka.gov.cz/sb/2021/283
+naklady:
+  - polozka: Stavební deník (listinný, popř. elektronický)
+    typ: jine
+    min: 0
+    max: 1500
+    poznamka: Zákonem (§ 166) předepsaný obsah; běžně ho vede a hradí zhotovitel jako součást ceny díla.
+      Listinný deník lze koupit v řádu stovek Kč; elektronické aplikace jsou často zdarma nebo za pár
+      stovek měsíčně.
+    zdroj: https://e-sbirka.gov.cz/sb/2021/283
 stav: overeno
 ---
 

@@ -50,6 +50,13 @@ zdroje:
   - nazev: "MŽP – Program NZÚ 2026+ (prezentace z 9. 3. 2026)"
     url: https://mzp.gov.cz/system/files/2026-03/Nova%CC%81%20zelena%CC%81%20u%CC%81spora%CC%81m%202026.pdf
     paragraf: ""
+doba:
+  min: 1
+  obvykle: 3
+  max: 14
+  volitelne: true
+  poznamka: Jen ověření podmínek; od 28. 5. 2026 se nové budovy téměř nepodporují.
+naklady: []
 stav: overeno
 ---
 

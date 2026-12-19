@@ -39,6 +39,19 @@ planovane_zmeny:
   - popis: "Novela č. 215/2026 Sb.: od 1. 1. 2027 stavebník nemusí u rodinného domu zajistit dokumentaci pro provádění stavby (§ 160 odst. 2 písm. a) – RD se z výčtu vypouští); vyhláška 131/2024 Sb. je zrušena, do vydání nařízení vlády (nejdéle do 31. 12. 2027) se podle ní postupuje (čl. II bod 53). Položkový výkaz výměr tak přestává být zákonnou součástí dokumentace RD, pro soutěž nabídek a banku je ale nadále potřebný."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 7
+  obvykle: 21
+  max: 45
+  poznamka: Položkový rozpočet z DPP; delší při poptávkách více dodavatelů.
+naklady:
+  - polozka: Položkový rozpočet / rozpočtář
+    typ: sluzba
+    min: 0
+    max: 50000
+    volitelne: true
+    poznamka: Odhad bez zdroje ceníku; často je součástí projektu nebo nabídky zhotovitele.
+    zdroj: https://www.estav.cz/cz/1731.kolik-penez-stoji-postavit-rodinny-dum
 stav: overeno
 ---
 

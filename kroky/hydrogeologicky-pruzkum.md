@@ -58,6 +58,28 @@ planovane_zmeny:
   - popis: "Zákon č. 215/2026 Sb. (čl. XLVII – změna vodního zákona): již účinné (první den měsíce po vyhlášení) je, že vsakování srážkové vody a její akumulace s využitím nebo řízeným odvedením do kanalizace nevyžadují povolení k nakládání s vodami (§ 8 odst. 3 písm. i), j)) a že odvádění vod do kanalizace není nakládání s vodami (§ 8 odst. 5). Od 1. 1. 2027: domovní ČOV do 50 EO s výrobkem CE – nakládání s vodami se považuje za povolené dnem právní moci povolení záměru podle stavebního zákona, § 38 odst. 8 se použije obdobně (§ 9 odst. 10), žádost o povolení záměru musí obsahovat i náležitosti podle § 9a odst. 2 písm. e) nebo h) (§ 9 odst. 11); povinná technická revize ČOV do 6 měsíců od zprovoznění a pak jednou za 2 roky (§ 59 odst. 1 písm. l)). Vyjádření vodoprávního úřadu k záměrům povolovaným podle stavebního zákona jako podklad rozhodnutí stavebního úřadu (§ 104 odst. 4); působnost stavebních úřadů ve věcech vodních děl (§ 107a). Obecní a krajské stavební úřady zanikají 31. 12. 2027, od 1. 1. 2028 působí úřady rozvoje území krajů (215/2026, čl. II body 9 a 10). Účinnost: zákon č. 215/2026 Sb. byl vyhlášen 18. 11. 2026 (částka 215; metadata e-Sbírky) a podle čl. LXXXV písm. a) nabývá čl. XLVII body 2–4 účinnosti 1. 12. 2026 (první den měsíce po vyhlášení) – vodní zákon je v e-Sbírce od 1. 12. 2026 ve znění s § 8 odst. 3 písm. i), j) a odst. 5; ostatní body čl. XLVII (včetně § 9 odst. 10, 11, § 38 odst. 15, § 59 odst. 1 písm. l), § 104 odst. 4, § 107a) 1. 1. 2027."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 14
+  obvykle: 30
+  max: 60
+  volitelne: true
+  poznamka: Závisí na tom, zda jde o posudek vsakování, nebo o zkoušku vydatnosti studny s rozborem vody.
+naklady:
+  - polozka: Hydrogeologický posudek (vsakování, studna, ČOV)
+    typ: sluzba
+    min: 3000
+    max: 30000
+    volitelne: true
+    poznamka: Jediná nalezená cena je 3 000 Kč za jednoduchý průzkum; horní mez je odhad pro studnu s
+      čerpací zkouškou.
+    zdroj: https://www.nejremeslnici.cz/t/3361-hydrogeologicky-pruzkum/praha/celakovice
+  - polozka: Rozbor vody ze studny
+    typ: sluzba
+    min: 1500
+    max: 5000
+    volitelne: true
+    poznamka: Odhad; zdroj uvádí rozbor jen jako součást nákladů studny (celkem 100 až 300 tis. Kč).
+    zdroj: https://www.estav.cz/cz/10798.zdrazovani-vody-zvysuje-v-poslednich-letech-zajem-o-domaci-studny
 stav: rozpracovano
 ---
 

@@ -48,6 +48,42 @@ planovane_zmeny:
   - popis: "Novela 215/2026 Sb.: stavby vodních děl nelze od 1. 1. 2027 provádět svépomocí (nové znění § 159 odst. 2 písm. b). Týká se studny a ČOV (vodní díla podle § 55 odst. 1 písm. c) a j) vodního zákona); vodovodní a kanalizační přípojka ani bezodtoková jímka vodním dílem nejsou (§ 3 odst. 1 a 2 zák. 274/2001 Sb., § 55 odst. 3 vodního zákona). U vsakovacího objektu viz Otevřené otázky."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 14
+  obvykle: 30
+  max: 90
+  poznamka: Samotné provedení přípojek trvá dny až týdny; u studny, jímky či ČOV a při čekání na provozovatele
+    (kontrola před zásypem, vodoměr) déle. Závisí na délce, terénu a vytížení firem.
+  zdroj: https://e-sbirka.gov.cz/sb/2001/274
+naklady:
+  - polozka: Vodovodní přípojka (do 10–15 m, vč. vodoměrné šachty)
+    typ: stavba
+    min: 30000
+    max: 100000
+    volitelne: true
+    poznamka: Hrubý odhad podle délky a typu povrchu; přesný ceník 2026 jsem nenašel. Odbočení na řadu
+      hradí vlastník vodovodu (§ 8 odst. 5 zák. 274/2001 Sb.).
+    zdroj: https://www.nejremeslnici.cz/blog/kolik-stoji-stavba-domu-cena-za-jednotlive-casti-stavby/
+  - polozka: Kanalizační přípojka (do 10–15 m, vč. revizní šachty)
+    typ: stavba
+    min: 30000
+    max: 120000
+    volitelne: true
+    poznamka: Hrubý odhad; závisí na hloubce, délce a povrchu.
+    zdroj: https://www.nejremeslnici.cz/blog/kolik-stoji-stavba-domu-cena-za-jednotlive-casti-stavby/
+  - polozka: Studna, bezodtoková jímka nebo domovní ČOV (alternativa k síti)
+    typ: stavba
+    min: 60000
+    max: 300000
+    volitelne: true
+    poznamka: Velmi hrubé rozpětí bez ověřeného ceníku; závisí na hloubce vrtu, typu ČOV a geologii.
+    zdroj: https://www.nejremeslnici.cz/blog/kolik-stoji-stavba-domu-cena-za-jednotlive-casti-stavby/
+  - polozka: Geodetické zaměření přípojek před zásypem
+    typ: sluzba
+    min: 3000
+    max: 10000
+    poznamka: Odhad, často společně se zaměřením stavby.
+    zdroj: https://www.nejremeslnici.cz/t/137-geodet/usti-nad-labem/bilina
 stav: overeno
 ---
 

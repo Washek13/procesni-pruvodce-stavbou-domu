@@ -49,6 +49,30 @@ zdroje:
   - nazev: Směrnice (EU) 2024/1275 (EPBD IV) – budovy s nulovými emisemi, zákaz pobídek na fosilní kotle
     url: https://eur-lex.europa.eu/eli/dir/2024/1275/oj
     paragraf: "čl. 7 odst. 1, čl. 11 odst. 1, čl. 17 odst. 15, čl. 35 odst. 1"
+doba:
+  min: 30
+  obvykle: 60
+  max: 180
+  volitelne: true
+  poznamka: Smlouva do 30 dnů od úplné žádosti, pak výstavba přípojky, tlaková zkouška, revize a osazení
+    plynoměru; závisí na vzdálenosti plynovodu a vytížení firem.
+  zdroj: https://e-sbirka.gov.cz/sb/2011/62
+naklady:
+  - polozka: Plynovodní přípojka vč. výkopu a dokumentace
+    typ: stavba
+    min: 30000
+    max: 100000
+    volitelne: true
+    poznamka: ČEZ uvádí cca 30 000 Kč (spodní hranice) podle délky; horní hranice je odhad pro delší přípojky
+      a povrchy.
+    zdroj: https://www.cez.cz/cs/clanky/plyn/plynova-pripojka.-jak-ji-zapojit-a-kolik-stoji-174057
+  - polozka: Tlaková zkouška a výchozí revize plynového zařízení
+    typ: sluzba
+    min: 3000
+    max: 8000
+    volitelne: true
+    poznamka: Odhad; revize je podmínkou osazení plynoměru.
+    zdroj: https://www.cez.cz/cs/clanky/plyn/plynova-pripojka.-jak-ji-zapojit-a-kolik-stoji-174057
 stav: rozpracovano
 ---
 

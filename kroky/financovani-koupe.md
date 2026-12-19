@@ -66,6 +66,22 @@ planovane_zmeny:
       Úvěry sjednané před 1. 2. 2027 se řídí dosavadním zněním, kromě § 102 odst. 3 (čl. II bod 1 a 3).
     ucinnost: "2027-02-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/217
+doba:
+  min: 7
+  obvykle: 21
+  max: 45
+  volitelne: true
+  poznamka: Předschválení a porovnání nabídek bank; u příslibu úvěru běžně dny až týdny. Doba záleží na
+    úplnosti dokladů a poradci. Platí jen pokud nejde o vlastní zdroje.
+  zdroj: https://www.cnb.cz/cs/financni-stabilita/makroobezretnostni-politika/stanoveni-horni-hranice-uverovych-ukazatelu/
+naklady:
+  - polozka: Hypoteční poradce / předschválení hypotéky
+    typ: sluzba
+    min: 0
+    max: 0
+    poznamka: Služba poradce je pro klienta obvykle zdarma (platí ho banka provizí), předschválení bývá
+      bez poplatku.
+    zdroj: https://hypoteky.com/blog/poplatky-za-hypoteku/
 stav: overeno
 ---
 

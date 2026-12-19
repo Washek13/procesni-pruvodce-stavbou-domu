@@ -68,6 +68,42 @@ zdroje:
   - nazev: Zákon č. 386/2020 Sb. – zrušení zákonného opatření Senátu č. 340/2013 Sb. o dani z nabytí nemovitých věcí
     url: https://e-sbirka.gov.cz/sb/2020/386
     paragraf: "čl. I, čl. II, čl. IX"
+doba:
+  min: 7
+  obvykle: 21
+  max: 60
+  poznamka: Sepsání a vyjednání smlouvy, úschova, ověření podpisů a složení kupní ceny. Závisí na vyjednávání
+    s prodávajícím, výmazu zástav a bance (čerpání úvěru).
+  zdroj: https://e-sbirka.gov.cz/sb/2012/89
+naklady:
+  - polozka: Advokátní sepsání kupní smlouvy včetně návrhu na vklad
+    typ: sluzba
+    min: 6500
+    max: 24000
+    poznamka: Podle ceníků advokátů od cca 6 500–10 000 Kč do 23 900 Kč bez DPH; závisí na složitosti.
+      Často hradí kupující, dohodou i prodávající.
+    zdroj: https://www.aksmarda.cz/rady-a-tipy/kolik-stoji-prevod-nemovitosti/
+  - polozka: Advokátní nebo notářská úschova kupní ceny
+    typ: sluzba
+    min: 3500
+    max: 7000
+    poznamka: Pevné ceny od 1 500 Kč (částky nad 5 mil. Kč) po cca 7 000 Kč; u balíčku s kupní smlouvou
+      často v ceně.
+    zdroj: https://www.bricks.legal/uschova
+  - polozka: Úřední ověření podpisů (obec / notář / advokát)
+    typ: poplatek
+    min: 100
+    max: 1000
+    poznamka: Úřad 50 Kč za podpis, notář kolem 70 Kč + DPH za podpis, advokát dohodou.
+    zdroj: https://vykupnemovitosticr.cz/overeni-podpisu-na-kupni-smlouve/
+  - polozka: Kupní cena stavebního pozemku (samotná cena pozemku, není to náklad služby)
+    typ: pozemek
+    min: 700000
+    max: 10000000
+    poznamka: 'Průměrná cena pozemků pro bydlení v ČR kolem 2 600 Kč/m² (06/2026), v Praze přes 20 000
+      Kč/m², v nejlevnějších krajích do cca 1 700 Kč/m². Pro pozemek 800–1 000 m² se rozpětí silně liší
+      dle lokality; zdroj ocenito.cz: https://ocenito.cz/ceny-pozemku.'
+    zdroj: https://www.realitakroku.cz/aktuality/pozemky-pro-bydleni-cr-10-let-2026-okresy-ceny-rust
 stav: overeno
 ---
 

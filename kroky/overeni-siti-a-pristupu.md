@@ -43,6 +43,31 @@ planovane_zmeny:
   - popis: "Novela 215/2026 Sb. ruší vyhlášku 146/2024 Sb. (čl. LXXXIV bod 10). Podrobné požadavky na výstavbu (§ 152 odst. 1) má nově stanovit nařízení vlády (§ 333 odst. 1). Do jeho účinnosti, nejpozději do 31. 12. 2027, se postupuje podle zrušené vyhlášky (čl. II bod 53). V řízeních zahájených před 1. 1. 2027 stačí splnit dosavadní požadavky, je-li to pro stavebníka příznivější (čl. II bod 31)."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 7
+  obvykle: 21
+  max: 60
+  poznamka: Dotazy na správce sítí (ČEZ Distribuce, EG.D, PREdistribuce, vodárny, plynárny) a obec se
+    obvykle vyřizují desítkami dnů; mapové podklady lze zjistit za dny. Delší při nutnosti jednat s obcí
+    o prodloužení sítí nebo se soukromým vlastníkem cesty.
+  zdroj: https://e-sbirka.gov.cz/sb/2000/458
+naklady:
+  - polozka: Informace o stávajících sítích od správců (situace, vyjádření k existenci sítí)
+    typ: sluzba
+    min: 0
+    max: 3000
+    poznamka: Základní informace o poloze sítí a možnosti připojení bývá zdarma nebo za symbolický poplatek;
+      závazná vyjádření se řeší až v přípravě. Orientační odhad, ceník správců se liší.
+    zdroj: https://e-sbirka.gov.cz/sb/2001/274
+  - polozka: Právní ošetření přístupu (věcné břemeno cesty, smlouva s vlastníkem cesty) – návrh smlouvy
+      a vklad do katastru
+    typ: sluzba
+    min: 2000
+    max: 12000
+    volitelne: true
+    poznamka: Zahrnuje vklad práva do katastru 2 000 Kč (viz koupe-pozemku) a případnou advokátní smlouvu;
+      jen pokud přístup není přes veřejnou komunikaci nebo vlastní pozemek.
+    zdroj: https://www.aksmarda.cz/rady-a-tipy/kolik-stoji-prevod-nemovitosti/
 stav: overeno
 ---
 

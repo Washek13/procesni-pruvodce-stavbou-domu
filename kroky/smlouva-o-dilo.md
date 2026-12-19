@@ -51,6 +51,19 @@ planovane_zmeny:
   - popis: "Znění § 159 odst. 2 zákona 283/2021 k 1. 1. 2027 upravuje výjimky ze svépomoci (např. stavby využívající obnovitelné zdroje energie). Povinnost stavebníka zajistit u svépomocné stavby pro bydlení odborné vedení stavbyvedoucím zůstává (§ 159 odst. 2 věta poslední). Povinnosti zhotovitele (§ 163) i oznamovací povinnost (§ 160 odst. 2 písm. c) se nemění. Ověřeno porovnáním znění dnes a k 1. 1. 2027."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2021/283
+doba:
+  min: 7
+  obvykle: 21
+  max: 45
+  poznamka: Vyjednávání podmínek, případně právní kontrola smlouvy.
+naklady:
+  - polozka: Právní kontrola smlouvy o dílo
+    typ: sluzba
+    min: 3000
+    max: 20000
+    volitelne: true
+    poznamka: Odhad bez ceníku; závisí na advokátovi a složitosti smlouvy.
+    zdroj: https://www.estav.cz/cz/1731.kolik-penez-stoji-postavit-rodinny-dum
 stav: overeno
 ---
 

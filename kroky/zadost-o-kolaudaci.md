@@ -72,6 +72,21 @@ planovane_zmeny:
   - popis: "Novela 215/2026 Sb., čl. II body 9 a 10: obecní a krajské stavební úřady zanikají 31. 12. 2027; od 1. 1. 2028 žádost vyřizuje územní pracoviště úřadu rozvoje území kraje (§ 34 SZ). Neskončená řízení převezme (čl. II bod 35)."
     ucinnost: "2028-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 1
+  obvykle: 3
+  max: 14
+  poznamka: Vyplnění formuláře a podání (nejlépe přes Portál stavebníka) po shromáždění příloh; přílohy
+    lze doložit až k prohlídce.
+  zdroj: https://e-sbirka.gov.cz/sb/2021/283
+naklady:
+  - polozka: Správní poplatek za kolaudační rozhodnutí (položka 18 bod 5 sazebníku)
+    typ: poplatek
+    min: 1000
+    max: 2000
+    poznamka: 'Sazebník: jednoduché stavby 1 000 Kč, ostatní 2 000 Kč, vyhrazené 5 000 Kč; zařazení RD
+      a případná 20% sleva při podání přes Portál stavebníka (dle textu kroku) neověřeny.'
+    zdroj: https://www.zakonyprolidi.cz/cs/2004-634
 stav: overeno
 ---
 

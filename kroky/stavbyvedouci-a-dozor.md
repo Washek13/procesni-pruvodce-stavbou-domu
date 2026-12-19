@@ -48,6 +48,44 @@ planovane_zmeny:
   - popis: "Stavební dozor vyžaduje od 1. 1. 2027 5 let praxe místo 3 (nové znění § 165 odst. 1). U RD se ale vždy vyžaduje stavbyvedoucí, takže změna se týká jen vedlejších staveb (např. garáž, oplocení) stavěných svépomocí."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 7
+  obvykle: 14
+  max: 45
+  poznamka: Výběr stavbyvedoucího bývá součástí smlouvy o dílo; samostatně zabere týdny hledání a podpis
+    smluv (TDS, pojištění stavby). Závisí na tom, zda stavbyvedoucího dodává zhotovitel.
+  zdroj: https://e-sbirka.gov.cz/sb/2021/283
+naklady:
+  - polozka: Stavbyvedoucí při dodavatelské stavbě (součást ceny zhotovitele)
+    typ: sluzba
+    min: 0
+    max: 0
+    poznamka: Podle § 159 odst. 1 a § 163 ho zajišťuje zhotovitel, obvykle je zahrnut v ceně díla.
+    zdroj: https://e-sbirka.gov.cz/sb/2021/283
+  - polozka: Stavbyvedoucí při svépomoci (autorizovaná osoba, smlouva)
+    typ: sluzba
+    min: 80000
+    max: 250000
+    volitelne: true
+    poznamka: Odhad za celou stavbu podle rozsahu návštěv; zdroj uvádí 75–150 tis. Kč za dozor u RD za
+      cca 5 mil. Kč, stavbyvedoucí při svépomoci bývá dražší. Vysoká nejistota.
+    zdroj: https://dostupnyadvokat.cz/blog/stavebni-dozor
+  - polozka: Technický dozor stavebníka (volitelný, doporučený)
+    typ: sluzba
+    min: 50000
+    max: 150000
+    volitelne: true
+    poznamka: Zdroj uvádí cca 75–150 tis. Kč za novostavbu RD kolem 5 mil. Kč (neověřeno jinde); závisí
+      na četnosti kontrol a regionu.
+    zdroj: https://dostupnyadvokat.cz/blog/stavebni-dozor
+  - polozka: Stavebně-montážní pojištění (CAR) a pojištění odpovědnosti
+    typ: sluzba
+    min: 5000
+    max: 25000
+    volitelne: true
+    poznamka: Pouze hrubý odhad (cca desetiny procenta hodnoty stavby), bez ověřeného zdroje; závisí na
+      hodnotě stavby a pojišťovně.
+    zdroj: https://e-sbirka.gov.cz/sb/2021/283
 stav: overeno
 ---
 

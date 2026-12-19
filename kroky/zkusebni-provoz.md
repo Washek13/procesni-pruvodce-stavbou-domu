@@ -40,6 +40,21 @@ planovane_zmeny:
   - popis: "Novela 215/2026 Sb., čl. II body 10 a 53: formulář podle vyhl. 149/2024 Sb. nejdéle do 31. 12. 2027; od 1. 1. 2028 rozhoduje územní pracoviště úřadu rozvoje území kraje (§ 34 SZ)."
     ucinnost: "2028-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 30
+  obvykle: 180
+  max: 365
+  volitelne: true
+  poznamka: Délku určuje povolení/podmínka (např. u domovní ČOV); výjimečný krok u RD.
+  zdroj: https://e-sbirka.gov.cz/sb/2021/283
+naklady:
+  - polozka: Správní poplatek za rozhodnutí o zkušebním provozu (položka 18 bod 8)
+    typ: poplatek
+    min: 1000
+    max: 2000
+    volitelne: true
+    poznamka: Jednoduché stavby 1 000 Kč, ostatní 2 000 Kč, vyhrazené 5 000 Kč; zařazení RD neověřeno.
+    zdroj: https://www.zakonyprolidi.cz/cs/2004-634
 stav: overeno
 ---
 

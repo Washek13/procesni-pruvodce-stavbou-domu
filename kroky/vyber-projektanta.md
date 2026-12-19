@@ -69,6 +69,12 @@ planovane_zmeny:
   - popis: "Novela č. 215/2026 Sb. (body 355, 366): DPS přestává být u RD povinná. Ve smlouvě s projektantem je proto třeba výslovně rozhodnout, zda se DPS (a výkaz výměr) objednává."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 14
+  obvykle: 30
+  max: 60
+  poznamka: Oslovení a srovnání více projektantů, schůzky, podpis smlouvy o dílo. Záleží na vytížení projektantů.
+naklady: []
 stav: overeno
 ---
 

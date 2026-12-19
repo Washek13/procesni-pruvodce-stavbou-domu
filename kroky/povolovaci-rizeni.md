@@ -56,6 +56,18 @@ planovane_zmeny:
       u integrovaných agend nepoužije. Neskončená řízení převezme nový úřad (čl. II bod 35).
     ucinnost: "2028-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 15
+  obvykle: 30
+  max: 90
+  zakonna_lhuta: 30 dnů od zahájení řízení u jednoduché stavby (rodinný dům), ve složitějších případech
+    nebo při ústním jednání lze prodloužit až o 30 dnů (§ 196 stavebního zákona); lhůta neběží při vyžádání
+    chybějících stanovisek; od 1. 1. 2027 nelze u jednoduchých staveb prodloužit (ověřit znění § 196)
+  poznamka: Praxe se může výrazně lišit; úřady často překračují lhůty, zejména při vyžádání stanovisek,
+    odstraňování vad a ústním jednání. Se souhlasy všech účastníků (zrychlené řízení) může být rozhodnutí
+    vydáno dříve.
+  zdroj: https://www.zakonyprolidi.cz/cs/2021-283
+naklady: []
 stav: overeno
 ---
 

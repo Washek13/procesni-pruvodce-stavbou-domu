@@ -53,6 +53,39 @@ planovane_zmeny:
   - popis: Novela 215/2026 Sb., čl. VI bod 2 přechodných ustanovení k zákonu o požární ochraně – vyhláška 23/2008 Sb. se použije do účinnosti nového nařízení vlády podle § 26a zákona 133/1985 Sb., nejpozději do 31. 12. 2028. Požadavek na autonomní hlásič v RD (§ 15 odst. 5) tak zatím platí.
     ucinnost: "2028-12-31"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 7
+  obvykle: 21
+  max: 45
+  poznamka: Revize elektro, komína, plynu a tlakové zkoušky se objednávají u různých techniků; závisí
+    na jejich dostupnosti a na odstranění zjištěných závad.
+  zdroj: https://e-sbirka.gov.cz/sb/2021/283
+naklady:
+  - polozka: Výchozí revize elektroinstalace (vč. hromosvodu je-li)
+    typ: sluzba
+    min: 3500
+    max: 10000
+    poznamka: 'ČEZ: ~3 500 Kč pro dvoupodlažní dům; horní hranice zahrnuje hromosvod a novostavbu, odhad.'
+    zdroj: https://www.cez.cz/cs/clanky/revize-elektroinstalace.-kdy-se-vas-tyka-a-kolik-za-ni-zaplatite-172936
+  - polozka: Revize spalinové cesty / komína
+    typ: sluzba
+    min: 2000
+    max: 3500
+    zdroj: https://www.cezakademie.cz/cs/clanky/revize-a-kontrola-kominu-kdy-je-potreba-a-kolik-vas-bude-stat-240479
+  - polozka: Výchozí revize plynového zařízení a tlaková zkouška
+    typ: sluzba
+    min: 1500
+    max: 5000
+    volitelne: true
+    poznamka: Jen hrubý odhad z referencí (revize spotřebiče ~1 000 Kč); závisí na rozsahu.
+    zdroj: https://www.nejremeslnici.cz/t/1699-revize-plynovych-spotrebicu/plzen/domazlice
+  - polozka: Zkoušky vodovodu a kanalizace, hasicí přístroj a hlásiče požáru
+    typ: jine
+    min: 0
+    max: 8000
+    poznamka: Zkoušky obvykle provádí zhotovitel v ceně; hlásiče a hasicí přístroj jen hrubý odhad, cena
+      neověřena.
+    zdroj: https://www.ceskestavby.cz/clanky/kdy-potrebujeme-revize-a-jak-casto-22627.html
 stav: overeno
 ---
 

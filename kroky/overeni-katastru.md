@@ -34,6 +34,30 @@ zdroje:
   - nazev: "Centrální evidence exekucí (nástroj)"
     url: https://www.ceecr.cz/
     paragraf: ""
+doba:
+  min: 1
+  obvykle: 3
+  max: 14
+  poznamka: Online nahlédnutí do katastru je okamžité; prověření exekucí a insolvencí a případná konzultace
+    s právníkem zabere dny. Při komplikovaných zatíženích (plomba, věcná břemena) déle.
+  zdroj: https://nahlizenidokn.cuzk.gov.cz/
+naklady:
+  - polozka: Výpis z listu vlastnictví přes dálkový přístup (za každý LV)
+    typ: poplatek
+    min: 0
+    max: 300
+    poznamka: Nahlížení je zdarma; ověřený výpis cca 100 Kč za LV přes dálkový přístup, na Czech POINT
+      cca 100 Kč za první stranu + 50 Kč za další. Zdroje se u částek rozcházejí, ověřte aktuální sazebník
+      ČÚZK.
+    zdroj: https://www.cuzk.gov.cz/Aplikace-DP-do-KN/Aplikace-DP-do-KN/Uctovani-vystupu-z-KN-poskytovanych-DP-A-WSDP.aspx
+  - polozka: Právní prověrka listu vlastnictví advokátem (samostatně mimo balíček kupní smlouvy)
+    typ: sluzba
+    min: 0
+    max: 5000
+    volitelne: true
+    poznamka: Obvykle je prověrka součástí balíčku s kupní smlouvou (viz kupni-smlouva); samostatná konzultace
+      dle hodinové sazby advokáta. Odhad.
+    zdroj: https://www.aksmarda.cz/rady-a-tipy/kolik-stoji-prevod-nemovitosti/
 stav: overeno
 ---
 

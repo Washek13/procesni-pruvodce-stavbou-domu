@@ -69,6 +69,18 @@ planovane_zmeny:
   - popis: "Novela č. 215/2026 Sb. (čl. LXXXIV bod 9, čl. II bod 53): vyhláška č. 131/2024 Sb. včetně přílohy č. 9 se ruší, ale do účinnosti nového nařízení vlády podle § 333 odst. 1 (nejdéle do 31. 12. 2027) se podle ní postupuje. Zda nařízení vlády stanoví obsah dobrovolné DPS RD, není známo."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 30
+  obvykle: 60
+  max: 120
+  poznamka: Rozpracování detailů, TZB a výkazu výměr; od 1. 1. 2027 pro RD nepovinná.
+naklady:
+  - polozka: Dokumentace pro provádění stavby
+    typ: sluzba
+    min: 100000
+    max: 300000
+    poznamka: Odhad z podílu projekce cca 10 % stavebních nákladů; závisí na detailnosti a rozsahu profesí.
+    zdroj: https://www.estav.cz/cz/6392.projektova-dokumentace-na-rodinny-dum-jak-dlouho-trva-jake-jsou-faze-a-celkova-cena
 stav: overeno
 ---
 

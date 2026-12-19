@@ -62,6 +62,20 @@ planovane_zmeny:
   - popis: "Vyhláška č. 146/2024 Sb. se novelou č. 215/2026 Sb. ruší a nahradí ji nařízení vlády. Do jeho účinnosti, nejdéle do 31. 12. 2027, se podle vyhlášky postupuje (čl. II bod 53). Studie zpracovaná v roce 2027 by měla počítat s možnou změnou požadavků (odstupy, parkování) do doby podání žádosti."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 21
+  obvykle: 45
+  max: 120
+  poznamka: Několik kol konzultací a úprav s projektantem; závisí na rozhodnosti stavebníka a vytížení
+    ateliéru.
+naklady:
+  - polozka: Architektonická studie domu
+    typ: sluzba
+    min: 30000
+    max: 150000
+    poznamka: Zdroj uvádí jen celkově zhruba 10 % stavebních nákladů za veškerou projekci; podíl studie
+      je odhad. Závisí na velikosti domu a renomé architekta.
+    zdroj: https://www.estav.cz/cz/6392.projektova-dokumentace-na-rodinny-dum-jak-dlouho-trva-jake-jsou-faze-a-celkova-cena
 stav: overeno
 ---
 

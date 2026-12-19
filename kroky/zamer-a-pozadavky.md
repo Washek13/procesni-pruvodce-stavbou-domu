@@ -34,6 +34,14 @@ zdroje:
   - nazev: Vyhláška č. 441/2013 Sb., oceňovací vyhláška – základní ceny zemědělských pozemků podle BPEJ
     url: https://e-sbirka.gov.cz/sb/2013/441
     paragraf: "příloha č. 4"
+doba:
+  min: 7
+  obvykle: 30
+  max: 90
+  poznamka: Vlastní rozmyšlení záměru, požadavků a rozpočtu; závisí na tom, jak rychle se rodina shodne
+    a zda konzultuje banku či architekta. Orientační odhad z praxe.
+  zdroj: https://www.cnb.cz/cs/financni-stabilita/makroobezretnostni-politika/stanoveni-horni-hranice-uverovych-ukazatelu/
+naklady: []
 stav: overeno
 ---
 

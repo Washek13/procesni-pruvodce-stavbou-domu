@@ -51,6 +51,20 @@ planovane_zmeny:
   - popis: Od 1. 1. 2028 zanikají obecní a krajské stavební úřady, působnost přebírají úřady rozvoje území krajů a jejich územní pracoviště (čl. II body 9, 10 přechodných ustanovení) – mění se vydavatel kolaudačního rozhodnutí, ne postup u katastru.
     ucinnost: "2028-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 10
+  obvykle: 30
+  max: 60
+  poznamka: Katastrální úřad provádí zápis/záznam obvykle do 30 dnů; v textu zákona jsem lhůtu neověřil.
+  zdroj: https://e-sbirka.gov.cz/sb/2013/256
+naklady:
+  - polozka: Poplatek za zápis budovy do katastru (záznam)
+    typ: poplatek
+    min: 0
+    max: 2000
+    poznamka: Zápis budovy podle kolaudace je záznam, vklad (2 000 Kč) se týká převodů práv; přesný poplatek
+      jsem neověřil.
+    zdroj: https://www.zakonyprolidi.cz/cs/2004-634
 stav: overeno
 ---
 

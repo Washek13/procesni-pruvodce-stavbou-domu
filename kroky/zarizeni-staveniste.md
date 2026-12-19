@@ -46,6 +46,36 @@ zdroje:
   - nazev: Nařízení vlády č. 591/2006 Sb., o požadavcích na BOZP na staveništích
     url: https://e-sbirka.gov.cz/sb/2006/591
     paragraf: ""
+doba:
+  min: 3
+  obvykle: 10
+  max: 30
+  poznamka: Předání staveniště, oplocení a vytyčení sítí trvá dny; krátkodobé připojení elektřiny a vody
+    a případné povolení zvláštního užívání komunikace mohou přidat týdny.
+  zdroj: https://e-sbirka.gov.cz/sb/2016/16
+naklady:
+  - polozka: Staveništní rozvaděč a krátkodobé připojení elektřiny (skutečné náklady připojení)
+    typ: sluzba
+    min: 5000
+    max: 30000
+    poznamka: Podle § 15 vyhl. 16/2016 Sb. se hradí skutečné náklady; částka je odhad. Často se používá
+      trvalý pilíř (viz pripojka-elektro).
+    zdroj: https://e-sbirka.gov.cz/sb/2016/16
+  - polozka: Oplocení, mobilní WC, kontejnery na odpad, skládka zeminy
+    typ: sluzba
+    min: 10000
+    max: 60000
+    poznamka: Odhad; u dodavatelské stavby je často v ceně zhotovitele. Závisí na délce stavby a likvidaci
+      odpadu.
+    zdroj: https://www.nejremeslnici.cz/blog/kolik-stoji-stavba-domu-cena-za-jednotlive-casti-stavby/
+  - polozka: Místní poplatek za užívání veřejného prostranství (zábor)
+    typ: poplatek
+    min: 0
+    max: 10000
+    volitelne: true
+    poznamka: Zákon č. 565/1990 Sb. umožňuje obci až 10 Kč/m²/den; skutečná sazba je v obecní vyhlášce,
+      často nižší nebo paušál.
+    zdroj: https://www.pruvodcepodnikanim.cz/clanek/jak-na-zabor-verejneho-prostranstvi/
 stav: overeno
 ---
 

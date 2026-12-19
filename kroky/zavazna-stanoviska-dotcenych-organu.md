@@ -90,6 +90,34 @@ planovane_zmeny:
       bod 38).
     ucinnost: "2028-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 30
+  obvykle: 45
+  max: 90
+  zakonna_lhuta: 30 dnů pro dotčený orgán; marným uplynutím vzniká fikce souhlasného stanoviska bez podmínek
+    (§ 175-179a stavebního zákona; po novele 215/2026 Sb. nelze lhůtu prodloužit)
+  poznamka: Žádosti se podávají souběžně různým orgánům, rozhoduje nejpomalejší. Delší doba při neúplné
+    dokumentaci, doplňování a při orgánech ochrany přírody či památkářích. Od 1. 1. 2028 se většina stanovisek
+    u RD nevydává.
+  zdroj: https://www.zakonyprolidi.cz/cs/2021-283
+naklady:
+  - polozka: Správní poplatky za stanoviska a rozhodnutí dotčených orgánů (JES, připojení na komunikaci,
+      památkáři apod.)
+    typ: poplatek
+    min: 0
+    max: 5000
+    poznamka: Většina vyjádření je bez poplatku, některá rozhodnutí (např. připojení sjezdu, odnětí ze
+      ZPF, kácení) jsou zpoplatněna dle sazebníku 634/2004 Sb.; konkrétní položky závisí na pozemku. Rozpětí
+      je odhad.
+    zdroj: https://www.zakonyprolidi.cz/cs/2004-634
+  - polozka: Obstarání stanovisek projektantem / inženýrská činnost (pokud není v ceně projektu)
+    typ: sluzba
+    min: 5000
+    max: 25000
+    volitelne: true
+    poznamka: Širší odhad; inženýrská činnost se obvykle účtuje jako procento z ceny projektu nebo paušál.
+      Přesný ceník nenalezen.
+    zdroj: https://www.ceskestavby.cz/jak-se-stavi-dum/stavebni-rizeni-serial-5088.html
 stav: overeno
 ---
 

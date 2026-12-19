@@ -43,6 +43,21 @@ planovane_zmeny:
   - popis: "Novela 215/2026 Sb., čl. II body 10 a 53: vyhláška 149/2024 Sb. (formulář) se používá nejdéle do 31. 12. 2027; od 1. 1. 2028 rozhoduje územní pracoviště úřadu rozvoje území kraje (§ 34 SZ)."
     ucinnost: "2028-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 15
+  obvykle: 30
+  max: 45
+  volitelne: true
+  poznamka: Žádost o povolení předčasného užívání; lhůta úřadu v textu kroku neověřena, odhad z praxe.
+  zdroj: https://e-sbirka.gov.cz/sb/2021/283
+naklady:
+  - polozka: Správní poplatek za povolení předčasného užívání (položka 18 bod 7)
+    typ: poplatek
+    min: 1000
+    max: 2000
+    volitelne: true
+    poznamka: Jednoduché stavby 1 000 Kč, ostatní 2 000 Kč, vyhrazené 5 000 Kč; zařazení RD neověřeno.
+    zdroj: https://www.zakonyprolidi.cz/cs/2004-634
 stav: overeno
 ---
 

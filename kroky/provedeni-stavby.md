@@ -58,6 +58,22 @@ planovane_zmeny:
   - popis: "Novela 215/2026 Sb. mění § 224: nepodstatné odchylky jsou ty, kdy se nemění půdorysný ani výškový rozsah, mechanická odolnost a stabilita (dříve „nezasahuje do nosných konstrukcí“), účel užívání a požární bezpečnost, nově i „jiné nepodstatné změny“. Změnu před dokončením stavební úřad posuzuje jen v rozsahu požadované změny a bez dotčení práv jiných ji povolí prvním úkonem."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 180
+  obvykle: 365
+  max: 720
+  poznamka: Hrubá stavba cca 3–6 měsíců, dokončení dalších 4–10 měsíců podle technologie (zděná vs. dřevostavba)
+    a financování. Závisí na zhotoviteli, počasí a dodávkách.
+  zdroj: https://www.nejremeslnici.cz/blog/kolik-stoji-stavba-domu-cena-za-jednotlive-casti-stavby/
+naklady:
+  - polozka: Hrubá stavba + dokončení RD cca 120–150 m² (vč. DPH, bez pozemku, přípojek a zařízení)
+    typ: stavba
+    min: 4560000
+    max: 7050000
+    poznamka: Dům na klíč podle zdroje (aktualizace 1/2026) 38 000–47 000 Kč/m², tedy 120 m² × 38 000
+      až 150 m² × 47 000. Samotná hrubá stavba 10 000–25 000 Kč/m² (cca 1,2–3,75 mil. Kč). Závisí na standardu,
+      technologii, regionu a rozsahu dodávky.
+    zdroj: https://www.nejremeslnici.cz/blog/kolik-stoji-stavba-domu-cena-za-jednotlive-casti-stavby/
 stav: overeno
 ---
 

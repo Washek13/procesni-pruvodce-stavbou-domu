@@ -33,6 +33,23 @@ planovane_zmeny:
   - popis: "Novela 215/2026 Sb. ruší vyhlášku č. 149/2024 Sb. od 1. 1. 2027 (čl. LXXXIV bod 11). Do účinnosti nového nařízení vlády podle § 333 odst. 1, nejpozději do 31. 12. 2027, se podle ní dál postupuje (čl. II bod 53). Po vydání nařízení vlády odkaz aktualizovat."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 1
+  obvykle: 3
+  max: 14
+  volitelne: true
+  poznamka: Úřad provede prohlídku obvykle do několika dnů až týdnů od ohlášení fáze; lhůta zákonem stanovena
+    není. Probíhá souběžně s výstavbou.
+  zdroj: https://e-sbirka.gov.cz/sb/2021/283
+naklady:
+  - polozka: Kontrolní prohlídka během výstavby (správní poplatek)
+    typ: poplatek
+    min: 0
+    max: 0
+    volitelne: true
+    poznamka: Za kontrolní prohlídku se u stavebníka poplatek obvykle nevybírá; náklady jsou jen čas a
+      případné odstranění zjištěných závad.
+    zdroj: https://e-sbirka.gov.cz/sb/2021/283
 stav: overeno
 ---
 

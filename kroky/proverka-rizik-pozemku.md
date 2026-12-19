@@ -101,6 +101,32 @@ planovane_zmeny:
   - popis: "Lesní zákon: v řízení o povolení záměru podle stavebního zákona se závazné stanovisko podle § 14 odst. 2 nevydává (mimo národní parky), stavební úřad posoudí podmínky po vyjádření orgánu státní správy lesů; vodní zákon: nový § 67 odst. 4 umožňuje výjimečně povolit stavbu v aktivní zóně chráněnou protipovodňovými opatřeními; plynovody do 4 bar: ochranné pásmo 1 m se váže na zastavitelné (dříve zastavěné) území (§ 68 odst. 2 písm. a) energetického zákona)."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 2
+  obvykle: 7
+  max: 21
+  poznamka: Kontrola veřejných map (BPEJ, záplavy, ochranná pásma, radon, poddolování, les do 50 m) je
+    práce na hodiny až dny; delší při dotazech na úřady (ochrana přírody, archeologie).
+  zdroj: https://mapy.geology.cz/
+naklady:
+  - polozka: Odvod za trvalé odnětí půdy ze ZPF (jen u pozemku zemědělského charakteru; platí se až při
+      povolení stavby)
+    typ: poplatek
+    min: 0
+    max: 300000
+    volitelne: true
+    poznamka: Závisí na třídě ochrany BPEJ, výměře odnímané půdy a druhu pozemku (u zastavěného území
+      nebo pozemků mimo ZPF odvod 0). Rozpětí je odhad; přesný výpočet podle přílohy zákona 334/1992 Sb.
+      a BPEJ z katastru.
+    zdroj: https://www.zakonyprolidi.cz/cs/1992-334
+  - polozka: Případná rychlá konzultace s odborníkem (stavební technik, geolog) před koupí
+    typ: sluzba
+    min: 0
+    max: 8000
+    volitelne: true
+    poznamka: Odhad; podrobný geologický průzkum a zaměření jsou až ve fázi přípravy. Zdroj uvádí jen
+      ceny odhadu nemovitosti, výše je tedy hrubá orientace.
+    zdroj: https://www.hyponamiru.cz/odhad-nemovitosti-pod-drobnohledem/
 stav: overeno
 ---
 

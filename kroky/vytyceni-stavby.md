@@ -33,6 +33,21 @@ planovane_zmeny:
   - popis: "Od 1. 1. 2027 § 163 odst. 1 písm. b) mluví o vytyčení podle ověřené „dokumentace pro povolení stavby“ (dříve „pro povolení záměru“); věcně beze změny."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 1
+  obvykle: 5
+  max: 14
+  poznamka: Samotné vytyčení trvá hodiny až 1–2 dny v terénu; zbytek je objednání geodeta a vyhotovení
+    a ověření dokumentace o vytyčení. Závisí na vytíženosti geodetů.
+  zdroj: https://e-sbirka.gov.cz/sb/2021/283
+naklady:
+  - polozka: Geodetické vytyčení polohy a výšky RD včetně dokumentace o vytyčení (ověření ÚOZI)
+    typ: sluzba
+    min: 8000
+    max: 25000
+    poznamka: Odhad; přesný ceník 2026 jsem nenašel (jen jednotlivé nabídky kolem 10 000 Kč za vytyčení
+      pozemku). Závisí na složitosti stavby, regionu a rozsahu (vytyčení os, výškových bodů, sítí).
+    zdroj: https://www.nejremeslnici.cz/t/137-geodet/usti-nad-labem/bilina
 stav: overeno
 ---
 

@@ -86,6 +86,38 @@ planovane_zmeny:
       (čl. II body 9, 10, 35).
     ucinnost: "2028-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 1
+  obvykle: 3
+  max: 14
+  poznamka: Samotné podání přes Portál stavebníka je záležitost dnů; delší doba odpovídá vkládání dokumentace
+    do EED, vyplnění formuláře a případné opravě. Úřad do 10 dnů vyzývá k odstranění vad (§ 185 odst.
+    2); lhůta na rozhodnutí se počítá až v kroku povolovaci-rizeni.
+  zdroj: https://www.zakonyprolidi.cz/cs/2021-283
+naklady:
+  - polozka: Správní poplatek za povolení záměru - rodinný dům (jednoduchá stavba)
+    typ: poplatek
+    min: 5000
+    max: 5000
+    poznamka: Položka 18 sazebníku zákona 634/2004 Sb. (https://www.zakonyprolidi.cz/cs/2004-634). U souboru
+      staveb (dům + garáž, oplocení) se počítá polovina součtu sazeb; závisí na rozsahu záměru.
+    zdroj: https://www.ceskestavby.cz/jak-se-stavi-dum/stavebni-rizeni-serial-5088.html
+  - polozka: Příplatek při povolení výjimky z požadavků na výstavbu
+    typ: poplatek
+    min: 5000
+    max: 5000
+    volitelne: true
+    poznamka: Jen u záměrů s výjimkou; viz též https://www.ceskestavby.cz/jak-se-stavi-dum/stavebni-rizeni-serial-5088.html
+    zdroj: https://www.zakonyprolidi.cz/cs/2004-634
+  - polozka: Poplatek za zastoupení projektantem / služba podání žádosti (orientačně, často součást ceny
+      projektu)
+    typ: sluzba
+    min: 0
+    max: 8000
+    volitelne: true
+    poznamka: Odhad bez přesného ceníku; většinou zahrnuto v inženýrské činnosti projektanta. Nepodložená
+      přesná cena, raději rozpětí.
+    zdroj: https://www.ceskestavby.cz/jak-se-stavi-dum/stavebni-rizeni-serial-5088.html
 stav: overeno
 ---
 

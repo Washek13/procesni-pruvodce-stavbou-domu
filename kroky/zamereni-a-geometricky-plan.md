@@ -56,6 +56,36 @@ planovane_zmeny:
   - popis: Novela 215/2026 Sb., čl. I bod 531 – nové znění § 246 SZ (stavební úřad nebo autorizovaný inspektor vyzve obec k přidělení čísla stavbě, která musí být označena číslem). Bod 531 není mezi body účinnými od 1. 12. 2026 (čl. LXXXV písm. a), dnešní § 246 je obecné procesní ustanovení ke kolaudaci.
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 14
+  obvykle: 30
+  max: 60
+  poznamka: Zaměření a vyhotovení GP trvá u geodeta dny až týdny; potvrzení GP katastrálním úřadem obvykle
+    do několika týdnů. Závisí na vytížení geodetů a lokalitě. Odhad z praxe, bez primárního zdroje.
+  zdroj: https://e-sbirka.gov.cz/sb/2013/357
+naklady:
+  - polozka: Geodet - zaměření dokončené budovy a geometrický plán pro vyznačení budovy v katastru
+    typ: sluzba
+    min: 3000
+    max: 10000
+    poznamka: Rozpětí ze zákaznických referencí a ceníků geodetů (zhruba 2 500-9 000 Kč, GP přístavby
+      4 000-5 000 Kč); jen orientační, závisí na lokalitě a složitosti, dolní hranice bez DTM.
+    zdroj: https://www.nejremeslnici.cz/reference/94250-geometricky-plan
+  - polozka: Ověření geometrického plánu katastrálním úřadem (poplatek)
+    typ: poplatek
+    min: 0
+    max: 1000
+    volitelne: true
+    poznamka: Výši poplatku za potvrzení GP jsem v sazebníku neověřil; hradí se obvykle přes geodeta,
+      často je již v jeho ceně.
+    zdroj: https://www.zakonyprolidi.cz/cs/2004-634
+  - polozka: Údaje do digitální technické mapy kraje a definiční bod / adresní místo
+    typ: sluzba
+    min: 0
+    max: 3000
+    volitelne: true
+    poznamka: Cena nezjištěna; často zahrnuta v ceně geodeta, rozsah povinnosti u RD je nejistý.
+    zdroj: https://e-sbirka.gov.cz/sb/1994/200
 stav: overeno
 ---
 

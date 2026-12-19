@@ -65,6 +65,32 @@ planovane_zmeny:
       obecního stavebního úřadu, který stavbu povolil (čl. II body 10 a 35).
     ucinnost: "2028-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 14
+  obvykle: 30
+  max: 60
+  zakonna_lhuta: 30 dnů u jednoduché stavby, ve složitějších případech až 60 dnů (§ 196 stavebního zákona;
+    ověřit znění po novele 215/2026 Sb.)
+  volitelne: true
+  poznamka: Projedná se jen rozsah změny; doba závisí na rozsahu změny, nutnosti nových stanovisek a souhlasů
+    účastníků.
+  zdroj: https://www.zakonyprolidi.cz/cs/2021-283
+naklady:
+  - polozka: Správní poplatek za změnu povolení (jednoduchá stavba)
+    typ: poplatek
+    min: 2500
+    max: 2500
+    volitelne: true
+    poznamka: Položka 18 bod 4 písm. a) sazebníku; při výjimce z požadavků na výstavbu +5 000 Kč (novela
+      215/2026 Sb. od 2027).
+    zdroj: https://www.zakonyprolidi.cz/cs/2004-634
+  - polozka: Projektant - dokumentace změny stavby
+    typ: sluzba
+    min: 5000
+    max: 40000
+    volitelne: true
+    poznamka: Silně závisí na rozsahu změny; odhad bez ceníku, raději široké rozpětí.
+    zdroj: https://www.ceskestavby.cz/jak-se-stavi-dum/stavebni-rizeni-serial-5088.html
 stav: overeno
 ---
 

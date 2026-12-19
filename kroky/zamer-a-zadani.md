@@ -55,6 +55,13 @@ planovane_zmeny:
   - popis: "Novela č. 215/2026 Sb. (čl. II bod 24): pojmy zastavěné / nezastavěné území v dosavadních ÚP se čtou jako zastavitelné / nezastavitelné území a „pozemek rodinného domu“ jako „pozemek zázemí stavby“. Pořizovatelé to v ÚP upraví do 1 roku bez řízení. Vyhláška č. 146/2024 Sb. se ruší a do vydání nařízení vlády (nejdéle do 31. 12. 2027) se podle ní postupuje (čl. II bod 53)."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 7
+  obvykle: 21
+  max: 60
+  poznamka: Vlastní rozhodování stavebníka; delší, pokud se žádá o předběžnou informaci stavebního úřadu
+    a řeší se rozpočet a dispozice.
+naklady: []
 stav: overeno
 ---
 

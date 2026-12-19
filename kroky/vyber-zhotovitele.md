@@ -52,6 +52,12 @@ planovane_zmeny:
   - popis: "Novela č. 215/2026 Sb. (čl. I body 365–366): z povinnosti zajistit dokumentaci pro provádění stavby (§ 160 odst. 2 písm. a)) se vypouští jednoduchá stavba pro bydlení; pro RD tedy dokumentace pro provádění stavby od 2027 není povinná. Nabídky je přesto vhodné srovnávat nad výkazem výměr."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 30
+  obvykle: 60
+  max: 120
+  poznamka: Poptávka, nabídky, srovnání a reference; závisí na počtu oslovených firem a vytížení trhu.
+naklady: []
 stav: overeno
 ---
 

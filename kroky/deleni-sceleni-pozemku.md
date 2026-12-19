@@ -55,6 +55,38 @@ planovane_zmeny:
   - popis: "§ 140 odst. 2 SZ: stavební pozemek nemusí být přímo napojen na veřejně přístupnou komunikaci, pokud je přístup zajištěn věcným právem (např. služebností); slovo „vždy“ vypuštěno. Doplněn § 140 odst. 3 písm. d) (zelená infrastruktura)."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 30
+  obvykle: 75
+  max: 150
+  volitelne: true
+  poznamka: Geodetický návrh, povolení stavebním úřadem, vyhotovení geometrického plánu (alespoň týden)
+    a potvrzení katastrem. Po novele 215/2026 Sb. se od 2027 postup povolování dělení mění, odhad proto
+    s větší nejistotou. Volitelný krok.
+  zdroj: https://www.zakonyprolidi.cz/cs/2021-283
+naklady:
+  - polozka: Správní poplatek za povolení dělení nebo scelení pozemků
+    typ: poplatek
+    min: 0
+    max: 1000
+    volitelne: true
+    poznamka: 1 000 Kč podle sazebníku zákona 634/2004 Sb. (sekundární zdroj); po novele 215/2026 Sb.
+      se sazba i postup od 2027 mohou změnit.
+    zdroj: https://www.mestocernosice.cz/e_download.php?file=data/editor/854cs_1.pdf&original=Povolen%C3%AD+z%C3%A1m%C4%9Bru.pdf
+  - polozka: Geometrický plán pro rozdělení pozemku (geodet)
+    typ: sluzba
+    min: 4000
+    max: 15000
+    poznamka: 'Podle ceníků 2026: od cca 3 700 Kč (Jihlava) po 6 000–12 000 Kč (Praha); cena závisí na
+      počtu nových parcel a délce hranice, někde bez DPH.'
+    zdroj: https://www.geodeti-hd.cz/cenik
+  - polozka: Ověření geometrického plánu katastrem a vytyčení / mezníky
+    typ: sluzba
+    min: 0
+    max: 6000
+    volitelne: true
+    poznamka: Vytyčení hranic a mezníky se obvykle účtují zvlášť; odhad.
+    zdroj: https://www.geodeziejb.cz/inpage/geometricky-plan
 stav: overeno
 ---
 

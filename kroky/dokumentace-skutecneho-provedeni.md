@@ -47,6 +47,27 @@ planovane_zmeny:
   - popis: Vyhláška 131/2024 Sb. se podle čl. II bodů 53–54 přechodných ustanovení novely 215/2026 Sb. používá nejpozději do 31. 12. 2027 (do vydání nařízení vlády podle § 333 odst. 1 SZ a vyhlášek Úřadu rozvoje území).
     ucinnost: "2027-12-31"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 3
+  obvykle: 7
+  max: 30
+  poznamka: Vyznačení nepodstatných odchylek do dokumentace pro povolení dělá projektant/stavbyvedoucí
+    v řádu dnů; úplná DSPS trvá déle a u RD se obvykle nevyžaduje. Odhad z praxe.
+  zdroj: https://e-sbirka.gov.cz/sb/2021/283
+naklady:
+  - polozka: Projektant - vyznačení nepodstatných odchylek v dokumentaci
+    typ: sluzba
+    min: 0
+    max: 15000
+    poznamka: Odhad bez nalezeného ceníku; často součást ceny projektanta/zhotovitele.
+    zdroj: https://e-sbirka.gov.cz/sb/2024/131
+  - polozka: Úplná dokumentace skutečného provedení (DSPS), je-li úřadem požadována
+    typ: sluzba
+    min: 15000
+    max: 60000
+    volitelne: true
+    poznamka: Hrubý odhad, závisí na rozsahu stavby a projektantovi; neověřeno ceníkem.
+    zdroj: https://e-sbirka.gov.cz/sb/2024/131
 stav: overeno
 ---
 

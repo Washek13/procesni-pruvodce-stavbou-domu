@@ -45,6 +45,20 @@ planovane_zmeny:
   - popis: "Od 1. 1. 2027 oznámení o ověření dokumentace výslovně potvrzuje soulad dokumentace s povolením a při rozporu má přednost ověřená dokumentace pro povolení stavby (nové znění § 197 odst. 3)."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 1
+  obvykle: 3
+  max: 14
+  poznamka: Oznámení se podává předem (forma ani lhůta není předepsána, doporučeno s předstihem); samotné
+    vyhotovení a vyvěšení štítku zabere dny. Čeká se jen na splnění podmínek povolení.
+  zdroj: https://e-sbirka.gov.cz/sb/2021/283
+naklady:
+  - polozka: Oznámení zahájení stavby stavebnímu úřadu (správní poplatek)
+    typ: poplatek
+    min: 0
+    max: 0
+    poznamka: Za oznámení se poplatek nevybírá. Štítek na staveniště dostává stavebník s povolením.
+    zdroj: https://e-sbirka.gov.cz/sb/2021/283
 stav: overeno
 ---
 

@@ -49,6 +49,15 @@ planovane_zmeny:
   - popis: "Novela 215/2026 Sb., čl. II body 9, 10 a 35: obecní stavební úřady zanikají 31. 12. 2027, od 1. 1. 2028 rozhoduje územní pracoviště úřadu rozvoje území kraje (§ 34 SZ), které převezme i neskončená řízení."
     ucinnost: "2028-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 5
+  obvykle: 15
+  max: 30
+  zakonna_lhuta: do 15 dnů od závěrečné kontrolní prohlídky, resp. od žádosti, pokud se prohlídka nekonala
+    (§ 235 SZ)
+  poznamka: Včetně doručení; užívat lze od vykonatelnosti. Nedostatky/výzvy mohou dobu prodloužit.
+  zdroj: https://www.boldlegal.cz/kolaudace
+naklady: []
 stav: overeno
 ---
 

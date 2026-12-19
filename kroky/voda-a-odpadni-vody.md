@@ -89,6 +89,34 @@ planovane_zmeny:
   - popis: "Kolaudaci RD a oznámení dokončení studny či ČOV v roce 2027 přijímá obecní stavební úřad (u vodních děl a souborů s nimi ORP), od 1. 1. 2028 územní pracoviště úřadu rozvoje území kraje (čl. II body 9, 10 a 35 zák. 215/2026 Sb.; § 34 SZ)."
     ucinnost: "2028-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 7
+  obvykle: 21
+  max: 60
+  poznamka: 'Závisí na variantě: přípojky - zkoušky a smlouvy jednotky týdnů; studna/ČOV s povolením k
+    nakládání s vodami podstatně déle (v některých případech i měsíce).'
+  zdroj: https://e-sbirka.gov.cz/sb/2001/254
+naklady:
+  - polozka: Rozbor vody ze studny
+    typ: sluzba
+    min: 2000
+    max: 6000
+    volitelne: true
+    poznamka: Cenu jsem neověřil, hrubý odhad podle rozsahu rozboru.
+    zdroj: https://e-sbirka.gov.cz/sb/2001/254
+  - polozka: Správní poplatek za povolení k nakládání s vodami / kolaudace vodního díla
+    typ: poplatek
+    min: 0
+    max: 5000
+    volitelne: true
+    poznamka: Částku jsem v sazebníku neověřil; použije se jen u studny a ČOV.
+    zdroj: https://www.zakonyprolidi.cz/cs/2004-634
+  - polozka: Zkoušky těsnosti a tlakové zkoušky přípojek, doklady provozovatele
+    typ: jine
+    min: 0
+    max: 5000
+    poznamka: Většinou v ceně zhotovitele; odhad.
+    zdroj: https://e-sbirka.gov.cz/sb/2001/274
 stav: overeno
 ---
 

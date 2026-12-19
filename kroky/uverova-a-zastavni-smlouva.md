@@ -52,6 +52,35 @@ planovane_zmeny:
       uzavřené před 1. 2. 2027 se řídí dosavadním zněním, § 102 odst. 3 se použije i na ně (čl. II).
     ucinnost: "2027-02-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/217
+doba:
+  min: 14
+  obvykle: 30
+  max: 60
+  volitelne: true
+  poznamka: Ocenění pozemku bankou (dny), schválení úvěru a podpis smluv. Závisí na bance a úplnosti dokladů.
+    Krok odpadá při koupi z vlastních zdrojů.
+  zdroj: https://e-sbirka.gov.cz/sb/2016/257
+naklady:
+  - polozka: Odhad (ocenění) pozemku pro banku
+    typ: sluzba
+    min: 0
+    max: 6900
+    poznamka: Odhad pro hypotéku zhruba 3 500–6 900 Kč, u některých bank zdarma nebo ve slevě (podle zdrojů
+      ve vyhledávání 2026). Pro stavební pozemek spíše dolní polovina.
+    zdroj: https://www.hyponamiru.cz/odhad-nemovitosti-pod-drobnohledem/
+  - polozka: Poplatek za zpracování úvěru
+    typ: sluzba
+    min: 0
+    max: 5000
+    poznamka: U většiny velkých bank zdarma, někde do 0,5 % z úvěru (u úvěru 3 mil. Kč až 15 000 Kč).
+      Závisí na bance.
+    zdroj: https://hypoteky.com/blog/poplatky-za-hypoteku/
+  - polozka: Správní poplatek za vklad zástavního práva do katastru
+    typ: poplatek
+    min: 2000
+    max: 2000
+    poznamka: Sazba 2 000 Kč za návrh na vklad (zadání); platí kupující, případně banka v rámci poplatků.
+    zdroj: https://www.cuzk.gov.cz/Katastr-nemovitosti/Poplatky/Sazby-spravnich-poplatku.aspx
 stav: overeno
 ---
 

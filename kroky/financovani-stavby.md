@@ -68,6 +68,18 @@ planovane_zmeny:
       technická změna § 94 odst. 6 zákonem č. 159/2026 Sb.
     ucinnost: "2027-02-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/217
+doba:
+  min: 21
+  obvykle: 45
+  max: 90
+  poznamka: Žádost o hypotéku, posouzení banky a oceňování; závisí na bance a úplnosti podkladů.
+naklady:
+  - polozka: Poplatky za úvěr (zpracování, odhad, správa)
+    typ: jine
+    min: 0
+    max: 30000
+    poznamka: Odhad bez ceníku; poplatky se u bank liší, někdy jsou nulové.
+    zdroj: https://www.estav.cz/cz/1731.kolik-penez-stoji-postavit-rodinny-dum
 stav: overeno
 ---
 

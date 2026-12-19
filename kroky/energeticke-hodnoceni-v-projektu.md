@@ -60,6 +60,20 @@ planovane_zmeny:
   - popis: "Zákon č. 215/2026 Sb. mění v zákoně č. 406/2000 Sb. jen § 11 odst. 1 písm. j) (stanovisko k územnímu rozvojovému plánu: Úřad rozvoje území místo MMR); požadavky na RD se nemění. Vyhlášky 131/2024 a 146/2024 se k 1. 1. 2027 zrušují, ale do účinnosti nařízení vlády, nejpozději do 31. 12. 2027, se podle nich postupuje (215/2026, čl. II bod 53). Vyhláška č. 264/2020 Sb. zůstává."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 7
+  obvykle: 14
+  max: 30
+  poznamka: Zpracovává energetický specialista nad studií a dokumentací; opakované úpravy při změnách
+    návrhu.
+naklady:
+  - polozka: Projektový PENB a energetické posouzení
+    typ: sluzba
+    min: 5000
+    max: 20000
+    poznamka: Konkrétní ceník jsem nenašel, jde o odhad; často je součástí ceny projektu. Závisí na složitosti
+      domu a technice.
+    zdroj: https://www.ceskestavby.cz/clanky/penb-vam-zajisti-usporne-bydleni-v-novem-33481.html
 stav: rozpracovano
 ---
 

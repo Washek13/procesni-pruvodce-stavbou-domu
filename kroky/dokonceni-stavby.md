@@ -43,6 +43,21 @@ zdroje:
   - nazev: MMR – Kolaudační řízení krok za krokem (příručka ISSŘ)
     url: https://mmr.gov.cz/getmedia/c10337e2-1290-415e-8d71-d47ebfd2d064/Kolaudacni-rizeni-krok-za-krokem_1.pdf.aspx?ext=.pdf
     paragraf: ""
+doba:
+  min: 7
+  obvykle: 21
+  max: 60
+  poznamka: Odstranění vad a nedodělků, finální úklid, předávací protokol a sestavení dokladů; vlastní
+    dokončovací práce jsou v kroku provedeni-stavby. Závisí na rozsahu vad a součinnosti zhotovitele.
+  zdroj: https://e-sbirka.gov.cz/sb/2021/283
+naklady:
+  - polozka: Převzetí díla, odstranění drobných vad a nedodělků, závěrečný úklid
+    typ: jine
+    min: 0
+    max: 50000
+    poznamka: Odstranění vad je obvykle na náklady zhotovitele; částka je jen odhad za úklid a drobné
+      práce navíc. Často se zadržuje část ceny díla jako pojistka.
+    zdroj: https://www.nejremeslnici.cz/blog/kolik-stoji-stavba-domu-cena-za-jednotlive-casti-stavby/
 stav: overeno
 ---
 

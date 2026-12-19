@@ -59,6 +59,33 @@ planovane_zmeny:
   - popis: "Obecní a krajské stavební úřady zanikají 31. 12. 2027; jejich působnost (včetně předběžné informace stavebního úřadu) přebírají úřady rozvoje území krajů a jejich územní pracoviště (čl. II body 9–10). Pořizování ÚP pro jiné obce obcemi s rozšířenou působností přechází na úřad rozvoje území kraje (čl. II bod 12)."
     ucinnost: "2028-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 1
+  obvykle: 7
+  max: 45
+  zakonna_lhuta: Předběžná informace stavebního úřadu do 30 dnů (§ 174 stavebního zákona č. 283/2021 Sb.);
+    od 2028 ji bude vydávat státní stavební správa (novela 215/2026 Sb.)
+  poznamka: Vlastní studium územního plánu na geoportálu trvá hodiny až dny; pokud se žádá o předběžnou
+    informaci nebo územně plánovací informaci, je to až cca 30 dnů (lhůtu u ÚPI po novele 215/2026 Sb.
+    ověřit).
+  zdroj: https://www.zakonyprolidi.cz/cs/2021-283
+naklady:
+  - polozka: Správní poplatek za vydání předběžné informace stavebního úřadu (položka 17 sazebníku)
+    typ: poplatek
+    min: 0
+    max: 1000
+    volitelne: true
+    poznamka: 1 000 Kč podle sazebníku zákona 634/2004 Sb. (aktuální znění viz e-sbirka.gov.cz/sb/2004/634);
+      0 Kč pokud žádost nepodáte a plán prostudujete sami. Pro rok 2026 nebyla nalezena změna sazby.
+    zdroj: https://www.brno.cz/w/zadost-o-vydani-predbezne-informace
+  - polozka: Územně plánovací informace od úřadu územního plánování (poplatek)
+    typ: poplatek
+    min: 0
+    max: 1000
+    volitelne: true
+    poznamka: Výše poplatku za ÚPI v aktuálním sazebníku nebyla v tomto průzkumu ověřena a po novele 215/2026
+      Sb. se postup může měnit; odhad, ověřit na úřadu.
+    zdroj: https://e-sbirka.gov.cz/sb/2004/634
 stav: overeno
 ---
 

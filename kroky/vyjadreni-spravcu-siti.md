@@ -84,6 +84,19 @@ planovane_zmeny:
       nejpozději do 31. 12. 2027, se podle nich postupuje (čl. II bod 53). Nové nařízení vlády nebylo nalezeno.
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 14
+  obvykle: 30
+  max: 60
+  poznamka: Správci sítí odpovídají v řádu týdnů, lhůty se liší podle správce; ověřte v ceníku konkrétního
+    správce.
+naklady:
+  - polozka: Vyjádření správců sítí (zpravidla bez poplatku, případně administrativní poplatek)
+    typ: poplatek
+    min: 0
+    max: 5000
+    poznamka: Přesný ceník správců jsem nenalezl; odhad. Často zdarma, podle správce a počtu sítí.
+    zdroj: https://www.estav.cz/cz/1731.kolik-penez-stoji-postavit-rodinny-dum
 stav: overeno
 ---
 

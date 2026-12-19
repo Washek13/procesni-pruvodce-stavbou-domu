@@ -78,6 +78,17 @@ planovane_zmeny:
       k ochraně veřejných zájmů podle § 1b (§ 195 odst. 2).
     ucinnost: "2028-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 15
+  obvykle: 20
+  max: 45
+  zakonna_lhuta: Odvolání do 15 dnů od doručení rozhodnutí (§ 83 správního řádu); doba na rozhodnutí je
+    započtena v kroku povolovaci-rizeni
+  poznamka: Zde se počítá doručení rozhodnutí, uplynutí lhůty pro odvolání, doložka právní moci a zaslání
+    ověřené dokumentace se štítkem. Vzdání se odvolání všemi účastníky dobu zkracuje; odvolání ji výrazně
+    prodlužuje (měsíce).
+  zdroj: https://www.zakonyprolidi.cz/cs/2004-500
+naklady: []
 stav: overeno
 ---
 

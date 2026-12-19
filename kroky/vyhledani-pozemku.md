@@ -33,6 +33,14 @@ planovane_zmeny:
   - popis: "Od 1. 1. 2027 se místo „zastavěného území“ a „nezastavěného území“ používají pojmy zastavitelné území a nezastavitelné území (§ 12 písm. h) a k) SZ). Starší ÚP se čtou podle nových pojmů (čl. II bod 24 zákona 215/2026 Sb.)."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 14
+  obvykle: 120
+  max: 365
+  poznamka: 'Nejvíce proměnný krok: závisí na lokalitě, nabídce a rozpočtu. V atraktivních lokalitách
+    i přes rok, v regionech týdny. Odhad z praxe, nelze podložit jedním zdrojem.'
+  zdroj: https://nahlizenidokn.cuzk.gov.cz/
+naklady: []
 stav: overeno
 ---
 

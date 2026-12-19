@@ -33,6 +33,31 @@ zdroje:
   - nazev: "Zákon č. 386/2020 Sb. – zrušení zákonného opatření Senátu č. 340/2013 Sb. o dani z nabytí nemovitých věcí"
     url: https://e-sbirka.gov.cz/sb/2020/386
     paragraf: "čl. I bod 1, čl. II"
+doba:
+  min: 20
+  obvykle: 30
+  max: 60
+  zakonna_lhuta: Katastrální úřad rozhoduje o vkladu do 20 dnů od podání návrhu (§ 17 katastrálního zákona
+    256/2013 Sb.; v praxi se lhůty u složitějších případů prodlužují); vlastnictví vzniká s účinky ke
+    dni podání návrhu
+  poznamka: Doba vkladového řízení v praxi 20–30 dnů, poté vyrovnání z úschovy, převzetí pozemku a přiznání
+    k dani z nemovitých věcí (do 31. 1. následujícího roku).
+  zdroj: https://e-sbirka.gov.cz/sb/2013/256
+naklady:
+  - polozka: Správní poplatek za návrh na vklad vlastnického práva do katastru
+    typ: poplatek
+    min: 2000
+    max: 2000
+    poznamka: 2 000 Kč za každý návrh (platí kupující, dohodou i prodávající); zástavní právo banky se
+      hradí zvlášť (viz uverova-a-zastavni-smlouva).
+    zdroj: https://www.cuzk.gov.cz/Katastr-nemovitosti/Poplatky/Sazby-spravnich-poplatku.aspx
+  - polozka: Poplatek za vklad dalších práv (např. věcné břemeno cesty), jen pokud vznikají
+    typ: poplatek
+    min: 0
+    max: 4000
+    volitelne: true
+    poznamka: Každé právo vkládané samostatným návrhem 2 000 Kč; odhad podle sazby.
+    zdroj: https://aikatastr.cz/poradna/spravni-poplatky-katastr-nemovitosti-ceniky
 stav: overeno
 ---
 

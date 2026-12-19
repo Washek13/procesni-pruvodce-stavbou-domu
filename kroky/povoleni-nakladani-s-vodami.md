@@ -89,6 +89,40 @@ planovane_zmeny:
   - popis: "Od 1. 1. 2028 povoluje stavbu vodního díla pro RD územní pracoviště úřadu rozvoje území kraje (§ 34 SZ; čl. II body 9 a 10 zák. 215/2026 Sb.). V roce 2027 ji povoluje obecní stavební úřad obce s rozšířenou působností (§ 34a odst. 2 SZ ve znění do 31. 12. 2026, čl. II bod 35). Vodní zákon zůstává k 1. 1. 2028 beze změny (porovnáno znění k 1. 1. 2027 a 1. 1. 2028), povolení k nakládání proto dál vydává vodoprávní úřad ORP (§ 106 odst. 1)."
     ucinnost: "2028-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 30
+  obvykle: 60
+  max: 120
+  zakonna_lhuta: Dle správního řádu 30 dnů, ve složitých případech 60 dnů (§ 71 zákona 500/2004 Sb.);
+    ověřit ve vodním zákoně po novele 215/2026 Sb.
+  volitelne: true
+  poznamka: Doba závisí na hydrogeologickém posudku a vyjádřeních správce toku; vodoprávní úřad řízení
+    často spojuje s povolením stavby.
+  zdroj: https://www.zakonyprolidi.cz/cs/2001-254
+naklady:
+  - polozka: Hydrogeologický posudek (studna, ČOV, vsak)
+    typ: sluzba
+    min: 10000
+    max: 20000
+    volitelne: true
+    poznamka: Nabídky 9 990 Kč bez DPH (samotný posudek) až cca 15 000 Kč bez DPH vč. sondy (https://trigy.cz/hydrogeologicky-posudek/);
+      kombinovaný posudek 12 947 Kč vč. DPH (https://eshop.destovka.eu/studna--vrt/).
+    zdroj: https://vodohospodar.cz/cenik/
+  - polozka: Projektová dokumentace vodního díla (studna / domovní ČOV) vč. podkladů pro povolení
+    typ: sluzba
+    min: 8000
+    max: 30000
+    volitelne: true
+    poznamka: Odhad podle ceníků projektů domovních ČOV; závisí na typu díla a dodavateli.
+    zdroj: https://vodohospodar.cz/blog/projekt-domovni-cov-v-roce-2026-kompletni-cenik-a-co-vsechno-platite/
+  - polozka: Správní poplatek za povolení k nakládání s vodami
+    typ: poplatek
+    min: 0
+    max: 5000
+    volitelne: true
+    poznamka: Sazba dle položky sazebníku 634/2004 Sb. (nakládání s vodami); přesnou položku a výši pro
+      domácnost jsem neověřil, rozpětí je odhad.
+    zdroj: https://www.zakonyprolidi.cz/cs/2004-634
 stav: overeno
 ---
 

@@ -130,68 +130,66 @@ gantt
 
 | Krok | Fáze | Doba min–obvykle–max (dní) | Zákonná lhůta | Náklady min–max | Pozn. |
 |---|---|---|---|---:|---|
-| [Ujasnění záměru, požadavků a rozpočtu](../kroky/zamer-a-pozadavky.md) | 1. Pozemek | 7–30–90 |  | – | kritická cesta, odhad čeká na vložení |
-| [Předschválení financování koupě](../kroky/financovani-koupe.md) | 1. Pozemek | 7–21–45 |  | 0 Kč – 0 Kč | volitelný, odhad čeká na vložení |
-| [Vyhledání a předvýběr pozemku](../kroky/vyhledani-pozemku.md) | 1. Pozemek | 14–120–365 |  | – | kritická cesta, odhad čeká na vložení |
-| [Prověření katastru a právních vad pozemku](../kroky/overeni-katastru.md) | 1. Pozemek | 1–3–14 |  | 0 Kč – 5 300 Kč | kritická cesta, odhad čeká na vložení |
-| [Ověření územního plánu a regulací](../kroky/overeni-uzemniho-planu.md) | 1. Pozemek | 1–7–45 | Předběžná informace stavebního úřadu do 30 dnů (§ 174 stavebního zákona č. 283/2021 Sb.); od 2028 ji bude vydávat státní stavební správa (novela 215/2026 Sb.) | 0 Kč – 2 000 Kč | odhad čeká na vložení |
-| [Ověření přístupu a dostupnosti sítí](../kroky/overeni-siti-a-pristupu.md) | 1. Pozemek | 7–21–60 |  | 2 000 Kč – 15 000 Kč | kritická cesta, odhad čeká na vložení |
-| [Rezervační smlouva nebo smlouva o smlouvě budoucí (volitelné)](../kroky/rezervacni-smlouva.md) | 1. Pozemek | 1–5–14 |  | 13 000 Kč – 110 000 Kč | volitelný, odhad čeká na vložení |
-| [Úvěrová a zástavní smlouva (při financování úvěrem)](../kroky/uverova-a-zastavni-smlouva.md) | 1. Pozemek | 14–30–60 |  | 2 000 Kč – 13 900 Kč | volitelný, odhad čeká na vložení |
-| [Orientační prověrka rizik a omezení pozemku](../kroky/proverka-rizik-pozemku.md) | 1. Pozemek | 2–7–21 |  | 0 Kč – 308 000 Kč | odhad čeká na vložení |
-| [Dělení nebo scelení pozemků (volitelné)](../kroky/deleni-sceleni-pozemku.md) | 1. Pozemek | 30–75–150 |  | 4 000 Kč – 22 000 Kč | volitelný, odhad čeká na vložení |
-| [Kupní smlouva a úschova kupní ceny](../kroky/kupni-smlouva.md) | 1. Pozemek | 7–21–60 |  | 710 100 Kč – 10 032 000 Kč | kritická cesta, odhad čeká na vložení |
-| [Vklad do katastru – nabytí vlastnictví pozemku](../kroky/koupe-pozemku.md) | 1. Pozemek | 20–30–60 | Katastrální úřad rozhoduje o vkladu do 20 dnů od podání návrhu (§ 17 katastrálního zákona 256/2013 Sb.; v praxi se lhůty u složitějších případů prodlužují); vlastnictví vzniká s účinky ke dni podání návrhu | 2 000 Kč – 6 000 Kč | kritická cesta, odhad čeká na vložení |
-| [Inženýrskogeologický průzkum a radonový index pozemku](../kroky/geologicky-a-radonovy-pruzkum.md) | 2. Příprava a projekt | 7–21–45 |  | 8 000 Kč – 38 000 Kč | odhad čeká na vložení |
-| [Stavební záměr a zadání pro projektanta](../kroky/zamer-a-zadani.md) | 2. Příprava a projekt | 7–21–60 |  | – | kritická cesta, odhad čeká na vložení |
-| [Zaměření pozemku (polohopis, výškopis, hranice)](../kroky/zamereni-pozemku.md) | 2. Příprava a projekt | 7–21–45 |  | 9 000 Kč – 45 000 Kč | odhad čeká na vložení |
-| [Výběr projektanta a smlouva o projektových službách](../kroky/vyber-projektanta.md) | 2. Příprava a projekt | 14–30–60 |  | – | kritická cesta, odhad čeká na vložení |
-| [Architektonická studie domu](../kroky/architektonicka-studie.md) | 2. Příprava a projekt | 21–45–120 |  | 30 000 Kč – 150 000 Kč | kritická cesta, odhad čeká na vložení |
-| [Energetické hodnocení a PENB v projektu](../kroky/energeticke-hodnoceni-v-projektu.md) | 2. Příprava a projekt | 7–14–30 |  | 5 000 Kč – 20 000 Kč | odhad čeká na vložení |
-| [Hydrogeologický průzkum (volitelné)](../kroky/hydrogeologicky-pruzkum.md) | 2. Příprava a projekt | 14–30–60 |  | 4 500 Kč – 35 000 Kč | volitelný, odhad čeká na vložení |
-| [Vyjádření vlastníků a správců technické infrastruktury](../kroky/vyjadreni-spravcu-siti.md) | 2. Příprava a projekt | 14–30–60 |  | 0 Kč – 5 000 Kč | kritická cesta, odhad čeká na vložení |
-| [Dotace Nová zelená úsporám (volitelné)](../kroky/dotace-nzu.md) | 2. Příprava a projekt | 1–3–14 |  | – | volitelný, odhad čeká na vložení |
-| [Dokumentace pro povolení stavby (DPP)](../kroky/dokumentace-pro-povoleni-stavby.md) | 2. Příprava a projekt | 30–75–150 |  | 100 000 Kč – 350 000 Kč | kritická cesta, odhad čeká na vložení |
-| [Žádosti a smlouvy o připojení k sítím (elektřina, voda, kanalizace, plyn)](../kroky/smlouvy-o-pripojeni.md) | 2. Příprava a projekt | 14–45–120 |  | 0 Kč – 100 000 Kč | odhad čeká na vložení |
-| [Dokumentace pro provádění stavby (DPS)](../kroky/provadeci-dokumentace.md) | 2. Příprava a projekt | 30–60–120 |  | 100 000 Kč – 300 000 Kč | volitelný, odhad čeká na vložení |
-| [Rozpočet stavby](../kroky/rozpocet-stavby.md) | 2. Příprava a projekt | 7–21–45 |  | 0 Kč – 50 000 Kč | kritická cesta, odhad čeká na vložení |
-| [Výběr zhotovitele a způsobu realizace stavby](../kroky/vyber-zhotovitele.md) | 2. Příprava a projekt | 30–60–120 |  | – | kritická cesta, odhad čeká na vložení |
-| [Financování stavby (hypotéka, stavební spoření, vlastní zdroje)](../kroky/financovani-stavby.md) | 2. Příprava a projekt | 21–45–90 |  | 0 Kč – 30 000 Kč | kritická cesta, odhad čeká na vložení |
-| [Smlouva o dílo se zhotovitelem stavby](../kroky/smlouva-o-dilo.md) | 2. Příprava a projekt | 7–21–45 |  | 3 000 Kč – 20 000 Kč | kritická cesta, odhad čeká na vložení |
+| [Ujasnění záměru, požadavků a rozpočtu](../kroky/zamer-a-pozadavky.md) | 1. Pozemek | 7–30–90 |  | – | kritická cesta |
+| [Předschválení financování koupě](../kroky/financovani-koupe.md) | 1. Pozemek | 7–21–45 |  | 0 Kč – 0 Kč | volitelný |
+| [Vyhledání a předvýběr pozemku](../kroky/vyhledani-pozemku.md) | 1. Pozemek | 14–120–365 |  | – | kritická cesta |
+| [Prověření katastru a právních vad pozemku](../kroky/overeni-katastru.md) | 1. Pozemek | 1–3–14 |  | 0 Kč – 5 300 Kč | kritická cesta |
+| [Ověření územního plánu a regulací](../kroky/overeni-uzemniho-planu.md) | 1. Pozemek | 1–7–45 | Předběžná informace stavebního úřadu do 30 dnů (§ 174 stavebního zákona č. 283/2021 Sb.); od 2028 ji bude vydávat státní stavební správa (novela 215/2026 Sb.) | 0 Kč – 2 000 Kč |  |
+| [Ověření přístupu a dostupnosti sítí](../kroky/overeni-siti-a-pristupu.md) | 1. Pozemek | 7–21–60 |  | 2 000 Kč – 15 000 Kč | kritická cesta |
+| [Rezervační smlouva nebo smlouva o smlouvě budoucí (volitelné)](../kroky/rezervacni-smlouva.md) | 1. Pozemek | 1–5–14 |  | 13 000 Kč – 110 000 Kč | volitelný |
+| [Úvěrová a zástavní smlouva (při financování úvěrem)](../kroky/uverova-a-zastavni-smlouva.md) | 1. Pozemek | 14–30–60 |  | 2 000 Kč – 13 900 Kč | volitelný |
+| [Orientační prověrka rizik a omezení pozemku](../kroky/proverka-rizik-pozemku.md) | 1. Pozemek | 2–7–21 |  | 0 Kč – 308 000 Kč |  |
+| [Dělení nebo scelení pozemků (volitelné)](../kroky/deleni-sceleni-pozemku.md) | 1. Pozemek | 30–75–150 |  | 4 000 Kč – 22 000 Kč | volitelný |
+| [Kupní smlouva a úschova kupní ceny](../kroky/kupni-smlouva.md) | 1. Pozemek | 7–21–60 |  | 710 100 Kč – 10 032 000 Kč | kritická cesta |
+| [Vklad do katastru – nabytí vlastnictví pozemku](../kroky/koupe-pozemku.md) | 1. Pozemek | 20–30–60 | Katastrální úřad rozhoduje o vkladu do 20 dnů od podání návrhu (§ 17 katastrálního zákona 256/2013 Sb.; v praxi se lhůty u složitějších případů prodlužují); vlastnictví vzniká s účinky ke dni podání návrhu | 2 000 Kč – 6 000 Kč | kritická cesta |
+| [Inženýrskogeologický průzkum a radonový index pozemku](../kroky/geologicky-a-radonovy-pruzkum.md) | 2. Příprava a projekt | 7–21–45 |  | 8 000 Kč – 38 000 Kč |  |
+| [Stavební záměr a zadání pro projektanta](../kroky/zamer-a-zadani.md) | 2. Příprava a projekt | 7–21–60 |  | – | kritická cesta |
+| [Zaměření pozemku (polohopis, výškopis, hranice)](../kroky/zamereni-pozemku.md) | 2. Příprava a projekt | 7–21–45 |  | 9 000 Kč – 45 000 Kč |  |
+| [Výběr projektanta a smlouva o projektových službách](../kroky/vyber-projektanta.md) | 2. Příprava a projekt | 14–30–60 |  | – | kritická cesta |
+| [Architektonická studie domu](../kroky/architektonicka-studie.md) | 2. Příprava a projekt | 21–45–120 |  | 30 000 Kč – 150 000 Kč | kritická cesta |
+| [Energetické hodnocení a PENB v projektu](../kroky/energeticke-hodnoceni-v-projektu.md) | 2. Příprava a projekt | 7–14–30 |  | 5 000 Kč – 20 000 Kč |  |
+| [Hydrogeologický průzkum (volitelné)](../kroky/hydrogeologicky-pruzkum.md) | 2. Příprava a projekt | 14–30–60 |  | 4 500 Kč – 35 000 Kč | volitelný |
+| [Vyjádření vlastníků a správců technické infrastruktury](../kroky/vyjadreni-spravcu-siti.md) | 2. Příprava a projekt | 14–30–60 |  | 0 Kč – 5 000 Kč | kritická cesta |
+| [Dotace Nová zelená úsporám (volitelné)](../kroky/dotace-nzu.md) | 2. Příprava a projekt | 1–3–14 |  | – | volitelný |
+| [Dokumentace pro povolení stavby (DPP)](../kroky/dokumentace-pro-povoleni-stavby.md) | 2. Příprava a projekt | 30–75–150 |  | 100 000 Kč – 350 000 Kč | kritická cesta |
+| [Žádosti a smlouvy o připojení k sítím (elektřina, voda, kanalizace, plyn)](../kroky/smlouvy-o-pripojeni.md) | 2. Příprava a projekt | 14–45–120 |  | 0 Kč – 100 000 Kč |  |
+| [Dokumentace pro provádění stavby (DPS)](../kroky/provadeci-dokumentace.md) | 2. Příprava a projekt | 30–60–120 |  | 100 000 Kč – 300 000 Kč | volitelný |
+| [Rozpočet stavby](../kroky/rozpocet-stavby.md) | 2. Příprava a projekt | 7–21–45 |  | 0 Kč – 50 000 Kč | kritická cesta |
+| [Výběr zhotovitele a způsobu realizace stavby](../kroky/vyber-zhotovitele.md) | 2. Příprava a projekt | 30–60–120 |  | – | kritická cesta |
+| [Financování stavby (hypotéka, stavební spoření, vlastní zdroje)](../kroky/financovani-stavby.md) | 2. Příprava a projekt | 21–45–90 |  | 0 Kč – 30 000 Kč | kritická cesta |
+| [Smlouva o dílo se zhotovitelem stavby](../kroky/smlouva-o-dilo.md) | 2. Příprava a projekt | 7–21–45 |  | 3 000 Kč – 20 000 Kč | kritická cesta |
 | [Předběžná informace stavebního úřadu a dotčených orgánů (volitelné)](../kroky/predbezna-informace.md) | 3. Povolení stavby | 7–20–30 | 30 dnů od požádání (§ 174 odst. 1 a 2 stavebního zákona; od 1. 1. 2027 § 174 odst. 2 a 3, lhůta beze změny) | 1 000 Kč – 1 000 Kč | volitelný |
-| [Povolení vodního díla a nakládání s vodami (volitelné – studna, ČOV, vsak)](../kroky/povoleni-nakladani-s-vodami.md) | 3. Povolení stavby | 30–60–120 | Dle správního řádu 30 dnů, ve složitých případech 60 dnů (§ 71 zákona 500/2004 Sb.); ověřit ve vodním zákoně po novele 215/2026 Sb. | 18 000 Kč – 55 000 Kč | volitelný, odhad čeká na vložení |
+| [Povolení vodního díla a nakládání s vodami (volitelné – studna, ČOV, vsak)](../kroky/povoleni-nakladani-s-vodami.md) | 3. Povolení stavby | 30–60–120 | Dle správního řádu 30 dnů, ve složitých případech 60 dnů (§ 71 zákona 500/2004 Sb.); ověřit ve vodním zákoně po novele 215/2026 Sb. | 18 000 Kč – 55 000 Kč | volitelný |
 | [Souhlasy sousedů a dalších účastníků pro zrychlené řízení (volitelné)](../kroky/souhlasy-ucastniku-rizeni.md) | 3. Povolení stavby | 7–21–60 |  | 0 Kč – 3 000 Kč | volitelný |
-| [Závazná stanoviska a vyjádření dotčených orgánů](../kroky/zavazna-stanoviska-dotcenych-organu.md) | 3. Povolení stavby | 30–45–90 | 30 dnů pro dotčený orgán; marným uplynutím vzniká fikce souhlasného stanoviska bez podmínek (§ 175-179a stavebního zákona; po novele 215/2026 Sb. nelze lhůtu prodloužit) | 5 000 Kč – 30 000 Kč | odhad čeká na vložení |
-| [Podání žádosti o povolení stavby](../kroky/zadost-o-povoleni-stavby.md) | 3. Povolení stavby | 1–3–14 |  | 10 000 Kč – 18 000 Kč | odhad čeká na vložení |
-| [Řízení o povolení stavby (vyrozumění, námitky, posouzení)](../kroky/povolovaci-rizeni.md) | 3. Povolení stavby | 15–30–90 | 30 dnů od zahájení řízení u jednoduché stavby (rodinný dům), ve složitějších případech nebo při ústním jednání lze prodloužit až o 30 dnů (§ 196 stavebního zákona); lhůta neběží při vyžádání chybějících stanovisek; od 1. 1. 2027 nelze u jednoduchých staveb prodloužit (ověřit znění § 196) | – | odhad čeká na vložení |
-| [Rozhodnutí o povolení stavby a nabytí právní moci](../kroky/povoleni-zameru.md) | 3. Povolení stavby | 15–20–45 | Odvolání do 15 dnů od doručení rozhodnutí (§ 83 správního řádu); doba na rozhodnutí je započtena v kroku povolovaci-rizeni | – | odhad čeká na vložení |
-| [Změna povolení (změna stavby před dokončením, volitelné)](../kroky/zmena-povoleni.md) | 3. Povolení stavby | 14–30–60 | 30 dnů u jednoduché stavby, ve složitějších případech až 60 dnů (§ 196 stavebního zákona; ověřit znění po novele 215/2026 Sb.) | 7 500 Kč – 42 500 Kč | volitelný, odhad čeká na vložení |
-| [Stavbyvedoucí, dozory a BOZP před nástupem na stavbu](../kroky/stavbyvedouci-a-dozor.md) | 4. Realizace | 7–14–45 |  | 135 000 Kč – 425 000 Kč | kritická cesta, odhad čeká na vložení |
-| [Oznámení zahájení stavby a štítek na staveništi](../kroky/oznameni-zahajeni-stavby.md) | 4. Realizace | 1–3–14 |  | 0 Kč – 0 Kč | kritická cesta, odhad čeká na vložení |
-| [Založení a vedení stavebního deníku](../kroky/stavebni-denik.md) | 4. Realizace | 1–1–3 |  | 0 Kč – 1 500 Kč | kritická cesta, odhad čeká na vložení |
-| [Kontrolní prohlídky stavby během výstavby (volitelné)](../kroky/kontrolni-prohlidky-stavby.md) | 4. Realizace | 1–3–14 |  | 0 Kč – 0 Kč | volitelný, odhad čeká na vložení |
-| [Předání a zařízení staveniště](../kroky/zarizeni-staveniste.md) | 4. Realizace | 3–10–30 |  | 15 000 Kč – 100 000 Kč | kritická cesta, odhad čeká na vložení |
-| [Připojení k distribuční soustavě elektřiny](../kroky/pripojka-elektro.md) | 4. Realizace | 30–120–540 |  | 33 750 Kč – 92 640 Kč | odhad čeká na vložení |
-| [Připojení k plynárenské distribuční soustavě (volitelné)](../kroky/pripojka-plynu.md) | 4. Realizace | 30–60–180 |  | 33 000 Kč – 108 000 Kč | volitelný, odhad čeká na vložení |
-| [Provedení přípojek vody a kanalizace, případně studny, jímky nebo ČOV](../kroky/pripojky-vody-a-kanalizace.md) | 4. Realizace | 14–30–90 |  | 123 000 Kč – 530 000 Kč | odhad čeká na vložení |
-| [Vytyčení prostorové polohy stavby](../kroky/vytyceni-stavby.md) | 4. Realizace | 1–5–14 |  | 8 000 Kč – 25 000 Kč | kritická cesta, odhad čeká na vložení |
-| [Provedení stavby (zemní práce, hrubá stavba, dokončovací práce)](../kroky/provedeni-stavby.md) | 4. Realizace | 180–365–720 |  | 4 560 000 Kč – 7 050 000 Kč | kritická cesta, odhad čeká na vložení |
-| [Dokončení stavebních prací a převzetí díla](../kroky/dokonceni-stavby.md) | 4. Realizace | 7–21–60 |  | 0 Kč – 50 000 Kč | kritická cesta, odhad čeká na vložení |
+| [Závazná stanoviska a vyjádření dotčených orgánů](../kroky/zavazna-stanoviska-dotcenych-organu.md) | 3. Povolení stavby | 30–45–90 | 30 dnů pro dotčený orgán; marným uplynutím vzniká fikce souhlasného stanoviska bez podmínek (§ 175-179a stavebního zákona; po novele 215/2026 Sb. nelze lhůtu prodloužit) | 5 000 Kč – 30 000 Kč |  |
+| [Podání žádosti o povolení stavby](../kroky/zadost-o-povoleni-stavby.md) | 3. Povolení stavby | 1–3–14 |  | 10 000 Kč – 18 000 Kč |  |
+| [Řízení o povolení stavby (vyrozumění, námitky, posouzení)](../kroky/povolovaci-rizeni.md) | 3. Povolení stavby | 15–30–90 | 30 dnů od zahájení řízení u jednoduché stavby (rodinný dům), ve složitějších případech nebo při ústním jednání lze prodloužit až o 30 dnů (§ 196 stavebního zákona); lhůta neběží při vyžádání chybějících stanovisek; od 1. 1. 2027 nelze u jednoduchých staveb prodloužit (ověřit znění § 196) | – |  |
+| [Rozhodnutí o povolení stavby a nabytí právní moci](../kroky/povoleni-zameru.md) | 3. Povolení stavby | 15–20–45 | Odvolání do 15 dnů od doručení rozhodnutí (§ 83 správního řádu); doba na rozhodnutí je započtena v kroku povolovaci-rizeni | – |  |
+| [Změna povolení (změna stavby před dokončením, volitelné)](../kroky/zmena-povoleni.md) | 3. Povolení stavby | 14–30–60 | 30 dnů u jednoduché stavby, ve složitějších případech až 60 dnů (§ 196 stavebního zákona; ověřit znění po novele 215/2026 Sb.) | 7 500 Kč – 42 500 Kč | volitelný |
+| [Stavbyvedoucí, dozory a BOZP před nástupem na stavbu](../kroky/stavbyvedouci-a-dozor.md) | 4. Realizace | 7–14–45 |  | 135 000 Kč – 425 000 Kč | kritická cesta |
+| [Oznámení zahájení stavby a štítek na staveništi](../kroky/oznameni-zahajeni-stavby.md) | 4. Realizace | 1–3–14 |  | 0 Kč – 0 Kč | kritická cesta |
+| [Založení a vedení stavebního deníku](../kroky/stavebni-denik.md) | 4. Realizace | 1–1–3 |  | 0 Kč – 1 500 Kč | kritická cesta |
+| [Kontrolní prohlídky stavby během výstavby (volitelné)](../kroky/kontrolni-prohlidky-stavby.md) | 4. Realizace | 1–3–14 |  | 0 Kč – 0 Kč | volitelný |
+| [Předání a zařízení staveniště](../kroky/zarizeni-staveniste.md) | 4. Realizace | 3–10–30 |  | 15 000 Kč – 100 000 Kč | kritická cesta |
+| [Připojení k distribuční soustavě elektřiny](../kroky/pripojka-elektro.md) | 4. Realizace | 30–120–540 |  | 33 750 Kč – 92 640 Kč |  |
+| [Připojení k plynárenské distribuční soustavě (volitelné)](../kroky/pripojka-plynu.md) | 4. Realizace | 30–60–180 |  | 33 000 Kč – 108 000 Kč | volitelný |
+| [Provedení přípojek vody a kanalizace, případně studny, jímky nebo ČOV](../kroky/pripojky-vody-a-kanalizace.md) | 4. Realizace | 14–30–90 |  | 123 000 Kč – 530 000 Kč |  |
+| [Vytyčení prostorové polohy stavby](../kroky/vytyceni-stavby.md) | 4. Realizace | 1–5–14 |  | 8 000 Kč – 25 000 Kč | kritická cesta |
+| [Provedení stavby (zemní práce, hrubá stavba, dokončovací práce)](../kroky/provedeni-stavby.md) | 4. Realizace | 180–365–720 |  | 4 560 000 Kč – 7 050 000 Kč | kritická cesta |
+| [Dokončení stavebních prací a převzetí díla](../kroky/dokonceni-stavby.md) | 4. Realizace | 7–21–60 |  | 0 Kč – 50 000 Kč | kritická cesta |
 | [Fotovoltaická elektrárna a baterie (volitelné)](../kroky/fotovoltaika.md) | 4. Realizace | 14–45–120 |  | 190 000 Kč – 380 000 Kč | volitelný |
 | [Tepelné čerpadlo (volitelné)](../kroky/tepelne-cerpadlo.md) | 4. Realizace | 7–30–150 |  | 844 000 Kč – 1 280 000 Kč | volitelný |
 | [Garáž, vedlejší stavby, oplocení a zpevněné plochy (volitelné)](../kroky/vedlejsi-stavby-a-oploceni.md) | 4. Realizace | 0–30–120 |  | 50 000 Kč – 800 000 Kč | volitelný |
-| [Revize, zkoušky a měření technických zařízení](../kroky/revize-a-zkousky.md) | 5. Dokončení a kolaudace | 7–21–45 |  | 7 000 Kč – 26 500 Kč | odhad čeká na vložení |
-| [Zaměření stavby, geometrický plán a údaje do DTM](../kroky/zamereni-a-geometricky-plan.md) | 5. Dokončení a kolaudace | 14–30–60 |  | 3 000 Kč – 14 000 Kč | kritická cesta, odhad čeká na vložení |
-| [Zkušební provoz (jen je-li nařízen nebo potřeba)](../kroky/zkusebni-provoz.md) | 5. Dokončení a kolaudace | 30–180–365 |  | 1 000 Kč – 2 000 Kč | volitelný, odhad čeká na vložení |
-| [Povolení předčasného užívání (volitelné)](../kroky/predcasne-uzivani.md) | 5. Dokončení a kolaudace | 15–30–45 |  | 1 000 Kč – 2 000 Kč | volitelný, odhad čeká na vložení |
-| [Stanoviska dotčených orgánů a splnění podmínek povolení](../kroky/stanoviska-a-souvisejici-povoleni.md) | 5. Dokončení a kolaudace | 0–7–30 |  | 0 Kč – 5 000 Kč | volitelný, odhad čeká na vložení |
-| [Zásobování vodou a odpadní vody – dokončení a doklady](../kroky/voda-a-odpadni-vody.md) | 5. Dokončení a kolaudace | 7–21–60 |  | 2 000 Kč – 16 000 Kč | odhad čeká na vložení |
-| [Dokumentace skutečného provedení / vyznačení odchylek](../kroky/dokumentace-skutecneho-provedeni.md) | 5. Dokončení a kolaudace | 3–7–30 |  | 15 000 Kč – 75 000 Kč | kritická cesta, odhad čeká na vložení |
-| [Průkaz energetické náročnosti budovy (PENB)](../kroky/penb.md) | 5. Dokončení a kolaudace | 3–7–21 |  | 4 000 Kč – 15 000 Kč | kritická cesta, odhad čeká na vložení |
-| [Kolaudace u autorizovaného inspektora (alternativa)](../kroky/kolaudace-autorizovanym-inspektorem.md) | 5. Dokončení a kolaudace | 15–30–60 |  | 15 000 Kč – 60 000 Kč | volitelný, odhad čeká na vložení |
-| [Podání žádosti o kolaudační rozhodnutí](../kroky/zadost-o-kolaudaci.md) | 5. Dokončení a kolaudace | 1–3–14 |  | 1 000 Kč – 2 000 Kč | kritická cesta, odhad čeká na vložení |
-| [Závěrečná kontrolní prohlídka](../kroky/zaverecna-kontrolni-prohlidka.md) | 5. Dokončení a kolaudace | 7–15–30 | prohlídka do 15 dnů od úplné žádosti, vyrozumění 5 dnů předem (§ 234 SZ po novele 215/2026 Sb. - dle sekundárních zdrojů) | – | kritická cesta, odhad čeká na vložení |
-| [Vydání kolaudačního rozhodnutí](../kroky/kolaudacni-rozhodnuti.md) | 5. Dokončení a kolaudace | 5–15–30 | do 15 dnů od závěrečné kontrolní prohlídky, resp. od žádosti, pokud se prohlídka nekonala (§ 235 SZ) | – | kritická cesta, odhad čeká na vložení |
-| [Zápis budovy do katastru a navazující povinnosti](../kroky/zapis-do-katastru.md) | 5. Dokončení a kolaudace | 10–30–60 |  | 0 Kč – 2 000 Kč | kritická cesta, odhad čeká na vložení |
-
-Odhad čeká na vložení do kroku: 58 kroků (data/odhady-cekajici). Bez odhadu: 0 kroků.
+| [Revize, zkoušky a měření technických zařízení](../kroky/revize-a-zkousky.md) | 5. Dokončení a kolaudace | 7–21–45 |  | 7 000 Kč – 26 500 Kč |  |
+| [Zaměření stavby, geometrický plán a údaje do DTM](../kroky/zamereni-a-geometricky-plan.md) | 5. Dokončení a kolaudace | 14–30–60 |  | 3 000 Kč – 14 000 Kč | kritická cesta |
+| [Zkušební provoz (jen je-li nařízen nebo potřeba)](../kroky/zkusebni-provoz.md) | 5. Dokončení a kolaudace | 30–180–365 |  | 1 000 Kč – 2 000 Kč | volitelný |
+| [Povolení předčasného užívání (volitelné)](../kroky/predcasne-uzivani.md) | 5. Dokončení a kolaudace | 15–30–45 |  | 1 000 Kč – 2 000 Kč | volitelný |
+| [Stanoviska dotčených orgánů a splnění podmínek povolení](../kroky/stanoviska-a-souvisejici-povoleni.md) | 5. Dokončení a kolaudace | 0–7–30 |  | 0 Kč – 5 000 Kč | volitelný |
+| [Zásobování vodou a odpadní vody – dokončení a doklady](../kroky/voda-a-odpadni-vody.md) | 5. Dokončení a kolaudace | 7–21–60 |  | 2 000 Kč – 16 000 Kč |  |
+| [Dokumentace skutečného provedení / vyznačení odchylek](../kroky/dokumentace-skutecneho-provedeni.md) | 5. Dokončení a kolaudace | 3–7–30 |  | 15 000 Kč – 75 000 Kč | kritická cesta |
+| [Průkaz energetické náročnosti budovy (PENB)](../kroky/penb.md) | 5. Dokončení a kolaudace | 3–7–21 |  | 4 000 Kč – 15 000 Kč | kritická cesta |
+| [Kolaudace u autorizovaného inspektora (alternativa)](../kroky/kolaudace-autorizovanym-inspektorem.md) | 5. Dokončení a kolaudace | 15–30–60 |  | 15 000 Kč – 60 000 Kč | volitelný |
+| [Podání žádosti o kolaudační rozhodnutí](../kroky/zadost-o-kolaudaci.md) | 5. Dokončení a kolaudace | 1–3–14 |  | 1 000 Kč – 2 000 Kč | kritická cesta |
+| [Závěrečná kontrolní prohlídka](../kroky/zaverecna-kontrolni-prohlidka.md) | 5. Dokončení a kolaudace | 7–15–30 | prohlídka do 15 dnů od úplné žádosti, vyrozumění 5 dnů předem (§ 234 SZ po novele 215/2026 Sb. - dle sekundárních zdrojů) | – | kritická cesta |
+| [Vydání kolaudačního rozhodnutí](../kroky/kolaudacni-rozhodnuti.md) | 5. Dokončení a kolaudace | 5–15–30 | do 15 dnů od závěrečné kontrolní prohlídky, resp. od žádosti, pokud se prohlídka nekonala (§ 235 SZ) | – | kritická cesta |
+| [Zápis budovy do katastru a navazující povinnosti](../kroky/zapis-do-katastru.md) | 5. Dokončení a kolaudace | 10–30–60 |  | 0 Kč – 2 000 Kč | kritická cesta |

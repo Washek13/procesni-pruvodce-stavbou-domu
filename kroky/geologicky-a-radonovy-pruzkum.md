@@ -54,6 +54,25 @@ planovane_zmeny:
   - popis: "Zákon č. 215/2026 Sb. (čl. XIII) mění zákon č. 62/1988 Sb.: v § 13 odst. 3 větě třetí (vojenské újezdy) se slova „územnímu rozhodnutí“ nahrazují „žádosti o povolení záměru“ a zrušuje se § 22a odst. 5 (vyjádření podle § 13 odst. 3 se nevydávalo u záměrů s JES). Pravidlo, že v územích se zvláštními podmínkami geologické stavby může stavební úřad povolit záměr jen na základě vyjádření krajského úřadu (§ 13 odst. 3 věta druhá), platí už dnes. Atomový zákon a vyhl. 422/2016 Sb. se věcně nemění. Vyhl. 146/2024 a 131/2024 se k 1. 1. 2027 zrušují, ale do vydání nařízení vlády (nejdéle do 31. 12. 2027) se podle nich postupuje (čl. II bod 53)."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 7
+  obvykle: 21
+  max: 45
+  poznamka: Terénní práce (sondy, měření plynopropustnosti) trvají dny, protokol dodá firma obvykle do
+    několika týdnů.
+naklady:
+  - polozka: Radonový index pozemku
+    typ: sluzba
+    min: 2000
+    max: 8000
+    poznamka: Zdroj (nedatovaný) uvádí 2 až 4 tis. Kč; rozpětí rozšířeno o inflaci do 2026 a dopravu.
+    zdroj: https://www.estav.cz/cz/7304.jake-pruzkumy-pozemku-si-zajistit-pred-stavbou-rodinneho-domu
+  - polozka: Inženýrskogeologický průzkum (základové poměry)
+    typ: sluzba
+    min: 6000
+    max: 30000
+    poznamka: Zdroj uvádí 6 až 9 tis. Kč; horní mez pro náročné podloží a více vrtů.
+    zdroj: https://www.estav.cz/cz/7304.jake-pruzkumy-pozemku-si-zajistit-pred-stavbou-rodinneho-domu
 stav: overeno
 ---
 

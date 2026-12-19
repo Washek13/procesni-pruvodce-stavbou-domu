@@ -54,6 +54,21 @@ planovane_zmeny:
   - popis: "Novela 215/2026 Sb., čl. V a VI – zákon 133/1985 Sb.: nový § 26a (technické podmínky požární ochrany stanoví nařízení vlády; do jeho účinnosti, nejpozději do 31. 12. 2028, se používá vyhláška 23/2008 Sb., čl. VI bod 2); § 31 odst. 3 – HZS vydává u staveb kategorie III závazné stanovisko a u kategorie II vyjádření (§ 39 odst. 1 písm. d), c)). Dále čl. I body 84–86 (§ 36 SZ) – od 1. 1. 2028 vyjádření/stanovisko MO a MV z hlediska obrany státu pro stavby kategorie I/II ve vymezených územích."
     ucinnost: "2028-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 0
+  obvykle: 7
+  max: 30
+  volitelne: true
+  poznamka: U RD se obvykle nevyžaduje; jinak záleží na podmínkách povolení a lhůtách dotčených orgánů.
+  zdroj: https://e-sbirka.gov.cz/sb/2021/283
+naklady:
+  - polozka: Vyjádření/stanoviska dotčených orgánů a doklady o odpadech
+    typ: poplatek
+    min: 0
+    max: 5000
+    volitelne: true
+    poznamka: Obvykle zdarma; nezjištěno, odhad podle možných poplatků za stanoviska.
+    zdroj: https://www.zakonyprolidi.cz/cs/2004-634
 stav: overeno
 ---
 

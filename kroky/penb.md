@@ -38,6 +38,21 @@ planovane_zmeny:
   - popis: Novela 215/2026 Sb., čl. XLII – pouze přejmenování orgánu v § 11 odst. 1 písm. j) zákona 406/2000 Sb. (Ministerstvo pro místní rozvoj → Úřad rozvoje území). Věcné povinnosti k PENB se nemění. Ministerstvo průmyslu a obchodu se od 1. 1. 2027 přejmenuje na Ministerstvo hospodářství (čl. IV bod 1).
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+doba:
+  min: 3
+  obvykle: 7
+  max: 21
+  poznamka: Zpracování energetickým specialistou podle skutečného provedení, výpočet navazuje na projektový
+    PENB. Odhad z praxe.
+  zdroj: https://e-sbirka.gov.cz/sb/2000/406
+naklady:
+  - polozka: Energetický specialista - PENB nové budovy podle skutečného provedení
+    typ: sluzba
+    min: 4000
+    max: 15000
+    poznamka: Zdroj z 2021 uvádí 3 000-7 000 Kč; rozpětí zvýšeno o inflaci a o novostavbu s úpravou projektového
+      výpočtu. Závisí na velikosti domu, kvalitě podkladů a specialistovi.
+    zdroj: https://www.finance.cz/538646-kolik-stoji-prukaz-energeticke-narocnosti-budov-a-kdy-ho-potrebujete
 stav: overeno
 ---
 

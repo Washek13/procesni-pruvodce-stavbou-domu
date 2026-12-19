@@ -42,6 +42,19 @@ zdroje:
   - nazev: Zákon č. 215/2026 Sb. – novela stavebního zákona, přechodná ustanovení
     url: https://e-sbirka.gov.cz/sb/2026/215
     paragraf: "čl. II bod 53 a 42, čl. LXXXIV"
+doba:
+  min: 14
+  obvykle: 45
+  max: 120
+  poznamka: Žádosti k jednotlivým správcům běží souběžně; nejdéle trvá obvykle elektřina nebo plyn.
+naklady:
+  - polozka: Podíl na nákladech na připojení / poplatky správců
+    typ: jine
+    min: 0
+    max: 100000
+    poznamka: Přesný ceník jsem nenašel. Závisí na jističi, vzdálenosti sítě a správci; vlastní přípojky
+      jsou ve fázi provádění.
+    zdroj: https://www.estav.cz/cz/1731.kolik-penez-stoji-postavit-rodinny-dum
 stav: overeno
 ---
 
