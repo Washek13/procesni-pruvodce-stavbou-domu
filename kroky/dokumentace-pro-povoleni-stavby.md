@@ -33,6 +33,9 @@ zdroje:
   - nazev: Zákon č. 283/2021 Sb., stavební zákon – projektová činnost (DPP rodinného domu jen projektant)
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 14 písm. b), c); § 156 odst. 1, 2"
+  - nazev: Zákon č. 283/2021 Sb. – dokumentace pro provádění stavby u RD od 1. 1. 2027 nepovinná (znění ke dni 2027-01-01)
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 160 odst. 2 písm. a)"
   - nazev: Zákon č. 283/2021 Sb. – projektová dokumentace a dokumentace pro povolení záměru
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 157 odst. 1 písm. a), odst. 2 písm. a)"
@@ -47,13 +50,13 @@ zdroje:
     paragraf: "§ 160 odst. 1; § 162"
   - nazev: Zákon č. 283/2021 Sb. – žádost o povolení záměru (DPP jako součást žádosti; stanoviska si může vyžádat úřad)
     url: https://e-sbirka.gov.cz/sb/2021/283
-    paragraf: "§ 184 odst. 2–4; § 185 odst. 3"
+    paragraf: "§ 184 odst. 2–4; § 185 odst. 3 (do 31. 12. 2026 písm. a)–c), od 1. 1. 2027 jen nepřiložená DPP)"
   - nazev: Zákon č. 283/2021 Sb. – co stavební úřad posuzuje (ve znění od 1. 1. 2027 ne technické požadavky, za které odpovídá projektant)
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 193 odst. 1"
   - nazev: Zákon č. 283/2021 Sb. – evidence elektronických dokumentací, vkládání přes portál stavebníka
     url: https://e-sbirka.gov.cz/sb/2021/283
-    paragraf: "§ 271 odst. 1, 2"
+    paragraf: "§ 271 odst. 1, 2 (od 1. 1. 2027 i informační kontejner pro povolení stavby, stanoví-li to jiný předpis)"
   - nazev: Zákon č. 283/2021 Sb. – zmocnění k prováděcím předpisům (od 1. 1. 2027 nařízení vlády)
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 333 odst. 1"
@@ -75,6 +78,9 @@ zdroje:
   - nazev: MMR – školení stavebních úřadů k novele (podzim 2026), kapitoly Prováděcí předpisy a Dokumentace
     url: https://novystavebnizakon.gov.cz/media/y3keegzx/%C5%A1kolen%C3%AD-s%C3%BA_podzim-2026_15102026.pdf
     paragraf: "snímky 6–7, 156–164"
+  - nazev: ČKA – Nový stavební zákon (pracovní skupiny k prováděcím předpisům 1.–2. 9. 2026)
+    url: https://www.cka.cz/sluzby/legislativa/navrh-stavebni-zakon
+    paragraf: "oddíl o prováděcích předpisech"
 planovane_zmeny:
   - popis: "Novela č. 215/2026 Sb. (čl. I body 353, 357, 358): pojem „dokumentace pro povolení stavby“ se přesouvá do § 157 odst. 2 písm. a) a zahrnuje i dokumentaci jednoduchých staveb podle § 156 odst. 2. DPP nově obsahuje i odůvodnění řešení, které využívá odchylné použití požadavků na výstavbu (§ 137 odst. 4–8) nebo navrhuje výjimku (§ 138 odst. 1)."
     ucinnost: "2027-01-01"
@@ -85,7 +91,7 @@ planovane_zmeny:
   - popis: "Novela č. 215/2026 Sb. (body 398, 399, 409, 412, 413, 419): dotčený orgán posuzuje DPP jen v rozsahu nezbytném pro vyjádření či závazné stanovisko. Nevydá-li ho ve lhůtě, považuje se za souhlasné a bez podmínek. Totéž platí pro vyjádření vlastníků veřejné infrastruktury. Stanovisko a vyjádření se dokládají, jen týká-li se záměr chráněných zájmů nebo dané infrastruktury. Žádost se odloží, jen chybí-li DPP úplně."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
-  - popis: "Novela č. 215/2026 Sb. (čl. LXXXIV body 9–11; čl. II bod 53; čl. I bod 630): ruší vyhlášky č. 131/2024, 146/2024 a 149/2024 Sb. Nahradí je jednotné nařízení vlády podle § 333 odst. 1, které připravuje Úřad rozvoje území ČR. Do jeho účinnosti, nejdéle do 31. 12. 2027, se postupuje podle zrušených vyhlášek. K 18. 12. 2026 jsme návrh nařízení ve veřejných zdrojích (novystavebnizakon.gov.cz, mmr.gov.cz, WebSearch) nenašli; portál ODok automatický přístup blokuje. Dosavadní vyhlášky MMR vydané podle § 333 odst. 1 se do vydání vyhlášek Úřadu podle § 333 odst. 2, nejdéle do 31. 12. 2027, považují za vyhlášky Úřadu (čl. II bod 54). Podle MMR má vycházet z dosavadní vyhlášky MMR a z vybraných požadavků vyhlášek jiných resortů."
+  - popis: "Novela č. 215/2026 Sb. (čl. LXXXIV body 9–11; čl. II bod 53; čl. I bod 630): ruší vyhlášky č. 131/2024, 146/2024 a 149/2024 Sb. Nahradí je jednotné nařízení vlády podle § 333 odst. 1, které připravuje Úřad rozvoje území ČR. Do jeho účinnosti, nejdéle do 31. 12. 2027, se postupuje podle zrušených vyhlášek. K 19. 12. 2026 jsme návrh nařízení ve veřejných zdrojích (novystavebnizakon.gov.cz, mmr.gov.cz, cka.cz, WebSearch) nenašli; portál ODok automatický přístup blokuje. Podle ČKA proběhla 1.–2. 9. 2026 úvodní jednání pracovních skupin a MMR má připravit první návrhy textů. Dosavadní vyhlášky MMR vydané podle § 333 odst. 1 se do vydání vyhlášek Úřadu podle § 333 odst. 2, nejdéle do 31. 12. 2027, považují za vyhlášky Úřadu (čl. II bod 54). Podle MMR má vycházet z dosavadní vyhlášky MMR a z vybraných požadavků vyhlášek jiných resortů."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: "Přechodná ustanovení novely č. 215/2026 Sb. (čl. II bod 42): dokumentaci zpracovanou podle dosavadních předpisů lze k žádosti o povolení záměru přikládat do 3 let od účinnosti novely, tedy přibližně do konce roku 2029. Úřad ji přezkoumá podle dosavadních předpisů, ale k povolení stačí splnit požadavky na výstavbu podle nového znění. V řízeních zahájených před 1. 1. 2027 stačí splnit dosavadní požadavky na výstavbu, je-li to pro stavebníka příznivější (bod 31)."
@@ -146,18 +152,23 @@ stav: rozpracovano
    (§ 11) a napojení na technickou infrastrukturu (§ 12). Pozor: DPP zpracovaná před
    1. 7. 2026 se posuzuje podle znění vyhl. 146/2024 Sb. před novelou (čl. II vyhl. 97/2026 Sb.).
    Od 1. 1. 2027 stavební úřad technické požadavky na stavbu nekontroluje (§ 193 odst. 1 písm. c)).
-   Odpovídá za ně projektant, proto má smysl požadovat ve smlouvě jeho prohlášení o souladu
+   Odpovídá za ně projektant (§ 162 odst. 4 ve znění od 1. 1. 2027: projektant odpovídá za soulad
+   dokumentace s právními předpisy), proto má smysl požadovat ve smlouvě jeho prohlášení o souladu
    a doklad o pojištění (vyber-projektanta).
 3. **Inženýrská činnost a stanoviska (jen odkaz):** DPP je podkladem pro vyjádření a závazná
    stanoviska dotčených orgánů i pro žádost o povolení. Stavebník je může opatřit sám a přiložit
    k žádosti. Pokud je nepřiloží, vyžádá si je stavební úřad sám (§ 184 odst. 3) a lhůta pro
    rozhodnutí se po tu dobu staví (§ 184 odst. 4). Podrobně to řeší fáze povoleni.
 4. **Elektronická podoba:** žadatel vkládá DPP do evidence elektronických dokumentací přes Portál
-   stavebníka (§ 271 odst. 1, 2). Bez DPP úřad žádost neprojedná a odloží ji (§ 185 odst. 3).
+   stavebníka (§ 271 odst. 1, 2). Do 31. 12. 2026 úřad žádost odloží, chybí-li DPP, není-li
+   zpracována projektantem nebo není-li vložena do evidence (§ 185 odst. 3 písm. a)–c)). Od
+   1. 1. 2027 odkládá jen žádost bez DPP; ostatní vady se řeší výzvou k odstranění vad (§ 185 odst. 2).
+   DPP rodinného domu musí vždy zpracovat projektant (autorizovaná osoba): výjimka pro jednoduché
+   stavby v § 156 odst. 2 se na stavby pro bydlení nevztahuje, a to ani po novele.
 5. **Převzetí od projektanta:** zkontrolujte úplnost oproti smlouvě a soulad se studií. Ověřte také,
    že DPP odpovídá rozpočtu a požadavkům banky (financovani-stavby) a dotace (dotace-nzu).
 
-## Kterým předpisem se DPP řídí (stav k 18. 12. 2026)
+## Kterým předpisem se DPP řídí (stav k 19. 12. 2026)
 - **Do 31. 12. 2026:** zákon v dosavadním znění a vyhlášky č. 131/2024 a 146/2024 Sb.
 - **Od 1. 1. 2027 do účinnosti nového nařízení vlády (nejdéle do 31. 12. 2027):** zákon ve znění
   novely č. 215/2026 Sb. Obsah DPP se dál řídí přílohou č. 1 vyhl. 131/2024 Sb. a požadavky
@@ -166,6 +177,13 @@ stav: rozpracovano
 - **Po vydání nařízení vlády:** dokumentaci zpracovanou podle dosavadních předpisů lze přikládat
   ještě 3 roky od účinnosti novely (čl. II bod 42). Rozpracovaný projekt tedy není nutné předělávat.
 
+## Návaznost na dokumentaci pro provádění stavby (od 1. 1. 2027)
+Novela mění § 160 odst. 2 písm. a): povinnost zajistit dokumentaci pro provádění stavby (DPS) se od
+1. 1. 2027 týká jen jednoduchých bytových domů, vyhrazených a ostatních staveb, a to „v rozsahu
+nezbytném pro průběh výstavby“. U rodinného domu tak DPS přestává být zákonnou povinností (ověřeno
+ve znění ke dni 2027-01-01) a DPP se stává jedinou povinnou projektovou dokumentací. DPS má dál smysl
+pro výběr zhotovitele, rozpočet a dotaci (viz provadeci-dokumentace).
+
 ## Varianty
 - **Typový projekt:** obsah části D lze převzít. Části A, B (vztah k pozemku), C a dokladovou
   část ale musí projektant zpracovat pro konkrétní pozemek.
@@ -173,9 +191,15 @@ stav: rozpracovano
   za úplnost žádosti.
 
 ## Nejistoty
+- **Otevřená otázka – forma předpisu o obsahu dokumentace:** ČKA píše o přípravě „vyhlášky o dokumentaci staveb“ vedle
+  nového nařízení vlády o požadavcích na výstavbu. Zákon ve znění od 1. 1. 2027 ale zmocnění k obsahu dokumentace
+  (§ 158 odst. 5) mezi vyhláškami Úřadu v § 333 odst. 2 neuvádí a § 333 odst. 1 (nařízení vlády) cituje „§ 158 odst. 6“.
+  Není jasné, zda obsah DPP upraví nařízení vlády, nebo vyhláška; dokud nevyjde, platí příloha č. 1 vyhl. 131/2024 Sb.
+  (čl. II bod 53).
 - **Nové nařízení vlády:** návrh nařízení podle § 333 odst. 1 (dokumentace a požadavky na výstavbu; připravuje Úřad rozvoje
   území ve spolupráci s ministerstvy) jsme k 18. 12. 2026 na novystavebnizakon.gov.cz ani v dalších veřejných zdrojích nenašli;
-  eKLEP/ODok (odok.gov.cz) blokuje automatický přístup – ověřit ručně. Obsah a účinnost nejsou známé; nejpozději od 1. 1. 2028
+  eKLEP/ODok (odok.gov.cz) blokuje automatický přístup – ověřit ručně. Znovu hledáno 19. 12. 2026 (vcelka-20261219T0705):
+  bez výsledku; podle ČKA jsou práce ve fázi pracovních skupin (září 2026). Obsah a účinnost nejsou známé; nejpozději od 1. 1. 2028
   se zrušené vyhlášky už použít nedají (čl. II bod 53). Ověřit před zahájením projektu v roce 2027.
 - **Odkaz na zmocnění:** § 333 odst. 1 ve znění novely odkazuje na „§ 158 odst. 6“, ale zmocnění k obsahu dokumentace je
   v § 158 odst. 5 (odst. 6 upravuje přiměřenost obsahu) – ověřeno v textu ve znění k 1. 1. 2027. Patrně jde o legislativní
