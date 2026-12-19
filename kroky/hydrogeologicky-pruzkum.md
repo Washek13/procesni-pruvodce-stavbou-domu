@@ -54,7 +54,16 @@ zdroje:
   - nazev: Vyhláška č. 146/2024 Sb., o požadavcích na výstavbu - studna (poloha, vzdálenosti, konstrukce)
     url: https://e-sbirka.gov.cz/sb/2024/146
     paragraf: "§ 79; příloha č. 8 část 10"
-  - nazev: Návrh novely NV 57/2016 Sb. (MŽP, 2025) – jen návrh, nevyhlášeno
+  - nazev: Vláda ČR – výsledky jednání 2. 11. 2026, bod B1 návrh NV, kterým se mění NV 57/2016 Sb. (čj. 1005/25, předkládá ministr životního prostředí) – bod přerušen
+    url: https://vlada.gov.cz/cz/media-centrum/aktualne/vysledky-jednani-vlady-2--listopadu-2026-229692/
+    paragraf: "bod B 1"
+  - nazev: Výsledky jednání vlády 9. 11. 2026 (převzato z vlada.cz), bod 37 – návrh NV, kterým se mění NV 57/2016 Sb. (čj. 1005/25) „schváleno se změnou“
+    url: https://zpravy.kurzy.cz/881231-vysledky-jednani-vlady-9-listopadu-2026/
+    paragraf: "bod 37"
+  - nazev: Návrh novely NV 57/2016 Sb. (MŽP, 2025) – materiál v eKLEP KORNDJZGXARG (z cloudu blokováno)
+    url: https://odok.gov.cz/portal/veklep/material/KORNDJZGXARG/
+    paragraf: ""
+  - nazev: Návrh novely NV 57/2016 Sb. (MŽP, 2025) – text návrhu z připomínkového řízení
     url: https://www.vakinfo.cz/navrh-narizeni-vlady-kterym-se-meni-narizeni-vlady-c-57-2016-sb-o-ukazatelich-a-hodnotach-pripustneho-znecisteni-odpadnich-vod-a-nalezitostech-povoleni-k-vypousteni-odpadnich-vod-do-vod-podzemnich/
     paragraf: "§ 2 odst. 2, § 3 (navrhované znění)"
   - nazev: ČSN 75 9010 Vsakovací zařízení srážkových vod (anotace)
@@ -67,9 +76,9 @@ planovane_zmeny:
   - popis: "Vyhlášky č. 131/2024 Sb. (obsah dokumentace vodního díla, příloha č. 2) a č. 146/2024 Sb. (studna § 79, vzdálenosti příloha č. 8 část 10) se ruší k 1. 1. 2027 (215/2026 Sb., čl. LXXXIV body 9 a 10; metadata e-Sbírky: datum zrušení 2027-01-01). Do účinnosti nařízení vlády podle § 333 odst. 1 stavebního zákona, nejdéle do 31. 12. 2027, se podle nich dál postupuje (čl. II bod 53). Zákon č. 62/1988 Sb. a nařízení vlády 57/2016 Sb. a 401/2015 Sb. zrušení ani budoucí změnu podstatnou pro tento krok nemají (u 62/1988 jen úprava § 13 odst. 3 a vypuštění § 22a odst. 5 o JES)."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
-  - popis: "Návrh novely nařízení vlády č. 57/2016 Sb. (MŽP, připomínkové řízení 2025): vypuštění ustanovení o vodních dílech podle § 15a, prostý vzorek u čistíren do 50 EO s akumulací, 4 měření ročně nad 50 EO, oddělené limity pro DČOV a septik se zemním filtrem 10–50 EO. K 19. 12. 2026 nevyhlášeno, účinnost neznámá."
+  - popis: "Novela nařízení vlády č. 57/2016 Sb. (MŽP, čj. 1005/25): vláda bod 2. 11. 2026 přerušila a 9. 11. 2026 ho „schválila se změnou“ (výsledky jednání vlády; závazné je až usnesení). Podle předkládané verze z připomínkového řízení 2025: vypuštění ustanovení o vodních dílech podle § 15a, prostý vzorek u čistíren do 50 EO, 4 měření ročně nad 50 EO, oddělené limity pro DČOV (aktivace) a septik se zemním filtrem 10–50 EO; podle odborného tisku (tretiruka.cz 2. 11. 2026) též N-NH4+ do 10 EO 15 místo 20 mg/l a mikrobiologické ukazatele při vypouštění na povrch terénu s rizikem aerosolu, pro již povolené zdroje od 1. 1. 2027. Podoba schválené změny a účinnost nejsou známy: k 19. 12. 2026 14:05 UTC není nařízení ve Sbírce (Sbírka končí 283/2026 Sb., NV 57/2016 Sb. má v e-Sbírce jediné znění od 1. 3. 2016)."
     ucinnost: ""
-    zdroj: https://www.vakinfo.cz/navrh-narizeni-vlady-kterym-se-meni-narizeni-vlady-c-57-2016-sb-o-ukazatelich-a-hodnotach-pripustneho-znecisteni-odpadnich-vod-a-nalezitostech-povoleni-k-vypousteni-odpadnich-vod-do-vod-podzemnich/
+    zdroj: https://vlada.gov.cz/cz/media-centrum/aktualne/vysledky-jednani-vlady-2--listopadu-2026-229692/
 doba:
   min: 14
   obvykle: 30
@@ -152,13 +161,16 @@ bez vsaku. Dělá se podle variant (viz též kroky povoleni-nakladani-s-vodami 
   budou v praxi vyřizovat jako jeden společný postup, nebo dvěma samostatnými úkony – zákon v § 9 odst. 9 pouze váže vykonatelnost povolení záměru na povolení
   k nakládání s vodami; postup ověřit u příslušného úřadu (do 31. 12. 2027 obecní stavební úřady, od 1. 1. 2028 úřady rozvoje území krajů).
 - Otevřená otázka (důvod stavu rozpracovano): nařízení vlády podle § 38 odst. 15 vodního zákona (výčet a klasifikace výrobků CE pro domovní ČOV do 50 EO, účinné od 1. 1. 2027)
-  nebylo k 19. 12. 2026 11:05 UTC vyhlášeno – Sbírka zákonů 2026 končí číslem 283/2026 Sb. (vyhláška o stravném, vyhlášena 18. 12. 2026; metadata e-Sbírky). Po vydání doplnit číslo a dopad na variantu C. NV 57/2016 Sb.
+  nebylo k 19. 12. 2026 14:05 UTC vyhlášeno – Sbírka zákonů 2026 končí číslem 283/2026 Sb. (vyhláška o stravném, vyhlášena 18. 12. 2026; metadata e-Sbírky). Po vydání doplnit číslo a dopad na variantu C. NV 57/2016 Sb.
   (příloha č. 2) i NV 401/2015 Sb. (příloha č. 1 tabulka 1c) jsou stále v aktuálním znění bez budoucí verze a odkazují na již neexistující § 15a vodního zákona.
   Jak se klasifikace CE uplatní od 1. 1. 2027, než vláda nařízení vydá, není z textu zřejmé – ověřit u vodoprávního úřadu.
-- Návrh novely NV 57/2016 Sb. (MŽP, odbor ochrany vod; materiál z roku 2025, zveřejněný na vakinfo.cz 28. 7. 2025, a prezentace pro vodoprávní úřady na mze.gov.cz) navrhuje mj. vypustit
+- Novela NV 57/2016 Sb. (MŽP, čj. 1005/25): vláda ji projednávala 2. 11. 2026 (bod přerušen, vlada.gov.cz) a 9. 11. 2026 **schválila se změnou** (výsledky jednání vlády 9. 11. 2026, bod 37).
+  K 19. 12. 2026 14:05 UTC není vyhlášena (Sbírka končí 283/2026 Sb.); jaká změna byla při schválení provedena a od kdy bude účinná, nelze z cloudu ověřit (eKLEP odok.gov.cz cloud blokuje –
+  ověřit přes skill overit-blokovane-weby nebo po vyhlášení v e-Sbírce). Předkládaná verze (materiál z roku 2025, zveřejněný na vakinfo.cz 28. 7. 2025, a prezentace pro vodoprávní úřady na mze.gov.cz) navrhuje mj. vypustit
   požadavky na vodní díla ohlašovaná podle § 15a, nepočítat jako dodržení limitů ředění (např. srážkovou vodou), u čistíren do 50 EO odebírat prostý vzorek z akumulačního prostoru,
-  u zdrojů nad 50 EO měřit 4× ročně a rozlišit limity pro DČOV a septik se zemním filtrem 10–50 EO. Je to **jen návrh**: v e-Sbírce má NV 57/2016 Sb. k 19. 12. 2026 jediné znění
-  (účinné od 1. 3. 2016) bez novely, proto se v kroku dál vychází z platného znění. Po vyhlášení novely přepsat variantu C (limity, odběr vzorků).
+  u zdrojů nad 50 EO měřit 4× ročně a rozlišit limity pro DČOV a septik se zemním filtrem 10–50 EO; podle odborného tisku (tretiruka.cz, 2. 11. 2026) též snížit limit N-NH4+ u zdrojů do 10 EO z 20 na 15 mg/l
+  a zavést mikrobiologické ukazatele (např. UV dezinfekce, rozbory min. 2× ročně) u vypouštění na povrch terénu s rizikem aerosolu, pro již povolené zdroje od 1. 1. 2027 – tyto údaje nejsou ověřeny v primárním textu.
+  Dokud nařízení nevyjde, platí znění NV 57/2016 Sb. účinné od 1. 3. 2016 a z něj krok vychází. Po vyhlášení novely přepsat variantu C (limity, odběr vzorků, případná dezinfekce).
 - Prezentace MZe/MŽP odkazuje na „§ 8 vyhl. 146/2024“ o srážkových vodách; v textu vyhlášky je § 8 o parkování kol, proto se neuvádí.
   Hospodaření se srážkovými vodami je ve stavebním zákoně (§ 140 odst. 3 písm. c)) a vodním zákoně (§ 5 odst. 3).
 - Ustanovení § 20 odst. 5 vyhl. 501/2006 Sb. není ověřeno (vyhláška nahrazena novou úpravou) – neuvádí se.

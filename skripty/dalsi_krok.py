@@ -47,7 +47,9 @@ ADRESAR_KROKU = KOREN / "kroky"
 ADRESAR_ZAMKU = KOREN / ".vcelky" / "zamky"
 
 PRIMARNI_ZDROJE = ("e-sbirka.gov.cz", "zakonyprolidi.cz", "psp.cz/sqw/sbirka", "psp.cz/sqw/historie", "aspi.cz",
-                   "eur-lex.europa.eu")
+                   "eur-lex.europa.eu",
+                   # stav nařízení vlády v legislativním procesu (výsledky jednání vlády, eKLEP)
+                   "vlada.gov.cz/cz/media-centrum/aktualne/vysledky-jednani-vlady", "odok.gov.cz/portal/veklep")
 
 
 def nacti_kroky() -> dict[str, dict]:
