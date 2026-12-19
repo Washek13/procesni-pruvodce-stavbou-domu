@@ -97,7 +97,7 @@ Všechny dokumenty a stavy, které si kroky průvodce předávají. *Vzniká v* 
 | **Souhlas vodoprávního úřadu k vrtům** | neuvedeno | [Tepelné čerpadlo (volitelné)](../kroky/tepelne-cerpadlo.md) | konečný výsledek | neuvedeno |  |
 | **Doklady o instalaci TČ** | neuvedeno | [Tepelné čerpadlo (volitelné)](../kroky/tepelne-cerpadlo.md) | konečný výsledek | neuvedeno |  |
 | **Provedené vedlejší stavby a oplocení** | neuvedeno | [Garáž, vedlejší stavby, oplocení a zpevněné plochy (volitelné)](../kroky/vedlejsi-stavby-a-oploceni.md) | konečný výsledek | neuvedeno |  |
-| **Ohlášení dokončení drobné stavby do katastru** | neuvedeno | [Garáž, vedlejší stavby, oplocení a zpevněné plochy (volitelné)](../kroky/vedlejsi-stavby-a-oploceni.md) | konečný výsledek | neuvedeno |  |
+| **Návrh na zápis vedlejší budovy do katastru** | neuvedeno | [Garáž, vedlejší stavby, oplocení a zpevněné plochy (volitelné)](../kroky/vedlejsi-stavby-a-oploceni.md) | konečný výsledek | neuvedeno |  |
 
 ## 5. Dokončení a kolaudace
 

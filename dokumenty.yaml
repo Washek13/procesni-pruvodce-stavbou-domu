@@ -230,7 +230,7 @@ dokumenty:
     nazev: Provedené vedlejší stavby a oplocení
     koncovy: true
   ohlaseni-drobne-stavby-katastr:
-    nazev: Ohlášení dokončení drobné stavby do katastru
+    nazev: Návrh na zápis vedlejší budovy do katastru
     koncovy: true
   # ------------------------------------------------------------------ 5. Dokončení a kolaudace
   revize:

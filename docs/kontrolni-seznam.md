@@ -208,7 +208,7 @@ Kroky jsou seřazené po fázích a v nich v pořadí, v jakém na sebe navazuj�
 - [ ] **[Garáž, vedlejší stavby, oplocení a zpevněné plochy (volitelné)](../kroky/vedlejsi-stavby-a-oploceni.md)** – *volitelné*, obvykle 30 dnů
   - Mít připraveno: Dokumentace pro povolení stavby; Rozhodnutí o povolení záměru; Výsledek ověření územního plánu
   - [ ] Získat: **Provedené vedlejší stavby a oplocení**
-  - [ ] Získat: **Ohlášení dokončení drobné stavby do katastru**
+  - [ ] Získat: **Návrh na zápis vedlejší budovy do katastru**
 
 ## 5. Dokončení a kolaudace
 
