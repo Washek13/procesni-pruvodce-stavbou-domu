@@ -9,7 +9,8 @@ popis: >
   druhu a významu stavby a části, které se záměru netýkají, se neuvádějí. DPP je povinnou
   součástí žádosti o povolení záměru a vkládá se přes Portál stavebníka do evidence
   elektronických dokumentací. Od 1. 1. 2027 platí novela č. 215/2026 Sb. Vyhláška
-  č. 131/2024 Sb. se sice ruší, ale až do vydání nového nařízení vlády (nejdéle do
+  č. 131/2024 Sb. se sice ruší, ale až do vydání nového nařízení vlády o dokumentaci
+  staveb (podle plánu vlády účinnost v lednu 2028, zrušená vyhláška nejdéle do
   31. 12. 2027) se podle ní dál postupuje.
 vstupy:
   - Odsouhlasená studie (architektonicka-studie)
@@ -78,6 +79,9 @@ zdroje:
   - nazev: MMR – školení stavebních úřadů k novele (podzim 2026), kapitoly Prováděcí předpisy a Dokumentace
     url: https://novystavebnizakon.gov.cz/media/y3keegzx/%C5%A1kolen%C3%AD-s%C3%BA_podzim-2026_15102026.pdf
     paragraf: "snímky 6–7, 156–164"
+  - nazev: Plán legislativních prací vlády na rok 2027 (příloha č. 1 k usnesení vlády ze dne 14. 12. 2026 č. 813) – MMR, nařízení vlády o dokumentaci staveb a o požadavcích na výstavbu
+    url: https://vlada.gov.cz/assets/ppov/lrv/dokumenty/Plan-legislativnich-praci-vlady-na-rok-2027_2.pdf
+    paragraf: "MMR, nelegislativní a podzákonné úkoly č. 5 a 6 (s. 26–27); souhrn nařízení vlády (s. 68, 71)"
   - nazev: ČKA – Nový stavební zákon (pracovní skupiny k prováděcím předpisům 1.–2. 9. 2026)
     url: https://www.cka.cz/sluzby/legislativa/navrh-stavebni-zakon
     paragraf: "oddíl o prováděcích předpisech"
@@ -91,9 +95,12 @@ planovane_zmeny:
   - popis: "Novela č. 215/2026 Sb. (body 398, 399, 409, 412, 413, 419): dotčený orgán posuzuje DPP jen v rozsahu nezbytném pro vyjádření či závazné stanovisko. Nevydá-li ho ve lhůtě, považuje se za souhlasné a bez podmínek. Totéž platí pro vyjádření vlastníků veřejné infrastruktury. Stanovisko a vyjádření se dokládají, jen týká-li se záměr chráněných zájmů nebo dané infrastruktury. Žádost se odloží, jen chybí-li DPP úplně."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
-  - popis: "Novela č. 215/2026 Sb. (čl. LXXXIV body 9–11; čl. II bod 53; čl. I bod 630): ruší vyhlášky č. 131/2024, 146/2024 a 149/2024 Sb. Nahradí je jednotné nařízení vlády podle § 333 odst. 1, které připravuje Úřad rozvoje území ČR. Do jeho účinnosti, nejdéle do 31. 12. 2027, se postupuje podle zrušených vyhlášek. K 19. 12. 2026 jsme návrh nařízení ve veřejných zdrojích (novystavebnizakon.gov.cz, mmr.gov.cz, cka.cz, WebSearch) nenašli; portál ODok automatický přístup blokuje. Podle ČKA proběhla 1.–2. 9. 2026 úvodní jednání pracovních skupin a MMR má připravit první návrhy textů. Dosavadní vyhlášky MMR vydané podle § 333 odst. 1 se do vydání vyhlášek Úřadu podle § 333 odst. 2, nejdéle do 31. 12. 2027, považují za vyhlášky Úřadu (čl. II bod 54). Podle MMR má vycházet z dosavadní vyhlášky MMR a z vybraných požadavků vyhlášek jiných resortů."
+  - popis: "Novela č. 215/2026 Sb. (čl. LXXXIV body 9–11; čl. II bod 53; čl. I bod 630): ruší vyhlášky č. 131/2024, 146/2024 a 149/2024 Sb. Nahradí je nařízení vlády podle § 333 odst. 1; podle Plánu legislativních prací vlády na rok 2027 jde o dvě nařízení (o dokumentaci staveb a o požadavcích na výstavbu), která předkládá MMR. Do jeho účinnosti, nejdéle do 31. 12. 2027, se postupuje podle zrušených vyhlášek. K 19. 12. 2026 jsme návrh nařízení ve veřejných zdrojích (novystavebnizakon.gov.cz, mmr.gov.cz, cka.cz, WebSearch) nenašli; portál ODok automatický přístup blokuje. Podle ČKA proběhla 1.–2. 9. 2026 úvodní jednání pracovních skupin a MMR má připravit první návrhy textů. Dosavadní vyhlášky MMR vydané podle § 333 odst. 1 se do vydání vyhlášek Úřadu podle § 333 odst. 2, nejdéle do 31. 12. 2027, považují za vyhlášky Úřadu (čl. II bod 54). Podle MMR má vycházet z dosavadní vyhlášky MMR a z vybraných požadavků vyhlášek jiných resortů."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+  - popis: "Plán legislativních prací vlády na rok 2027 (usnesení vlády z 14. 12. 2026 č. 813): MMR předloží vládě návrh nařízení vlády o dokumentaci staveb v září 2027 a návrh nařízení vlády o požadavcích na výstavbu v červenci 2027; u obou plánuje nabytí účinnosti v lednu 2028. Nařízení o dokumentaci má stanovit obsah jednotlivých částí dokumentace podle druhu a významu stavby a také obsah a vedení stavebního deníku a jednoduchého záznamu o stavbě. Do té doby (nejdéle do 31. 12. 2027) platí příloha č. 1 vyhl. 131/2024 Sb. a vyhl. 146/2024 Sb. Termíny jsou plánované, ne závazné."
+    ucinnost: "2028-01-01"
+    zdroj: https://vlada.gov.cz/assets/ppov/lrv/dokumenty/Plan-legislativnich-praci-vlady-na-rok-2027_2.pdf
   - popis: "Přechodná ustanovení novely č. 215/2026 Sb. (čl. II bod 42): dokumentaci zpracovanou podle dosavadních předpisů lze k žádosti o povolení záměru přikládat do 3 let od účinnosti novely, tedy přibližně do konce roku 2029. Úřad ji přezkoumá podle dosavadních předpisů, ale k povolení stačí splnit požadavky na výstavbu podle nového znění. V řízeních zahájených před 1. 1. 2027 stačí splnit dosavadní požadavky na výstavbu, je-li to pro stavebníka příznivější (bod 31)."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
@@ -174,6 +181,8 @@ stav: rozpracovano
   novely č. 215/2026 Sb. Obsah DPP se dál řídí přílohou č. 1 vyhl. 131/2024 Sb. a požadavky
   na výstavbu vyhláškou 146/2024 Sb., přestože jsou formálně zrušené (čl. II bod 53).
   K tomu je nově potřeba odůvodnění odchylek a výjimek.
+- **Plánované nařízení vlády o dokumentaci staveb:** podle Plánu legislativních prací vlády na rok 2027 ho MMR předloží
+  vládě v září 2027 s účinností od ledna 2028.
 - **Po vydání nařízení vlády:** dokumentaci zpracovanou podle dosavadních předpisů lze přikládat
   ještě 3 roky od účinnosti novely (čl. II bod 42). Rozpracovaný projekt tedy není nutné předělávat.
 
@@ -191,16 +200,20 @@ pro výběr zhotovitele, rozpočet a dotaci (viz provadeci-dokumentace).
   za úplnost žádosti.
 
 ## Nejistoty
-- **Otevřená otázka – forma předpisu o obsahu dokumentace:** ČKA píše o přípravě „vyhlášky o dokumentaci staveb“ vedle
-  nového nařízení vlády o požadavcích na výstavbu. Zákon ve znění od 1. 1. 2027 ale zmocnění k obsahu dokumentace
-  (§ 158 odst. 5) mezi vyhláškami Úřadu v § 333 odst. 2 neuvádí a § 333 odst. 1 (nařízení vlády) cituje „§ 158 odst. 6“.
-  Není jasné, zda obsah DPP upraví nařízení vlády, nebo vyhláška; dokud nevyjde, platí příloha č. 1 vyhl. 131/2024 Sb.
-  (čl. II bod 53).
+- **Forma předpisu o obsahu dokumentace (vyřešeno 19. 12. 2026):** zákon ve znění od 1. 1. 2027 zmocnění k obsahu
+  dokumentace (§ 158 odst. 5) mezi vyhláškami Úřadu v § 333 odst. 2 neuvádí a § 333 odst. 1 (nařízení vlády) cituje
+  „§ 158 odst. 6“. Plán legislativních prací vlády na rok 2027 (usnesení č. 813 ze 14. 12. 2026, MMR úkol č. 6) potvrzuje,
+  že obsah dokumentace upraví samostatné **nařízení vlády o dokumentaci staveb** (předložení vládě 09/2027, účinnost
+  plánována 01/2028), oddělené od nařízení vlády o požadavcích na výstavbu (předložení 07/2027, účinnost 01/2028).
+  Zmínka ČKA o „vyhlášce o dokumentaci staveb“ je tím překonaná. Dokud nařízení nevyjde, platí příloha č. 1
+  vyhl. 131/2024 Sb. (čl. II bod 53).
 - **Nové nařízení vlády:** návrh nařízení podle § 333 odst. 1 (dokumentace a požadavky na výstavbu; připravuje Úřad rozvoje
   území ve spolupráci s ministerstvy) jsme k 18. 12. 2026 na novystavebnizakon.gov.cz ani v dalších veřejných zdrojích nenašli;
   eKLEP/ODok (odok.gov.cz) blokuje automatický přístup – ověřit ručně. Znovu hledáno 19. 12. 2026 (vcelka-20261219T0705):
-  bez výsledku; podle ČKA jsou práce ve fázi pracovních skupin (září 2026). Obsah a účinnost nejsou známé; nejpozději od 1. 1. 2028
-  se zrušené vyhlášky už použít nedají (čl. II bod 53). Ověřit před zahájením projektu v roce 2027.
+  bez výsledku; podle ČKA jsou práce ve fázi pracovních skupin (září 2026). Znovu 19. 12. 2026 (vcelka-20261219T1505): Sbírka
+  končí č. 283/2026, návrh nezveřejněn; plán vlády počítá s účinností obou nařízení v lednu 2028, tedy právě v okamžiku, kdy
+  se zrušené vyhlášky přestanou používat (čl. II bod 53). **Otevřená otázka:** obsah nařízení není znám a při zpoždění
+  oproti plánu by od 1. 1. 2028 chyběl předpis o obsahu DPP. Ověřit před zahájením projektu v roce 2027.
 - **Odkaz na zmocnění:** § 333 odst. 1 ve znění novely odkazuje na „§ 158 odst. 6“, ale zmocnění k obsahu dokumentace je
   v § 158 odst. 5 (odst. 6 upravuje přiměřenost obsahu) – ověřeno v textu ve znění k 1. 1. 2027. Patrně jde o legislativní
   nepřesnost a na praktický postup nemá vliv.
