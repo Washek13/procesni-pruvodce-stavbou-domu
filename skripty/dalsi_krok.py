@@ -46,7 +46,8 @@ KOREN = Path(__file__).resolve().parent.parent
 ADRESAR_KROKU = KOREN / "kroky"
 ADRESAR_ZAMKU = KOREN / ".vcelky" / "zamky"
 
-PRIMARNI_ZDROJE = ("e-sbirka.gov.cz", "zakonyprolidi.cz", "psp.cz/sqw/sbirka", "aspi.cz")
+PRIMARNI_ZDROJE = ("e-sbirka.gov.cz", "zakonyprolidi.cz", "psp.cz/sqw/sbirka", "psp.cz/sqw/historie", "aspi.cz",
+                   "eur-lex.europa.eu")
 
 
 def nacti_kroky() -> dict[str, dict]:

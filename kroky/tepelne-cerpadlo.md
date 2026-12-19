@@ -30,7 +30,7 @@ zdroje:
   - nazev: "Zákon č. 283/2021 Sb., stavební zákon – stavby pro výrobu energie z OZE do 100 kW (drobná stavba), jednoduchá stavba do 250 kW"
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "příloha č. 1 odst. 1 písm. a) bod 26; příloha č. 2 odst. 1 písm. k)"
-  - nazev: "Zákon č. 283/2021 Sb. – stavby využívající OZE nelze provádět svépomocí (od 1. 1. 2027)"
+  - nazev: "Zákon č. 283/2021 Sb. – svépomoc u drobných a jednoduchých staveb; od 1. 1. 2027 s výjimkou staveb využívajících OZE (znění podle 215/2026 Sb.)"
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 159 odst. 1 a 2"
   - nazev: "Zákon č. 254/2001 Sb., vodní zákon – souhlas vodoprávního úřadu k vrtům pro využívání energetického potenciálu podzemních vod bez odběru vody"
@@ -48,6 +48,21 @@ zdroje:
   - nazev: "Zákon č. 73/2012 Sb., o látkách poškozujících ozonovou vrstvu a o fluorovaných skleníkových plynech – certifikovaná osoba pro instalaci"
     url: https://e-sbirka.gov.cz/sb/2012/73
     paragraf: "§ 2 písm. c), e), § 4 odst. 5, § 10"
+  - nazev: "Nařízení (EU) 2024/573 o fluorovaných skleníkových plynech – kontrola těsnosti, zákaz uvádění na trh TČ s F-plyny podle přílohy IV"
+    url: https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32024R0573
+    paragraf: "čl. 5 odst. 1, čl. 11 odst. 1; příloha IV body 8 a 9"
+  - nazev: "Poslanecká sněmovna – sněmovní tisk 14 (10. období): novela zákona 73/2012 Sb. k nařízením EU 2024/573 a 2024/590"
+    url: https://www.psp.cz/sqw/historie.sqw?o=10&t=14
+    paragraf: ""
+  - nazev: "Zákon č. 258/2000 Sb., o ochraně veřejného zdraví – povinnosti provozovatele zdroje hluku, chráněný venkovní prostor staveb"
+    url: https://e-sbirka.gov.cz/sb/2000/258
+    paragraf: "§ 30 odst. 1 a 3"
+  - nazev: "Nařízení vlády č. 272/2011 Sb., o ochraně zdraví před nepříznivými účinky hluku a vibrací – hygienické limity hluku ve venkovním prostoru"
+    url: https://e-sbirka.gov.cz/sb/2011/272
+    paragraf: "§ 12 odst. 1 a 3; příloha č. 3 část A"
+  - nazev: "Zákon č. 634/2004 Sb., o správních poplatcích – sazebník (položka pro souhlas podle § 17 vodního zákona v něm není)"
+    url: https://e-sbirka.gov.cz/sb/2004/634
+    paragraf: "příloha – sazebník"
   - nazev: "Nařízení vlády č. 190/2022 Sb. – výchozí revize elektrického zařízení"
     url: https://e-sbirka.gov.cz/sb/2022/190
     paragraf: "§ 6 odst. 2–3"
@@ -64,11 +79,14 @@ planovane_zmeny:
   - popis: "Novela vodního zákona 215/2026 Sb. (čl. XLVII body 8, 9) od 1. 1. 2027 mění § 17 odst. 4 a 7 – je-li záměr povolován podle stavebního zákona, vydává se souhlas vodoprávního úřadu jako vyjádření, které je podkladem rozhodnutí podle SZ. Samotný § 17 odst. 1 písm. g) (vrty bez odběru vody) se nemění."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
-  - popis: "Od 1. 1. 2027 nelze stavby využívající OZE provádět svépomocí (§ 159 odst. 2 SZ); pro TČ je třeba stavební podnikatel – výklad, zda pod pojem spadá TČ, viz otevřené otázky."
+  - popis: "Od 1. 1. 2027 nelze drobné a jednoduché stavby využívající OZE provádět svépomocí (§ 159 odst. 2 písm. a), b) SZ ve znění 215/2026 Sb.). V platném znění do 31. 12. 2026 se výjimka z odst. 2 písm. a) týká jen bodů 11, 12, 25 a písm. f) přílohy č. 1, OZE (bod 26) mezi nimi není. Zda samostatnou stavbou OZE je i TČ jako součást technického zařízení RD, viz otevřené otázky."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2021/283
-  - popis: "Novela zákona 73/2012 Sb. k F-plynům (nařízení EU 2024/573) byla podle stenozáznamu Poslanecké sněmovny v 1. čtení 1. 7. 2026; stav k 18. 12. 2026 neověřen. Platný text e-Sbírky stále odkazuje na nařízení 517/2014."
-    zdroj: https://psp.cz/eknih/2025ps/stenprot/024schuz/bqbs/b28502001.htm
+  - popis: "Novela zákona 73/2012 Sb. k nařízení EU 2024/573 (sněmovní tisk 14): 3. čtení 14. 10. 2026, Senát vrátil 26. 11. 2026, Sněmovna zákon schválila 15. 12. 2026, prezidentovi doručen 17. 12. 2026. K 19. 12. 2026 není vyhlášena ve Sbírce, číslo a účinnost nejsou známé; platný text e-Sbírky stále odkazuje na nařízení 517/2014. Nařízení 2024/573 přitom platí přímo už teď."
+    zdroj: https://www.psp.cz/sqw/historie.sqw?o=10&t=14
+  - popis: "Nařízení (EU) 2024/573, čl. 11 a příloha IV: od 1. 1. 2027 zákaz uvádění na trh samostatných (monoblokových) TČ do 12 kW s F-plyny o GWP ≥ 150 (bod 8 b), samostatných TČ 12–50 kW s GWP ≥ 150 (bod 8 d) a dělených (split) TČ vzduch–voda do 12 kW s GWP ≥ 150 (bod 9 b); výjimka, kde to vyžadují bezpečnostní požadavky v místě provozu. Od 1. 1. 2032 samostatná TČ do 12 kW bez F-plynů vůbec (bod 8 c), od 1. 1. 2035 dělené systémy do 12 kW (bod 9 d). Zákaz se týká uvádění na trh, ne provozu již instalovaných zařízení; díly pro opravu a servis jsou povoleny (čl. 11 odst. 1)."
+    ucinnost: "2027-01-01"
+    zdroj: https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32024R0573
 doba:
   min: 7
   obvykle: 30
@@ -106,7 +124,7 @@ naklady:
     min: 87000
     max: 250000
     volitelne: true
-    poznamka: Souhrnně za vrty podle Boschu; cenu za metr 2026 se nepodařilo ověřit. Správní poplatek za souhlas neověřen.
+    poznamka: Souhrnně za vrty podle Boschu; cenu za metr 2026 se nepodařilo ověřit. Sazebník zákona 634/2004 Sb. (znění k 19. 12. 2026) položku pro souhlas podle § 17 vodního zákona neobsahuje, správní poplatek se tedy zřejmě neplatí.
     zdroj: https://www.bosch-homecomfort.com/cz/cs/rodinne-domy-a-byty/rady-a-informace/rady-a-tipy-tepelna-cerpadla/tepelne-cerpadlo-cena/
 stav: rozpracovano
 ---
@@ -143,9 +161,17 @@ stav: rozpracovano
      rozhodnutí) – § 17 odst. 4 ve znění 215/2026 Sb.
 4. **Voda–voda (studny):** odběr podzemní vody vyžaduje povolení k nakládání s vodami (§ 8 odst. 1 písm. b)), s výjimkami v § 8 odst. 3;
    řešit s krokem povoleni-nakladani-s-vodami a hydrogeologickým průzkumem (vydatnost, jakost, vsakování / vypouštění).
-5. **Vzduch–voda:** umístění venkovní jednotky (odstupy, hluk vůči sousedům – hygienické limity hluku, ověřit u výrobce a projektanta;
-   zahrnout do dokumentace). Domněnka o souladu stavební úpravy OZE s charakterem území (§ 144a odst. 3 SZ) se týká stavebních úprav.
+5. **Vzduch–voda:** umístění venkovní jednotky (odstupy, hluk vůči sousedům) zahrnout do dokumentace. Provozovatel zdroje hluku musí
+   zajistit, aby hluk nepřekračoval hygienické limity (§ 30 odst. 1 zák. 258/2000 Sb.). Posuzuje se v chráněném venkovním prostoru staveb,
+   tj. do 2 m před fasádou sousedního (i vlastního) rodinného domu (§ 30 odst. 3). Limit pro stacionární zdroj je 50 dB přes den
+   (LAeq,8h, nejhlučnějších 8 souvislých hodin) a 40 dB v noci (LAeq,1h, nejhlučnější hodina, korekce −10 dB); při tónové složce,
+   kterou venkovní jednotky TČ často mají, o dalších 5 dB méně, tedy 45 / 35 dB (§ 12 odst. 1 a 3, příloha č. 3 část A NV 272/2011 Sb.).
+   Akustický výpočet obvykle zpracuje projektant podle hladiny akustického výkonu z technického listu. Domněnka o souladu stavební úpravy OZE s charakterem území (§ 144a odst. 3 SZ) se týká stavebních úprav.
 6. Smlouva s instalační firmou: certifikát pro F-plyny, TČ s manuálem v češtině, protokol o uvedení do provozu, servis.
+   **Chladivo:** od 1. 1. 2027 se nesmí uvádět na trh monoblokové TČ do 50 kW ani dělená TČ vzduch–voda do 12 kW s F-plyny o GWP ≥ 150
+   (nařízení 2024/573, příl. IV body 8 b), d) a 9 b)). Při objednávce po 1. 1. 2027 proto počítat s přírodním chladivem (např. propan R290)
+   nebo chladivem s GWP pod 150. Zákaz se týká uvádění na trh, zařízení uvedené na trh dřív lze ještě prodat a instalovat (čl. 11 odst. 1),
+   to je dobré ověřit u dodavatele.
 
 ### B. Při stavbě
 7. Vrty a zemní práce provést před finálním terénem a komunikacemi; základ pod venkovní jednotku, prostupy, chráničky, kondenzát.
@@ -158,7 +184,9 @@ stav: rozpracovano
 12. Ke kolaudaci doložit revize, doklady o vlastnostech výrobků, případně souhlas/vyjádření vodoprávního úřadu a doklady o vrtech.
 13. **F-plyny:** instalaci nehermeticky uzavřeného zařízení s F-plynem provádí certifikovaná osoba a prodejce musí mít písemnou smlouvu o instalaci
     certifikovanou osobou (§ 4 odst. 5 zák. 73/2012); provozovatel s ≥ 3 kg regulovaných látek vede evidenční knihu (§ 4 odst. 2 – jde o
-    ozon poškozující látky, nikoli o běžná F-chladiva TČ). Kontroly těsnosti od určité hmotnosti náplně podle nařízení EU 2024/573 (limity neověřeny).
+    ozon poškozující látky, nikoli o běžná F-chladiva TČ). **Kontrola těsnosti** podle čl. 5 odst. 1 nařízení 2024/573 je povinná u zařízení
+    s náplní nejméně 5 t CO₂ ekv. F-plynů. Hermeticky uzavřené zařízení (typicky monoblok) se nekontroluje pod 10 t CO₂ ekv. a v obytné
+    budově pod 3 kg náplně, je-li označeno jako hermeticky uzavřené. U přírodního chladiva (R290) se povinnost netýká.
 
 ## Vazba na dotaci a PENB
 - **NZÚ:** podle závazných pokynů NZÚ RD (od 28. 5. 2026) se výstavba nových budov nepodporuje (výjimka jen pro nový dům na místě
@@ -170,7 +198,10 @@ stav: rozpracovano
 ## Otevřené otázky
 - Spadají vrty pro TČ RD pod projektování, evidenci a oznamování podle zák. 62/1988 v celém rozsahu? Zdroje (MŽP odpověď, metodika 2013) jsou starší a vztahují se
   k zák. 183/2006; ověřit u vodoprávního úřadu a ČGS.
-- Zda je TČ „stavba využívající OZE“ podle § 159 odst. 2 SZ (výklad); zda a jak vyžaduje povolení dle příl. 1 bod 26 u novostavby.
-- Hlukové limity pro venkovní jednotku (vyhláška / nařízení vlády o ochraně před hlukem) – nebylo čteno.
-- Stav novely zákona o F-plynech (1. čtení 1. 7. 2026) a vazba na nařízení 2024/573; zákaz F-plynů v malých TČ od 2027 (zprávy v médiích, neověřeno v primárním textu).
-- Správní poplatek za souhlas podle § 17 a cena vrtů za metr 2026 – nedohledáno. Bosch neuvádí, zda ceny jsou s DPH.
+- Zda je TČ instalované jako součást technického zařízení novostavby RD „stavbou využívající OZE“ podle § 159 odst. 2 SZ ve znění od
+  1. 1. 2027 (výjimka se vztahuje jen na drobné a jednoduché stavby, RD se svépomocí stejně staví se stavbyvedoucím), a zda a jak
+  vyžaduje povolení podle příl. 1 bod 26 u novostavby. Metodiku MMR se nepodařilo dohledat.
+- Číslo a účinnost novely zákona 73/2012 Sb. (sněmovní tisk 14, k podpisu prezidentovi 17. 12. 2026) a co přesně mění pro instalaci a
+  evidenci TČ – po vyhlášení ve Sbírce doplnit.
+- Správní poplatek za souhlas podle § 17: v sazebníku zákona 634/2004 Sb. položku nenacházím, potvrdit u vodoprávního úřadu.
+  Cena vrtů za metr 2026 nedohledána. Bosch neuvádí, zda ceny jsou s DPH.
