@@ -297,7 +297,8 @@ Záložky v záhlaví webu (a soubory v `docs/`) nabízejí praktické přehledy
 z kroků a dat skriptem `skripty/generuj_seznamy.py`:
 
 - [Kontrolní seznam](docs/kontrolni-seznam.md) – kroky po fázích s dokumenty, které mít připravené
-  a které získat (kdo je vydává), obvyklou dobou a poplatky; na webu se zaškrtnutí ukládá v prohlížeči,
+  a které získat (kdo je vydává), obvyklou dobou a poplatky; na webu se zaškrtnutí ukládá jen v prohlížeči (nikam se neodesílá)
+  a tlačítky Exportovat/Importovat se dá zálohovat nebo přenést do jiného prohlížeče jako soubor JSON,
 - [Registr dokumentů](docs/registr-dokumentu.md) – kdo dokument vydává, kde vzniká, kde se použije, platnost,
 - [Lhůty a poplatky](docs/lhuty-a-poplatky.md) – zákonné a smluvní lhůty a správní poplatky,
 - [Pozor na](docs/pozor-na.md) – časté chyby a plánované změny předpisů podle data účinnosti.

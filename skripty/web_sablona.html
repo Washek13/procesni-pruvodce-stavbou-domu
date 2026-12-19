@@ -174,7 +174,7 @@ aside .paticka { margin-top: 22px; font-size: 12.5px; color: var(--muted); }
 </main>
 <section id="seznam" hidden>
   <div class="obsah">
-    <div class="nastroje"><span>Zaškrtnutí se ukládá jen v tomto prohlížeči.</span><button id="tisk">Tisknout / PDF</button></div>
+    <div class="nastroje"><span id="uloziste-info">Zaškrtnutí se ukládá jen v tomto prohlížeči, nikam se neodesílá.</span><button id="export" title="Stáhnout zaškrtnutí jako soubor JSON (záloha nebo přenos do jiného prohlížeče)">Exportovat</button><button id="import" title="Načíst zaškrtnutí ze souboru JSON">Importovat</button><input type="file" id="import-soubor" accept=".json,application/json" hidden><button id="tisk">Tisknout / PDF</button></div>
     <div id="seznam-text"></div>
   </div>
 </section>
@@ -741,6 +741,55 @@ $("#seznam").addEventListener("click", (e) => {
   }
 });
 $("#tisk").addEventListener("click", () => window.print());
+
+// ---------- Export a import uložených dat (jen v prohlížeči, nic se neodesílá) ----------
+const PREDPONA = "ppsd-", FORMAT = "ppsd-zaloha";
+function zprava(text) {
+  const i = $("#uloziste-info");
+  i.textContent = text;
+  clearTimeout(zprava.t);
+  zprava.t = setTimeout(() => { i.textContent = "Zaškrtnutí se ukládá jen v tomto prohlížeči, nikam se neodesílá."; }, 6000);
+}
+function ulozenaData() {
+  const data = {};
+  try {
+    for (let i = 0; i < localStorage.length; i++) {
+      const klic = localStorage.key(i);
+      if (klic && klic.startsWith(PREDPONA)) data[klic] = JSON.parse(localStorage.getItem(klic));
+    }
+  } catch { /* bez úložiště */ }
+  return data;
+}
+const pocetUkolu = (data) => Object.values(data[ULOZISTE] || {}).reduce((n, s) => n + Object.keys(s || {}).length, 0);
+$("#export").addEventListener("click", () => {
+  const data = ulozenaData();
+  const obsah = { format: FORMAT, verze: 1, exportovano: new Date().toISOString(), data };
+  const blob = new Blob([JSON.stringify(obsah, null, 2)], { type: "application/json" });
+  const a = el("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "pruvodce-stavbou-" + new Date().toISOString().slice(0, 10) + ".json";
+  document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  zprava("Exportováno zaškrtnutých položek: " + pocetUkolu(data) + ".");
+});
+$("#import").addEventListener("click", () => $("#import-soubor").click());
+$("#import-soubor").addEventListener("change", async (e) => {
+  const soubor = e.target.files[0];
+  e.target.value = "";
+  if (!soubor) return;
+  let obsah;
+  try { obsah = JSON.parse(await soubor.text()); } catch { return zprava("Soubor nejde přečíst – není to platný JSON."); }
+  const data = obsah && obsah.format === FORMAT && obsah.data && typeof obsah.data === "object" ? obsah.data : null;
+  if (!data || Object.keys(data).some((k) => !k.startsWith(PREDPONA))) return zprava("Soubor není export z tohoto průvodce.");
+  const stary = pocetUkolu(ulozenaData()), novy = pocetUkolu(data);
+  if (stary && !confirm("Import nahradí současná zaškrtnutí (" + stary + ") daty ze souboru (" + novy + "). Pokračovat?")) return;
+  try {
+    for (const klic of Object.keys(ulozenaData())) localStorage.removeItem(klic);
+    for (const [klic, hodnota] of Object.entries(data)) localStorage.setItem(klic, JSON.stringify(hodnota));
+  } catch { return zprava("Data nejde uložit – prohlížeč nepovoluje úložiště."); }
+  rezim(aktivniSeznam);
+  zprava("Importováno zaškrtnutých položek: " + novy + ".");
+});
 window.addEventListener("hashchange", podleHashe);
 
 vykresli();
