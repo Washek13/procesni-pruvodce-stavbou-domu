@@ -45,6 +45,15 @@ zdroje:
   - nazev: "Zákon č. 62/1988 Sb., o geologických pracích – oprávnění, projekt, evidence, oznámení obci"
     url: https://e-sbirka.gov.cz/sb/1988/62
     paragraf: "§ 2 odst. 1 písm. d), e), § 3 odst. 1, § 6 odst. 1 a 3, § 7 odst. 1, § 9a odst. 3, § 12"
+  - nazev: "Zákon č. 61/1988 Sb., o hornické činnosti – vrty nad 30 m jako činnost prováděná hornickým způsobem, oprávnění a ohlášení obvodnímu báňskému úřadu"
+    url: https://e-sbirka.gov.cz/sb/1988/61
+    paragraf: "§ 3 písm. f), § 5 odst. 2 a 4"
+  - nazev: "Vyhláška č. 104/1988 Sb. – ohlašování činnosti prováděné hornickým způsobem (obsah, lhůta 8 dní)"
+    url: https://e-sbirka.gov.cz/sb/1988/104
+    paragraf: "§ 10 odst. 1, § 11, § 13 odst. 1"
+  - nazev: "Vyhláška č. 368/2004 Sb., o geologické dokumentaci – vrty pro tepelná čerpadla"
+    url: https://e-sbirka.gov.cz/sb/2004/368
+    paragraf: "§ 11 písm. b)"
   - nazev: "Zákon č. 73/2012 Sb., o látkách poškozujících ozonovou vrstvu a o fluorovaných skleníkových plynech – certifikovaná osoba pro instalaci"
     url: https://e-sbirka.gov.cz/sb/2012/73
     paragraf: "§ 2 písm. c), e), § 4 odst. 5, § 10"
@@ -60,7 +69,7 @@ zdroje:
   - nazev: "Nařízení vlády č. 272/2011 Sb., o ochraně zdraví před nepříznivými účinky hluku a vibrací – hygienické limity hluku ve venkovním prostoru"
     url: https://e-sbirka.gov.cz/sb/2011/272
     paragraf: "§ 12 odst. 1 a 3; příloha č. 3 část A"
-  - nazev: "Zákon č. 634/2004 Sb., o správních poplatcích – sazebník (položka pro souhlas podle § 17 vodního zákona v něm není)"
+  - nazev: "Zákon č. 634/2004 Sb., o správních poplatcích – sazebník neobsahuje žádnou položku podle vodního zákona (znění k 19. 12. 2026 i k 1. 1. 2027)"
     url: https://e-sbirka.gov.cz/sb/2004/634
     paragraf: "příloha – sazebník"
   - nazev: "Nařízení vlády č. 190/2022 Sb. – výchozí revize elektrického zařízení"
@@ -82,7 +91,7 @@ planovane_zmeny:
   - popis: "Od 1. 1. 2027 nelze drobné a jednoduché stavby využívající OZE provádět svépomocí (§ 159 odst. 2 písm. a), b) SZ ve znění 215/2026 Sb.). V platném znění do 31. 12. 2026 se výjimka z odst. 2 písm. a) týká jen bodů 11, 12, 25 a písm. f) přílohy č. 1, OZE (bod 26) mezi nimi není. Zda samostatnou stavbou OZE je i TČ jako součást technického zařízení RD, viz otevřené otázky."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2021/283
-  - popis: "Novela zákona 73/2012 Sb. k nařízení EU 2024/573 (sněmovní tisk 14): 3. čtení 14. 10. 2026, Senát vrátil 26. 11. 2026, Sněmovna zákon schválila 15. 12. 2026, prezidentovi doručen 17. 12. 2026. K 19. 12. 2026 není vyhlášena ve Sbírce, číslo a účinnost nejsou známé; platný text e-Sbírky stále odkazuje na nařízení 517/2014. Nařízení 2024/573 přitom platí přímo už teď."
+  - popis: "Novela zákona 73/2012 Sb. k nařízení EU 2024/573 (sněmovní tisk 14): 3. čtení 14. 10. 2026, Senát vrátil 26. 11. 2026, Sněmovna zákon schválila 15. 12. 2026, prezidentovi doručen 17. 12. 2026. K 19. 12. 2026 (10:00 SEČ) není vyhlášena ve Sbírce (poslední vyhlášený předpis 283/2026 Sb. z 18. 12. 2026, e-Sbírka u zák. 73/2012 eviduje jako poslední novelu 218/2025 Sb.), číslo a účinnost nejsou známé; platný text e-Sbírky stále odkazuje na nařízení 517/2014. Nařízení 2024/573 přitom platí přímo už teď."
     zdroj: https://www.psp.cz/sqw/historie.sqw?o=10&t=14
   - popis: "Nařízení (EU) 2024/573, čl. 11 a příloha IV: od 1. 1. 2027 zákaz uvádění na trh samostatných (monoblokových) TČ do 12 kW s F-plyny o GWP ≥ 150 (bod 8 b), samostatných TČ 12–50 kW s GWP ≥ 150 (bod 8 d) a dělených (split) TČ vzduch–voda do 12 kW s GWP ≥ 150 (bod 9 b); výjimka, kde to vyžadují bezpečnostní požadavky v místě provozu. Od 1. 1. 2032 samostatná TČ do 12 kW bez F-plynů vůbec (bod 8 c), od 1. 1. 2035 dělené systémy do 12 kW (bod 9 d). Zákaz se týká uvádění na trh, ne provozu již instalovaných zařízení; díly pro opravu a servis jsou povoleny (čl. 11 odst. 1)."
     ucinnost: "2027-01-01"
@@ -124,7 +133,7 @@ naklady:
     min: 87000
     max: 250000
     volitelne: true
-    poznamka: Souhrnně za vrty podle Boschu; cenu za metr 2026 se nepodařilo ověřit. Sazebník zákona 634/2004 Sb. (znění k 19. 12. 2026) položku pro souhlas podle § 17 vodního zákona neobsahuje, správní poplatek se tedy zřejmě neplatí.
+    poznamka: Souhrnně za vrty podle Boschu; cenu za metr 2026 se nepodařilo ověřit. Správní poplatek za souhlas podle § 17 vodního zákona se neplatí – sazebník zákona 634/2004 Sb. (znění k 19. 12. 2026 i k 1. 1. 2027) neobsahuje žádnou položku podle vodního zákona a vodní zákon sám správní poplatek nestanoví (prohledán celý text).
     zdroj: https://www.bosch-homecomfort.com/cz/cs/rodinne-domy-a-byty/rady-a-informace/rady-a-tipy-tepelna-cerpadla/tepelne-cerpadlo-cena/
 stav: rozpracovano
 ---
@@ -157,6 +166,15 @@ stav: rozpracovano
      se projekt zasílá krajskému úřadu 30 dnů před zahájením (§ 6 odst. 3), práce se eviduje u České geologické služby 30 dnů předem (§ 7 odst. 1),
      obci se ohlašují nejméně 15 dnů předem (§ 9a odst. 3). Výsledky se odevzdávají ČGS (§ 12). *Zda vrty pro TČ RD plně spadají pod
      tyto povinnosti, je třeba ověřit u dodavatele vrtů – obvykle to vrtná firma řeší.*
+   - **Báňská správa (vrty delší než 30 m):** vrtání vrtů s délkou nad 30 m je činnost prováděná hornickým způsobem (§ 3 písm. f)
+     zák. 61/1988 Sb.). Smí ji provádět jen organizace s oprávněním od orgánu státní báňské správy (§ 5 odst. 2) a zahájení musí
+     obvodnímu báňskému úřadu ohlásit nejméně 8 dní předem (§ 5 odst. 4 zák. 61/1988, § 10 odst. 1 a § 13 odst. 1 vyhl. 104/1988 Sb.);
+     k ohlášení se přikládá i souhlas vodoprávního úřadu jako povolení podle zvláštního předpisu (§ 11 odst. 1 písm. k) vyhl. 104/1988).
+     Ohlašuje vrtná firma, stavebník si má ověřit, že oprávnění má. Geologická dokumentace vrtů pro TČ se podle § 11 písm. b) vyhl.
+     368/2004 Sb. nepořizuje, pokud ji projekt nevyžaduje; zapisuje se jen nečekaný přítok vody nebo jiné podstatné zjištění.
+     § 3 zák. 61/1988 a § 10–13 vyhl. 104/1988 se k 1. 1. 2027 nemění (porovnáno znění k 19. 12. 2026 a 1. 1. 2027 v e-Sbírce).
+   - **Poplatek:** souhlas vodoprávního úřadu podle § 17 není zpoplatněn – sazebník zák. 634/2004 Sb. nemá žádnou položku podle
+     vodního zákona (znění k 19. 12. 2026 i k 1. 1. 2027).
    - **Od 1. 1. 2027:** je-li záměr povolován podle stavebního zákona, vydává vodoprávní úřad souhlas jako vyjádření (podklad
      rozhodnutí) – § 17 odst. 4 ve znění 215/2026 Sb.
 4. **Voda–voda (studny):** odběr podzemní vody vyžaduje povolení k nakládání s vodami (§ 8 odst. 1 písm. b)), s výjimkami v § 8 odst. 3;
@@ -196,12 +214,13 @@ stav: rozpracovano
   spotřebou energie (vyhl. 264/2020 Sb.); PENB se zpracovává podle skutečného provedení (krok penb) – dodat parametry TČ (COP/SCOP, výkon, tepl. spád).
 
 ## Otevřené otázky
-- Spadají vrty pro TČ RD pod projektování, evidenci a oznamování podle zák. 62/1988 v celém rozsahu? Zdroje (MŽP odpověď, metodika 2013) jsou starší a vztahují se
-  k zák. 183/2006; ověřit u vodoprávního úřadu a ČGS.
+- Spadají vrty pro TČ RD pod projektování, evidenci a oznamování podle zák. 62/1988 v celém rozsahu? § 2 odst. 1 písm. e) mluví o
+  „průmyslovém využívání tepelné energie zemské kůry“, což na RD výslovně nesedí; v pochybnostech rozhoduje MŽP (§ 2 odst. 6). Zdroje
+  (MŽP odpověď, metodika 2013) jsou starší a vztahují se k zák. 183/2006; ověřit u vodoprávního úřadu a ČGS. Báňský režim (vrty nad 30 m)
+  je naproti tomu jednoznačný (§ 3 písm. f) zák. 61/1988).
 - Zda je TČ instalované jako součást technického zařízení novostavby RD „stavbou využívající OZE“ podle § 159 odst. 2 SZ ve znění od
   1. 1. 2027 (výjimka se vztahuje jen na drobné a jednoduché stavby, RD se svépomocí stejně staví se stavbyvedoucím), a zda a jak
   vyžaduje povolení podle příl. 1 bod 26 u novostavby. Metodiku MMR se nepodařilo dohledat.
 - Číslo a účinnost novely zákona 73/2012 Sb. (sněmovní tisk 14, k podpisu prezidentovi 17. 12. 2026) a co přesně mění pro instalaci a
-  evidenci TČ – po vyhlášení ve Sbírce doplnit.
-- Správní poplatek za souhlas podle § 17: v sazebníku zákona 634/2004 Sb. položku nenacházím, potvrdit u vodoprávního úřadu.
-  Cena vrtů za metr 2026 nedohledána. Bosch neuvádí, zda ceny jsou s DPH.
+  evidenci TČ – k 19. 12. 2026 dopoledne stále nevyhlášena (Sbírka končí 283/2026 Sb.), po vyhlášení doplnit.
+- Cena vrtů za metr 2026 nedohledána. Bosch neuvádí, zda ceny jsou s DPH.
