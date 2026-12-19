@@ -37,7 +37,16 @@ zdroje:
     paragraf: "§ 144a odst. 2 a 3"
   - nazev: "Zákon č. 458/2000 Sb., energetický zákon – licence (výjimka do 100 kW pro vlastní spotřebu, nutná licence při další výrobně v odběrném místě)"
     url: https://e-sbirka.gov.cz/sb/2000/458
-    paragraf: "§ 3 odst. 3 písm. a), b), e) a odst. 4 písm. e)"
+    paragraf: "§ 3 odst. 3 písm. a)–e) a odst. 4 písm. e); § 2 odst. 2 písm. a) bod 29 (definice zařízení pro ukládání elektřiny – vázáno na jedno odběrné místo)"
+  - nazev: "ERÚ – Licence na ukládání elektřiny (webinář 3. 6. 2026): u zařízení do 100 kW, které neslouží k podnikání, se licence nevyžaduje; vyžaduje se při jiném zařízení pro ukládání ve stejném odběrném místě"
+    url: https://eru.gov.cz/sites/default/files/obsah/prilohy/webinar-eru-licence-na-ukladani-elektriny.pdf
+    paragraf: "snímky „Licence na ukládání elektřiny“ a „Výjimky, kdy se licence nevyžaduje“"
+  - nazev: "ERÚ – Prohlášení k výrobnám elektřiny do 100 kW (názor ERÚ: pravidelné přetoky s výnosem v řádu stovek Kč měsíčně nejsou podnikáním)"
+    url: https://eru.gov.cz/sites/default/files/obsah/prilohy/prohlaseni-k-energetickemu-zarizeni-do-100-kw-vcetne.docx
+    paragraf: "text prohlášení, závorka u třetí podmínky (načteno 19. 12. 2026)"
+  - nazev: "Zákon č. 215/2026 Sb. – čl. XLIII (změny energetického zákona od 1. 1. 2027), čl. LXXXV (účinnost)"
+    url: https://e-sbirka.gov.cz/sb/2026/215
+    paragraf: "čl. XLIII body 1–59 (přečteny všechny), čl. LXXXV"
   - nazev: "Zákon č. 458/2000 Sb. – práva a povinnosti zákazníka s výrobnou / úložištěm (do 100 kW na smlouvu o připojení, do 10,8 kW oznámením, odborná způsobilost, dodávky obchodníkovi, sdílení)"
     url: https://e-sbirka.gov.cz/sb/2000/458
     paragraf: "§ 28 odst. 5, 7, 8 a 10"
@@ -124,6 +133,15 @@ stav: rozpracovano
    a projektanta.* Do 100 kW pro RD bývá bez povolení i dodatečná instalace po kolaudaci.
 2. **Výkon do 10,8 kW** = mikrozdroj: zjednodušený režim (viz níže). **Nad 10,8 kW do 100 kW**: běžná žádost o připojení
    a smlouva o připojení. **Nad 100 kW** (nepravděpodobné u RD): licence, jednoduchá stavba do 250 kW, dispečerské řízení.
+   **Licence ERÚ u RD nebývá potřeba:** výroba do 100 kW určená k odběru v předávacím místě nebo k bezúplatnému sdílení
+   licenci nepotřebuje (§ 3 odst. 4 písm. e) EZ), pokud ve stejném odběrném místě není jiná výrobna nebo podpora podle zákona
+   o podporovaných zdrojích (§ 3 odst. 3 písm. b), e)). Prodej přetoků obchodníkovi podle ERÚ podnikáním není, když měsíční
+   výnosy dosahují průměrně stovek korun (prohlášení ERÚ k výrobnám do 100 kW). Baterie do 100 kW, která neslouží
+   k podnikání, licenci také nepotřebuje (webinář ERÚ 3. 6. 2026); licence se ale vždy vyžaduje, je-li ve stejném odběrném
+   místě připojeno jiné zařízení pro ukládání elektřiny (§ 3 odst. 3 písm. d)). Zákon definuje zařízení pro ukládání
+   vazbou na předávací místa jednoho odběrného místa (§ 2 odst. 2 písm. a) bod 29), takže bateriové moduly jednoho
+   systému jsou podle textu jedním zařízením. Dvě výrobny (např. dva samostatně připojené systémy FVE) v jednom odběrném
+   místě proto raději neplánovat.
 3. **Svépomocí ne od 1. 1. 2027** (§ 159 odst. 2 SZ ve znění od 1. 1. 2027). Do 31. 12. 2026 platí výluka jen pro stavební
    úpravy pro OZE (příl. 1 odst. 1 písm. f)); drobnou stavbu FVE (bod 26) lze zatím provést svépomocí se stavebním dozorem. Elektrickou část navíc smí instalovat jen osoba s odbornou
    způsobilostí (§ 28 odst. 7 písm. b) EZ) a výchozí revizi vyhrazeného zařízení provádí revizní technik.
@@ -200,7 +218,10 @@ stav: rozpracovano
   (stavební úprava „existující“ stavby).
 - Zjednodušený režim (§ 16 vyhl. 16/2016) a oznámení (§ 28 odst. 5 EZ) jsou dvě paralelní cesty; v praxi se liší podmínkami (přetoky, jistič).
   Podmínky EG.D a PREdistribuce nebyly ověřeny (weby blokují / nenačteny), ČEZ jen z webu.
-- Zda se baterie počítá jako další zařízení pro ukládání (licence § 3 odst. 3 písm. d)) při instalaci více baterií v odběrném místě.
+- **Částečně vyřešeno:** baterie do 100 kW bez podnikání licenci nepotřebuje (webinář ERÚ 3. 6. 2026). Otevřená otázka: zda
+  druhé, samostatně připojené úložiště v tomtéž odběrném místě (např. druhý hybridní střídač s vlastní baterií, později
+  obousměrné nabíjení elektromobilu) je „jiné zařízení pro ukládání“ podle § 3 odst. 3 písm. d) EZ; ERÚ výklad
+  k tomu nezveřejnilo, ověřit dotazem na ERÚ.
 - **Vyřešeno:** DPH 12 % platí jen pro RD do 350 m2 podlahové plochy (§ 48a odst. 1 písm. b), § 49 odst. 1 ZDPH), u většího
   RD je výstavba v 21 % (§ 49 odst. 4 – 12 % – se týká až prací na dokončené stavbě pro bydlení). Otevřená otázka: zda FVE
   dodaná jiným dodavatelem než zhotovitelem domu je „stavební nebo montážní práce spojená s výstavbou“ (záleží na smlouvě a
@@ -209,4 +230,5 @@ stav: rozpracovano
   (viz dotace-nzu), ověřit případné jiné programy (Modernizační fond / Light).
 - Novela EZ č. 87/2025 Sb. (účinná od 1. 8. 2025) už je promítnuta v citovaném konsolidovaném znění EZ (§ 3, § 28 ověřeny k 19. 12. 2026);
   nejde o plánovanou změnu. Další změny EZ od 1. 1. 2027 v zákoně 215/2026 Sb. se malých výroben týkají jen v § 23 odst. 3 písm. r) a § 98a
-  (body 1–40 čl. XLIII přečteny: kapacitní mechanismus, ERÚ, ochranná pásma – bez dopadu na FVE u RD; body nad 40 kromě 57–59 nečteny).
+  (všechny body 1–59 čl. XLIII přečteny 19. 12. 2026, vše účinné od 1. 1. 2027 podle čl. LXXXV: kapacitní mechanismus, ERÚ, vývodová
+  vedení, ochranná pásma plynárenských zařízení, tepelné sítě, přestupky – kromě bodu 23 bez dopadu na FVE u RD; vyřešeno).
