@@ -55,6 +55,9 @@ zdroje:
   - nazev: Zákon č. 283/2021 Sb. – co stavební úřad posuzuje (ve znění od 1. 1. 2027 ne technické požadavky, za které odpovídá projektant)
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 193 odst. 1"
+  - nazev: Zákon č. 283/2021 Sb. – rozhodný den posouzení záměru a podklady o sítích (odst. 4–6 vložené novelou 215/2026 Sb. s účinností od 1. 12. 2026)
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 193 odst. 4, 6"
   - nazev: Zákon č. 283/2021 Sb. – evidence elektronických dokumentací, vkládání přes portál stavebníka
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 271 odst. 1, 2 (od 1. 1. 2027 i informační kontejner pro povolení stavby, stanoví-li to jiný předpis)"
@@ -72,7 +75,7 @@ zdroje:
     paragraf: "čl. II, čl. IV"
   - nazev: Zákon č. 215/2026 Sb., novela stavebního zákona – změny § 157, § 158, § 193, § 333; přechodná a zrušovací ustanovení
     url: https://e-sbirka.gov.cz/sb/2026/215
-    paragraf: "čl. I body 353, 357–359, 442, 630; čl. II body 31, 42, 53, 54; čl. LXXXIV body 9–11; čl. LXXXV"
+    paragraf: "čl. I body 353, 357–359, 442, 446, 630; čl. II body 31, 42, 47, 53, 54, 56; čl. LXXXIV body 9–11; čl. LXXXV písm. a)"
   - nazev: MMR – přechodná ustanovení novely č. 215/2026 Sb. (čl. II body 53–56)
     url: https://novystavebnizakon.gov.cz/legislativa/prechodna-ustanoveni/
     paragraf: "body 53, 54"
@@ -103,6 +106,9 @@ planovane_zmeny:
     zdroj: https://vlada.gov.cz/assets/ppov/lrv/dokumenty/Plan-legislativnich-praci-vlady-na-rok-2027_2.pdf
   - popis: "Přechodná ustanovení novely č. 215/2026 Sb. (čl. II bod 42): dokumentaci zpracovanou podle dosavadních předpisů lze k žádosti o povolení záměru přikládat do 3 let od účinnosti novely, tedy přibližně do konce roku 2029. Úřad ji přezkoumá podle dosavadních předpisů, ale k povolení stačí splnit požadavky na výstavbu podle nového znění. V řízeních zahájených před 1. 1. 2027 stačí splnit dosavadní požadavky na výstavbu, je-li to pro stavebníka příznivější (bod 31)."
     ucinnost: "2027-01-01"
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
+  - popis: "Novela č. 215/2026 Sb. (čl. I bod 446, účinný od 1. 12. 2026 podle čl. LXXXV písm. a), zákon vyhlášen 18. 11. 2026): stavební úřad posuzuje záměr ke dni podání žádosti, i v odvolacím a opakovaném řízení; na žádost stavebníka ke dni rozhodnutí (§ 193 odst. 6). Použije se i na žádosti podané dříve (čl. II bod 47). Domněnka, že sítě neuvedené v digitální technické mapě neexistují (§ 193 odst. 4 věta druhá), se podle čl. II bodu 47 použije až v řízeních zahájených po uplynutí 3 let od účinnosti zákona."
+    ucinnost: "2026-12-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
 doba:
   min: 30
@@ -172,7 +178,17 @@ stav: rozpracovano
    1. 1. 2027 odkládá jen žádost bez DPP; ostatní vady se řeší výzvou k odstranění vad (§ 185 odst. 2).
    DPP rodinného domu musí vždy zpracovat projektant (autorizovaná osoba): výjimka pro jednoduché
    stavby v § 156 odst. 2 se na stavby pro bydlení nevztahuje, a to ani po novele.
-5. **Převzetí od projektanta:** zkontrolujte úplnost oproti smlouvě a soulad se studií. Ověřte také,
+5. **Rozhodný den a podklady o sítích (od 1. 12. 2026):** stavební úřad posuzuje soulad záměru
+   s požadavky ke dni podání žádosti; stavebník může požádat o posouzení ke dni rozhodnutí
+   (§ 193 odst. 6, vložen novelou 215/2026 Sb., čl. I bod 446, účinnost podle čl. LXXXV písm. a)).
+   DPP proto musí odpovídat předpisům platným v den podání žádosti. U žádostí podávaných kolem
+   1. 1. 2027 nebo 1. 1. 2028 (konec zrušených vyhlášek, čl. II bod 53) je třeba s projektantem
+   předem určit, podle kterého znění se DPP zpracuje. Při posuzování napojení na veřejnou
+   infrastrukturu úřad vychází z vyjádření vlastníků a z údajů digitální technické mapy (§ 193
+   odst. 4). Domněnka, že sítě neuvedené v DTM neexistují, se ale použije až v řízeních zahájených
+   po uplynutí 3 let od účinnosti novely (čl. II bod 47), takže koordinační situace (C.3) musí dál
+   vycházet z vyjádření správců sítí (vyjadreni-spravcu-siti).
+6. **Převzetí od projektanta:** zkontrolujte úplnost oproti smlouvě a soulad se studií. Ověřte také,
    že DPP odpovídá rozpočtu a požadavkům banky (financovani-stavby) a dotace (dotace-nzu).
 
 ## Kterým předpisem se DPP řídí (stav k 19. 12. 2026)
@@ -221,3 +237,10 @@ pro výběr zhotovitele, rozpočet a dotaci (viz provadeci-dokumentace).
   nepřesnost a na praktický postup nemá vliv.
 - **Počátek 3leté lhůty:** čl. II nabyl účinnosti dříve než zbytek zákona (čl. LXXXV písm. a)). Lhůta podle bodu 42 se však
   počítá „ode dne nabytí účinnosti tohoto zákona“. Za ten den považujeme obecnou účinnost 1. 1. 2027.
+  Podporuje to i čl. II bod 56: když má zákon na mysli dřívější den, říká výslovně „již od prvního dne měsíce
+  následujícího po dni vyhlášení tohoto zákona“ (ověřeno v textu 19. 12. 2026, vcelka-20261219T2205). Stejný
+  výklad platí pro 3letou lhůtu u domněnky o sítích v DTM (čl. II bod 47), tedy řízení zahájená po 1. 1. 2030.
+  Výklad MMR nebo soudů k tomu jsme nenašli, proto jde stále o **otevřenou otázku**.
+- **Sbírka k 19. 12. 2026 22:05 UTC:** stále končí č. 283/2026 (č. 284–290 nenalezena), nařízení vlády podle
+  § 333 odst. 1 nevyšlo. Vyhl. 131/2024 Sb. má v metadatech e-Sbírky datum zrušení 1. 1. 2027 (rušící předpis
+  215/2026 Sb.).
