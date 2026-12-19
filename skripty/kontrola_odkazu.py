@@ -55,6 +55,17 @@ BLOKOVANE_KODY = {401, 403, 405, 406, 429, 451}
 VYJIMKY = {
     "https://washek13.github.io/procesni-pruvodce-stavbou-domu/",  # GitHub Pages zapne Václav
 }
+# Odkazy do vlastního repozitáře se neověřují: repozitář je soukromý, takže anonymní
+# dotaz (i z GitHub Actions) dostane 404, přestože odkaz po přihlášení funguje.
+VYJIMKY_PREDPONY = (
+    "https://github.com/washek13/procesni-pruvodce-stavbou-domu",
+    "https://washek13.github.io/procesni-pruvodce-stavbou-domu",
+    "https://raw.githubusercontent.com/washek13/procesni-pruvodce-stavbou-domu",
+)
+
+
+def je_vyjimka(url: str) -> bool:
+    return url in VYJIMKY or url.lower().startswith(VYJIMKY_PREDPONY)
 
 
 def vycisti(url: str) -> str:
@@ -74,7 +85,7 @@ def najdi_odkazy(soubory: list[Path]) -> dict[str, set[str]]:
         if not url or not isinstance(url, str):
             return
         url = vycisti(url.strip())
-        if "..." in url or url in VYJIMKY or not re.match(r"https?://[^/\s]+", url):
+        if "..." in url or je_vyjimka(url) or not re.match(r"https?://[^/\s]+", url):
             return
         odkazy.setdefault(url, set()).add(str(soubor.relative_to(KOREN)))
 

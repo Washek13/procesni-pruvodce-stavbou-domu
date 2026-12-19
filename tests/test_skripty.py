@@ -156,3 +156,10 @@ def test_web_obsahuje_seznamy():
     kroky = gd.nacti_kroky()
     data = gw.priprav_data(kroky, [])
     assert [s["id"] for s in data["seznamy"]] == ["kontrolni-seznam", "registr-dokumentu", "lhuty-a-poplatky", "pozor-na", "varianty"]
+
+
+def test_odkazy_do_vlastniho_repozitare_se_neoveruji():
+    import kontrola_odkazu as ko
+    assert ko.je_vyjimka("https://github.com/Washek13/procesni-pruvodce-stavbou-domu/actions/workflows/kontrola.yml/badge.svg?branch=main")
+    assert ko.je_vyjimka("https://washek13.github.io/procesni-pruvodce-stavbou-domu/")
+    assert not ko.je_vyjimka("https://github.com/jiny/repozitar")
