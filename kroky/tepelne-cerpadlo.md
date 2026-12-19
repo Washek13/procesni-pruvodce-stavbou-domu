@@ -51,6 +51,12 @@ zdroje:
   - nazev: "MŽP – Metodika geologických průzkumných prací pro budování tepelných čerpadel (2020, zveřejněno 2022): vrty typu A a B, vyjádření osoby s odbornou způsobilostí jako geologická práce"
     url: https://mzp.gov.cz/system/files/2024-08/OOHPP-MetodikaTepelnaCerpadla210312prilGP20Final-20220602.pdf
     paragraf: "kap. 1, 3 a 3.1"
+  - nazev: "MŽP (odbor geologie) / Česká asociace hydrogeologů – Příručka pro projektování, povolování a realizaci vrtů pro tepelná čerpadla systémů země–voda a voda–voda (listopad 2023, zveřejněno 2024)"
+    url: https://mzp.gov.cz/system/files/2024-08/OG-Metodika_CAH_TC_prirucka-20240119.pdf
+    paragraf: "část A (projektování, umisťování, povolování, EIA, závěr), příloha Rozsah prací hydrogeologa"
+  - nazev: "Zákon č. 100/2001 Sb., o posuzování vlivů na životní prostředí – hlubinné geotermální vrty (příloha č. 1 body 14 a 15)"
+    url: https://e-sbirka.gov.cz/sb/2001/100
+    paragraf: "příloha č. 1 body 14 a 15 (znění k 19. 12. 2026 i k 1. 1. 2027 shodné)"
   - nazev: "Vyhláška č. 369/2004 Sb., o projektování, provádění a vyhodnocování geologických prací – evidenční list místo projektu"
     url: https://e-sbirka.gov.cz/sb/2004/369
     paragraf: "§ 4 odst. 11"
@@ -106,7 +112,7 @@ planovane_zmeny:
   - popis: "Od 1. 1. 2027 nelze drobné a jednoduché stavby využívající OZE provádět svépomocí (§ 159 odst. 2 písm. a), b) SZ ve znění 215/2026 Sb.). V platném znění do 31. 12. 2026 se výjimka z odst. 2 písm. a) týká jen bodů 11, 12, 25 a písm. f) přílohy č. 1, OZE (bod 26) mezi nimi není. Zda samostatnou stavbou OZE je i TČ jako součást technického zařízení RD, viz otevřené otázky."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2021/283
-  - popis: "Novela zákona 73/2012 Sb. k nařízení EU 2024/573 (sněmovní tisk 14): 3. čtení 14. 10. 2026, Senát vrátil 26. 11. 2026, Sněmovna zákon schválila 15. 12. 2026, prezidentovi doručen 17. 12. 2026. Prezident ho může vrátit do 15 dnů od postoupení (čl. 50 odst. 1 Ústavy), tj. do 1. 1. 2027. K 19. 12. 2026 (17:05 SEČ) není vyhlášena ve Sbírce (poslední vyhlášený předpis 283/2026 Sb. z 18. 12. 2026, čísla 284–290/2026 v e-Sbírce neexistují; e-Sbírka u zák. 73/2012 eviduje jako poslední novelu 218/2025 Sb.), číslo a účinnost nejsou známé; platný text e-Sbírky stále odkazuje na nařízení 517/2014. Nařízení 2024/573 přitom platí přímo už teď."
+  - popis: "Novela zákona 73/2012 Sb. k nařízení EU 2024/573 (sněmovní tisk 14): 3. čtení 14. 10. 2026, Senát vrátil 26. 11. 2026, Sněmovna zákon schválila 15. 12. 2026, prezidentovi doručen 17. 12. 2026. Prezident ho může vrátit do 15 dnů od postoupení (čl. 50 odst. 1 Ústavy), tj. do 1. 1. 2027. K 20. 12. 2026 (0:05 SEČ) není vyhlášena ve Sbírce (poslední vyhlášený předpis 283/2026 Sb. z 18. 12. 2026, čísla 284–290/2026 v e-Sbírce neexistují; e-Sbírka u zák. 73/2012 eviduje jako poslední novelu 218/2025 Sb.), číslo a účinnost nejsou známé; platný text e-Sbírky stále odkazuje na nařízení 517/2014. Nařízení 2024/573 přitom platí přímo už teď."
     zdroj: https://www.psp.cz/sqw/historie.sqw?o=10&t=14
   - popis: "Nařízení (EU) 2024/573, čl. 11 a příloha IV: od 1. 1. 2027 zákaz uvádění na trh samostatných (monoblokových) TČ do 12 kW s F-plyny o GWP ≥ 150 (bod 8 b), samostatných TČ 12–50 kW s GWP ≥ 150 (bod 8 d) a dělených (split) TČ vzduch–voda do 12 kW s GWP ≥ 150 (bod 9 b); výjimka, kde to vyžadují bezpečnostní požadavky v místě provozu. Od 1. 1. 2032 samostatná TČ do 12 kW bez F-plynů vůbec (bod 8 c), od 1. 1. 2035 dělené systémy do 12 kW (bod 9 d). Zákaz se týká uvádění na trh, ne provozu již instalovaných zařízení; díly pro opravu a servis jsou povoleny (čl. 11 odst. 1)."
     ucinnost: "2027-01-01"
@@ -186,6 +192,22 @@ stav: rozpracovano
      odkazuje metodika MŽP (kap. 3.1), je vyjádření osoby s odbornou způsobilostí geologickou prací – zpracovává ho hydrogeolog
      s oprávněním podle zák. 62/1988 a přiměřeně musí splňovat vyhl. 369/2004 Sb. Pokud jsou geologické poměry lokality málo známé,
      navrhne doplňkový průzkum při vrtání.
+   - **Novější příručka MŽP (2023/2024):** podle Příručky pro projektování, povolování a realizaci vrtů pro TČ (zpracovala ČAH
+     pro odbor geologie MŽP, listopad 2023) vrty pro TČ země–voda podle metodického pokynu MMR „Umístění, povolení a užívání
+     tepelných čerpadel“ (červen 2023) **nenaplňují definici stavby** podle § 2 odst. 3 SZ 183/2006 a jsou mimo posuzování
+     stavebního úřadu; nejsou ani vodními díly a povolují se jen souhlasem podle § 17 odst. 1 písm. g) (vrt jako technické dílo)
+     nebo písm. i) (průzkumný vrt) VZ (příručka, část A – Předmět a Závěr). To se liší od starší metodiky MŽP 2020 (typ A jako
+     část stavby). Příručka i pokyn MMR vycházejí z dřívějšího stavebního zákona 183/2006 Sb.; pro SZ 283/2021 viz otevřené otázky.
+     U vrtu jako technického díla (bez geologického režimu) příručka doporučuje zahrnout do dokumentace **doplňkový hydrogeologický
+     průzkum** podle § 3 odst. 3 písm. c) vyhl. 369/2004 Sb., aby vrtání sledoval hydrogeolog. Vrty umisťovat od sousedního pozemku
+     obvykle ve vzdálenosti 5 % hloubky vrtu (u vrtu 150 m tedy cca 7,5 m), pokud projektant nestanoví jinak nebo se sousedé písemně
+     nedohodnou (doporučení příručky, ne zákonná povinnost); od studní určí odstup hydrogeolog. Nadložní zvodněný kolektor musí být
+     funkčně odtěsněn (obvykle injektáž termosměsí v celém profilu vrtu).
+   - **EIA:** příloha č. 1 zák. 100/2001 Sb. uvádí hlubinné geotermální vrty s hloubkou od 400 m (bod 14) a ostatní hlubinné vrty
+     s výjimkou vrtů, jejichž realizací nemůže dojít k propojení hydrogeologických horizontů nebo výraznému ovlivnění
+     hydrogeologických poměrů (bod 15); znění k 19. 12. 2026 a k 1. 1. 2027 je shodné. Běžné vrty pro RD (desítky až ~200 m)
+     s funkčním těsněním do bodu 14 nespadají a výjimku z bodu 15 má doložit návrh těsnění hydrogeologem. Příručka MŽP uvádí jiné
+     hranice (50–200 m ve ZCHÚ, nad 200 m vždy) – podle aktuálního textu zákona jsou zastaralé.
    - **Varianta průzkumný vrt:** vrt lze nejdřív vyhloubit jako průzkumný vrt (geologické práce podle schváleného projektu, § 6
      odst. 1 zák. 62/1988) se souhlasem podle § 17 odst. 1 písm. i) VZ (v záplavovém území nebo ochranném pásmu vodního zdroje
      povolení podle § 14 odst. 1 písm. c)) a teprve na základě výsledků vydá vodoprávní úřad souhlas podle písm. g) (metodika MŽP,
@@ -251,10 +273,15 @@ stav: rozpracovano
   zrušené vyhl. 183/2018 (příl. č. 11), aktualizace pro SZ 283/2021 a vyhl. 429/2024 nedohledána. Sdělení MŽP z Věstníku 7/2020
   samotné nedohledáno. Báňský režim (vrty nad 30 m) je jednoznačný (§ 3 písm. f) zák. 61/1988).
 - Obsah formuláře žádosti o souhlas (příl. č. 7 vyhl. 429/2024 Sb.) je v e-Sbírce jen jako příloha (PDF), textově neprojitý –
-  zda výslovně vyžaduje vyjádření hydrogeologa u vrtů pro TČ, neověřeno.
+  zda výslovně vyžaduje vyjádření hydrogeologa u vrtů pro TČ, neověřeno. PDF (soubor sbcr2024c429z0429u007, id 1219067) veřejné
+  API e-Sbírky nevydá (20. 12. 2026), nutné otevřít v prohlížeči. Příručka MŽP 2023 ještě odkazuje na příl. 11 bod 6 a 9 zrušené
+  vyhl. 183/2018 Sb. (vyjádření osoby s odbornou způsobilostí jako příloha žádosti).
 - Zda je TČ instalované jako součást technického zařízení novostavby RD „stavbou využívající OZE“ podle § 159 odst. 2 SZ ve znění od
   1. 1. 2027 (výjimka se vztahuje jen na drobné a jednoduché stavby, RD se svépomocí stejně staví se stavbyvedoucím), a zda a jak
-  vyžaduje povolení podle příl. 1 bod 26 u novostavby. Metodiku MMR se nepodařilo dohledat.
+  vyžaduje povolení podle příl. 1 bod 26 u novostavby. Metodický pokyn MMR „Umístění, povolení a užívání tepelných čerpadel“
+  (červen 2023) je znám jen z citace v příručce MŽP (vrty nejsou stavbou podle SZ 183/2006); jeho text ani aktualizace pro SZ
+  283/2021 a novelu 215/2026 Sb. dohledány nebyly (stav 20. 12. 2026).
 - Číslo a účinnost novely zákona 73/2012 Sb. (sněmovní tisk 14, k podpisu prezidentovi 17. 12. 2026) a co přesně mění pro instalaci a
-  evidenci TČ – k 19. 12. 2026 17:05 SEČ stále nevyhlášena (Sbírka končí 283/2026 Sb.), lhůta prezidenta do 1. 1. 2027; po vyhlášení doplnit.
+  evidenci TČ – k 20. 12. 2026 0:05 SEČ stále nevyhlášena (Sbírka končí 283/2026 Sb., čísla 284–287/2026 v e-Sbírce neexistují; historie
+  tisku na psp.cz končí doručením prezidentovi 17. 12. 2026), lhůta prezidenta do 1. 1. 2027; po vyhlášení doplnit.
 - Cena vrtů za metr 2026 nedohledána. Bosch neuvádí, zda ceny jsou s DPH.
