@@ -14,8 +14,10 @@ ukoly:
   kroky:
   - tepelne-cerpadlo
   priorita: 70
-  stav: ceka
+  stav: probiha
   zalozeno: 2026-12-20T19:47Z
+  beh: vcelka-20261220T2305
+  prevzato: 2026-12-20T23:05Z
 - id: u20261220-02
   typ: hlidani
   nazev: Vyhlášení novely NV 57/2016 a NV podle § 38/15 VZ (ČOV)
