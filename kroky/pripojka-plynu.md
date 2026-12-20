@@ -49,6 +49,9 @@ zdroje:
   - nazev: ERÚ – návrh změn přílohy č. 2 Řádu PPD „Podmínky připojení k distribuční soustavě“ (verze 1. 7. 2024 s vyznačením navrhovaných změn)
     url: https://eru.gov.cz/sites/default/files/obsah/prilohy/priloha2-podminkypripojenikdistribucnisoustave01072024svyznacenimnavrhovanychzmen.pdf
     paragraf: "odst. 1.1, 1.2, 2.1–2.8"
+  - nazev: ERÚ – Řád PPD, výchozí znění, k němuž se vztahuje návrh změn z roku 2024 (sken, odkazy na vyhl. 62/2011 Sb., příloha č. 2 bez vyznačených změn)
+    url: https://eru.gov.cz/sites/default/files/obsah/prilohy/navrh-radu-pds-ppd.pdf
+    paragraf: "čl. 12.1, příloha č. 2 odst. 1.1, 2.4, 2.5, 2.7 (soubor na webu ERÚ ze 17. 9. 2024)"
   - nazev: Nařízení vlády č. 191/2022 Sb., o vyhrazených technických plynových zařízeních – skupina, třída, zkoušky, provoz, výchozí revize
     url: https://e-sbirka.gov.cz/sb/2022/191
     paragraf: "§ 5 odst. 1 písm. f), g), § 6 odst. 1 písm. g), i) a odst. 2, § 10 odst. 2, § 14 odst. 1 a 3 písm. b), d), § 18 odst. 1, 2 a 6, § 19 odst. 2"
@@ -167,10 +170,13 @@ stav: rozpracovano
 
 ## Otevřené otázky
 - Řády distributorů a postupy ověřeny 19. 12. 2026 v prohlížeči (GasNet, Gas Distribution, PPD). Přílohu č. 2 Řádu PPD
-  se 19. 12. 2026 podařilo přečíst jen ve verzi s vyznačenými navrhovanými změnami na webu ERÚ (v textu nejde rozlišit
-  škrtnuté a nové pasáže, např. odst. 2.7 obsahuje vedle sebe 30denní lhůtu pro vrácení smlouvy podle zrušené vyhl. 62/2011
-  a 60denní závaznost návrhu podle § 7 odst. 4 vyhl. 488/2021). Neověřeno: konečné schválené znění na ppdistribuce.cz
-  (web z cloudu nedostupný) a technické požadavky na umístění HUP a skříně
+  se podařilo přečíst jen ve verzi s vyznačenými navrhovanými změnami na webu ERÚ. Porovnáním s výchozím zněním, které ERÚ
+  zveřejnilo spolu s návrhem (navrh-radu-pds-ppd.pdf, 20. 12. 2026), je zřejmé, co je škrtnuté a co nové: výchozí znění
+  odkazuje jen na zrušenou vyhl. 62/2011 Sb. (odst. 1.1, 2.4, 2.5) a v odst. 2.7 ukládá vrátit podepsanou smlouvu do 30 dnů
+  od odeslání; návrh tyto odkazy nahrazuje vyhl. 488/2021 Sb. a 30denní lhůtu nahrazuje 60denní závazností návrhu smlouvy
+  podle § 7 odst. 4 vyhl. 488/2021. Pro stavebníka rozhoduje v každém případě vyhláška (60 dnů), ne starší text Řádu.
+  Neověřeno: zda a s jakou účinností ERÚ návrh schválil a jaké je konečné znění na ppdistribuce.cz (web z cloudu 20. 12. 2026
+  stále nedostupný, HTTP 503) a technické požadavky na umístění HUP a skříně
   (řeší technické podmínky ve smlouvě o připojení a TPG normy, které jsou placené).
 - Jak GasNet od 1. 1. 2027 sjednotí portál a postupy na území bývalé Gas Distribution, zatím web neuvádí podrobně
   (jen že požadavky se od 1. 1. 2027 vyřizují přes portály a kontakty GasNet).
@@ -181,5 +187,6 @@ stav: rozpracovano
   v prohlížeči 19. 12. 2026 (https://www.psp.cz/sqw/tisky.sqw?idsb=657). Od kdy a zda bude
   plynový kotel v novém RD v ČR fakticky vyloučen, není do schválení novely jisté.
 - Ověřeno 19. 12. 2026 přes e-Sbírku: zákon č. 458/2000 Sb., vyhláška č. 488/2021 Sb., NV č. 191/2022 Sb. a zákon č. 250/2021 Sb.
-  nemají vyhlášené zrušení a citovaná ustanovení energetického zákona se k 1. 1. 2027 ani k 1. 1. 2028 nemění. Krok zůstává
-  rozpracovaný kvůli nejisté transpozici EPBD.
+  nemají vyhlášené zrušení a citovaná ustanovení energetického zákona se k 1. 1. 2027 ani k 1. 1. 2028 nemění. Sbírka zákonů
+  k 20. 12. 2026 (1:05 UTC) stále končí číslem 283/2026, žádný nový předpis k EPBD nevyšel. Krok zůstává
+  rozpracovaný kvůli nejisté transpozici EPBD a neověřenému konečnému znění Řádu PPD.
