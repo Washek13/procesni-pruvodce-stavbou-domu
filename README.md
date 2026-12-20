@@ -90,6 +90,7 @@ skripty/dalsi_krok.py      výběr dalšího kroku k doplnění a zámky proti s
 skripty/stahni_predpis.py  stažení aktuálního i budoucího znění předpisu z e-Sbírky
 skripty/pushni.sh          push do main při souběžné práci (přegeneruje diagram a web)
 .vcelky/zamky/             zámky kroků, na kterých právě pracuje automatický běh
+skripty/fronta.py          fronta práce pro automatické běhy (prace/fronta.yaml)
 requirements.txt           závislosti skriptů (PyYAML)
 ```
 
@@ -333,12 +334,21 @@ U soukromého repozitáře vyžaduje GitHub Pages placený tarif; veřejná str�
 
 ## Průběžné doplňování
 
-Naplánované automatické běhy doplňují a ověřují průvodce krok po kroku podle skillu
-[`.claude/skills/doplnit-krok`](.claude/skills/doplnit-krok/SKILL.md).
+Naplánované automatické běhy („včeličky“) průvodce doplňují, ověřují a udržují:
+
+- **Plánovačka** jednou týdně (neděle večer) projde repozitář – kontroly, rozpracované kroky,
+  otevřené otázky, zastaralá data, skripty – a připraví úkoly do fronty `prace/fronta.yaml`
+  (skill [`.claude/skills/planovat-praci`](.claude/skills/planovat-praci/SKILL.md)).
+- **Pracovní včeličky** jednou denně po půlnoci berou úkoly z fronty podle priority; když je fronta
+  prázdná, doplňují kroky podle skillu [`.claude/skills/doplnit-krok`](.claude/skills/doplnit-krok/SKILL.md).
 
 ```bash
+python skripty/fronta.py                # čekající úkoly ve frontě
+python skripty/fronta.py --vse          # včetně hotových a návrhů čekajících na schválení
 python skripty/dalsi_krok.py            # kandidáti podle priority
 python skripty/dalsi_krok.py --zamky    # kdo na čem právě pracuje
 ```
+
+Úkol označený `schvaleni: potreba` je jen návrh; včeličky ho vezmou, až se pole smaže.
 
 Průvodce vznikal od konce: nejdřív kolaudace, pak postupně zpět až k nákupu pozemku.

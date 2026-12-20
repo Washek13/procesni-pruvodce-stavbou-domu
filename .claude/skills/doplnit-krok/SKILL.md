@@ -1,16 +1,32 @@
 ---
 name: doplnit-krok
-description: Postup jednoho běhu „včeličky“ – vybrat další krok průvodce, zamknout ho, doplnit s odkazy, zkontrolovat a pushnout do main.
+description: Postup jednoho běhu „včeličky“ – vzít úkol z fronty práce (nebo vybrat další krok průvodce), zamknout ho, udělat s odkazy, zkontrolovat a pushnout do main.
 ---
 
 # Doplnění jednoho kroku průvodce
 
 Použij při automatickém i ručním doplňování kroků v `kroky/`. Formát kroku je popsán v `README.md`.
 
-## 1. Příprava
+## 0. Fronta práce (má přednost)
+Úkoly připravuje týdenní plánovačka (skill `planovat-praci`) do `prace/fronta.yaml`.
 ```bash
 git checkout main && git pull --rebase origin main
 pip install -q -r requirements.txt
+BEH="vcelka-$(date -u +%Y%m%dT%H%M)"
+python skripty/fronta.py --dalsi
+python skripty/fronta.py --vzit <uid> --beh "$BEH"
+git add prace/fronta.yaml && git commit -m "Fronta: převzít <uid> ($BEH)" && git push origin main
+```
+- Úkol dělej podle jeho `popis`. Týká-li se kroků (`kroky`), zamkni je jako v bodě 2 a pracuj podle bodů 3–4.
+- Úkol typu `sprava` (skripty, web, testy) zkontroluj celým `skripty/kontrola.sh --bez-odkazu`.
+- Na konci `python skripty/fronta.py --hotovo <uid> --beh "$BEH" --poznamka "co se udělalo, co zbývá"`
+  a commitni `prace/fronta.yaml` spolu s prací. Když úkol nejde dokončit (blokovaný web, nevydaný předpis),
+  `--vratit <uid> --poznamka "proč"`, nebo ho označ hotovo s tím, co zbývá, podle toho, co dává smysl.
+- Úkol se `schvaleni: potreba` nikdy neber (skript ho ani nenabídne).
+- Po dokončení vezmi další úkol z fronty. Když je fronta prázdná, pokračuj bodem 1.
+
+## 1. Výběr kroku (když je fronta prázdná)
+```bash
 python skripty/generuj_diagram.py --kontrola
 python skripty/dalsi_krok.py --pocet 5
 ```
@@ -19,7 +35,7 @@ Před volbou nového kroku projdi `git log --since=12.hours --oneline`: když ji
 
 ## 2. Zámek (ochrana proti souběhu)
 ```bash
-BEH="vcelka-$(date -u +%Y%m%dT%H%M)"
+BEH="${BEH:-vcelka-$(date -u +%Y%m%dT%H%M)}"
 python skripty/dalsi_krok.py --zamknout <id> --beh "$BEH"
 git add .vcelky && git commit -m "Zámek: <id> ($BEH)" && git push origin main
 ```
@@ -43,7 +59,7 @@ python skripty/generuj_diagram.py
 python skripty/generuj_web.py
 python skripty/casova_osa.py
 python skripty/generuj_seznamy.py
-git add -A kroky DIAGRAM.md docs .vcelky
+git add -A kroky DIAGRAM.md docs .vcelky prace
 git commit -m "Doplnit krok <id>: <co se změnilo>"
 git pull --rebase origin main && git push origin main
 ```

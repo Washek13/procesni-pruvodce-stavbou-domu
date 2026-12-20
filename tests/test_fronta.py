@@ -1,0 +1,48 @@
+"""Testy fronty práce pro včeličky (skripty/fronta.py)."""
+from datetime import datetime, timedelta, timezone
+
+import fronta as fr
+
+NYNI = datetime(2026, 12, 20, 12, 0, tzinfo=timezone.utc)
+
+
+def ukol(uid, priorita=50, stav="ceka", **navic):
+    u = {"id": uid, "typ": "oprava", "nazev": uid, "popis": "", "priorita": priorita,
+         "stav": stav, "zalozeno": "2026-12-20T10:00Z"}
+    u.update(navic)
+    return u
+
+
+def test_poradi_podle_priority_a_schvaleni():
+    data = {"ukoly": [ukol("a", 10), ukol("b", 90, schvaleni="potreba"), ukol("c", 60),
+                      ukol("d", 99, stav="hotovo")]}
+    assert [u["id"] for u in fr.k_dispozici(data, 6, NYNI)] == ["c", "a"]
+
+
+def test_propadle_prevzeti():
+    cerstve = ukol("a", stav="probiha", beh="x", prevzato=fr.iso(NYNI - timedelta(hours=1)))
+    stare = ukol("b", stav="probiha", beh="x", prevzato=fr.iso(NYNI - timedelta(hours=7)))
+    assert [u["id"] for u in fr.k_dispozici({"ukoly": [cerstve, stare]}, 6, NYNI)] == ["b"]
+
+
+def test_kontrola():
+    assert fr.zkontroluj({"ukoly": [ukol("a")]}) == []
+    chyby = fr.zkontroluj({"ukoly": [ukol("a", typ="x"), ukol("a", stav="probiha"), {"id": "z"}]})
+    assert any("neznámý typ" in c for c in chyby)
+    assert any("duplicitní id" in c for c in chyby)
+    assert any("probiha bez pole beh" in c for c in chyby)
+    assert any("chybí pole 'typ'" in c for c in chyby)
+
+
+def test_cyklus_pridat_vzit_hotovo(tmp_path):
+    s = tmp_path / "fronta.yaml"
+    assert fr.main(["--soubor", str(s), "--pridat", "--typ", "overeni", "--nazev", "N",
+                    "--popis", "P", "--kroky", "a, b"]) == 0
+    uid = fr.nacti(s)["ukoly"][0]["id"]
+    assert fr.nacti(s)["ukoly"][0]["kroky"] == ["a", "b"]
+    assert fr.main(["--soubor", str(s), "--vzit", uid, "--beh", "t"]) == 0
+    assert fr.main(["--soubor", str(s), "--vzit", uid, "--beh", "t2"]) == 1
+    assert fr.main(["--soubor", str(s), "--hotovo", uid, "--poznamka", "ok"]) == 0
+    u = fr.nacti(s)["ukoly"][0]
+    assert u["stav"] == "hotovo" and u["vysledek"] == "ok"
+    assert fr.main(["--soubor", str(s), "--kontrola"]) == 0
