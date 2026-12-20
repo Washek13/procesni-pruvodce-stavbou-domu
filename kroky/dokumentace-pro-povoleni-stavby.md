@@ -81,7 +81,7 @@ zdroje:
     paragraf: "body 53, 54"
   - nazev: MMR – školení stavebních úřadů k novele (podzim 2026), kapitoly Prováděcí předpisy a Dokumentace
     url: https://novystavebnizakon.gov.cz/media/y3keegzx/%C5%A1kolen%C3%AD-s%C3%BA_podzim-2026_15102026.pdf
-    paragraf: "snímky 6–7, 156–164"
+    paragraf: "snímky 6–7, 11, 28, 42, 46, 59, 156–164"
   - nazev: Plán legislativních prací vlády na rok 2027 (příloha č. 1 k usnesení vlády ze dne 14. 12. 2026 č. 813) – MMR, nařízení vlády o dokumentaci staveb a o požadavcích na výstavbu
     url: https://vlada.gov.cz/assets/ppov/lrv/dokumenty/Plan-legislativnich-praci-vlady-na-rok-2027_2.pdf
     paragraf: "MMR, nelegislativní a podzákonné úkoly č. 5 a 6 (s. 26–27); souhrn nařízení vlády (s. 68, 71)"
@@ -104,7 +104,7 @@ planovane_zmeny:
   - popis: "Plán legislativních prací vlády na rok 2027 (usnesení vlády z 14. 12. 2026 č. 813): MMR předloží vládě návrh nařízení vlády o dokumentaci staveb v září 2027 a návrh nařízení vlády o požadavcích na výstavbu v červenci 2027; u obou plánuje nabytí účinnosti v lednu 2028. Nařízení o dokumentaci má stanovit obsah jednotlivých částí dokumentace podle druhu a významu stavby a také obsah a vedení stavebního deníku a jednoduchého záznamu o stavbě. Nařízení o požadavcích na výstavbu má podle plánu upravit i technická zařízení staveb, návaznost na určené české technické normy, obsah štítku a pravidla dobíjecí infrastruktury u budov. Do té doby (nejdéle do 31. 12. 2027) platí příloha č. 1 vyhl. 131/2024 Sb. a vyhl. 146/2024 Sb. Termíny jsou plánované, ne závazné."
     ucinnost: "2028-01-01"
     zdroj: https://vlada.gov.cz/assets/ppov/lrv/dokumenty/Plan-legislativnich-praci-vlady-na-rok-2027_2.pdf
-  - popis: "Přechodná ustanovení novely č. 215/2026 Sb. (čl. II bod 42): dokumentaci zpracovanou podle dosavadních předpisů lze k žádosti o povolení záměru přikládat do 3 let od účinnosti novely, tedy přibližně do konce roku 2029. Úřad ji přezkoumá podle dosavadních předpisů, ale k povolení stačí splnit požadavky na výstavbu podle nového znění. V řízeních zahájených před 1. 1. 2027 stačí splnit dosavadní požadavky na výstavbu, je-li to pro stavebníka příznivější (bod 31)."
+  - popis: "Přechodná ustanovení novely č. 215/2026 Sb. (čl. II bod 42): dokumentaci zpracovanou podle dosavadních předpisů lze k žádosti o povolení záměru přikládat do 3 let od účinnosti novely, tedy do konce roku 2029 (MMR počítá lhůtu od 1. 1. 2027). Úřad ji přezkoumá podle dosavadních předpisů, ale k povolení stačí splnit požadavky na výstavbu podle nového znění. V řízeních zahájených před 1. 1. 2027 stačí splnit dosavadní požadavky na výstavbu, je-li to pro stavebníka příznivější (bod 31)."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: "Novela č. 215/2026 Sb. (čl. I bod 446, účinný od 1. 12. 2026 podle čl. LXXXV písm. a), zákon vyhlášen 18. 11. 2026): stavební úřad posuzuje záměr ke dni podání žádosti, i v odvolacím a opakovaném řízení; na žádost stavebníka ke dni rozhodnutí (§ 193 odst. 6). Použije se i na žádosti podané dříve (čl. II bod 47). Domněnka, že sítě neuvedené v digitální technické mapě neexistují (§ 193 odst. 4 věta druhá), se podle čl. II bodu 47 použije až v řízeních zahájených po uplynutí 3 let od účinnosti zákona."
@@ -240,7 +240,17 @@ pro výběr zhotovitele, rozpočet a dotaci (viz provadeci-dokumentace).
   Podporuje to i čl. II bod 56: když má zákon na mysli dřívější den, říká výslovně „již od prvního dne měsíce
   následujícího po dni vyhlášení tohoto zákona“ (ověřeno v textu 19. 12. 2026, vcelka-20261219T2205). Stejný
   výklad platí pro 3letou lhůtu u domněnky o sítích v DTM (čl. II bod 47), tedy řízení zahájená po 1. 1. 2030.
-  Výklad MMR nebo soudů k tomu jsme nenašli, proto jde stále o **otevřenou otázku**.
-- **Sbírka k 19. 12. 2026 22:05 UTC:** stále končí č. 283/2026 (č. 284–290 nenalezena), nařízení vlády podle
+  **Výklad MMR (doplněno 20. 12. 2026, vcelka-20261220T0405):** školení stavebních úřadů z podzimu 2026
+  u přechodných ustanovení čl. II čte „den nabytí účinnosti tohoto zákona“ jako 1. 1. 2027 – u bodu 11
+  výslovně „dnem nabytí účinnosti tohoto zákona (1. 1. 2027)“ (snímek 28) a u bodu 33 „URU postupuje ihned
+  od 1. 1. 2027 … ve znění účinném ode dne nabytí účinnosti tohoto zákona“ (snímek 46). Předsazenou
+  účinnost čl. II k 1. 12. 2026 přitom MMR uvádí zvlášť (snímek 11). K bodu 42 MMR dodává, že jde o obdobu
+  § 329 odst. 1 z roku 2024 a že body 31 a 42 jsou opačné principy, takže „možné jsou všechny kombinace“
+  (starší dokumentace + nové požadavky; snímek 42); u bodu 47 nic o počátku lhůty neuvádí (snímek 59).
+  3letá lhůta tedy podle MMR běží od 1. 1. 2027 (dokumentaci podle dosavadních předpisů lze přiložit
+  do 1. 1. 2030, domněnka o sítích v DTM pro řízení zahájená po tomto dni). Jde o metodiku, ne závazný
+  výklad; rozhodnutí soudu jsme nenašli. **Otevřená otázka** zůstává jen přesný poslední den lhůty
+  (31. 12. 2029, nebo 1. 1. 2030); prakticky je bezpečné podat žádost se starší dokumentací do konce roku 2029.
+- **Sbírka k 20. 12. 2026 3:05 UTC:** stále končí č. 283/2026 (č. 284–286 a 290 nenalezena), nařízení vlády podle
   § 333 odst. 1 nevyšlo. Vyhl. 131/2024 Sb. má v metadatech e-Sbírky datum zrušení 1. 1. 2027 (rušící předpis
   215/2026 Sb.).
