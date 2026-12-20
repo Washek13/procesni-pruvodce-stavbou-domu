@@ -86,6 +86,9 @@ zdroje:
   - nazev: "Alza / Insight Energy – nabídka FVE (orientační cena za kWp vč. DPH)"
     url: https://cdn.alza.cz/Foto/or/lp/solarni-elektrarny/pdf/Insight-Energy-Standard.pdf
     paragraf: ""
+  - nazev: "SFŽP – Závazné pokyny NZÚ Rodinné domy (zvýhodněný úvěr, 1. aktualizace platná od 24. 6. 2026): oblast C (zdroje energie včetně C.3 FVE) jen pro stávající domy kolaudované před 1. 1. 2023"
+    url: https://novazelenausporam.cz/files/documents/storage/2026/06/25/1782380387_NZU26_RD_uver_1.aktualizace_2026-06-24.pdf
+    paragraf: "čl. 3.2 písm. a)–c), kap. 3.2.3 (C.3: úvěr 25 000 Kč/kWp a 15 000 Kč/kWh Li baterie, max. 400 000 Kč, min. 3 kWp, 3fázově), kap. 11 (podporovaná nemovitost)"
 planovane_zmeny:
   - popis: "Od 1. 1. 2027 se stavby využívající OZE nesmí provádět svépomocí (§ 159 odst. 2 písm. a) a b) SZ ve znění zákona 215/2026 Sb.) a stavebník musí zajistit stavebního podnikatele a stavbyvedoucího. Do 31. 12. 2026 je svépomocí vyloučena jen stavební úprava pro OZE (příl. 1 odst. 1 písm. f)); FVE jako drobná stavba podle bodu 26 svépomocí se stavebním dozorem jít ještě může."
     ucinnost: "2027-01-01"
@@ -212,7 +215,13 @@ stav: rozpracovano
     (§ 3 odst. 4 písm. e)); vyžaduje se, pokud je v odběrném místě druhá výrobna nebo pokud pobíráte provozní podporu podle zákona
     o podporovaných zdrojích (§ 3 odst. 3 písm. b), e)). Pozor: druhá výrobna / druhé úložiště později v odběrném místě
     se řídí § 28 odst. 5 věta první.
-13. Dokumentace skutečného provedení s FVE, zápis do PENB (FVE jako obnovitelný zdroj), revizní zprávy ke kolaudaci
+13. **Dotace na FVE u novostavby nejsou.** Nová zelená úsporám (RD, zvýhodněný úvěr, pokyny v 1. aktualizaci od 24. 6. 2026,
+    na novazelenausporam.cz k 20. 12. 2026 stále poslední) podporuje FVE (podoblast C.3) jen ve stávajících podporovaných
+    nemovitostech prokazatelně dokončených (kolaudovaných) **před 1. 1. 2023** (čl. 3.2 písm. a)); podpora jde jen na nový systém,
+    ne na pozdější rozšíření nebo dokoupení baterie (kap. 3.2.3.2 písm. b)). Na dům postavený teď tedy nárok není ani po kolaudaci.
+    NZÚ Light podporuje jen domy kolaudované před 1. 7. 2013 (viz dotace-nzu). FVE proto plaťte z vlastních zdrojů nebo
+    hypotéky (financovani-stavby).
+14. Dokumentace skutečného provedení s FVE, zápis do PENB (FVE jako obnovitelný zdroj), revizní zprávy ke kolaudaci
     (kroky dokumentace-skutecneho-provedeni, penb, revize-a-zkousky).
 
 ## Varianty
@@ -243,8 +252,10 @@ stav: rozpracovano
   RD je výstavba v 21 % (§ 49 odst. 4 – 12 % – se týká až prací na dokončené stavbě pro bydlení). Otevřená otázka: zda FVE
   dodaná jiným dodavatelem než zhotovitelem domu je „stavební nebo montážní práce spojená s výstavbou“ (záleží na smlouvě a
   zařazení prací; závazné posouzení sazby u GFŘ podle § 47a–47b).
-- Ceny 2026 baterií a revizí – bez ověřeného zdroje. Dotace na FVE u novostavby: Nová zelená úsporám RD26+ novostavby nepodporuje
-  (viz dotace-nzu), ověřit případné jiné programy (Modernizační fond / Light).
+- Ceny 2026 baterií a revizí – bez ověřeného zdroje.
+- **Vyřešeno (20. 12. 2026):** dotace na FVE u novostavby: NZÚ RD (úvěr) podporuje oblast C jen u domů kolaudovaných před 1. 1. 2023
+  (čl. 3.2 písm. a) pokynů, 1. aktualizace), NZÚ Light jen před 1. 7. 2013; oba programy jsou z Modernizačního fondu (HOUSEnerg),
+  jiný státní program pro FVE fyzických osob nenalezen. Případné krajské nebo obecní programy ověřit lokálně.
 - Novela EZ č. 87/2025 Sb. (účinná od 1. 8. 2025) už je promítnuta v citovaném konsolidovaném znění EZ (§ 3, § 28 ověřeny k 19. 12. 2026);
   nejde o plánovanou změnu. Další změny EZ od 1. 1. 2027 v zákoně 215/2026 Sb. se malých výroben týkají jen v § 23 odst. 3 písm. r) a § 98a
   (všechny body 1–59 čl. XLIII přečteny 19. 12. 2026, vše účinné od 1. 1. 2027 podle čl. LXXXV: kapacitní mechanismus, ERÚ, vývodová
