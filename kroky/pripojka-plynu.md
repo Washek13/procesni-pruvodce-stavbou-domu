@@ -52,6 +52,15 @@ zdroje:
   - nazev: ERÚ – Řád PPD, výchozí znění, k němuž se vztahuje návrh změn z roku 2024 (sken, odkazy na vyhl. 62/2011 Sb., příloha č. 2 bez vyznačených změn)
     url: https://eru.gov.cz/sites/default/files/obsah/prilohy/navrh-radu-pds-ppd.pdf
     paragraf: "čl. 12.1, příloha č. 2 odst. 1.1, 2.4, 2.5, 2.7 (soubor na webu ERÚ ze 17. 9. 2024)"
+  - nazev: ERÚ – Návrh změn Řádu PDS Pražská plynárenská Distribuce, a.s. (VKP 2024, připomínky do 6. 8. 2024; mění Řád, přílohy č. 1, 2 a 6)
+    url: https://eru.gov.cz/navrh-zmen-radu-pds-spolecnosti-prazska-plynarenska-distribuce
+    paragraf: "celá stránka (23. 7. 2024, aktualizováno 12. 8. 2024; načteno 20. 12. 2026)"
+  - nazev: ERÚ – Návrh změn Řádu PDS Pražská plynárenská Distribuce, a.s. (VKP 2026, jen příloha č. 3 Kvalitativní parametry plynu, připomínky do 29. 4. 2026)
+    url: https://eru.gov.cz/navrh-zmen-radu-provozovatele-distribucni-soustavy-prazska-plynarenska-distribuce
+    paragraf: "celá stránka (15. 4. 2026, aktualizováno 30. 4. 2026; načteno 20. 12. 2026)"
+  - nazev: ERÚ – Oddělení sítí a organizace trhu v plynárenství, přehled veřejných konzultací (řády PDS plynu)
+    url: https://eru.gov.cz/utvary/oddeleni-siti-organizace-trhu-v-plynarenstvi
+    paragraf: "seznam konzultací, nejnovější 9. 12. 2026 (načteno 20. 12. 2026)"
   - nazev: Nařízení vlády č. 191/2022 Sb., o vyhrazených technických plynových zařízeních – skupina, třída, zkoušky, provoz, výchozí revize
     url: https://e-sbirka.gov.cz/sb/2022/191
     paragraf: "§ 5 odst. 1 písm. f), g), § 6 odst. 1 písm. g), i) a odst. 2, § 10 odst. 2, § 14 odst. 1 a 3 písm. b), d), § 18 odst. 1, 2 a 6, § 19 odst. 2"
@@ -176,10 +185,16 @@ stav: rozpracovano
   od odeslání; návrh tyto odkazy nahrazuje vyhl. 488/2021 Sb. a 30denní lhůtu nahrazuje 60denní závazností návrhu smlouvy
   podle § 7 odst. 4 vyhl. 488/2021. Pro stavebníka rozhoduje v každém případě vyhláška (60 dnů), ne starší text Řádu.
   Neověřeno: zda a s jakou účinností ERÚ návrh schválil a jaké je konečné znění na ppdistribuce.cz (web z cloudu 20. 12. 2026
-  stále nedostupný, HTTP 503) a technické požadavky na umístění HUP a skříně
-  (řeší technické podmínky ve smlouvě o připojení a TPG normy, které jsou placené).
+  stále nedostupný, HTTP 503; 20. 12. 2026 8:05 UTC curl bez odpovědi, WebFetch 503, Wayback z cloudu blokován) a technické
+  požadavky na umístění HUP a skříně (řeší technické podmínky ve smlouvě o připojení a TPG normy, které jsou placené).
+  Nepřímé vodítko (20. 12. 2026): ERÚ k návrhu z roku 2024 vypořádání připomínek nezveřejnilo, ale další konzultace ke Řádu PPD
+  (15. 4. 2026) se týkala už jen přílohy č. 3 o kvalitě plynu; přílohu č. 2 tedy PPD v roce 2026 znovu neměnila. Rozhodnutí
+  ERÚ o schválení změn z roku 2024 na webu ERÚ dohledáno nebylo.
 - Jak GasNet od 1. 1. 2027 sjednotí portál a postupy na území bývalé Gas Distribution, zatím web neuvádí podrobně
-  (jen že požadavky se od 1. 1. 2027 vyřizují přes portály a kontakty GasNet).
+  (jen že požadavky se od 1. 1. 2027 vyřizují přes portály a kontakty GasNet). Podle přehledu konzultací ERÚ (stav k 20. 12. 2026,
+  nejnovější položka 9. 12. 2026) proběhly v roce 2026 jen samostatné konzultace změn Řádu GasNet a Řádu Gas Distribution
+  (obě 3. 2. 2026); konzultace ke společnému Řádu GasNet po fúzi tam není. Který Řád bude od 1. 1. 2027 platit na území bývalé
+  Gas Distribution, není ověřeno (gasnet.cz z cloudu vrací 403).
 - Česká transpozice EPBD IV: MPO podle tisku poslalo návrh novely zákona č. 406/2000 Sb. do meziresortního připomínkového řízení
   (termín ani obsah standardu budovy s nulovými emisemi nejsou ověřené v primárním zdroji, eKLEP není veřejně dostupný). Ve Sněmovně
   k 19. 12. 2026 žádný tisk transponující EPBD IV není; přehled tisků měnících zákon č. 406/2000 Sb. obsahuje jen tisk 64
@@ -188,5 +203,5 @@ stav: rozpracovano
   plynový kotel v novém RD v ČR fakticky vyloučen, není do schválení novely jisté.
 - Ověřeno 19. 12. 2026 přes e-Sbírku: zákon č. 458/2000 Sb., vyhláška č. 488/2021 Sb., NV č. 191/2022 Sb. a zákon č. 250/2021 Sb.
   nemají vyhlášené zrušení a citovaná ustanovení energetického zákona se k 1. 1. 2027 ani k 1. 1. 2028 nemění. Sbírka zákonů
-  k 20. 12. 2026 (1:05 UTC) stále končí číslem 283/2026, žádný nový předpis k EPBD nevyšel. Krok zůstává
+  k 20. 12. 2026 (8:05 UTC) stále končí číslem 283/2026 (284/2026 = DOKUMENT_NENALEZEN), žádný nový předpis k EPBD nevyšel. Krok zůstává
   rozpracovaný kvůli nejisté transpozici EPBD a neověřenému konečnému znění Řádu PPD.
