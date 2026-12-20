@@ -34,8 +34,10 @@ ukoly:
   - povoleni-nakladani-s-vodami
   - voda-a-odpadni-vody
   priorita: 60
-  stav: ceka
+  stav: probiha
   zalozeno: 2026-12-20T19:47Z
+  beh: vcelka-20261220T2305
+  prevzato: 2026-12-20T23:08Z
 - id: u20261220-03
   typ: hlidani
   nazev: Nařízení vlády podle § 333/1 SZ (dokumentace, požadavky na výstavbu)
