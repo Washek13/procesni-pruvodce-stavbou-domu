@@ -62,6 +62,12 @@ zdroje:
   - nazev: Poslanecká sněmovna – navržené změny zákona č. 406/2000 Sb. (stav 19. 12. 2026)
     url: https://www.psp.cz/sqw/tisky.sqw?idsb=657
     paragraf: "tisky 64 a 113 (účetnictví, ekodesign); vládní návrh k EPBD není"
+  - nazev: Vláda ČR – výsledky jednání vlády 19. 11., 23. 11., 30. 11. a 14. 12. 2026 (novela zákona č. 406/2000 Sb. na programu není)
+    url: https://vlada.gov.cz/cz/media-centrum/aktualne/vysledky-jednani-vlady-14--prosince-2026-230613/
+    paragraf: "stejně tak x-230210, x-230261, x-230359 (vlada.gov.cz/cz/media-centrum/aktualne/x-<id>/)"
+  - nazev: Legislativní rada vlády – program 341. zasedání 10. 12. 2026 s výsledky a program 342. zasedání 7. 1. 2027 (novela zákona č. 406/2000 Sb. na programu není)
+    url: https://vlada.gov.cz/cz/media-centrum/aktualne/x-230562/
+    paragraf: "341. zasedání: x-230420"
   - nazev: Evropská komise – výzvy všem členským státům k transpozici EPBD (15. 7. 2026)
     url: https://transition-pathways.europa.eu/construction/news/commission-urges-eu-countries-implement-reinforced-building-energy-rules
     paragraf: ""
@@ -170,4 +176,9 @@ stav: rozpracovano
   znovu uloženými kvůli nedodržené implementační lhůtě EPBD není. Úkol tak formálně zůstává z plánu na zbývající část
   roku 2026 (MPO, položka 5) bez nového termínu. Otevřená otázka: zda a kdy vláda návrh schválí a jaké datum účinnosti
   v něm bude; z dostupných dokumentů vlády nelze odhadnout ani rok.
+- Kontrola 20. 12. 2026 2:05 UTC: Sbírka stále končí č. 283/2026 Sb. (č. 284–286 a 290 nenalezena), psp.cz beze změny
+  (jen tisky 64 a 113). Vláda novelu zákona č. 406/2000 Sb. neprojednala na jednáních 19. 11., 23. 11., 30. 11. ani
+  14. 12. 2026 (výsledky jednání na vlada.gov.cz; výsledky z jednání 7. 12. 2026 se dohledat nepodařilo). Návrh není ani
+  na programu Legislativní rady vlády 10. 12. 2026 a 7. 1. 2027. Protože LRV projednává vládní návrhy zákonů před vládou,
+  vládní schválení před polovinou ledna 2027 je nepravděpodobné (odvozeno z programů, ne z úředního sdělení).
 - Zda konkrétní stavební úřad bude projektový PENB k žádosti požadovat (zákonem výslovně nepožadován) – praktická otázka, ověřit u úřadu.
