@@ -86,7 +86,10 @@ zdroje:
     paragraf: ""
   - nazev: "Zákon č. 258/2000 Sb., o ochraně veřejného zdraví – povinnosti provozovatele zdroje hluku, chráněný venkovní prostor staveb"
     url: https://e-sbirka.gov.cz/sb/2000/258
-    paragraf: "§ 30 odst. 1 a 3"
+    paragraf: "§ 30 odst. 1 a 3; § 77 odst. 4 a 5 (posouzení záměru RD a zdroje hluku KHS, znění do 31. 12. 2026)"
+  - nazev: "SFŽP – Závazné pokyny NZÚ Rodinné domy (zvýhodněný úvěr, 1. aktualizace od 24. 6. 2026): oblast C jen pro domy kolaudované před 1. 1. 2023, C.1 jen výměna zdroje"
+    url: https://novazelenausporam.cz/files/documents/storage/2026/06/25/1782380387_NZU26_RD_uver_1.aktualizace_2026-06-24.pdf
+    paragraf: "čl. 3.2 písm. a), čl. 3.2.1 písm. a), kap. 3.2.1.1 (TCV+ 350 000 Kč, TCK+ 400 000 Kč)"
   - nazev: "Nařízení vlády č. 272/2011 Sb., o ochraně zdraví před nepříznivými účinky hluku a vibrací – hygienické limity hluku ve venkovním prostoru"
     url: https://e-sbirka.gov.cz/sb/2011/272
     paragraf: "§ 12 odst. 1 a 3; příloha č. 3 část A"
@@ -106,13 +109,16 @@ zdroje:
     url: https://www.bosch-homecomfort.com/cz/cs/rodinne-domy-a-byty/rady-a-informace/rady-a-tipy-tepelna-cerpadla/tepelne-cerpadlo-cena/
     paragraf: ""
 planovane_zmeny:
+  - popis: "Zákon o ochraně veřejného zdraví od 1. 1. 2027 (215/2026 Sb. čl. XL body 4–7): orgán ochrany veřejného zdraví není dotčeným orgánem v řízeních podle stavebního zákona a ruší se povinnost nechat záměr RD a stavby zdroje hluku posoudit KHS z hlediska hluku (dosavadní § 77 odst. 4). Do vzniku úřadů rozvoje území krajů (1. 1. 2028) ale KHS postupují podle dosavadního § 77 (čl. XLI bod 3). Limity hluku (§ 30 a NV 272/2011) se nemění."
+    ucinnost: "2027-01-01"
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: "Novela vodního zákona 215/2026 Sb. (čl. XLVII body 8, 9) od 1. 1. 2027 mění § 17 odst. 4 a 7 – je-li záměr povolován podle stavebního zákona, vydává se souhlas vodoprávního úřadu jako vyjádření, které je podkladem rozhodnutí podle SZ. Samotný § 17 odst. 1 písm. g) (vrty bez odběru vody) se nemění."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: "Od 1. 1. 2027 nelze drobné a jednoduché stavby využívající OZE provádět svépomocí (§ 159 odst. 2 písm. a), b) SZ ve znění 215/2026 Sb.). V platném znění do 31. 12. 2026 se výjimka z odst. 2 písm. a) týká jen bodů 11, 12, 25 a písm. f) přílohy č. 1, OZE (bod 26) mezi nimi není. Zda samostatnou stavbou OZE je i TČ jako součást technického zařízení RD, viz otevřené otázky."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2021/283
-  - popis: "Novela zákona 73/2012 Sb. k nařízení EU 2024/573 (sněmovní tisk 14): 3. čtení 14. 10. 2026, Senát vrátil 26. 11. 2026, Sněmovna zákon schválila 15. 12. 2026, prezidentovi doručen 17. 12. 2026. Prezident ho může vrátit do 15 dnů od postoupení (čl. 50 odst. 1 Ústavy), tj. do 1. 1. 2027. K 20. 12. 2026 (0:05 SEČ) není vyhlášena ve Sbírce (poslední vyhlášený předpis 283/2026 Sb. z 18. 12. 2026, čísla 284–290/2026 v e-Sbírce neexistují; e-Sbírka u zák. 73/2012 eviduje jako poslední novelu 218/2025 Sb.), číslo a účinnost nejsou známé; platný text e-Sbírky stále odkazuje na nařízení 517/2014. Nařízení 2024/573 přitom platí přímo už teď."
+  - popis: "Novela zákona 73/2012 Sb. k nařízení EU 2024/573 (sněmovní tisk 14): 3. čtení 14. 10. 2026, Senát vrátil 26. 11. 2026, Sněmovna zákon schválila 15. 12. 2026, prezidentovi doručen 17. 12. 2026. Prezident ho může vrátit do 15 dnů od postoupení (čl. 50 odst. 1 Ústavy), tj. do 1. 1. 2027. K 20. 12. 2026 (10:05 SEČ) není vyhlášena ve Sbírce (poslední vyhlášený předpis 283/2026 Sb. z 18. 12. 2026, čísla 284–290/2026 v e-Sbírce neexistují; e-Sbírka u zák. 73/2012 eviduje jako poslední novelu 218/2025 Sb.), číslo a účinnost nejsou známé; platný text e-Sbírky stále odkazuje na nařízení 517/2014. Nařízení 2024/573 přitom platí přímo už teď."
     zdroj: https://www.psp.cz/sqw/historie.sqw?o=10&t=14
   - popis: "Nařízení (EU) 2024/573, čl. 11 a příloha IV: od 1. 1. 2027 zákaz uvádění na trh samostatných (monoblokových) TČ do 12 kW s F-plyny o GWP ≥ 150 (bod 8 b), samostatných TČ 12–50 kW s GWP ≥ 150 (bod 8 d) a dělených (split) TČ vzduch–voda do 12 kW s GWP ≥ 150 (bod 9 b); výjimka, kde to vyžadují bezpečnostní požadavky v místě provozu. Od 1. 1. 2032 samostatná TČ do 12 kW bez F-plynů vůbec (bod 8 c), od 1. 1. 2035 dělené systémy do 12 kW (bod 9 d). Zákaz se týká uvádění na trh, ne provozu již instalovaných zařízení; díly pro opravu a servis jsou povoleny (čl. 11 odst. 1)."
     ucinnost: "2027-01-01"
@@ -236,7 +242,15 @@ stav: rozpracovano
    tj. do 2 m před fasádou sousedního (i vlastního) rodinného domu (§ 30 odst. 3). Limit pro stacionární zdroj je 50 dB přes den
    (LAeq,8h, nejhlučnějších 8 souvislých hodin) a 40 dB v noci (LAeq,1h, nejhlučnější hodina, korekce −10 dB); při tónové složce,
    kterou venkovní jednotky TČ často mají, o dalších 5 dB méně, tedy 45 / 35 dB (§ 12 odst. 1 a 3, příloha č. 3 část A NV 272/2011 Sb.).
-   Akustický výpočet obvykle zpracuje projektant podle hladiny akustického výkonu z technického listu. Domněnka o souladu stavební úpravy OZE s charakterem území (§ 144a odst. 3 SZ) se týká stavebních úprav.
+   Akustický výpočet obvykle zpracuje projektant podle hladiny akustického výkonu z technického listu.
+   **Posouzení hygienou (KHS):** do 31. 12. 2026 musí žadatel o povolení záměru rodinného domu (i stavby zdroje hluku) před podáním
+   žádosti zajistit, aby záměr z hlediska ochrany před hlukem posoudila krajská hygienická stanice; jinak to zajistí stavební úřad po
+   podání žádosti (§ 77 odst. 4 zák. 258/2000 Sb., znění k 20. 12. 2026). Od 1. 1. 2027 hygiena v řízeních podle stavebního zákona
+   není dotčeným orgánem a odstavec se ruší (215/2026 Sb. čl. XL body 4 a 7), krajské hygienické stanice ale do vzniku úřadů rozvoje
+   území krajů (1. 1. 2028) postupují podle dosavadního § 77 (čl. XLI bod 3). V roce 2027 tedy podle textu zákona posouzení hluku KHS
+   u RD dál běží, od 2028 hluk posuzuje stavební úřad sám. V území zatíženém nadlimitním hlukem předkládá stavebník měření nebo
+   hlukovou studii (§ 77 odst. 5, od 2027 odst. 3). Venkovní jednotka TČ je typický zdroj hluku, proto do dokumentace patří
+   akustické posouzení vůči sousedním domům. Viz krok zavazna-stanoviska-dotcenych-organu. Domněnka o souladu stavební úpravy OZE s charakterem území (§ 144a odst. 3 SZ) se týká stavebních úprav.
 6. Smlouva s instalační firmou: certifikát pro F-plyny, TČ s manuálem v češtině, protokol o uvedení do provozu, servis.
    **Chladivo:** od 1. 1. 2027 se nesmí uvádět na trh monoblokové TČ do 50 kW ani dělená TČ vzduch–voda do 12 kW s F-plyny o GWP ≥ 150
    (nařízení 2024/573, příl. IV body 8 b), d) a 9 b)). Při objednávce po 1. 1. 2027 proto počítat s přírodním chladivem (např. propan R290)
@@ -261,7 +275,11 @@ stav: rozpracovano
 ## Vazba na dotaci a PENB
 - **NZÚ:** podle závazných pokynů NZÚ RD (od 28. 5. 2026) se výstavba nových budov nepodporuje (výjimka jen pro nový dům na místě
   odstraněné stavby) – u novostavby na zelené louce na TČ dotace nárok není (viz dotace-nzu). Ověřit aktuální výzvy (např. Light), ale podmínky obvykle
-  zahrnují existující budovu.
+  zahrnují existující budovu. **Ověřeno 20. 12. 2026:** NZÚ RD (zvýhodněný úvěr, 1. aktualizace pokynů od 24. 6. 2026, na
+  novazelenausporam.cz stále poslední) podporuje zdroje energie (oblast C, TČ v podoblasti C.1: vzduch–voda až 350 000 Kč, země–voda /
+  voda–voda až 400 000 Kč) jen ve stávajících nemovitostech kolaudovaných **před 1. 1. 2023** (čl. 3.2 písm. a)) a podoblast C.1 jen
+  jako **výměnu** stávajícího hlavního zdroje tepla (čl. 3.2.1 písm. a)). Novostavba tedy nárok nemá ani po kolaudaci; NZÚ Light
+  jen domy kolaudované před 1. 7. 2013.
 - **PENB:** TČ jako zdroj tepla a TV vstupuje do výpočtu primární neobnovitelné energie a splnění požadavků na budovu s téměř nulovou
   spotřebou energie (vyhl. 264/2020 Sb.); PENB se zpracovává podle skutečného provedení (krok penb) – dodat parametry TČ (COP/SCOP, výkon, tepl. spád).
 
@@ -282,6 +300,10 @@ stav: rozpracovano
   (červen 2023) je znám jen z citace v příručce MŽP (vrty nejsou stavbou podle SZ 183/2006); jeho text ani aktualizace pro SZ
   283/2021 a novelu 215/2026 Sb. dohledány nebyly (stav 20. 12. 2026).
 - Číslo a účinnost novely zákona 73/2012 Sb. (sněmovní tisk 14, k podpisu prezidentovi 17. 12. 2026) a co přesně mění pro instalaci a
-  evidenci TČ – k 20. 12. 2026 0:05 SEČ stále nevyhlášena (Sbírka končí 283/2026 Sb., čísla 284–287/2026 v e-Sbírce neexistují; historie
-  tisku na psp.cz končí doručením prezidentovi 17. 12. 2026), lhůta prezidenta do 1. 1. 2027; po vyhlášení doplnit.
+  evidenci TČ – k 20. 12. 2026 10:05 SEČ stále nevyhlášena (Sbírka končí 283/2026 Sb., čísla 284–287 a 290/2026 v e-Sbírce neexistují; historie
+  tisku na psp.cz k 20. 12. 2026 dopoledne stále končí doručením prezidentovi 17. 12. 2026), lhůta prezidenta do 1. 1. 2027; po vyhlášení doplnit.
+- Jak KHS v praxi posuzuje hluk venkovní jednotky TČ u RD podle § 77 odst. 4 zák. 258/2000 (znění do 2026, pro KHS i v roce 2027):
+  zda vydává samostatné stanovisko, nebo jen posoudí akustickou část dokumentace. Krok zavazna-stanoviska-dotcenych-organu uvádí, že u RD je
+  stanovisko KHS potřeba jen výjimečně; text § 77 odst. 4 přitom posouzení záměru RD z hlediska hluku ukládá obecně – sladit.
+  Postup jednotlivých KHS ani metodika MZd k tomu nebyly dohledány (20. 12. 2026).
 - Cena vrtů za metr 2026 nedohledána. Bosch neuvádí, zda ceny jsou s DPH.
