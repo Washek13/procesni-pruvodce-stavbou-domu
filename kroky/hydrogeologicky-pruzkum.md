@@ -36,6 +36,18 @@ zdroje:
   - nazev: Zákon č. 254/2001 Sb. - souhlas vodoprávního úřadu ke geologickým pracím, jejichž cílem je následné využití průzkumného díla na stavbu k jímání podzemní vody (a stavbám v ochranných pásmech vodních zdrojů)
     url: https://e-sbirka.gov.cz/sb/2001/254
     paragraf: "§ 17 odst. 1 písm. e), i), odst. 4 a 7 (znění do 31. 12. 2026 i od 1. 1. 2027); § 17a odst. 2 písm. a), c), e)"
+  - nazev: Zákon č. 254/2001 Sb. - povolení ke geologickým pracím se zásahem do pozemku v záplavových územích a v ochranných pásmech vodních zdrojů
+    url: https://e-sbirka.gov.cz/sb/2001/254
+    paragraf: "§ 14 odst. 1 písm. c), § 14a (znění k 20. 12. 2026 i od 1. 1. 2027)"
+  - nazev: Zákon č. 62/1988 Sb., o geologických pracích - vymezení geologických prací; v pochybnostech rozhoduje ministerstvo
+    url: https://e-sbirka.gov.cz/sb/1988/62
+    paragraf: "§ 2 odst. 1 písm. c), d), odst. 6"
+  - nazev: MŽP a MZe - Dotazy vodoprávních úřadů (seminář pro VPÚ, Tábor 25.–27. 10. 2021), oddíl Podzemní vody
+    url: https://mze.gov.cz/public/portal/mze/-q359231---0lzPIRwx/dotazy-vodopravnich-uradu-mzp-mze
+    paragraf: "§ 17 odst. 1 písm. i) VZ: účastníci, územní plán, voda nezastižena, vyjádření KÚ, vztah k § 14 odst. 1 písm. c)"
+  - nazev: MŽP (B. Topinková, L. Petrová) - Povolovací procesy VPÚ z hlediska gesce OG a OOV MŽP, setkání VPÚ Plzeň 13.–15. 10. 2025
+    url: https://mze.gov.cz/public/portal/mze/-a84066---6IajrRM3/povolovaci-procesy-vodopravniho-uradu-z-hlediska-geologie-mgr.-topinkova-ph.d
+    paragraf: "Dotazy z pléna: geologické práce v záplavových územích (§ 14 VZ, ne § 17)"
   - nazev: Zákon č. 254/2001 Sb. - studny a čistírny odpadních vod jsou vodní díla; stanovisko správce povodí se pro studny individuálního zásobování a ČOV do 50 EO pro domácnosti nevyžaduje
     url: https://e-sbirka.gov.cz/sb/2001/254
     paragraf: "§ 55 odst. 1 písm. c), j); § 55a odst. 1"
@@ -156,6 +168,12 @@ bez vsaku. Dělá se podle variant (viz též kroky povoleni-nakladani-s-vodami 
    Do 31. 12. 2026 platí, že u záměru, k němuž se vydává jednotné environmentální stanovisko, se souhlas podle § 17 odst. 1 nevydává (§ 17 odst. 7); od 1. 1. 2027 se
    souhlas k záměru povolovanému podle stavebního zákona vydává jako vyjádření, které je podkladem pro rozhodnutí o záměru (§ 17 odst. 4 věta druhá), a pravidlo o JES z § 17 vypadá
    (zákon č. 148/2023 Sb. o JES přitom platí do 31. 12. 2027). Geologické práce samotné se stavebním zákonem nepovolují, takže u průzkumného vrtu zůstává samostatný souhlas;
+   leží-li pozemek v záplavovém území nebo v ochranném pásmu vodního zdroje, nevydává se souhlas, ale **povolení** ke geologickým pracím podle § 14 odst. 1 písm. c)
+   vodního zákona (souhlas podle § 17 je jen pro činnosti, k nimž není třeba povolení – odpověď MŽP vodoprávním úřadům, seminář Tábor 2021, a MŽP, setkání VPÚ Plzeň
+   2025; § 14 odst. 1 písm. c) je ve znění k 20. 12. 2026 i od 1. 1. 2027 shodný). Souhlas k průzkumnému vrtu automaticky neznamená, že bude povolena stavba studny
+   a odběr vody – ty se povolují až v navazujícím řízení; MŽP doporučuje úřadům, aby žadatele na to a na případný nesoulad s územním plánem upozornily
+   (MŽP a MZe, dotazy VPÚ 2021). Projekt geologických prací musí obsahovat i likvidaci vrtu pro případ, že voda nebude zastižena; prohloubení nad rámec
+   projektu vyžaduje dodatek projektu schválený vodoprávním úřadem (tamtéž);
    vsakovací zkouška se dělá v místě plánovaného vsaku (ve vrtu/sondě v hloubce budoucího objektu). Čerpací pokusy při hydrogeologickém průzkumu
    nebo průzkumu vydatnosti povolení k nakládání s vodami nevyžadují, pokud mají trvat **méně než 14 dnů** a odběr nepřekročí 1 l/s (§ 8 odst. 3 písm. a), stejně i od 1. 1. 2027);
    delší nebo vydatnější čerpací zkouška už povolení potřebuje.
@@ -185,6 +203,9 @@ bez vsaku. Dělá se podle variant (viz též kroky povoleni-nakladani-s-vodami 
   Hospodaření se srážkovými vodami je ve stavebním zákoně (§ 140 odst. 3 písm. c)) a vodním zákoně (§ 5 odst. 3).
 - Ustanovení § 20 odst. 5 vyhl. 501/2006 Sb. není ověřeno (vyhláška nahrazena novou úpravou) – neuvádí se.
 - Hranice vsaku (ČSN 75 9010) a ceny nejsou uvedeny; text normy je placený.
-- Otevřená otázka: zda „geologickými pracemi … jejichž cílem je následné využití průzkumného díla“ (§ 17 odst. 1 písm. i)) je i běžné vyvrtání studny bez předchozího průzkumu,
-  nebo jen průzkumný vrt, který se studnou stane dodatečně – zákon to nerozlišuje; ověřit u vodoprávního úřadu.
+- Otevřená otázka (zúžená 20. 12. 2026): zda „geologickými pracemi … jejichž cílem je následné využití průzkumného díla“ (§ 17 odst. 1 písm. i)) je i běžné vyvrtání
+  studny bez předchozího průzkumu, nebo jen průzkumný vrt, který se studnou stane dodatečně. Zákon to nerozlišuje; materiály MŽP pro vodoprávní úřady (2021, 2025) popisují
+  písm. i) jen jako průzkumný vrt s cílem budoucí studny, po němž následuje řízení o stavbě studny a nakládání s vodami, a k vrtání povolené studny se nevyjadřují.
+  Vyhledávání a průzkum zdrojů podzemních vod je geologickou prací (§ 2 odst. 1 písm. c) z. 62/1988 Sb.) a v pochybnostech rozhoduje, zda činnost je geologickou prací,
+  MŽP (§ 2 odst. 6). Prakticky: postup (průzkumný vrt se souhlasem, nebo rovnou povolení studny) dohodnout předem s vodoprávním úřadem a vrtnou firmou.
 - Ceny: veřejné ceníky hydrogeologických posudků nebyly nalezeny (20. 12. 2026 jen reference z tržiště řemeslníků, 3 000 a 10 000 Kč bez popisu rozsahu); rozpětí v nákladech zůstává odhadem.
