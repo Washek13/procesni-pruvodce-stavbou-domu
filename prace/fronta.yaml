@@ -1,3 +1,248 @@
 # Fronta práce pro včeličky. Spravuje ji skripty/fronta.py a týdenní plánovačka
 # (skill .claude/skills/planovat-praci). Ručně upravovat lze, formát hlídá --kontrola.
-ukoly: []
+ukoly:
+- id: u20261220-01
+  typ: hlidani
+  nazev: Vyhlášení novely zákona 73/2012 (F-plyny)
+  popis: 'Novela zákona č. 73/2012 Sb. o látkách poškozujících ozonovou vrstvu a fluorovaných skleníkových plynech
+    (sněmovní tisk 14) je od 17. 12. 2026 u prezidenta, lhůta do 1. 1. 2027 (čl. 50 Ústavy). Zjisti, zda byla podepsána
+    a vyhlášena: e-Sbírka GET https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2026%2F<n> od 284 výš (DOKUMENT_NENALEZEN
+    = nevyšlo), případně stav tisku na psp.cz (WebFetch). Když vyšla: doplň do kroku tepelne-cerpadlo číslo, datum
+    vyhlášení a účinnost a dopad na RD (kontroly těsnosti, certifikace montážní firmy, zákazy chladiv); grep ''73/2012''
+    kroky/ pro další dotčené kroky. Hotovo = krok aktualizován, nebo zapsáno ''k <datum> stále nevyhlášeno'' a úkol
+    vrácen s poznámkou, pokud ještě nic nevyšlo.'
+  kroky:
+  - tepelne-cerpadlo
+  priorita: 70
+  stav: ceka
+  zalozeno: 2026-12-20T19:47Z
+- id: u20261220-02
+  typ: hlidani
+  nazev: Vyhlášení novely NV 57/2016 a NV podle § 38/15 VZ (ČOV)
+  popis: 'Vláda 9. 11. 2026 schválila se změnou novelu NV 57/2016 Sb. (ČOV s vypouštěním do podzemních vod, čj.
+    1005/25; vlada.gov.cz výsledky jednání, bod 37). Nařízení podle § 38 odst. 15 vodního zákona (výrobky CE pro
+    domovní ČOV do 50 EO, účinnost 1. 1. 2027) zatím nevyšlo. Zkontroluj nová čísla ve Sbírce 2026 (od 284) a 2027
+    přes e-Sbírka API (sbr-cache/dokumenty-sbirky/%2Fsb%2F<rok>%2F<n>) a metadata NV 57/2016 (novelizace). Když
+    vyšla: doplň číslo, účinnost a obsah (limity, požadavky na vsak) do kroků hydrogeologicky-pruzkum, povoleni-nakladani-s-vodami,
+    voda-a-odpadni-vody a uzavři otevřené otázky. Jinak zapiš stav s datem do jednoho kroku a úkol vrať.'
+  kroky:
+  - hydrogeologicky-pruzkum
+  - povoleni-nakladani-s-vodami
+  - voda-a-odpadni-vody
+  priorita: 60
+  stav: ceka
+  zalozeno: 2026-12-20T19:47Z
+- id: u20261220-03
+  typ: hlidani
+  nazev: Nařízení vlády podle § 333/1 SZ (dokumentace, požadavky na výstavbu)
+  popis: 'Plán legislativních prací vlády 2027 (usn. 813) počítá s NV o dokumentaci staveb (vládě 09/2027) a NV
+    o požadavcích na výstavbu (07/2027), účinnost 01/2028. Mezitím platí vyhlášky do konce 2026, pak přechodná ustanovení.
+    Zkontroluj: Sbírku (nová čísla), programy LRV a výsledky jednání vlády na vlada.gov.cz (trik x-<id>, viz paměť/skill),
+    novinky na novystavebnizakon.gov.cz a mmr.gov.cz – zda MMR zveřejnilo návrh NV nebo metodiku, co platí od 1.
+    1. 2027 do vydání NV (zejména náhrada vyhl. 146/2024 a 499/2006). Doplň zjištění s datem do kroků dokumentace-pro-povoleni-stavby
+    a overeni-siti-a-pristupu (otevřená otázka k § 9 vyhl. 146/2024). Hotovo = zjištění zapsáno se zdrojem.'
+  kroky:
+  - dokumentace-pro-povoleni-stavby
+  - overeni-siti-a-pristupu
+  priorita: 50
+  stav: ceka
+  zalozeno: 2026-12-20T19:47Z
+- id: u20261220-04
+  typ: hlidani
+  nazev: Transpozice EPBD do zákona 406/2000
+  popis: Novela zákona č. 406/2000 Sb. k transpozici EPBD (2024/1275, lhůta 29. 5. 2026) není ve vládě ani v PSP
+    (plán leg. prací 2027 ji neobsahuje). Zkontroluj PSP (psp.cz/sqw/tisky.sqw?idsb=657 přes WebFetch), výsledky
+    jednání vlády a programy LRV (vlada.gov.cz), tiskové zprávy MPO. Když se něco pohnulo, aktualizuj krok energeticke-hodnoceni-v-projektu
+    a podle dopadu penb (nové třídy PENB, emisně nulové budovy, solární povinnost). Jinak zapiš 'stav k <datum>'
+    do energeticke-hodnoceni-v-projektu. Hotovo = zapsáno se zdrojem.
+  kroky:
+  - energeticke-hodnoceni-v-projektu
+  - penb
+  priorita: 40
+  stav: ceka
+  zalozeno: 2026-12-20T19:47Z
+- id: u20261220-05
+  typ: oprava
+  nazev: Sladit hygienu (KHS, hluk) v závazných stanoviscích s krokem tepelného čerpadla
+  popis: Krok zavazna-stanoviska-dotcenych-organu (řádek ~21 a ~172–180) píše, že stanovisko KHS je u RD potřeba
+    jen výjimečně. Krok tepelne-cerpadlo ale uvádí, že § 77 odst. 4 zák. 258/2000 Sb. (znění do 2026) ukládá posouzení
+    hluku KHS u každého záměru stavby RD i stavby zdroje hluku, a čl. XLI bod 3 zák. 215/2026 drží KHS na dosavadním
+    § 77 do 1. 1. 2028. Přečti § 77 zák. 258/2000 v e-Sbírce (znění k 31. 12. 2026 a od 1. 1. 2027), čl. XL a XLI
+    zák. 215/2026 (skripty/stahni_predpis.py 215/2026, grep 'V § 77'), případně metodiku MMR/MZd k dotčeným orgánům.
+    Oprav ten z kroků, který se mýlí, uveď od kdy co platí a sjednoť vstupy (dokumenty.yaml, navaznosti.py). Hotovo
+    = oba kroky říkají totéž s citací odstavců, kontrola.sh projde.
+  kroky:
+  - zavazna-stanoviska-dotcenych-organu
+  - tepelne-cerpadlo
+  priorita: 70
+  stav: ceka
+  zalozeno: 2026-12-20T19:47Z
+- id: u20261220-06
+  typ: oprava
+  nazev: Doplnit data účinnosti u § 224/3 a § 30/4 SZ
+  popis: Red-team kontrola (docs/kontrola-kvality.md) našla, že krok zmena-povoleni cituje znění § 224 odst. 3 a
+    krok kolaudace-autorizovanym-inspektorem znění § 30 odst. 4 zák. 283/2021 Sb. ve znění od 1. 1. 2027 bez uvedení
+    data. Ověř v e-Sbírce obě znění (dnešní a od 1. 1. 2027 podle zák. 215/2026; pozor, část novely platí už od
+    1. 12. 2026 podle čl. LXXXV písm. a)) a u každého tvrzení uveď, od kdy platí. Hotovo = obě citace mají datum
+    a odkaz na novelizační bod, kontrola.sh projde.
+  kroky:
+  - zmena-povoleni
+  - kolaudace-autorizovanym-inspektorem
+  priorita: 50
+  stav: ceka
+  zalozeno: 2026-12-20T19:47Z
+- id: u20261220-07
+  typ: overeni
+  nazev: Ověřit zvláštní užívání komunikace u přípojek vody a kanalizace
+  popis: 'Krok pripojky-vody-a-kanalizace uvádí jako vstup povolení zvláštního užívání komunikace pro výkop v silnici.
+    Red team zpochybnil, zda je potřeba: § 25 odst. 6 písm. c) bod 3 zák. 13/1997 Sb. (umisťování inženýrských sítí,
+    rozkopávky) a případné změny zákonem 215/2026. Ověř v e-Sbírce, kdy povolení silničního správního úřadu potřeba
+    je (výkop v tělese komunikace × chodník × protlak), kdo ho vydává a lhůty/poplatky (zák. 634/2004), a zda souhlas
+    vlastníka komunikace stačí. Uprav krok včetně zdroje; totéž zkontroluj v pripojka-elektro a pripojka-plynu (jen
+    poznámkou). Hotovo = vstup buď opraven, nebo potvrzen s citací.'
+  kroky:
+  - pripojky-vody-a-kanalizace
+  priorita: 40
+  stav: ceka
+  zalozeno: 2026-12-20T19:47Z
+- id: u20261220-08
+  typ: overeni
+  nazev: Poplatek za předběžnou informaci a pořizovatel ÚP od 2027
+  popis: 'Otevřené otázky v kroku overeni-uzemniho-planu: (1) zda se za předběžnou informaci pořizovatele/obce podle
+    § 174 odst. 4 a 5 SZ od 2027 vybírá poplatek 1 000 Kč (položka 17 bod 3 zák. 634/2004), když pořizovatel jedná
+    v samostatné působnosti; (2) kdo podle § 174 odst. 5 odpovídá za ÚP pořízený ORP pro obec (čl. II bod 12 zák.
+    215/2026). Hledej v metodikách a školeních MMR/ÚRÚ (novystavebnizakon.gov.cz, mmr.gov.cz – PDF přes WebFetch
+    + pdftotext). Výsledek zapiš do overeni-uzemniho-planu a zkontroluj soulad s predbezna-informace (poplatek tam
+    je jako 0–1000 Kč). Hotovo = otázky uzavřeny se zdrojem, nebo zúženy s popisem, co chybí.'
+  kroky:
+  - overeni-uzemniho-planu
+  - predbezna-informace
+  priorita: 40
+  stav: ceka
+  zalozeno: 2026-12-20T19:47Z
+- id: u20261220-09
+  typ: overeni
+  nazev: Otevřené otázky u dělení a scelení pozemků
+  popis: 'Krok deleni-sceleni-pozemku má tři otevřené otázky: zastavení rozpracovaných řízení o dělení podle čl.
+    II bodu 46 zák. 215/2026, § 12/3 zákona o pozemkových úpravách ve znění od 2027 a způsob zápisu rozdělení bez
+    změny vlastníka (vklad s poplatkem 2 000 Kč, položka 120 a) × jiný zápis; § 11 zák. 256/2013). Hledej v metodikách
+    MMR/ÚRÚ ke stavebnímu zákonu (školení SÚ podzim 2026 na novystavebnizakon.gov.cz), ČÚZK (cuzk.gov.cz – návody
+    k vkladu, prohlášení vlastníka) a v zák. 256/2013 + 549/1991 položka 120. Uzavři, co jde, ostatní zúži. Hotovo
+    = krok aktualizován se zdroji.'
+  kroky:
+  - deleni-sceleni-pozemku
+  priorita: 40
+  stav: ceka
+  zalozeno: 2026-12-20T19:47Z
+- id: u20261220-10
+  typ: overeni
+  nazev: 'PRE: mikrozdroj do 10 kW × 10,8 kW podle EZ'
+  popis: 'Krok fotovoltaika má otevřenou otázku: web PREdistribuce píše o připojení mikrozdroje oznámením ''do 10
+    kW'', § 28 odst. 5 EZ uvádí 10,8 kW. predistribuce.cz z cloudu funguje (curl). Projdi aktuální stránky a PDF
+    PRE (formuláře, Podmínky připojení), porovnej s ČEZ Distribuce (cez.cz) a se zněním § 28/5 EZ v e-Sbírce (i
+    od 1. 1. 2027). Zapiš, jak PRE postupuje u 10–10,8 kW, se zdrojem. Hotovo = otázka uzavřena nebo zúžena (EG.D
+    nedávat – web blokuje cloud).'
+  kroky:
+  - fotovoltaika
+  priorita: 40
+  stav: ceka
+  zalozeno: 2026-12-20T19:47Z
+- id: u20261220-11
+  typ: overeni
+  nazev: 'Namátková kontrola: souhlasy účastníků a předběžná informace'
+  popis: 'Namátková kontrola dvou ověřených kroků, které se nejdéle neměnily (od 18. 12. 2026): souhlasy-ucastniku-rizeni
+    a predbezna-informace. Projdi každé tvrzení proti e-Sbírce (zák. 283/2021 ve znění k dnešku i od 1. 1. 2027
+    podle 215/2026, čl. LXXXV a) – body účinné už od 1. 12. 2026), zkontroluj lhůty, poplatky (634/2004), odkazy
+    a vstupy/výstupy. Opravy zapiš do kroků, nálezy shrň do docs/kontrola-kvality.md (sekce dalšího kola). Hotovo
+    = oba kroky prošlé, stav overeno potvrzen nebo vrácen na rozpracovano s důvodem.'
+  kroky:
+  - souhlasy-ucastniku-rizeni
+  - predbezna-informace
+  priorita: 30
+  stav: ceka
+  zalozeno: 2026-12-20T19:47Z
+- id: u20261220-12
+  typ: overeni
+  nazev: 'Namátková kontrola: studie, dokončení stavby, DSPS'
+  popis: 'Namátková kontrola tří ověřených kroků (poslední změna 19. 12. 2026): architektonicka-studie, dokonceni-stavby,
+    dokumentace-skutecneho-provedeni. Ověř tvrzení proti e-Sbírce (283/2021 dnes i od 2027, autorizační zákon 360/1992,
+    vyhl. o dokumentaci a její náhrada), uveď u tvrzení, od kdy platí, zkontroluj odkazy. Opravy do kroků, souhrn
+    do docs/kontrola-kvality.md. Hotovo = kroky prošlé, stav potvrzen nebo vrácen s důvodem.'
+  kroky:
+  - architektonicka-studie
+  - dokonceni-stavby
+  - dokumentace-skutecneho-provedeni
+  priorita: 30
+  stav: ceka
+  zalozeno: 2026-12-20T19:47Z
+- id: u20261220-13
+  typ: sprava
+  nazev: Uklidit data/odhady-cekajici (vše už je v krocích)
+  popis: Všech 60 kroků z data/odhady-cekajici/*.yaml už má pole doba/naklady přímo v kroku (ověřeno plánovačkou
+    20. 12. 2026). Porovnej hodnoty v krocích s čekajícími soubory (rozdíly vypiš a nech platit krok), pak odstraň
+    data/odhady-cekajici a přestaň je číst v casova_osa.py a generuj_seznamy.py (případně skripty/dopln_odhady.py,
+    pokud je už k ničemu), uprav README/docs a testy, přegeneruj výstupy (skripty/pushni.sh). Hotovo = adresář pryč
+    nebo zdůvodněně ponechán, kontrola.sh a pytest projdou, vygenerované soubory beze změny obsahu odhadů.
+  kroky: []
+  priorita: 30
+  stav: ceka
+  zalozeno: 2026-12-20T19:47Z
+- id: u20261220-14
+  typ: sprava
+  nazev: Testy pro dalsi_krok.py a stahni_predpis.py
+  popis: 'tests/ nepokrývají skripty/dalsi_krok.py (výběr kroku, zámky .vcelky/zamky, klid, priority zdrojů) ani
+    skripty/stahni_predpis.py (parsování čísla předpisu ''číslo/rok'', paragraf -p). Přidej offline pytest testy
+    (dočasný adresář s několika kroky, mock HTTP pro e-Sbírku), bez síťových volání. Známá drobnost: stahni_predpis.py
+    -p nebere paragrafy s písmenem (např. 7a) – oprav a otestuj. Hotovo = nové testy v tests/, kontrola.sh projde.'
+  kroky: []
+  priorita: 30
+  stav: ceka
+  zalozeno: 2026-12-20T19:47Z
+- id: u20261220-15
+  typ: sprava
+  nazev: Přepis kroků na stav po 1. 1. 2027
+  popis: 'Od 1. 1. 2027 nabývá účinnosti většina zák. 215/2026 (ÚRÚ, zrušené vyhlášky, nové znění SZ). Kroky dnes
+    píšou ''do 2026 / od 1. 1. 2027''. Návrh: po Novém roce projít všech 63 kroků po fázích (5 úkolů: pozemek, příprava,
+    povolení, realizace, dokončení) a přepsat je tak, aby hlavní text popisoval platný stav a znění do 2026 zůstalo
+    jen jako přechodná poznámka (rozpracovaná řízení). Plánovačka 3. 1. 2027 by po schválení rozdělila na úkoly.'
+  kroky: []
+  priorita: 70
+  stav: ceka
+  zalozeno: 2026-12-20T19:47Z
+  schvaleni: potreba
+- id: u20261220-16
+  typ: doplneni
+  nazev: Napojit revize FVE a tepelného čerpadla na revize a kolaudaci
+  popis: 'Z otevřených témat: revize FVE (výchozí revize elektro, ČSN 33 2000-7-712) a TČ (kontrola těsnosti F-plynů,
+    elektro) dnes nejsou výstupy, které by vstupovaly do kroků revize-a-zkousky a zadost-o-kolaudaci. Doplnit vstupy/výstupy,
+    dokumenty.yaml a zavisi_na (volitelně), sladit navaznosti.py. Jeden běh včeličky.'
+  kroky:
+  - revize-a-zkousky
+  - zadost-o-kolaudaci
+  - fotovoltaika
+  - tepelne-cerpadlo
+  priorita: 50
+  stav: ceka
+  zalozeno: 2026-12-20T19:47Z
+  schvaleni: potreba
+- id: u20261220-17
+  typ: doplneni
+  nazev: 'Podprocesy volitelných větví: studna, domovní ČOV, vsakování'
+  popis: 'Z otevřených témat: rozložit volitelné větve na podkroky (studna: HG průzkum → povolení studny/odběru
+    → vrt → rozbor vody; ČOV: návrh → povolení vypouštění → realizace → provoz; vsakování: HG posudek → návrh →
+    povolení). Po schválení plánovačka rozdělí na úkoly po jedné větvi.'
+  kroky: []
+  priorita: 40
+  stav: ceka
+  zalozeno: 2026-12-20T19:47Z
+  schvaleni: potreba
+- id: u20261220-18
+  typ: sprava
+  nazev: Web pro běžného stavebníka
+  popis: 'Z otevřených témat: vyhledávání, slovníček pojmů, mobilní zobrazení a stabilní ID zaškrtnutí v seznamech
+    (dnes vázané na text položky, změna textu smaže stav). Po schválení rozdělit na 3–4 úkoly.'
+  kroky: []
+  priorita: 30
+  stav: ceka
+  zalozeno: 2026-12-20T19:47Z
+  schvaleni: potreba
