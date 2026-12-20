@@ -18,6 +18,12 @@ vystupy:
 zavisi_na:
   - architektonicka-studie
 zdroje:
+  - nazev: Zákon č. 254/2001 Sb. - čerpací pokusy při hydrogeologickém průzkumu kratší než 14 dnů s odběrem nejvýš 1 l/s nevyžadují povolení k nakládání s vodami (znění 2026 i od 1. 1. 2027)
+    url: https://e-sbirka.gov.cz/sb/2001/254
+    paragraf: "§ 8 odst. 3 písm. a)"
+  - nazev: Zákon č. 148/2023 Sb., o jednotném environmentálním stanovisku - zrušen k 1. 1. 2028 zákonem č. 215/2026 Sb. (metadata e-Sbírky)
+    url: https://e-sbirka.gov.cz/sb/2023/148
+    paragraf: ""
   - nazev: Zákon č. 254/2001 Sb., vodní zákon - povinnost omezit odtok srážkových vod, zásobování vodou a odvádění odpadních vod při stavbě
     url: https://e-sbirka.gov.cz/sb/2001/254
     paragraf: "§ 5 odst. 3"
@@ -29,7 +35,7 @@ zdroje:
     paragraf: "§ 9 odst. 1; § 9a odst. 2 písm. d), h); § 9 odst. 10 a 11 (ve znění od 1. 1. 2027)"
   - nazev: Zákon č. 254/2001 Sb. - souhlas vodoprávního úřadu ke geologickým pracím, jejichž cílem je následné využití průzkumného díla na stavbu k jímání podzemní vody (a stavbám v ochranných pásmech vodních zdrojů)
     url: https://e-sbirka.gov.cz/sb/2001/254
-    paragraf: "§ 17 odst. 1 písm. e), i); § 17a odst. 2"
+    paragraf: "§ 17 odst. 1 písm. e), i), odst. 4 a 7 (znění do 31. 12. 2026 i od 1. 1. 2027); § 17a odst. 2 písm. a), c), e)"
   - nazev: Zákon č. 254/2001 Sb. - studny a čistírny odpadních vod jsou vodní díla; stanovisko správce povodí se pro studny individuálního zásobování a ČOV do 50 EO pro domácnosti nevyžaduje
     url: https://e-sbirka.gov.cz/sb/2001/254
     paragraf: "§ 55 odst. 1 písm. c), j); § 55a odst. 1"
@@ -70,13 +76,13 @@ zdroje:
     url: https://www.tzb-info.cz/normy/csn-75-9010-2012-02
     paragraf: ""
 planovane_zmeny:
-  - popis: "Zákon č. 215/2026 Sb. (čl. XLVII – změna vodního zákona): již účinné (první den měsíce po vyhlášení) je, že vsakování srážkové vody a její akumulace s využitím nebo řízeným odvedením do kanalizace nevyžadují povolení k nakládání s vodami (§ 8 odst. 3 písm. i), j)) a že odvádění vod do kanalizace není nakládání s vodami (§ 8 odst. 5). Od 1. 1. 2027: domovní ČOV do 50 EO s výrobkem CE – nakládání s vodami se považuje za povolené dnem právní moci povolení záměru podle stavebního zákona, § 38 odst. 8 se použije obdobně (§ 9 odst. 10), žádost o povolení záměru musí obsahovat i náležitosti podle § 9a odst. 2 písm. e) nebo h) (§ 9 odst. 11); povinná technická revize ČOV do 6 měsíců od zprovoznění a pak jednou za 2 roky (§ 59 odst. 1 písm. l)). Vyjádření vodoprávního úřadu k záměrům povolovaným podle stavebního zákona jako podklad rozhodnutí stavebního úřadu (§ 104 odst. 4); působnost stavebních úřadů ve věcech vodních děl (§ 107a). Obecní a krajské stavební úřady zanikají 31. 12. 2027, od 1. 1. 2028 působí úřady rozvoje území krajů (215/2026, čl. II body 9 a 10). Účinnost: zákon č. 215/2026 Sb. byl vyhlášen 18. 11. 2026 (částka 215; metadata e-Sbírky) a podle čl. LXXXV písm. a) nabývá čl. XLVII body 2–4 účinnosti 1. 12. 2026 (první den měsíce po vyhlášení) – vodní zákon je v e-Sbírce od 1. 12. 2026 ve znění s § 8 odst. 3 písm. i), j) a odst. 5; ostatní body čl. XLVII (včetně § 9 odst. 10, 11, § 38 odst. 15, § 59 odst. 1 písm. l), § 104 odst. 4, § 107a) 1. 1. 2027."
+  - popis: "Zákon č. 215/2026 Sb. (čl. XLVII – změna vodního zákona): již účinné (první den měsíce po vyhlášení) je, že vsakování srážkové vody a její akumulace s využitím nebo řízeným odvedením do kanalizace nevyžadují povolení k nakládání s vodami (§ 8 odst. 3 písm. i), j)) a že odvádění vod do kanalizace není nakládání s vodami (§ 8 odst. 5). Od 1. 1. 2027: domovní ČOV do 50 EO s výrobkem CE – nakládání s vodami se považuje za povolené dnem právní moci povolení záměru podle stavebního zákona, § 38 odst. 8 se použije obdobně (§ 9 odst. 10), žádost o povolení záměru musí obsahovat i náležitosti podle § 9a odst. 2 písm. e) nebo h) (§ 9 odst. 11); povinná technická revize ČOV do 6 měsíců od zprovoznění a pak jednou za 2 roky (§ 59 odst. 1 písm. l)). Vyjádření vodoprávního úřadu k záměrům povolovaným podle stavebního zákona jako podklad rozhodnutí stavebního úřadu (§ 104 odst. 4); působnost stavebních úřadů ve věcech vodních děl (§ 107a). Obecní a krajské stavební úřady zanikají 31. 12. 2027, od 1. 1. 2028 působí úřady rozvoje území krajů (215/2026, čl. II body 9 a 10). Účinnost: zákon č. 215/2026 Sb. byl vyhlášen 18. 11. 2026 (částka 215; metadata e-Sbírky) a podle čl. LXXXV písm. a) nabývá čl. XLVII body 2–4 účinnosti 1. 12. 2026 (první den měsíce po vyhlášení) – vodní zákon je v e-Sbírce od 1. 12. 2026 ve znění s § 8 odst. 3 písm. i), j) a odst. 5; ostatní body čl. XLVII (včetně § 9 odst. 10, 11, § 17 odst. 4 a 7 (body 8 a 9) – souhlas vodoprávního úřadu k záměru povolovanému podle stavebního zákona se vydává jako vyjádření, které je podkladem rozhodnutí o záměru, a dosavadní pravidlo, že u záměru s jednotným environmentálním stanoviskem se souhlas nevydává, z § 17 vypadá; zákon č. 148/2023 Sb. o JES se ruší až k 1. 1. 2028; § 38 odst. 15, § 59 odst. 1 písm. l), § 104 odst. 4, § 107a) 1. 1. 2027."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: "Vyhlášky č. 131/2024 Sb. (obsah dokumentace vodního díla, příloha č. 2) a č. 146/2024 Sb. (studna § 79, vzdálenosti příloha č. 8 část 10) se ruší k 1. 1. 2027 (215/2026 Sb., čl. LXXXIV body 9 a 10; metadata e-Sbírky: datum zrušení 2027-01-01). Do účinnosti nařízení vlády podle § 333 odst. 1 stavebního zákona, nejdéle do 31. 12. 2027, se podle nich dál postupuje (čl. II bod 53). Zákon č. 62/1988 Sb. a nařízení vlády 57/2016 Sb. a 401/2015 Sb. zrušení ani budoucí změnu podstatnou pro tento krok nemají (u 62/1988 jen úprava § 13 odst. 3 a vypuštění § 22a odst. 5 o JES)."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
-  - popis: "Novela nařízení vlády č. 57/2016 Sb. (MŽP, čj. 1005/25): vláda bod 2. 11. 2026 přerušila a 9. 11. 2026 ho „schválila se změnou“ (výsledky jednání vlády; závazné je až usnesení). Podle předkládané verze z připomínkového řízení 2025: vypuštění ustanovení o vodních dílech podle § 15a, prostý vzorek u čistíren do 50 EO, 4 měření ročně nad 50 EO, oddělené limity pro DČOV (aktivace) a septik se zemním filtrem 10–50 EO; podle odborného tisku (tretiruka.cz 2. 11. 2026) též N-NH4+ do 10 EO 15 místo 20 mg/l a mikrobiologické ukazatele při vypouštění na povrch terénu s rizikem aerosolu, pro již povolené zdroje od 1. 1. 2027. Podoba schválené změny a účinnost nejsou známy: k 19. 12. 2026 21:06 UTC není nařízení ve Sbírce (Sbírka končí 283/2026 Sb., NV 57/2016 Sb. má v e-Sbírce jediné znění od 1. 3. 2016)."
+  - popis: "Novela nařízení vlády č. 57/2016 Sb. (MŽP, čj. 1005/25): vláda bod 2. 11. 2026 přerušila a 9. 11. 2026 ho „schválila se změnou“ (výsledky jednání vlády; závazné je až usnesení). Podle předkládané verze z připomínkového řízení 2025: vypuštění ustanovení o vodních dílech podle § 15a, prostý vzorek u čistíren do 50 EO, 4 měření ročně nad 50 EO, oddělené limity pro DČOV (aktivace) a septik se zemním filtrem 10–50 EO; podle odborného tisku (tretiruka.cz 2. 11. 2026) též N-NH4+ do 10 EO 15 místo 20 mg/l a mikrobiologické ukazatele při vypouštění na povrch terénu s rizikem aerosolu, pro již povolené zdroje od 1. 1. 2027. Podoba schválené změny a účinnost nejsou známy: k 20. 12. 2026 5:05 UTC není nařízení ve Sbírce (čísla 284–290/2026 vrací DOKUMENT_NENALEZEN; na vlada.gov.cz do 18. 12. 2026 žádná další zpráva k tomuto nařízení) (Sbírka končí 283/2026 Sb., NV 57/2016 Sb. má v e-Sbírce jediné znění od 1. 3. 2016)."
     ucinnost: ""
     zdroj: https://vlada.gov.cz/cz/media-centrum/aktualne/vysledky-jednani-vlady-2--listopadu-2026-229692/
 doba:
@@ -146,9 +152,13 @@ bez vsaku. Dělá se podle variant (viz též kroky povoleni-nakladani-s-vodami 
    a zjištění zdroje podzemní vody s vydatností nad 1,0 l/s (artéské vody nad 0,5 l/s) oznámit do 30 dnů ČHMÚ (§ 9a odst. 1 písm. c), odst. 2) –
    obojí je povinnost firmy, stavebník jen počítá s lhůtou. Má-li se průzkumný vrt rovnou stát studnou, jde o geologické práce podle § 17 odst. 1
    písm. i) vodního zákona a je k nim potřeba souhlas vodoprávního úřadu; k žádosti se přikládá projekt geologických prací (§ 17a odst. 2 písm. e)),
-   stanovisko správce povodí se pro potřeby domácností nepřikládá (§ 17a odst. 2 písm. c));
-   vsakovací zkouška se dělá v místě plánovaného vsaku (ve vrtu/sondě v hloubce budoucího objektu). Čerpací zkoušky při průzkumu
-   do 14 dnů a 1 l/s povolení k nakládání s vodami nevyžadují (§ 8 odst. 3 písm. a)).
+   stanovisko správce povodí se pro potřeby domácností nepřikládá (§ 17a odst. 2 písm. c)) a dokumentace stavby se k této žádosti nepřikládá (§ 17a odst. 2 písm. a)).
+   Do 31. 12. 2026 platí, že u záměru, k němuž se vydává jednotné environmentální stanovisko, se souhlas podle § 17 odst. 1 nevydává (§ 17 odst. 7); od 1. 1. 2027 se
+   souhlas k záměru povolovanému podle stavebního zákona vydává jako vyjádření, které je podkladem pro rozhodnutí o záměru (§ 17 odst. 4 věta druhá), a pravidlo o JES z § 17 vypadá
+   (zákon č. 148/2023 Sb. o JES přitom platí do 31. 12. 2027). Geologické práce samotné se stavebním zákonem nepovolují, takže u průzkumného vrtu zůstává samostatný souhlas;
+   vsakovací zkouška se dělá v místě plánovaného vsaku (ve vrtu/sondě v hloubce budoucího objektu). Čerpací pokusy při hydrogeologickém průzkumu
+   nebo průzkumu vydatnosti povolení k nakládání s vodami nevyžadují, pokud mají trvat **méně než 14 dnů** a odběr nepřekročí 1 l/s (§ 8 odst. 3 písm. a), stejně i od 1. 1. 2027);
+   delší nebo vydatnější čerpací zkouška už povolení potřebuje.
 3. Posudek předejte projektantovi; je podkladem pro dokumentaci pro povolení stavby (studna a ČOV jsou vodní díla – § 55 odst. 1
    písm. c), j) vodního zákona, obsah dokumentace vodního díla příloha č. 2 vyhl. 131/2024 Sb.) a pro žádost o povolení k nakládání
    s vodami (řeší fáze povolení).
@@ -161,11 +171,11 @@ bez vsaku. Dělá se podle variant (viz též kroky povoleni-nakladani-s-vodami 
   budou v praxi vyřizovat jako jeden společný postup, nebo dvěma samostatnými úkony – zákon v § 9 odst. 9 pouze váže vykonatelnost povolení záměru na povolení
   k nakládání s vodami; postup ověřit u příslušného úřadu (do 31. 12. 2027 obecní stavební úřady, od 1. 1. 2028 úřady rozvoje území krajů).
 - Otevřená otázka (důvod stavu rozpracovano): nařízení vlády podle § 38 odst. 15 vodního zákona (výčet a klasifikace výrobků CE pro domovní ČOV do 50 EO, účinné od 1. 1. 2027)
-  nebylo k 19. 12. 2026 21:06 UTC vyhlášeno – Sbírka zákonů 2026 končí číslem 283/2026 Sb. (vyhláška o stravném, vyhlášena 18. 12. 2026; metadata e-Sbírky). Po vydání doplnit číslo a dopad na variantu C. NV 57/2016 Sb.
+  nebylo k 20. 12. 2026 5:05 UTC vyhlášeno – Sbírka zákonů 2026 končí číslem 283/2026 Sb. (vyhláška o stravném, vyhlášena 18. 12. 2026; metadata e-Sbírky). Po vydání doplnit číslo a dopad na variantu C. NV 57/2016 Sb.
   (příloha č. 2) i NV 401/2015 Sb. (příloha č. 1 tabulka 1c) jsou stále v aktuálním znění bez budoucí verze a odkazují na již neexistující § 15a vodního zákona.
   Jak se klasifikace CE uplatní od 1. 1. 2027, než vláda nařízení vydá, není z textu zřejmé – ověřit u vodoprávního úřadu.
 - Novela NV 57/2016 Sb. (MŽP, čj. 1005/25): vláda ji projednávala 2. 11. 2026 (bod přerušen, vlada.gov.cz) a 9. 11. 2026 **schválila se změnou** (výsledky jednání vlády 9. 11. 2026, bod 37, ověřeno přímo na vlada.gov.cz; stránka výslovně uvádí, že závazné je až zveřejněné usnesení). Text usnesení ani podobu změny vlada.gov.cz nezveřejňuje – jsou v eKLEP/ODOK (odok.gov.cz, z cloudu blokováno).
-  K 19. 12. 2026 21:06 UTC není vyhlášena (Sbírka končí 283/2026 Sb.); jaká změna byla při schválení provedena a od kdy bude účinná, nelze z cloudu ověřit (eKLEP odok.gov.cz cloud blokuje –
+  K 20. 12. 2026 5:05 UTC není vyhlášena (Sbírka končí 283/2026 Sb.; vlada.gov.cz – zprávy x-230614 až x-230760, tj. do 18. 12. 2026 – o nařízení nic nového); jaká změna byla při schválení provedena a od kdy bude účinná, nelze z cloudu ověřit (eKLEP odok.gov.cz cloud blokuje –
   ověřit přes skill overit-blokovane-weby nebo po vyhlášení v e-Sbírce). Předkládaná verze (materiál z roku 2025, zveřejněný na vakinfo.cz 28. 7. 2025, a prezentace pro vodoprávní úřady na mze.gov.cz) navrhuje mj. vypustit
   požadavky na vodní díla ohlašovaná podle § 15a, nepočítat jako dodržení limitů ředění (např. srážkovou vodou), u čistíren do 50 EO odebírat prostý vzorek z akumulačního prostoru,
   u zdrojů nad 50 EO měřit 4× ročně a rozlišit limity pro DČOV a septik se zemním filtrem 10–50 EO; podle odborného tisku (tretiruka.cz, 2. 11. 2026) též snížit limit N-NH4+ u zdrojů do 10 EO z 20 na 15 mg/l
@@ -175,3 +185,6 @@ bez vsaku. Dělá se podle variant (viz též kroky povoleni-nakladani-s-vodami 
   Hospodaření se srážkovými vodami je ve stavebním zákoně (§ 140 odst. 3 písm. c)) a vodním zákoně (§ 5 odst. 3).
 - Ustanovení § 20 odst. 5 vyhl. 501/2006 Sb. není ověřeno (vyhláška nahrazena novou úpravou) – neuvádí se.
 - Hranice vsaku (ČSN 75 9010) a ceny nejsou uvedeny; text normy je placený.
+- Otevřená otázka: zda „geologickými pracemi … jejichž cílem je následné využití průzkumného díla“ (§ 17 odst. 1 písm. i)) je i běžné vyvrtání studny bez předchozího průzkumu,
+  nebo jen průzkumný vrt, který se studnou stane dodatečně – zákon to nerozlišuje; ověřit u vodoprávního úřadu.
+- Ceny: veřejné ceníky hydrogeologických posudků nebyly nalezeny (20. 12. 2026 jen reference z tržiště řemeslníků, 3 000 a 10 000 Kč bez popisu rozsahu); rozpětí v nákladech zůstává odhadem.
