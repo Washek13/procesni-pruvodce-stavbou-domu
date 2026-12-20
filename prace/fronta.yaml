@@ -34,10 +34,11 @@ ukoly:
   - povoleni-nakladani-s-vodami
   - voda-a-odpadni-vody
   priorita: 60
-  stav: probiha
+  stav: ceka
   zalozeno: 2026-12-20T19:47Z
-  beh: vcelka-20261220T2305
-  prevzato: 2026-12-20T23:08Z
+  poznamky:
+  - '2026-12-20T23:08Z: K 20. 12. 2026 23:05 UTC nic nevyšlo: Sbírka 2026 končí 283, 284–290/2026 a 1/2027 neexistují,
+    NV 57/2016 bez novely. Stav zapsán v hydrogeologicky-pruzkum. Zkusit znovu.'
 - id: u20261220-03
   typ: hlidani
   nazev: Nařízení vlády podle § 333/1 SZ (dokumentace, požadavky na výstavbu)
