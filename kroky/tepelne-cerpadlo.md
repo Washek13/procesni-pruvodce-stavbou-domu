@@ -90,6 +90,9 @@ zdroje:
   - nazev: "SFŽP – Závazné pokyny NZÚ Rodinné domy (zvýhodněný úvěr, 1. aktualizace od 24. 6. 2026): oblast C jen pro domy kolaudované před 1. 1. 2023, C.1 jen výměna zdroje"
     url: https://novazelenausporam.cz/files/documents/storage/2026/06/25/1782380387_NZU26_RD_uver_1.aktualizace_2026-06-24.pdf
     paragraf: "čl. 3.2 písm. a), čl. 3.2.1 písm. a), kap. 3.2.1.1 (TCV+ 350 000 Kč, TCK+ 400 000 Kč)"
+  - nazev: "KHS Středočeského kraje – Pokyny pro stavebníky a zpracovatele projektové dokumentace RD (8. 6. 2022)"
+    url: https://khsstc.cz/pokyny-pro-stavebniky-zpracovatele-projektove-dokumentace-rd
+    paragraf: "akustické vyhodnocení, typ a umístění venkovní jednotky TČ, izofony nestačí"
   - nazev: "Nařízení vlády č. 272/2011 Sb., o ochraně zdraví před nepříznivými účinky hluku a vibrací – hygienické limity hluku ve venkovním prostoru"
     url: https://e-sbirka.gov.cz/sb/2011/272
     paragraf: "§ 12 odst. 1 a 3; příloha č. 3 část A"
@@ -250,7 +253,8 @@ stav: rozpracovano
    území krajů (1. 1. 2028) postupují podle dosavadního § 77 (čl. XLI bod 3). V roce 2027 tedy podle textu zákona posouzení hluku KHS
    u RD dál běží, od 2028 hluk posuzuje stavební úřad sám. V území zatíženém nadlimitním hlukem předkládá stavebník měření nebo
    hlukovou studii (§ 77 odst. 5, od 2027 odst. 3). Venkovní jednotka TČ je typický zdroj hluku, proto do dokumentace patří
-   akustické posouzení vůči sousedním domům. Viz krok zavazna-stanoviska-dotcenych-organu. Domněnka o souladu stavební úpravy OZE s charakterem území (§ 144a odst. 3 SZ) se týká stavebních úprav.
+   akustické posouzení vůči sousedním domům; KHS Středočeského kraje bez typu a umístění venkovní jednotky a výpočtu hluku
+   závazné stanovisko nevydá (pokyny KHS STČ, 2022). Viz krok zavazna-stanoviska-dotcenych-organu. Domněnka o souladu stavební úpravy OZE s charakterem území (§ 144a odst. 3 SZ) se týká stavebních úprav.
 6. Smlouva s instalační firmou: certifikát pro F-plyny, TČ s manuálem v češtině, protokol o uvedení do provozu, servis.
    **Chladivo:** od 1. 1. 2027 se nesmí uvádět na trh monoblokové TČ do 50 kW ani dělená TČ vzduch–voda do 12 kW s F-plyny o GWP ≥ 150
    (nařízení 2024/573, příl. IV body 8 b), d) a 9 b)). Při objednávce po 1. 1. 2027 proto počítat s přírodním chladivem (např. propan R290)
@@ -302,8 +306,7 @@ stav: rozpracovano
 - Číslo a účinnost novely zákona 73/2012 Sb. (sněmovní tisk 14, k podpisu prezidentovi 17. 12. 2026) a co přesně mění pro instalaci a
   evidenci TČ – k 21. 12. 2026 0:05 SEČ stále nevyhlášena (Sbírka končí 283/2026 Sb., čísla 284–290/2026 v e-Sbírce neexistují; historie
   tisku na psp.cz k 21. 12. 2026 stále končí doručením prezidentovi 17. 12. 2026), lhůta prezidenta do 1. 1. 2027; po vyhlášení doplnit.
-- Jak KHS v praxi posuzuje hluk venkovní jednotky TČ u RD podle § 77 odst. 4 zák. 258/2000 (znění do 2026, pro KHS i v roce 2027):
-  zda vydává samostatné stanovisko, nebo jen posoudí akustickou část dokumentace. Krok zavazna-stanoviska-dotcenych-organu uvádí, že u RD je
-  stanovisko KHS potřeba jen výjimečně; text § 77 odst. 4 přitom posouzení záměru RD z hlediska hluku ukládá obecně – sladit.
-  Postup jednotlivých KHS ani metodika MZd k tomu nebyly dohledány (20. 12. 2026).
+- Zda postup ostatních KHS odpovídá pokynům KHS Středočeského kraje (2022: KHS vydává k záměru RD závazné stanovisko a chce
+  akustické vyhodnocení s typem a umístěním venkovní jednotky TČ, samotné izofony nestačí) a zda MZd vydalo k § 77 odst. 4
+  jednotnou metodiku – nedohledáno (21. 12. 2026). Krok zavazna-stanoviska-dotcenych-organu je s tímto krokem sladěn.
 - Cena vrtů za metr 2026 nedohledána. Bosch neuvádí, zda ceny jsou s DPH.

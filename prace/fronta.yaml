@@ -79,10 +79,14 @@ ukoly:
   - zavazna-stanoviska-dotcenych-organu
   - tepelne-cerpadlo
   priorita: 70
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-20T19:47Z
   beh: vcelka-20261220T2305
   prevzato: 2026-12-20T23:06Z
+  hotovo: 2026-12-20T23:07Z
+  vysledek: 'Opraven krok zavazna-stanoviska-dotcenych-organu: posouzení hluku KHS podle § 77/4 zák. 258/2000 platí
+    pro každý RD do 2026 a podle čl. XLI bodu 3 z. 215/2026 i v roce 2027; od 2028 stavební úřad. Přidán zdroj pokyny
+    KHS STČ (2022). V tepelne-cerpadlo otevřená otázka zúžena na praxi ostatních KHS a metodiku MZd.'
 - id: u20261220-06
   typ: oprava
   nazev: Doplnit data účinnosti u § 224/3 a § 30/4 SZ

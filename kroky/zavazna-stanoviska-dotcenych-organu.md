@@ -18,7 +18,7 @@ vystupy:
   - "Jednotné environmentální stanovisko (JES) od obecního úřadu ORP (u odnětí ZPF nad 1 ha, lesa od 1 ha a dalších případů krajský úřad) – nahrazuje úkony podle předpisů o ochraně ŽP (ZPF, ochrana přírody, lesy, vody, ovzduší aj.); platí 5 let"
   - "Koordinované závazné stanovisko / koordinované vyjádření, je-li týž úřad dotčeným orgánem podle více předpisů (v roce 2027 podle dosavadního § 176 SZ)"
   - "Závazné stanovisko nebo vyjádření HZS kraje (požární bezpečnost) – jen u staveb kategorie II (vyjádření) a III (závazné stanovisko); běžný RD kategorie I je nepotřebuje"
-  - "Závazné stanovisko krajské hygienické stanice – u RD jen ve zvláštních případech a jen v roce 2027 (od 1. 1. 2027 hygiena v řízení podle SZ není dotčeným orgánem, do vzniku úřadů rozvoje území krajů postupuje podle dosavadního § 77)"
+  - "Závazné stanovisko krajské hygienické stanice – posouzení záměru RD z hlediska ochrany před hlukem (§ 77 odst. 4 zák. 258/2000 Sb. v dosavadním znění; do 31. 12. 2026 a podle čl. XLI bodu 3 zák. 215/2026 Sb. do vzniku úřadů rozvoje území krajů 1. 1. 2028)"
   - "Vyjádření vlastníka pozemní komunikace a Policie ČR k připojení pozemku (nový sjezd) – o připojení rozhodne stavební úřad v povolení záměru (§ 10 odst. 4 a 5 zák. 13/1997 Sb.)"
   - "Vyjádření vodoprávního úřadu, mohou-li být dotčeny zájmy podle vodního zákona (§ 104 odst. 4 vodního zákona; zůstává i od 2028)"
   - "Závazné stanovisko orgánu státní památkové péče (kulturní památka, památková zóna/rezervace)"
@@ -55,7 +55,13 @@ zdroje:
     paragraf: "§ 7"
   - nazev: "Zákon č. 258/2000 Sb., o ochraně veřejného zdraví – orgán ochrany veřejného zdraví není dotčeným orgánem v řízení podle SZ"
     url: https://e-sbirka.gov.cz/sb/2000/258
-    paragraf: "§ 77 odst. 1 a 3"
+    paragraf: "§ 77 odst. 1 a 4 (znění do 31. 12. 2026: posouzení záměru RD z hlediska hluku); § 77 odst. 1 a 3 (znění od 1. 1. 2027)"
+  - nazev: "Zákon č. 215/2026 Sb. – změna zákona o ochraně veřejného zdraví a přechodná ustanovení"
+    url: https://e-sbirka.gov.cz/sb/2026/215
+    paragraf: "čl. XL body 4–7, čl. XLI bod 3, čl. LXXXV"
+  - nazev: "KHS Středočeského kraje – Pokyny pro stavebníky a zpracovatele projektové dokumentace RD (8. 6. 2022)"
+    url: https://khsstc.cz/pokyny-pro-stavebniky-zpracovatele-projektove-dokumentace-rd
+    paragraf: "posouzení RD z hlediska hluku podle § 77, akustické vyhodnocení, zdroje hluku (TČ, klimatizace, VZT)"
   - nazev: "Zákon č. 254/2001 Sb., vodní zákon – vyjádření vodoprávního úřadu k záměru"
     url: https://e-sbirka.gov.cz/sb/2001/254
     paragraf: "§ 104 odst. 4"
@@ -169,15 +175,22 @@ stav: overeno
   v povolení záměru (§ 10 odst. 4 zák. č. 13/1997 Sb.). Žadatel přiloží vyjádření vlastníka
   komunikace (obec nebo kraj) a Policie ČR. Mlčí-li vlastník 30 dnů od úplné žádosti, platí
   souhlas (§ 10 odst. 5). Platí už dnes, nezávisle na § 1b.
-- **Hygiena (KHS):** od 1. 1. 2027 není orgán ochrany veřejného zdraví dotčeným orgánem
-  v řízeních podle stavebního zákona (§ 77 odst. 1 zák. č. 258/2000 Sb. „s výjimkou řízení
-  podle stavebního zákona“). Do vzniku úřadů rozvoje území krajů (1. 1. 2028) ale krajské
-  hygienické stanice postupují podle dosavadního § 77 (čl. XLI bod 3). MMR v metodickém
-  sdělení z 30. 11. 2026 vykládá obdobný bod 35 tak, že v roce 2027 působí dosavadní dotčené
-  orgány i v nových řízeních. Od 2028 posuzuje ochranu zdraví stavební úřad sám (§ 1b odst. 1
-  písm. a)). U RD je stanovisko KHS potřeba jen výjimečně, např. v území zatíženém nadlimitním
-  hlukem. Měření hluku nebo hlukovou studii pak stavebník předkládá stavebnímu úřadu (§ 77
-  odst. 3).
+- **Hygiena (KHS):** do 31. 12. 2026 musí žadatel o povolení záměru rodinného domu (a stavby
+  zdroje hluku) zajistit před podáním žádosti, aby záměr z hlediska ochrany před hlukem posoudila
+  krajská hygienická stanice; jinak to po podání žádosti zajistí stavební úřad (§ 77 odst. 4
+  zák. č. 258/2000 Sb., znění k 21. 12. 2026). Týká se to každého RD, ne jen území zatíženého
+  hlukem. KHS v praxi chtějí projektovou dokumentaci s akustickým vyhodnocením včetně typu
+  a umístění zdrojů hluku v domě (venkovní jednotka TČ, klimatizace, VZT); bez něj závazné
+  stanovisko nevydají (pokyny KHS Středočeského kraje, 2022). Od 1. 1. 2027 není orgán ochrany
+  veřejného zdraví dotčeným orgánem v řízeních podle stavebního zákona (§ 77 odst. 1 „s výjimkou
+  řízení podle stavebního zákona“) a dosavadní odst. 4 se ruší (215/2026 Sb. čl. XL body 4 a 7,
+  účinnost 1. 1. 2027 podle čl. LXXXV). Do vzniku úřadů rozvoje území krajů (1. 1. 2028) ale krajské
+  hygienické stanice postupují podle dosavadního § 77 (čl. XLI bod 3), takže v roce 2027 posouzení
+  hluku KHS u RD podle textu zákona dál běží. MMR v metodickém sdělení z 30. 11. 2026 vykládá
+  obdobný bod 35 tak, že v roce 2027 působí dosavadní dotčené orgány i v nových řízeních. Od 2028
+  posuzuje ochranu zdraví stavební úřad sám (§ 1b odst. 1 písm. a)). V území zatíženém nadlimitním
+  hlukem stavebník navíc předkládá stavebnímu úřadu měření hluku nebo hlukovou studii a návrh
+  opatření (§ 77 odst. 5, od 2027 odst. 3).
 - **Vodoprávní úřad:** i od 2028 vydává vyjádření jako odborný podklad pro stavební úřad
   (§ 104 odst. 4 vodního zákona; odůvodnění KPN k § 17 a § 104). Povolení k nakládání s vodami
   vydává samostatně (krok povoleni-nakladani-s-vodami).
