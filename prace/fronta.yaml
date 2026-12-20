@@ -14,10 +14,12 @@ ukoly:
   kroky:
   - tepelne-cerpadlo
   priorita: 70
-  stav: probiha
+  stav: ceka
   zalozeno: 2026-12-20T19:47Z
-  beh: vcelka-20261220T2305
-  prevzato: 2026-12-20T23:05Z
+  poznamky:
+  - '2026-12-20T23:06Z: K 21. 12. 2026 0:05 SEČ stále nevyhlášeno: Sbírka končí 283/2026, 284–290 neexistují, psp.cz
+    tisk 14 končí doručením prezidentovi 17. 12. Datum stavu v tepelne-cerpadlo aktualizováno. Zkusit znovu po 1.
+    1. 2027.'
 - id: u20261220-02
   typ: hlidani
   nazev: Vyhlášení novely NV 57/2016 a NV podle § 38/15 VZ (ČOV)
@@ -77,8 +79,10 @@ ukoly:
   - zavazna-stanoviska-dotcenych-organu
   - tepelne-cerpadlo
   priorita: 70
-  stav: ceka
+  stav: probiha
   zalozeno: 2026-12-20T19:47Z
+  beh: vcelka-20261220T2305
+  prevzato: 2026-12-20T23:06Z
 - id: u20261220-06
   typ: oprava
   nazev: Doplnit data účinnosti u § 224/3 a § 30/4 SZ

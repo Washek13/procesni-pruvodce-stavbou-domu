@@ -118,7 +118,7 @@ planovane_zmeny:
   - popis: "Od 1. 1. 2027 nelze drobné a jednoduché stavby využívající OZE provádět svépomocí (§ 159 odst. 2 písm. a), b) SZ ve znění 215/2026 Sb.). V platném znění do 31. 12. 2026 se výjimka z odst. 2 písm. a) týká jen bodů 11, 12, 25 a písm. f) přílohy č. 1, OZE (bod 26) mezi nimi není. Zda samostatnou stavbou OZE je i TČ jako součást technického zařízení RD, viz otevřené otázky."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2021/283
-  - popis: "Novela zákona 73/2012 Sb. k nařízení EU 2024/573 (sněmovní tisk 14): 3. čtení 14. 10. 2026, Senát vrátil 26. 11. 2026, Sněmovna zákon schválila 15. 12. 2026, prezidentovi doručen 17. 12. 2026. Prezident ho může vrátit do 15 dnů od postoupení (čl. 50 odst. 1 Ústavy), tj. do 1. 1. 2027. K 20. 12. 2026 (10:05 SEČ) není vyhlášena ve Sbírce (poslední vyhlášený předpis 283/2026 Sb. z 18. 12. 2026, čísla 284–290/2026 v e-Sbírce neexistují; e-Sbírka u zák. 73/2012 eviduje jako poslední novelu 218/2025 Sb.), číslo a účinnost nejsou známé; platný text e-Sbírky stále odkazuje na nařízení 517/2014. Nařízení 2024/573 přitom platí přímo už teď."
+  - popis: "Novela zákona 73/2012 Sb. k nařízení EU 2024/573 (sněmovní tisk 14): 3. čtení 14. 10. 2026, Senát vrátil 26. 11. 2026, Sněmovna zákon schválila 15. 12. 2026, prezidentovi doručen 17. 12. 2026. Prezident ho může vrátit do 15 dnů od postoupení (čl. 50 odst. 1 Ústavy), tj. do 1. 1. 2027. K 21. 12. 2026 (0:05 SEČ) není vyhlášena ve Sbírce (poslední vyhlášený předpis 283/2026 Sb. z 18. 12. 2026, čísla 284–290/2026 v e-Sbírce neexistují; e-Sbírka u zák. 73/2012 eviduje jako poslední novelu 218/2025 Sb.), číslo a účinnost nejsou známé; platný text e-Sbírky stále odkazuje na nařízení 517/2014. Nařízení 2024/573 přitom platí přímo už teď."
     zdroj: https://www.psp.cz/sqw/historie.sqw?o=10&t=14
   - popis: "Nařízení (EU) 2024/573, čl. 11 a příloha IV: od 1. 1. 2027 zákaz uvádění na trh samostatných (monoblokových) TČ do 12 kW s F-plyny o GWP ≥ 150 (bod 8 b), samostatných TČ 12–50 kW s GWP ≥ 150 (bod 8 d) a dělených (split) TČ vzduch–voda do 12 kW s GWP ≥ 150 (bod 9 b); výjimka, kde to vyžadují bezpečnostní požadavky v místě provozu. Od 1. 1. 2032 samostatná TČ do 12 kW bez F-plynů vůbec (bod 8 c), od 1. 1. 2035 dělené systémy do 12 kW (bod 9 d). Zákaz se týká uvádění na trh, ne provozu již instalovaných zařízení; díly pro opravu a servis jsou povoleny (čl. 11 odst. 1)."
     ucinnost: "2027-01-01"
@@ -300,8 +300,8 @@ stav: rozpracovano
   (červen 2023) je znám jen z citace v příručce MŽP (vrty nejsou stavbou podle SZ 183/2006); jeho text ani aktualizace pro SZ
   283/2021 a novelu 215/2026 Sb. dohledány nebyly (stav 20. 12. 2026).
 - Číslo a účinnost novely zákona 73/2012 Sb. (sněmovní tisk 14, k podpisu prezidentovi 17. 12. 2026) a co přesně mění pro instalaci a
-  evidenci TČ – k 20. 12. 2026 10:05 SEČ stále nevyhlášena (Sbírka končí 283/2026 Sb., čísla 284–287 a 290/2026 v e-Sbírce neexistují; historie
-  tisku na psp.cz k 20. 12. 2026 dopoledne stále končí doručením prezidentovi 17. 12. 2026), lhůta prezidenta do 1. 1. 2027; po vyhlášení doplnit.
+  evidenci TČ – k 21. 12. 2026 0:05 SEČ stále nevyhlášena (Sbírka končí 283/2026 Sb., čísla 284–290/2026 v e-Sbírce neexistují; historie
+  tisku na psp.cz k 21. 12. 2026 stále končí doručením prezidentovi 17. 12. 2026), lhůta prezidenta do 1. 1. 2027; po vyhlášení doplnit.
 - Jak KHS v praxi posuzuje hluk venkovní jednotky TČ u RD podle § 77 odst. 4 zák. 258/2000 (znění do 2026, pro KHS i v roce 2027):
   zda vydává samostatné stanovisko, nebo jen posoudí akustickou část dokumentace. Krok zavazna-stanoviska-dotcenych-organu uvádí, že u RD je
   stanovisko KHS potřeba jen výjimečně; text § 77 odst. 4 přitom posouzení záměru RD z hlediska hluku ukládá obecně – sladit.
