@@ -36,6 +36,9 @@ zdroje:
   - nazev: Zákon č. 458/2000 Sb., energetický zákon – povinnost provozovatele distribuční soustavy stanovit místo, způsob, termín a podmínky připojení
     url: https://e-sbirka.gov.cz/sb/2000/458
     paragraf: "§ 25 odst. 10 písm. a)"
+  - nazev: "MMR – metodické sdělení k účinnosti a přechodným ustanovením novely 215/2026 Sb. (listopad 2026)"
+    url: https://novystavebnizakon.gov.cz/media/bikddige/metodicke-sdeleni-k-ucinnosti-a-prechodnym-ustanovenim.pdf
+    paragraf: "s. 23 (bod 31), s. 38 (bod 53)"
 planovane_zmeny:
   - popis: "§ 140 odst. 2 SZ: k napojení na kapacitně vyhovující veřejně přístupnou komunikaci přibývá alternativa „nebo k němu byl zajištěn přístup prostřednictvím věcného práva“; slovo „vždy“ se vypouští. Nový § 140 odst. 3 písm. d) chce na pozemku řešit i zelenou infrastrukturu (ekosystémové funkce)."
     ucinnost: "2027-01-01"
@@ -101,7 +104,11 @@ stav: overeno
 
 ## Otevřená otázka
 - Nařízení vlády podle § 333 odst. 1 SZ, které má nahradit vyhlášku 146/2024 Sb.,
-  zatím nebylo nalezeno ve Sbírce zákonů (stav k 18. 12. 2026). Až vyjde, ověřte
-  parametry veřejného prostranství (dnes § 9 vyhlášky).
+  k 22. 12. 2026 nevyšlo (Sbírka končí č. 294/2026) a jeho návrh není zveřejněn. Plán
+  legislativních prací vlády počítá s účinností od ledna 2028. Šířky podle § 9 odst. 1 vyhlášky
+  se proto použijí i v roce 2027, nejdéle do 31. 12. 2027 (čl. II bod 53; MMR k tomu dodává, že se
+  nepoužijí jen části vyhlášek, které by byly v rozporu s novelou). Jaké parametry převezme
+  nařízení, zatím není známo. Požadavek na napojení nebo na přístup zajištěný věcným právem
+  plyne přímo ze zákona (§ 140 odst. 2) a na vyhlášce nezávisí.
 - Minimální šířka soukromé přístupové cesty (služebnosti) k jednomu RD předpis přímo
   nestanoví. Údaj 3,5 m z praxe vychází z požárních předpisů a není ověřen.

@@ -135,6 +135,8 @@ flowchart TD
   overeni_katastru --> proverka_rizik_pozemku
   overeni_uzemniho_planu --> proverka_rizik_pozemku
   dokonceni_stavby --> revize_a_zkousky
+  fotovoltaika -.-> revize_a_zkousky
+  tepelne_cerpadlo -.-> revize_a_zkousky
   overeni_katastru -.-> rezervacni_smlouva
   dokumentace_pro_povoleni_stavby --> rozpocet_stavby
   provadeci_dokumentace -.-> rozpocet_stavby
@@ -175,7 +177,7 @@ flowchart TD
   class zamer_a_pozadavky,vyhledani_pozemku,overeni_katastru,overeni_siti_a_pristupu,kupni_smlouva,koupe_pozemku,zamer_a_zadani,vyber_projektanta,architektonicka_studie,vyjadreni_spravcu_siti,dokumentace_pro_povoleni_stavby,rozpocet_stavby,vyber_zhotovitele,financovani_stavby,smlouva_o_dilo,stavbyvedouci_a_dozor,oznameni_zahajeni_stavby,stavebni_denik,zarizeni_staveniste,vytyceni_stavby,provedeni_stavby,dokonceni_stavby,zamereni_a_geometricky_plan,dokumentace_skutecneho_provedeni,penb,zadost_o_kolaudaci,zaverecna_kontrolni_prohlidka,kolaudacni_rozhodnuti,zapis_do_katastru kriticka
   classDef volitelny fill:#f8f9fa,stroke:#999,stroke-dasharray: 3 3
   class deleni_sceleni_pozemku,dotace_nzu,fotovoltaika,hydrogeologicky_pruzkum,kolaudace_autorizovanym_inspektorem,kontrolni_prohlidky_stavby,povoleni_nakladani_s_vodami,predbezna_informace,predcasne_uzivani,pripojka_plynu,provadeci_dokumentace,rezervacni_smlouva,souhlasy_ucastniku_rizeni,tepelne_cerpadlo,uverova_a_zastavni_smlouva,vedlejsi_stavby_a_oploceni,zkusebni_provoz,zmena_povoleni volitelny
-  linkStyle 0,4,11,14,18,26,28,29,34,35,37,38,50,55,57,61,63,70,71,72,73,74,75,81,82,84,85,87 stroke:#d39e00,stroke-width:3px
+  linkStyle 0,4,11,14,18,26,28,29,34,35,37,38,50,57,59,63,65,72,73,74,75,76,77,83,84,86,87,89 stroke:#d39e00,stroke-width:3px
   click architektonicka_studie "kroky/architektonicka-studie.md"
   click deleni_sceleni_pozemku "kroky/deleni-sceleni-pozemku.md"
   click dokonceni_stavby "kroky/dokonceni-stavby.md"

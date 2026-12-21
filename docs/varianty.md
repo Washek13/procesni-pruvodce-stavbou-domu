@@ -293,6 +293,7 @@ Vzduch–voda (venkovní jednotka), země–voda (vrty nebo plošný kolektor), 
 - [Hydrogeologický průzkum (volitelné)](../kroky/hydrogeologicky-pruzkum.md): U vrtů a voda–voda je potřeba hydrogeologické posouzení; vrty vyžadují souhlas vodoprávního úřadu (§ 17 odst. 1 písm. g) vodního zákona).
 - [Dotace Nová zelená úsporám (volitelné)](../kroky/dotace-nzu.md): TČ bývá součástí podporovaného řešení novostavby; podmínky ověřit před podáním.
 - [Průkaz energetické náročnosti budovy (PENB)](../kroky/penb.md): Typ a parametry TČ (SCOP) jsou vstupem do výpočtu PENB.
+- [Revize, zkoušky a měření technických zařízení](../kroky/revize-a-zkousky.md): Ke kolaudaci doložit výchozí revizi elektrického připojení TČ; mít po ruce protokol o uvedení do provozu.
 
 ### Fotovoltaika (případně s baterií)
 
@@ -305,6 +306,7 @@ Střešní FVE do 100 kW je drobná stavba; připojení k distribuční soustav�
 - [Dokumentace pro povolení stavby (DPP)](../kroky/dokumentace-pro-povoleni-stavby.md): Doporučeno zahrnout FVE do dokumentace domu (statika střechy, požární řešení, trasy kabelů).
 - [Žádosti a smlouvy o připojení k sítím (elektřina, voda, kanalizace, plyn)](../kroky/smlouvy-o-pripojeni.md): Žádost o připojení výrobny (do 10,8 kW zjednodušeně, oznámení PDS); počítat s ní už při smlouvě o připojení odběrného místa.
 - [Průkaz energetické náročnosti budovy (PENB)](../kroky/penb.md): Vlastní výroba elektřiny zlepšuje hodnocení primární neobnovitelné energie.
+- [Revize, zkoušky a měření technických zařízení](../kroky/revize-a-zkousky.md): FVE i baterie potřebují vlastní výchozí revizi; je-li FVE součástí povolené stavby, dokládá se ke kolaudaci.
 
 ### Plynový kotel
 

@@ -20,6 +20,9 @@ ukoly:
   - '2026-12-20T23:06Z: K 21. 12. 2026 0:05 SEČ stále nevyhlášeno: Sbírka končí 283/2026, 284–290 neexistují, psp.cz
     tisk 14 končí doručením prezidentovi 17. 12. Datum stavu v tepelne-cerpadlo aktualizováno. Zkusit znovu po 1.
     1. 2027.'
+  - '2026-12-21T23:13Z: K 22. 12. 2026 0:05 SEČ nevyšlo: Sbírka končí č. 294/2026 (č. 284–294 prošla podle názvů,
+    295–325 neexistují). Odloženo, ať neblokuje frontu; příště kontrolovat od č. 295.'
+  od: '2026-12-29'
 - id: u20261220-02
   typ: hlidani
   nazev: Vyhlášení novely NV 57/2016 a NV podle § 38/15 VZ (ČOV)
@@ -39,6 +42,9 @@ ukoly:
   poznamky:
   - '2026-12-20T23:08Z: K 20. 12. 2026 23:05 UTC nic nevyšlo: Sbírka 2026 končí 283, 284–290/2026 a 1/2027 neexistují,
     NV 57/2016 bez novely. Stav zapsán v hydrogeologicky-pruzkum. Zkusit znovu.'
+  - '2026-12-21T23:13Z: K 22. 12. 2026 0:05 SEČ nevyšlo: Sbírka končí č. 294/2026 (č. 284–294 prošla podle názvů,
+    295–325 neexistují). Odloženo, ať neblokuje frontu; příště kontrolovat od č. 295.'
+  od: '2026-12-29'
 - id: u20261220-03
   typ: hlidani
   nazev: Nařízení vlády podle § 333/1 SZ (dokumentace, požadavky na výstavbu)
@@ -52,10 +58,14 @@ ukoly:
   - dokumentace-pro-povoleni-stavby
   - overeni-siti-a-pristupu
   priorita: 50
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-20T19:47Z
   beh: vcelka-20261221T2305
   prevzato: 2026-12-21T23:07Z
+  hotovo: 2026-12-21T23:13Z
+  vysledek: 'NV podle § 333/1 ani návrh k 22. 12. 2026 nejsou zveřejněny. Zapsán výklad MMR (metodické sdělení,
+    listopad 2026): starší dokumentace do 31. 12. 2029, domněnka o sítích v DTM po 1. 12. 2029, rozpor vyhlášek
+    s novelou. Doplněn návrh na zrušení novely u ÚS (Pl. ÚS 31/26). Otevřené: budoucí parametry § 9 vyhl. 146/2024.'
 - id: u20261220-04
   typ: hlidani
   nazev: Transpozice EPBD do zákona 406/2000
@@ -104,10 +114,13 @@ ukoly:
   - zmena-povoleni
   - kolaudace-autorizovanym-inspektorem
   priorita: 50
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-20T19:47Z
   beh: vcelka-20261221T2305
   prevzato: 2026-12-21T23:07Z
+  hotovo: 2026-12-21T23:13Z
+  vysledek: '§ 224 a § 30/4: znění do 2026 a od 1. 1. 2027 rozlišena s novelizačními body (485–489, 77). Zjištěno:
+    v prosinci 2026 zákon nadřízený orgán inspektora neurčuje.'
 - id: u20261220-07
   typ: overeni
   nazev: Ověřit zvláštní užívání komunikace u přípojek vody a kanalizace
@@ -241,11 +254,14 @@ ukoly:
   - fotovoltaika
   - tepelne-cerpadlo
   priorita: 50
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-20T19:47Z
   schvaleni: ano
   beh: vcelka-20261221T2305
   prevzato: 2026-12-21T23:07Z
+  hotovo: 2026-12-21T23:13Z
+  vysledek: Revize FVE a TČ vstupují volitelně do revize-a-zkousky a dál do zadost-o-kolaudaci; upraveny dokumenty.yaml
+    a varianty.yaml, navaznosti.py bez nesouladu. ČSN 33 2000-7-712 (placená) neověřena.
 - id: u20261220-17
   typ: doplneni
   nazev: 'Podprocesy volitelných větví: studna, domovní ČOV, vsakování'
@@ -632,3 +648,16 @@ ukoly:
   schvaleni: ano
   po:
   - u20261221-14
+- id: u20261221-18
+  typ: hlidani
+  nazev: Řízení u Ústavního soudu o novele 215/2026 Sb. (Pl. ÚS 31/26)
+  popis: Skupina 49 senátorů navrhla 1. 12. 2026 zrušit zákon 215/2026 Sb., eventuálně jednotlivá ustanovení (např.
+    § 212a, § 311 odst. 4 a 5 SZ). Zkontroluj https://www.usoud.cz/projednavane-plenarni-veci a Sbírku (nález).
+    Při změně uprav dokumentace-pro-povoleni-stavby (Nejistoty) a dotčené kroky povolení. Jinak vrať s poznámkou
+    a --od o měsíc dál.
+  kroky:
+  - dokumentace-pro-povoleni-stavby
+  priorita: 45
+  stav: ceka
+  zalozeno: 2026-12-21T23:13Z
+  od: '2027-01-18'

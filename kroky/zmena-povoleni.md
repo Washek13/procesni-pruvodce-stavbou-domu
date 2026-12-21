@@ -33,7 +33,7 @@ zdroje:
     paragraf: "příloha, položka 18 bod 3, bod 4 písm. a), poznámka 2"
   - nazev: Zákon č. 215/2026 Sb. – změny § 200 a § 224, sazebníku a přechodná ustanovení
     url: https://e-sbirka.gov.cz/sb/2026/215
-    paragraf: "čl. I body 460–463, 485–489; čl. II body 47, 53; čl. LVII body 3 a 4; čl. LVIII"
+    paragraf: "čl. I body 460–463, 485–489; čl. II body 47, 53; čl. LVII body 3 a 4; čl. LVIII; čl. LXXXV písm. a)"
   - nazev: "MMR – metodické sdělení k účinnosti a přechodným ustanovením novely 215/2026 Sb. (30. 11. 2026)"
     url: https://novystavebnizakon.gov.cz/media/bikddige/metodicke-sdeleni-k-ucinnosti-a-prechodnym-ustanovenim.pdf
     paragraf: "čl. II bod 32 (změna stavby před dokončením → změna povolení)"
@@ -96,16 +96,32 @@ stav: overeno
 
 ## Kdy je změna potřeba
 - **Změna záměru před dokončením** (§ 224 odst. 1) je jakákoli změna oproti povolení nebo
-  ověřené dokumentaci pro povolení stavby. Lze ji provést až po změně povolení (§ 224 odst. 2).
+  ověřené dokumentaci pro povolení stavby. Do 31. 12. 2026 ji lze provést jen „na základě povolení“,
+  od 1. 1. 2027 „na základě změny povolení“ (§ 224 odst. 2, čl. I bod 485 zák. 215/2026 Sb.).
 - **Nepodstatné odchylky** se za změnu stavby nepovažují a projednají se v kolaudačním řízení
-  (§ 224 odst. 3). Jde o odchylky, při kterých se:
+  (§ 224 odst. 3). **Od 1. 1. 2027** (čl. I bod 486 zák. 215/2026 Sb.) jde o odchylky, při kterých se:
   - nemění půdorysný ani výškový rozsah stavby,
   - nemění mechanická odolnost a stabilita,
   - nemění účel užívání,
   - neovlivní požární bezpečnost.
 
-  Patří sem i jiné nepodstatné změny. Jejich posouzení lze předem zjistit předběžnou
+  Od 1. 1. 2027 sem patří i „jiné nepodstatné změny“. Jejich posouzení lze předem zjistit předběžnou
   informací stavebního úřadu (§ 174 odst. 2 písm. f)).
+
+  **Do 31. 12. 2026** je vymezení užší: nesmí se měnit půdorysný ani výškový rozsah, nesmí se
+  zasahovat do nosných konstrukcí, měnit způsob užívání ani ovlivnit požární bezpečnost. Jiné
+  nepodstatné změny zákon nezmiňuje. Zásah do nosné konstrukce, který nezhorší stabilitu, je tedy
+  do konce roku 2026 ještě změnou stavby.
+
+## Od kdy co platí (§ 224, ověřeno 22. 12. 2026 v obou zněních)
+| Pravidlo | Do 31. 12. 2026 | Od 1. 1. 2027 |
+|---|---|---|
+| Rozsah posouzení (odst. 2) | zákon ho u § 224 neuvádí, u změny povolení platí § 200 odst. 3 | jen požadovaná změna (bod 485) |
+| Dokumentace s vyznačením změn (odst. 4) | přikládá se vždy | jen je-li to nezbytné (bod 487) |
+| Povolení jako první úkon (odst. 5) | úřad „může“ vydat | úřad „vydá“ (bod 488) |
+
+Pravidlo o rozhodném stavu (§ 224 odst. 6, bod 489) platí už **od 1. 12. 2026** (čl. LXXXV písm. a)).
+Postup níže popisuje stav od 1. 1. 2027.
 
 ## Postup
 1. Podat žádost u úřadu, který stavbu povolil (§ 224 odst. 2). V roce 2027 se použije formulář
@@ -120,7 +136,7 @@ stav: overeno
    jako první úkon bez odvolání (§ 224 odst. 5, § 311 odst. 4).
 4. Pro změnu se použijí požadavky na výstavbu a územní plán podle stavu ke dni podání
    původní žádosti. Na žádost stavebníka podle stavu ke dni žádosti o změnu nebo ke dni
-   rozhodnutí (§ 224 odst. 6; platí i pro dříve podané žádosti – čl. II bod 47).
+   rozhodnutí (§ 224 odst. 6, účinný od 1. 12. 2026; platí i pro dříve podané žádosti – čl. II bod 47).
 
 ## Jedno řízení, dvě položky sazebníku (nejistota v praxi)
 - Od 1. 1. 2027 lze změnu záměru před dokončením realizovat „jen na základě změny povolení“

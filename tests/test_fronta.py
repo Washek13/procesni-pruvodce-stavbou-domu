@@ -57,3 +57,15 @@ def test_od_data_a_po_ukolech():
     assert [u["id"] for u in fr.k_dispozici(data, 6, pozdeji)] == ["a", "c", "d"]
     assert fr.zkontroluj(data) == []
     assert any("pole od" in c for c in fr.zkontroluj({"ukoly": [ukol("x", od="zítra")]}))
+
+
+def test_vratit_s_odlozenim(tmp_path):
+    s = tmp_path / "fronta.yaml"
+    fr.main(["--soubor", str(s), "--pridat", "--typ", "hlidani", "--nazev", "N", "--popis", "P"])
+    uid = fr.nacti(s)["ukoly"][0]["id"]
+    fr.main(["--soubor", str(s), "--vzit", uid, "--beh", "t"])
+    assert fr.main(["--soubor", str(s), "--vratit", uid, "--poznamka", "nevyšlo", "--od", "2026-12-29"]) == 0
+    data = fr.nacti(s)
+    assert data["ukoly"][0]["od"] == "2026-12-29"
+    assert fr.k_dispozici(data, 6, NYNI) == []
+    assert len(fr.k_dispozici(data, 6, NYNI + timedelta(days=10))) == 1

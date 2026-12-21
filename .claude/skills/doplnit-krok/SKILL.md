@@ -21,7 +21,7 @@ git add prace/fronta.yaml && git commit -m "Fronta: převzít <uid> ($BEH)" && g
 - Úkol typu `sprava` (skripty, web, testy) zkontroluj celým `skripty/kontrola.sh --bez-odkazu`.
 - Na konci `python skripty/fronta.py --hotovo <uid> --beh "$BEH" --poznamka "co se udělalo, co zbývá"`
   a commitni `prace/fronta.yaml` spolu s prací. Když úkol nejde dokončit (blokovaný web, nevydaný předpis),
-  `--vratit <uid> --poznamka "proč"`, nebo ho označ hotovo s tím, co zbývá, podle toho, co dává smysl.
+  `--vratit <uid> --poznamka "proč"` (hlídací úkol, u kterého se nic nepohnulo, odlož přes `--od RRRR-MM-DD`, ať neblokuje frontu), nebo ho označ hotovo s tím, co zbývá, podle toho, co dává smysl.
 - Úkol se `schvaleni: potreba` nikdy neber (skript ho ani nenabídne).
 - Po dokončení vezmi další úkol z fronty. Když je fronta prázdná, pokračuj bodem 1.
 

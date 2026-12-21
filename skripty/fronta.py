@@ -12,7 +12,7 @@ Použití:
     python skripty/fronta.py --dalsi [--json]       # nejprioritnější úkol k převzetí
     python skripty/fronta.py --vzit ID --beh BEH    # převzít úkol (stav probiha)
     python skripty/fronta.py --hotovo ID --beh BEH --poznamka "co se udělalo"
-    python skripty/fronta.py --vratit ID --poznamka "proč nedokončeno"
+    python skripty/fronta.py --vratit ID --poznamka "proč nedokončeno" [--od RRRR-MM-DD]
     python skripty/fronta.py --pridat --typ oprava --nazev "..." --popis "..." \
         [--kroky a,b] [--priorita 50] [--schvaleni] [--od 2027-01-01] [--po u20261221-01]
     python skripty/fronta.py --uklid [--dny 28]     # smaže hotové úkoly starší než N dní
@@ -256,6 +256,10 @@ def main(argv: list[str] | None = None) -> int:
         u["stav"] = "ceka"
         for pole in ("beh", "prevzato"):
             u.pop(pole, None)
+        if a.od:
+            if parsuj_datum(a.od) is None:
+                raise SystemExit("--od musí být datum RRRR-MM-DD")
+            u["od"] = a.od
         if a.poznamka:
             u.setdefault("poznamky", []).append(f"{iso(nyni)}: {a.poznamka}")
         uloz(data, a.soubor)

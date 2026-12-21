@@ -16,6 +16,7 @@ vstupy:
   - Číslo geometrického plánu – RD je předmětem evidence v katastru (§ 232 odst. 2 písm. c)
   - Vyjádření, závazná stanoviska nebo rozhodnutí dotčených orgánů, vyžaduje-li je zákon (§ 232 odst. 2 písm. d)
   - Vyhodnocení zkoušek a měření podle jiných předpisů – revize (§ 232 odst. 2 písm. e)
+  - Případně Revizní zprávy a protokoly o zkouškách FVE, bateriového úložiště a tepelného čerpadla, jsou-li součástí povolené stavby (revize-a-zkousky)
   - Vyhodnocení zkušebního provozu, byl-li nařízen nebo povolen (§ 232 odst. 2 písm. f)
   - Identifikátor záznamu o zápisu změn do digitální technické mapy kraje (§ 232 odst. 2 písm. g)
   - Průkaz energetické náročnosti budovy (§ 232 odst. 2 písm. h)

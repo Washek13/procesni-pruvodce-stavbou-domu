@@ -18,7 +18,7 @@ vstupy:
 vystupy:
   - Provedená instalace tepelného čerpadla s vrty / kolektorem / venkovní jednotkou
   - Souhlas vodoprávního úřadu k vrtům (u země–voda s vrty) a doklady o vrtných pracích
-  - Revizní zprávy a protokoly o zkouškách (výchozí revize elektro, tlakové zkoušky okruhů, protokol o uvedení do provozu)
+  - Revizní zprávy a protokoly o zkouškách (výchozí revize elektro, tlakové zkoušky okruhů; předávají se do revize-a-zkousky)
   - Doklady o instalaci TČ (certifikát osoby, záznamy o chladivu, návod, protokol o uvedení do provozu)
 zavisi_na:
   - provedeni-stavby

@@ -16,7 +16,7 @@ vstupy:
   - Provedené konstrukce a rozvody (provedeni-stavby; hotová střecha, elektro rozvody, rozvaděč)
 vystupy:
   - Provedená FVE a bateriové úložiště (pro dokumentaci skutečného provedení a PENB)
-  - Revizní zprávy a protokoly o zkouškách (zpráva o výchozí revizi výrobny a odběrného místa vč. impedance)
+  - Revizní zprávy a protokoly o zkouškách (zpráva o výchozí revizi výrobny a odběrného místa vč. impedance; předává se do revize-a-zkousky)
   - Potvrzení PDS o připojení výrobny a úložiště (potvrzená změna závazku vůči PDS)
   - Výrobna připojena a uvedena do provozu u PDS (potvrzení / protokol o uvedení do provozu)
 zavisi_na:
@@ -221,8 +221,8 @@ stav: rozpracovano
     ne na pozdější rozšíření nebo dokoupení baterie (kap. 3.2.3.2 písm. b)). Na dům postavený teď tedy nárok není ani po kolaudaci.
     NZÚ Light podporuje jen domy kolaudované před 1. 7. 2013 (viz dotace-nzu). FVE proto plaťte z vlastních zdrojů nebo
     hypotéky (financovani-stavby).
-14. Dokumentace skutečného provedení s FVE, zápis do PENB (FVE jako obnovitelný zdroj), revizní zprávy ke kolaudaci
-    (kroky dokumentace-skutecneho-provedeni, penb, revize-a-zkousky).
+14. Dokumentace skutečného provedení s FVE, zápis do PENB (FVE jako obnovitelný zdroj), revizní zprávy ke kolaudaci,
+    je-li FVE součástí povolené stavby (§ 232 odst. 2 písm. e) SZ; kroky dokumentace-skutecneho-provedeni, penb, revize-a-zkousky).
 
 ## Varianty
 | Varianta | Kdy | Režim připojení |

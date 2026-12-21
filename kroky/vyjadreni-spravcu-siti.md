@@ -159,4 +159,5 @@ ve vyjádření; vždy ji zkontrolujte a hlídejte, aby vyjádření nebylo při
 - Doba platnosti vyjádření – ze zákona neplyne; řídí se obsahem vyjádření.
 - Čl. II novely 215/2026 Sb. je podle čl. LXXXV písm. a) účinný už od 1. 12. 2026, jeho body ale počítají lhůty „ode dne nabytí
   účinnosti tohoto zákona“. Zda tříletá lhůta pro § 193 odst. 4 větu druhou (čl. II bod 47) běží od 1. 12. 2026, nebo od 1. 1. 2027,
-  z textu jednoznačně neplyne; prakticky jde o rozdíl jednoho měsíce (řízení zahájená zhruba od prosince 2029 / ledna 2030).
+  z textu jednoznačně neplyne. MMR počítá od 1. 12. 2026, „3 roky tedy uplynou 1. 12. 2029“
+  ([metodické sdělení z listopadu 2026](https://novystavebnizakon.gov.cz/media/bikddige/metodicke-sdeleni-k-ucinnosti-a-prechodnym-ustanovenim.pdf), s. 36); jde o metodiku, ne závazný výklad.

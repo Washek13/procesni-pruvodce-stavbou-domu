@@ -88,6 +88,12 @@ zdroje:
   - nazev: ČKA – Nový stavební zákon (pracovní skupiny k prováděcím předpisům 1.–2. 9. 2026)
     url: https://www.cka.cz/sluzby/legislativa/navrh-stavebni-zakon
     paragraf: "oddíl o prováděcích předpisech"
+  - nazev: "MMR – metodické sdělení k účinnosti a přechodným ustanovením novely 215/2026 Sb. (listopad 2026)"
+    url: https://novystavebnizakon.gov.cz/media/bikddige/metodicke-sdeleni-k-ucinnosti-a-prechodnym-ustanovenim.pdf
+    paragraf: "s. 32–33 (bod 42), s. 35–36 (bod 47), s. 38 (body 53 a 54)"
+  - nazev: "Ústavní soud – návrh skupiny 49 senátorů na zrušení zákona č. 215/2026 Sb., sp. zn. Pl. ÚS 31/26 (podán 1. 12. 2026)"
+    url: https://www.usoud.cz/fileadmin/user_upload/Tiskova_mluvci/Navrhy/2026/Pl._%C3%9AS_31_26_n%C3%A1vrh_na_web.pdf
+    paragraf: "část IV (žádost o přednostní projednání), část VIII, petit"
 planovane_zmeny:
   - popis: "Novela č. 215/2026 Sb. (čl. I body 353, 357, 358): pojem „dokumentace pro povolení stavby“ se přesouvá do § 157 odst. 2 písm. a) a zahrnuje i dokumentaci jednoduchých staveb podle § 156 odst. 2. DPP nově obsahuje i odůvodnění řešení, které využívá odchylné použití požadavků na výstavbu (§ 137 odst. 4–8) nebo navrhuje výjimku (§ 138 odst. 1)."
     ucinnost: "2027-01-01"
@@ -107,7 +113,7 @@ planovane_zmeny:
   - popis: "Přechodná ustanovení novely č. 215/2026 Sb. (čl. II bod 42): dokumentaci zpracovanou podle dosavadních předpisů lze k žádosti o povolení záměru přikládat do 3 let od účinnosti novely, tedy do konce roku 2029 (MMR počítá lhůtu od 1. 1. 2027). Úřad ji přezkoumá podle dosavadních předpisů, ale k povolení stačí splnit požadavky na výstavbu podle nového znění. V řízeních zahájených před 1. 1. 2027 stačí splnit dosavadní požadavky na výstavbu, je-li to pro stavebníka příznivější (bod 31)."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
-  - popis: "Novela č. 215/2026 Sb. (čl. I bod 446, účinný od 1. 12. 2026 podle čl. LXXXV písm. a), zákon vyhlášen 18. 11. 2026): stavební úřad posuzuje záměr ke dni podání žádosti, i v odvolacím a opakovaném řízení; na žádost stavebníka ke dni rozhodnutí (§ 193 odst. 6). Použije se i na žádosti podané dříve (čl. II bod 47). Domněnka, že sítě neuvedené v digitální technické mapě neexistují (§ 193 odst. 4 věta druhá), se podle čl. II bodu 47 použije až v řízeních zahájených po uplynutí 3 let od účinnosti zákona."
+  - popis: "Novela č. 215/2026 Sb. (čl. I bod 446, účinný od 1. 12. 2026 podle čl. LXXXV písm. a), zákon vyhlášen 18. 11. 2026): stavební úřad posuzuje záměr ke dni podání žádosti, i v odvolacím a opakovaném řízení; na žádost stavebníka ke dni rozhodnutí (§ 193 odst. 6). Použije se i na žádosti podané dříve (čl. II bod 47). Domněnka, že sítě neuvedené v digitální technické mapě neexistují (§ 193 odst. 4 věta druhá), se podle čl. II bodu 47 použije až v řízeních zahájených po uplynutí 3 let od účinnosti zákona; podle MMR po 1. 12. 2029."
     ucinnost: "2026-12-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
 doba:
@@ -186,7 +192,7 @@ stav: rozpracovano
    předem určit, podle kterého znění se DPP zpracuje. Při posuzování napojení na veřejnou
    infrastrukturu úřad vychází z vyjádření vlastníků a z údajů digitální technické mapy (§ 193
    odst. 4). Domněnka, že sítě neuvedené v DTM neexistují, se ale použije až v řízeních zahájených
-   po uplynutí 3 let od účinnosti novely (čl. II bod 47), takže koordinační situace (C.3) musí dál
+   po uplynutí 3 let od účinnosti novely (čl. II bod 47; podle MMR po 1. 12. 2029), takže koordinační situace (C.3) musí dál
    vycházet z vyjádření správců sítí (vyjadreni-spravcu-siti).
 6. **Převzetí od projektanta:** zkontrolujte úplnost oproti smlouvě a soulad se studií. Ověřte také,
    že DPP odpovídá rozpočtu a požadavkům banky (financovani-stavby) a dotace (dotace-nzu).
@@ -196,7 +202,8 @@ stav: rozpracovano
 - **Od 1. 1. 2027 do účinnosti nového nařízení vlády (nejdéle do 31. 12. 2027):** zákon ve znění
   novely č. 215/2026 Sb. Obsah DPP se dál řídí přílohou č. 1 vyhl. 131/2024 Sb. a požadavky
   na výstavbu vyhláškou 146/2024 Sb., přestože jsou formálně zrušené (čl. II bod 53).
-  K tomu je nově potřeba odůvodnění odchylek a výjimek.
+  K tomu je nově potřeba odůvodnění odchylek a výjimek. Kdyby byla některá část starých vyhlášek
+  v rozporu s novelizovaným zákonem, podle MMR se nepoužije (metodické sdělení, s. 38).
 - **Plánované nařízení vlády o dokumentaci staveb:** podle Plánu legislativních prací vlády na rok 2027 ho MMR předloží
   vládě v září 2027 s účinností od ledna 2028.
 - **Po vydání nařízení vlády:** dokumentaci zpracovanou podle dosavadních předpisů lze přikládat
@@ -232,6 +239,15 @@ pro výběr zhotovitele, rozpočet a dotaci (viz provadeci-dokumentace).
   stále končí č. 283/2026 (č. 284–288 nenalezena); text plánu vlády (PDF, 82 s.) znovu přečten, termíny 07.27 / 09.27 a
   účinnost 01.28 souhlasí. **Otevřená otázka:** obsah nařízení není znám a při zpoždění
   oproti plánu by od 1. 1. 2028 chyběl předpis o obsahu DPP. Ověřit před zahájením projektu v roce 2027.
+  **Stav k 22. 12. 2026:** Sbírka končí č. 294/2026 a nařízení v ní není; návrh ani jeho paragrafové znění
+  nejsou zveřejněny na novystavebnizakon.gov.cz, mmr.gov.cz ani na webu ČKA.
+- **Novela u Ústavního soudu:** skupina 49 senátorů navrhla 1. 12. 2026 zrušit celý zákon č. 215/2026 Sb.,
+  případně jeho vybraná ustanovení (sp. zn. Pl. ÚS 31/26), a žádá přednostní projednání. K 22. 12. 2026
+  soud věc vede mezi projednávanými, rozhodnutí nebylo nalezeno. Do rozhodnutí novela platí a nabývá
+  účinnosti podle plánu. Mezi jednotlivě napadenými ustanoveními jsou i ta, která se mohou týkat rodinného
+  domu, např. zrychlené povolení uplynutím lhůty (§ 212a) nebo vyloučení odvolání proti povolení
+  vydanému jako první úkon (§ 311 odst. 4). Před podáním žádosti v roce 2027 stav řízení ověřte
+  (https://www.usoud.cz/projednavane-plenarni-veci).
 - **Odkaz na zmocnění:** § 333 odst. 1 ve znění novely odkazuje na „§ 158 odst. 6“, ale zmocnění k obsahu dokumentace je
   v § 158 odst. 5 (odst. 6 upravuje přiměřenost obsahu) – ověřeno v textu ve znění k 1. 1. 2027. Patrně jde o legislativní
   nepřesnost a na praktický postup nemá vliv.
@@ -239,18 +255,12 @@ pro výběr zhotovitele, rozpočet a dotaci (viz provadeci-dokumentace).
   počítá „ode dne nabytí účinnosti tohoto zákona“. Za ten den považujeme obecnou účinnost 1. 1. 2027.
   Podporuje to i čl. II bod 56: když má zákon na mysli dřívější den, říká výslovně „již od prvního dne měsíce
   následujícího po dni vyhlášení tohoto zákona“ (ověřeno v textu 19. 12. 2026, vcelka-20261219T2205). Stejný
-  výklad platí pro 3letou lhůtu u domněnky o sítích v DTM (čl. II bod 47), tedy řízení zahájená po 1. 1. 2030.
-  **Výklad MMR (doplněno 20. 12. 2026, vcelka-20261220T0405):** školení stavebních úřadů z podzimu 2026
-  u přechodných ustanovení čl. II čte „den nabytí účinnosti tohoto zákona“ jako 1. 1. 2027 – u bodu 11
-  výslovně „dnem nabytí účinnosti tohoto zákona (1. 1. 2027)“ (snímek 28) a u bodu 33 „URU postupuje ihned
-  od 1. 1. 2027 … ve znění účinném ode dne nabytí účinnosti tohoto zákona“ (snímek 46). Předsazenou
-  účinnost čl. II k 1. 12. 2026 přitom MMR uvádí zvlášť (snímek 11). K bodu 42 MMR dodává, že jde o obdobu
-  § 329 odst. 1 z roku 2024 a že body 31 a 42 jsou opačné principy, takže „možné jsou všechny kombinace“
-  (starší dokumentace + nové požadavky; snímek 42); u bodu 47 nic o počátku lhůty neuvádí (snímek 59).
-  3letá lhůta tedy podle MMR běží od 1. 1. 2027 (dokumentaci podle dosavadních předpisů lze přiložit
-  do 1. 1. 2030, domněnka o sítích v DTM pro řízení zahájená po tomto dni). Jde o metodiku, ne závazný
-  výklad; rozhodnutí soudu jsme nenašli. **Otevřená otázka** zůstává jen přesný poslední den lhůty
-  (31. 12. 2029, nebo 1. 1. 2030); prakticky je bezpečné podat žádost se starší dokumentací do konce roku 2029.
+  počátek má i školení stavebních úřadů MMR z podzimu 2026 (snímky 28 a 46).
+  **Výklad MMR (doplněno 22. 12. 2026):** metodické sdělení z listopadu 2026 uvádí konec lhůty výslovně:
+  dokumentaci podle dosavadních předpisů lze předkládat „až do 31. 12. 2029“ (s. 33, k bodu 42).
+  U domněnky o sítích v DTM (čl. II bod 47) ale MMR počítá jinak: § 193 odst. 4 je účinný už od 1. 12. 2026,
+  „3 roky tedy uplynou 1. 12. 2029“ (s. 36). Domněnka se tak podle MMR použije v řízeních zahájených po tomto dni.
+  Jde o metodiku, ne závazný výklad. Žádost se starší dokumentací podejte nejpozději do konce roku 2029.
 - **Sbírka k 20. 12. 2026 3:05 UTC:** stále končí č. 283/2026 (č. 284–286 a 290 nenalezena), nařízení vlády podle
   § 333 odst. 1 nevyšlo. Vyhl. 131/2024 Sb. má v metadatech e-Sbírky datum zrušení 1. 1. 2027 (rušící předpis
   215/2026 Sb.).

@@ -334,6 +334,8 @@ rozhodnuti:
             text: TČ bývá součástí podporovaného řešení novostavby; podmínky ověřit před podáním.
           - krok: penb
             text: Typ a parametry TČ (SCOP) jsou vstupem do výpočtu PENB.
+          - krok: revize-a-zkousky
+            text: Ke kolaudaci doložit výchozí revizi elektrického připojení TČ; mít po ruce protokol o uvedení do provozu.
       - id: fotovoltaika
         nazev: Fotovoltaika (případně s baterií)
         popis: Střešní FVE do 100 kW je drobná stavba; připojení k distribuční soustavě se řeší s PDS.
@@ -345,6 +347,8 @@ rozhodnuti:
             text: Žádost o připojení výrobny (do 10,8 kW zjednodušeně, oznámení PDS); počítat s ní už při smlouvě o připojení odběrného místa.
           - krok: penb
             text: Vlastní výroba elektřiny zlepšuje hodnocení primární neobnovitelné energie.
+          - krok: revize-a-zkousky
+            text: FVE i baterie potřebují vlastní výchozí revizi; je-li FVE součástí povolené stavby, dokládá se ke kolaudaci.
       - id: plyn
         nazev: Plynový kotel
         popis: Kondenzační kotel na zemní plyn; vyžaduje plynovou přípojku a revize plynu a spalinové cesty.

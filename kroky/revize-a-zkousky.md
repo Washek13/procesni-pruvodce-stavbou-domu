@@ -12,8 +12,12 @@ vstupy:
   - Dokončené rozvody a instalovaná zařízení (elektro, plyn, spalinová cesta, voda, kanalizace)
   - Projektová dokumentace profesí (elektro, ZTI, plyn, vytápění, PBŘ) a průvodní dokumentace výrobců
   - Smlouvy se zhotoviteli / revizními techniky s příslušným oprávněním
+  - Případně Provedená FVE a bateriové úložiště a zpráva o její výchozí revizi (fotovoltaika)
+  - Případně Provedená instalace tepelného čerpadla a zpráva o výchozí revizi jejího elektrického připojení (tepelne-cerpadlo)
+  - Případně Doklady o instalaci TČ (protokol o uvedení do provozu, záznamy o chladivu)
 vystupy:
   - Zpráva o výchozí revizi vyhrazeného elektrického zařízení (vč. hromosvodu, je-li) – případně souhrnná zpráva
+  - Případně Revizní zprávy a protokoly o zkouškách FVE, bateriového úložiště a tepelného čerpadla (jsou-li součástí stavby)
   - Zpráva o zkoušce a výchozí revizi vyhrazeného plynového zařízení (je-li plyn)
   - Zpráva o revizi spalinové cesty před uvedením do provozu (je-li komín / kouřovod)
   - Protokol o tlakové zkoušce vodovodu a o zkoušce těsnosti kanalizace / přípojek (podle projektu a ČSN – viz otevřené otázky)
@@ -21,6 +25,8 @@ vystupy:
   - Doklady k požární bezpečnosti (autonomní hlásič kouře, prohlášení o vlastnostech výrobků, PBŘ je-li)
 zavisi_na:
   - dokonceni-stavby
+  - fotovoltaika                 # volitelné
+  - tepelne-cerpadlo             # volitelné
 zdroje:
   - nazev: Zákon č. 283/2021 Sb. – povinnosti zhotovitele (zkoušky a měření)
     url: https://e-sbirka.gov.cz/sb/2021/283
@@ -33,7 +39,10 @@ zdroje:
     paragraf: "§ 2 písm. a), c); § 20 odst. 1–3"
   - nazev: Nařízení vlády č. 190/2022 Sb., o vyhrazených technických elektrických zařízeních
     url: https://e-sbirka.gov.cz/sb/2022/190
-    paragraf: "§ 3, § 6 odst. 2–3, § 9, § 10"
+    paragraf: "§ 3 odst. 1 a odst. 2 písm. d), § 4, § 6 odst. 2–3, § 9, § 10"
+  - nazev: Nařízení (EU) 2024/573 o fluorovaných skleníkových plynech – kontroly těsnosti (tepelné čerpadlo)
+    url: https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32024R0573
+    paragraf: "čl. 5 odst. 1"
   - nazev: Nařízení vlády č. 191/2022 Sb., o vyhrazených technických plynových zařízeních
     url: https://e-sbirka.gov.cz/sb/2022/191
     paragraf: "§ 5, § 17, § 18, § 19 odst. 2"
@@ -98,6 +107,23 @@ stav: overeno
 - Dodavatel montáže předá objednateli spolu se zařízením průvodní dokumentaci odpovídající skutečnému provedení a **zprávu o výchozí revizi** (§ 6 odst. 3 NV), pokud není sjednán jiný způsob zajištění revize.
 - **Kdo je povinen:** povinnosti „provozovatele“ (zákon § 20 odst. 1: provozovatel = právnická osoba nebo podnikající fyzická osoba) dopadají na podnikatele; soukromý majitel RD užívající dům k bydlení provozovatelem není, proto **pravidelné revize elektro v RD zákon nevyžaduje** (výklad textu zákona; periodické revize bývají požadovány smlouvou/pojišťovnou, ČSN). Výchozí revizi však musí zajistit podnikatel provádějící montáž (zákon § 20 odst. 2 písm. a), c)) a bez zprávy ji stavební úřad nepřijme jako „vyhodnocení zkoušek a měření“; distributor ji také požaduje k zahájení odběru (viz `pripojka-elektro`).
 - Normy (ČSN 33 2000-6, ČSN 33 1500, ČSN 62305) jsou technickým způsobem plnění; odkaz na ně nelze z primárního textu ověřit v tomto kroku.
+
+## Fotovoltaika, baterie a tepelné čerpadlo (jen jsou-li součástí stavby)
+- **FVE a baterie:** zařízení pro výrobu elektřiny je vyhrazené elektrické zařízení (NV 190/2022 § 3 odst. 1 písm. a)),
+  u běžného RD II. třídy (§ 4 odst. 2). Před uvedením do provozu proto potřebuje vlastní **výchozí revizi**
+  (§ 6 odst. 2 písm. c) a d)). Reviduje-li se dům a FVE zvlášť, musí být před uvedením celého zařízení do trvalého
+  provozu vystavena jedna **souhrnná zpráva** (§ 10 odst. 2). Zda jsou dům a FVE „jedno zařízení“, nařízení neřeší;
+  nejjednodušší je domluvit souhrnnou zprávu s revizním technikem. Stejnou zprávu chce i distributor (`fotovoltaika`).
+- **Tepelné čerpadlo:** výchozí revizi podléhá jeho pevný elektrický přívod a jištění jako součást elektroinstalace domu
+  (§ 3 odst. 1 písm. a)). Vnitřní elektrická výbava stroje, který je výrobkem podle jiného předpisu, vyhrazeným
+  zařízením není (§ 3 odst. 2 písm. d)); že sem spadá i TČ, je náš výklad.
+- **Chladivo:** kontrola těsnosti podle čl. 5 odst. 1 nařízení (EU) 2024/573 se týká jen čerpadel s F-plyny nad stanovenou
+  náplň (od 5 t ekvivalentu CO₂, u hermeticky uzavřených od 10 t, případně od 3 kg v obytné budově). Čerpadel s propanem se
+  netýká. Podrobnosti v kroku `tepelne-cerpadlo`.
+- **Ke kolaudaci:** revize FVE a TČ, které jsou součástí povolené stavby, patří mezi „vyhodnocení zkoušek a měření“
+  (§ 232 odst. 2 písm. e) SZ). Doklad o připojení výrobny od distributora ani protokol o uvedení TČ do provozu § 232
+  výslovně neuvádí; mějte je připravené, stavební úřad porovnává skutečné provedení s povolením (§ 233 odst. 1).
+- **FVE dodělaná až po kolaudaci** se ke kolaudaci domu nedokládá, vlastní výchozí revizi ale potřebuje také.
 
 ## Plyn (NV 191/2022 Sb.)
 - Odběrné plynové zařízení domu (rozvod plynu a spotřebiče spalující plyn) patří mezi vyhrazená plynová zařízení skupin F (rozvod) a G (spotřeba) (§ 5 odst. 1). Samostatně pracující hořáky do 10 kW jsou vyňaty (§ 5 odst. 2 písm. k)).

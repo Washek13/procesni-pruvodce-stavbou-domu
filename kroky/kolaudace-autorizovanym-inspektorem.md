@@ -24,15 +24,15 @@ zdroje:
   - nazev: Zákon č. 283/2021 Sb. – kolaudační rozhodnutí vydává stavební úřad nebo autorizovaný inspektor
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 230 odst. 1, § 233–235"
-  - nazev: Zákon č. 283/2021 Sb. – inspektor jako stavební úřad, nadřízený orgán
+  - nazev: Zákon č. 283/2021 Sb. – inspektor jako stavební úřad, nadřízený orgán (znění od 1. 1. 2027)
     url: https://e-sbirka.gov.cz/sb/2021/283
-    paragraf: "§ 30 odst. 1 a 4"
+    paragraf: "§ 30 odst. 1 a 4 ve znění čl. I bodu 77 zák. 215/2026 Sb."
   - nazev: Zákon č. 283/2021 Sb. – výkon činnosti autorizovaných inspektorů
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 276–286"
   - nazev: Zákon č. 215/2026 Sb. – novela SZ
     url: https://e-sbirka.gov.cz/sb/2026/215
-    paragraf: "čl. I body 61, 102, 496, 501, 504, 507, 511, 515, 575–584; čl. LXXXV"
+    paragraf: "čl. I body 61, 77, 102, 496, 501, 504, 507, 511, 515, 575–584; čl. LXXXV"
   - nazev: "Zákon č. 283/2021 Sb. – jednoduché stavby bez kolaudace, oznámení dokončení; studna a ČOV jako jednoduché stavby"
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 230 odst. 2 a 3; příloha č. 2 odst. 1 písm. o) a p)"
@@ -47,6 +47,9 @@ planovane_zmeny:
     ucinnost: "2026-12-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: "Novela 215/2026 Sb.: čl. I bod 576 (již od 1. 12. 2026) snížil požadovanou praxi pro udělení oprávnění z 15 na 7 let; čl. I body 61, 102 a 577–582 (od 1. 1. 2027) – oprávnění uděluje, ruší a kontroluje Úřad rozvoje území ČR místo MMR, podmínka osvědčení o zvláštní odborné způsobilosti nebo úřednické zkoušce znovu zavedena jako samostatné § 277 odst. 1 písm. e) (bod 576 ji k 1. 12. 2026 z písm. d) vypustil)."
+    ucinnost: "2027-01-01"
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
+  - popis: "Novela 215/2026 Sb., čl. I bod 77 (nové znění § 30, od 1. 1. 2027): autorizovaný inspektor je výslovně zařazen mezi stavební úřady (odst. 1) a zákon poprvé určuje jeho nadřízený orgán (odst. 4). Bod 77 není v čl. LXXXV písm. a), mezi 1. 12. a 31. 12. 2026 tedy platí dosavadní § 30, který inspektora neuvádí."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
 doba:
@@ -84,8 +87,12 @@ Ty ale kolaudační rozhodnutí nepotřebují (viz níže).
 
 ## Odpovědnost a odvolání
 - Úplata podle písemné smlouvy, povinné pojištění odpovědnosti (§ 283 odst. 1 a 2).
-- Nadřízeným orgánem inspektora (odvolání) je stavební úřad, který v dané věci vydal povolení
-  záměru, jinak úřad rozvoje území kraje podle sídla inspektora (§ 30 odst. 4).
+- **Od 1. 1. 2027** je nadřízeným orgánem inspektora (odvolání) stavební úřad, který v dané věci vydal
+  povolení záměru, jinak úřad rozvoje území kraje podle sídla inspektora (§ 30 odst. 4 ve znění čl. I
+  bodu 77 zák. 215/2026 Sb.).
+- **Od 1. 12. do 31. 12. 2026** už inspektor rozhodnutí vydávat smí (§ 276 odst. 1), ale zákon jeho
+  nadřízený orgán neurčuje: tehdejší § 30 inspektora mezi stavebními úřady neuvádí (ověřeno ve znění
+  k 21. 12. 2026). Kdo by rozhodoval o odvolání proti rozhodnutí vydanému v prosinci 2026, z textu neplyne.
 - Odvolání proti kolaudačnímu rozhodnutí nemá odkladný účinek (§ 235 odst. 6).
 - Inspektoři jmenovaní před 31. 12. 2023 mohou pokračovat do konce svého 10letého jmenování, splní-li
   § 277 odst. 1 písm. e) (§ 330 odst. 11).
@@ -105,13 +112,14 @@ Ty ale kolaudační rozhodnutí nepotřebují (viz níže).
   osoby vykonávající státní správu. Inspektor jím není a pracuje za smluvní úplatu (§ 283
   odst. 1 SZ). Výklad z textu, metodika nenalezena.
 - **Nadřízený orgán v roce 2027:** u RD vždy existuje povolení stavebního úřadu, takže
-  nadřízeným orgánem je obecní stavební úřad, který dům povolil (§ 30 odst. 4, první část).
+  nadřízeným orgánem je obecní stavební úřad, který dům povolil (§ 30 odst. 4, první část, účinný
+  od 1. 1. 2027).
   Úřad rozvoje území kraje podle sídla inspektora přichází v úvahu jen tehdy, když povolení
   stavební úřad nevydal. U RD to nenastává.
 
 ## Sledovat
 - Zda se u inspektora od 2028 uplatní integrace dotčených orgánů (§ 1b odst. 2). Inspektor je
-  podle § 30 odst. 1 stavebním úřadem, metodika k tomu ale chybí. Předpoklad: případná
+  podle § 30 odst. 1 (znění od 1. 1. 2027) stavebním úřadem, metodika k tomu ale chybí. Předpoklad: případná
   stanoviska doložit (§ 232 odst. 2 písm. d)). U běžného RD se ke kolaudaci stanoviska
   zpravidla nevyžadují (viz krok stanoviska-a-souvisejici-povoleni).
 - Lhůty a odvolání jsou stejné jako u stavebního úřadu (krok zadost-o-kolaudaci).

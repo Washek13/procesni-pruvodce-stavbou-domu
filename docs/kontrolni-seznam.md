@@ -213,6 +213,7 @@ Kroky jsou seřazené po fázích a v nich v pořadí, v jakém na sebe navazuj�
 ## 5. Dokončení a kolaudace
 
 - [ ] **[Revize, zkoušky a měření technických zařízení](../kroky/revize-a-zkousky.md)** – obvykle 21 dnů
+  - Mít připraveno: Provedená FVE a bateriové úložiště; Provedená instalace tepelného čerpadla; Revizní zprávy a protokoly o zkouškách; Doklady o instalaci TČ
   - [ ] Získat: **Revizní zprávy a protokoly o zkouškách** – Revizní technik s příslušným oprávněním (elektro, plyn, spalinová cesta), zhotovitel (tlakové zkoušky, vodotěsnost)
   - [ ] Získat: **Prohlášení o vlastnostech výrobků** – Výrobce (prohlášení o vlastnostech výrobků, certifikáty), předává je zhotovitel
 - [ ] **[Povolení předčasného užívání (volitelné)](../kroky/predcasne-uzivani.md)** – *volitelné*, obvykle 30 dnů

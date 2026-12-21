@@ -212,20 +212,17 @@ dokumenty:
   # volitelné větve realizace (OZE, vedlejší stavby) – viz data/varianty.yaml
   provedena-fve:
     nazev: Provedená FVE a bateriové úložiště
-    koncovy: true
   potvrzeni-pds-vyrobna:
     nazev: Potvrzení PDS o připojení výrobny a úložiště
     vzory: [výrobna připojena a uvedena do provozu]
     koncovy: true
   provedene-tc:
     nazev: Provedená instalace tepelného čerpadla
-    koncovy: true
   souhlas-vodopravniho-uradu-vrty:
     nazev: Souhlas vodoprávního úřadu k vrtům
     koncovy: true
   doklady-tc:
     nazev: Doklady o instalaci TČ
-    koncovy: true
   provedene-vedlejsi-stavby:
     nazev: Provedené vedlejší stavby a oplocení
     koncovy: true
