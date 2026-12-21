@@ -257,4 +257,9 @@ povolit.
 ## Sledovat
 - Vydání nařízení vlády podle § 38 odst. 15 VZ (nahradí klasifikaci v příloze č. 2 NV
   č. 57/2016 Sb.).
+- Vyhlášení novely NV č. 57/2016 Sb. (schválena usnesením vlády č. 749 z 9. 11. 2026, účinnost 15. dnem
+  po vyhlášení). Podle poslední zveřejněné verze (eKLEP https://odok.gov.cz/portal/veklep/material/KORNDJZGXARG/, načteno 21. 12. 2026)
+  zruší přílohu č. 2 s klasifikací výrobků CE, sníží limit N-NH4+ do 10 EO na 15 mg/l, zavede vlastní
+  limity pro septik s dalším stupněm čištění 10–50 EO a mikrobiologické limity při vypouštění na povrch
+  terénu se vznikem aerosolu (od 1. 1. 2027). Konečné znění po úpravách vlády není zveřejněno.
 - Výpočet poplatku za soubor staveb (poznámka 4 položky 18) v praxi úřadů.

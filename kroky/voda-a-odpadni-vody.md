@@ -230,7 +230,10 @@ pripojky-vody-a-kanalizace.
 - **ČOV s CE a NV podle § 38 odst. 15 VZ:** režim § 9 odst. 10 (vypouštění povoleno povolením
   záměru) závisí na označení CE podle zákona č. 22/1997 Sb. (poznámka 71 VZ), ne na nařízení
   vlády. NV podle § 38 odst. 15 se týká osvobození od měření. Zatím nevyšlo a klasifikace výrobků
-  zůstává v příloze č. 2 NV č. 57/2016 Sb. Podrobněji v kroku povoleni-nakladani-s-vodami.
+  zůstává v příloze č. 2 NV č. 57/2016 Sb. Tu ale ruší novela NV 57/2016 Sb. schválená vládou
+  9. 11. 2026 (usnesení č. 749, k 21. 12. 2026 nevyhlášena, účinnost 15. dnem po vyhlášení; eKLEP
+  https://odok.gov.cz/portal/veklep/material/KORNDJZGXARG/). Podrobněji v kroku povoleni-nakladani-s-vodami
+  a hydrogeologicky-pruzkum.
 - **Rozbor vody ze soukromé studny:** jakost pitné vody (vyhl. č. 252/2004 Sb.) musí ze zákona
   zajistit jen osoby podle § 3 odst. 2 zák. č. 258/2000 Sb.: provozovatel veřejného vodovodu,
   podnikatel vyrábějící pitnou vodu z individuálního zdroje, zásobování veřejných objektů apod.
