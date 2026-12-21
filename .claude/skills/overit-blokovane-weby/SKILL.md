@@ -23,6 +23,18 @@ Dotčené kroky zamkni (`dalsi_krok.py --zamknout <id> --beh vcelka-prohlizec-..
 - Cookie lištu odmítni (tlačítko „Odmítnout“).
 - PDF nejdřív zkus stáhnout z cloudu `curl -A "Mozilla/5.0"` (gasnet.cz PDF jde, egd.cz a ppdistribuce.cz ne).
   Existenci souboru ověříš v prohlížeči `fetch(url)` z úvodní stránky téhož webu (status, typ, velikost).
+- **PDF a DOCX čti přímo ve stránce**, bez stahování na disk: vlož do `browser_repl` obsah
+  `skripty/prohlizec/cteni_dokumentu.js` a volej `await pdfText(tab, url)` (pole stránek) nebo
+  `await docxText(tab, url)`. Tab musí být otevřený na stejném webu jako soubor (CORS). Ověřeno
+  21. 12. 2026 na egd.cz, ppdistribuce.cz a odok.gov.cz (eKLEP). Výsledek do konzole nevypisuj celý,
+  hledej v něm (`indexOf`, regex) a vypiš jen potřebné oddíly.
+- Skenované PDF (bez textu, např. rozhodnutí ERÚ) otevři v novém tabu `browser.tabs.create(url)`
+  a čti ze `tab.screenshot()`, stránky posouvej `tab.scroll(...)`.
+- **eKLEP / ODok** (odok.gov.cz, z cloudu blokováno): materiál `…/portal/veklep/material/<PID>/`,
+  záložka Verze, přílohy `ma_` (text předpisu), `zd_` (důvodová zpráva); usnesení vlády
+  `…/portal/zvlady/usneseni/<rok>/<číslo>/` (DOCX přes `…/services/download/attachment/<rok>/<číslo>/docx/`);
+  jednání vlády `…/portal/zvlady/jednani-detail/<datum>/` se „Záznamem z jednání“ (co se při schválení změnilo).
+  Hledání materiálů: `…/portal/veklep/hledat` (pole „Zadejte název materiálu“ + Enter).
 - Do zdroje u webové stránky piš `paragraf: "<oddíl stránky> (načteno <datum>)"`.
 
 ## 3. Ověř i právní předpis, na který web odkazuje
