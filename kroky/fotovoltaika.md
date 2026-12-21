@@ -241,8 +241,12 @@ stav: rozpracovano
 - Zda FVE v projektu novostavby vždy podléhá povolení záměru spolu s domem (výklad); jak se po 1. 1. 2027 projeví příl. 1 odst. 1 písm. f) SZ
   (stavební úprava „existující“ stavby).
 - Zjednodušený režim (§ 16 vyhl. 16/2016) a oznámení (§ 28 odst. 5 EZ) jsou dvě paralelní cesty; v praxi se liší podmínkami (přetoky, jistič).
-  Postup ČEZ Distribuce a PREdistribuce ověřen z webů PDS (PRE 20. 12. 2026, viz bod 10a). Podmínky EG.D neověřeny (egd.cz z cloudu
-  vrací 403, jen přes prohlížeč – skill overit-blokovane-weby). Otevřená otázka: zda PRE u mikrozdroje 10–10,8 kW postupuje podle
+  Postup ČEZ Distribuce a PREdistribuce ověřen z webů PDS (PRE 20. 12. 2026, viz bod 10a). U EG.D přečteny 21. 12. 2026 v prohlížeči
+  Připojovací podmínky NN (od 1. 1. 2026, https://www.egd.cz/sites/default/files/2026-12/egd_pripojovaci_podminky_nn_01_01_2026_0_1226.pdf):
+  měření výrobny musí být trvale přístupné zvenku z veřejného prostranství, úpravu místa pro měření platí výrobce,
+  umístění určí smlouva o připojení (kap. 15.2) a k připojení mikrozdroje či výrobny chce EG.D celou zprávu o výchozí
+  revizi podle ČSN 33 1500 a NV 190/2022 Sb. (kap. 19.2). Postup žádosti EG.D o zjednodušené připojení mikrozdroje
+  (formulář na webu) neověřen. Otevřená otázka: zda PRE u mikrozdroje 10–10,8 kW postupuje podle
   zákona (10,8 kW), nebo podle textu webu (10 kW); ověřit dotazem na PRE.
 - **Částečně vyřešeno:** baterie do 100 kW bez podnikání licenci nepotřebuje (webinář ERÚ 3. 6. 2026). Otevřená otázka: zda
   druhé, samostatně připojené úložiště v tomtéž odběrném místě (např. druhý hybridní střídač s vlastní baterií, později

@@ -40,6 +40,9 @@ zdroje:
   - nazev: EG.D – Krátkodobé připojení (nízké napětí), např. staveništní přípojka
     url: https://www.egd.cz/zadost/kratkodobe-pripojeni-nn
     paragraf: "1. Co je to krátkodobé připojení; 3. Jak probíhá (načteno 19. 12. 2026)"
+  - nazev: EG.D – Připojovací podmínky NN (platnost od 1. 1. 2026), kap. 13 Krátkodobé odběry
+    url: https://www.egd.cz/sites/default/files/2026-12/egd_pripojovaci_podminky_nn_01_01_2026_0_1226.pdf
+    paragraf: "kap. 13 (PDF načteno v prohlížeči 21. 12. 2026)"
   - nazev: Zákon č. 13/1997 Sb., o pozemních komunikacích – zvláštní užívání
     url: https://e-sbirka.gov.cz/sb/1997/13
     paragraf: "§ 25 odst. 1 a 2"
@@ -98,6 +101,10 @@ stav: overeno
      (trvalou přípojku nelze hned zřídit nebo je potřeba vyšší jistič) a jinak vždy doporučuje žádat nejdřív o trvalé
      připojení. Krátkodobé připojení EG.D: příprava zpravidla 1,5–2,5 měsíce, nejvýše 12 měsíců, pak přechod na trvalé;
      všechny náklady hradí zákazník; výrobnu krátkodobě připojit nelze (egd.cz, ověřeno 19. 12. 2026).
+     Technické podmínky EG.D pro staveništní rozvaděč (Připojovací podmínky NN, kap. 13): vně objektu na trvale veřejně
+     přístupném místě, dvířka na trnový klíč 6 × 6 mm (bez zámku), krytí aspoň IP44, elektroměr ve svislé poloze;
+     připojovací vedení nejvýše 10 m od venkovního vedení a 3 m od kabelového, delší jen se souhlasem EG.D;
+     neměřenou část plombuje EG.D a za bezpečný stav prozatímního zařízení odpovídá provozovatel (stavebník).
 4. Zvláštní užívání komunikace (skládka, kontejner, výkop přípojky v silnici) povoluje silniční správní úřad
    rozhodnutím na písemnou žádost, na dobu určitou, s předchozím souhlasem vlastníka komunikace a případně
    Policie ČR (§ 25 odst. 1 a 2 zák. 13/1997 Sb.). Zvláštním užíváním je podle § 25 odst. 6 písm. c) umístění

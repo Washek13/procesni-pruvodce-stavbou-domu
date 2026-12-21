@@ -48,9 +48,9 @@ zdroje:
   - nazev: EG.D – Nové připojení elektřiny (nízké napětí) – online žádost se zákresem do mapy, lhůty, výpis z revizní zprávy
     url: https://www.egd.cz/nove-pripojeni-elektriny-nizke-napeti
     paragraf: "Jak dlouho připojení trvá; Krok za krokem 1–7 (načteno 19. 12. 2026)"
-  - nazev: EG.D – Připojovací podmínky NN (umístění a zapojení měřicích souprav), platnost od 1. 1. 2026
-    url: https://www.egd.cz/predpisy-smlouvy-pro-elektrinu#pozadavky-na-odberna-mista
-    paragraf: "Aktuální požadavky na odběrná místa (seznam načten 19. 12. 2026, PDF z cloudu nedostupné)"
+  - nazev: EG.D – Připojovací podmínky NN z hlediska požadavků na umístění, provedení a zapojení měřicích souprav (platnost od 1. 1. 2026)
+    url: https://www.egd.cz/sites/default/files/2026-12/egd_pripojovaci_podminky_nn_01_01_2026_0_1226.pdf
+    paragraf: "kap. 6.4, 6.8, 6.9 (umístění ER u RD), 7.2–7.4, 10.1 (hlavní jistič), 19.1–19.3 (výpis z revizní zprávy) – PDF načteno v prohlížeči 21. 12. 2026"
   - nazev: Zákon č. 283/2021 Sb. – elektrická přípojka NN zřizovaná distributorem jako drobná stavba
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "příloha č. 1 odst. 1 písm. a) bod 30; příloha č. 2 odst. 1 písm. g)"
@@ -117,9 +117,20 @@ stav: overeno
 5. Stavebník nechá na svůj náklad postavit elektroměrový rozvaděč a přívod do domu. U RD ho distributoři chtějí
    na veřejně přístupném místě, tj. na hranici pozemku (obvykle pilíř v oplocení), s dvířky otevíratelnými zvenku
    (ČEZ PPNN kap. 3.1; PRE MM 501: těsně u přípojkové skříně, neuzamykatelné místo).
+   **EG.D** (Připojovací podmínky NN od 1. 1. 2026): u RD rozvaděč vně objektu na trvale veřejně přístupném,
+   neuzamykatelném místě; u nepřístupného pozemku na hranici pozemku v pilíři v oplocení, dvířka otevíratelná zvenku
+   trnovým klíčem 6 × 6 mm, zámky nepřípustné; přesné umístění stanoví smlouva o připojení (kap. 6.4). Před rozvaděčem
+   volný prostor hloubky aspoň 80 cm (kap. 6.8), střed elektroměru 1 000–1 700 mm a spodní hrana rozvaděče aspoň 600 mm
+   nad definitivně upraveným terénem (kap. 6.9). Rozvaděč s označením CE a prohlášením o shodě; kombinovaný pilíř
+   s HUP je možný, ale elektro a plyn musí být plynotěsně oddělené (kap. 7.2, 7.4). Hlavní jistič s vypínací
+   schopností aspoň 10 kA, charakteristika B, C jen po souhlasu EG.D (kap. 10.1). Způsob umístění a zapojení
+   měření je třeba projednat s EG.D před zahájením elektroinstalačních prací; jinak EG.D nemusí měření osadit (kap. 2).
 6. Výchozí revize: elektroinstalace i rozvaděč jsou vyhrazené elektrické zařízení a před uvedením do provozu musí
    mít výchozí revizi; zprávu předá dodavatel montáže odběrateli (§ 6 NV 190/2022 Sb.). U ČEZ se revizní zpráva
    spolu se smlouvou o připojení předkládá obchodníkovi; PRE chce formulář F3 od revizního technika (platnost 3 měsíce).
+   EG.D u nového odběrného místa chce formulář „Výpis z revizní zprávy / Záznam o provedené dílčí kontrole OM“
+   (adresa, hlavní jistič, spotřebiče a zdroje, údaje pro sazbu); dokud není připojeno hlavní domovní vedení, stačí
+   záznam o dílčí kontrole. U výrobny (FVE) chce celou zprávu o výchozí revizi podle ČSN 33 1500 (kap. 19.1–19.3).
 7. Smlouva s obchodníkem s elektřinou (smlouva o sdružených službách), který zajistí i distribuci; distributor
    pak osadí elektroměr.
 
@@ -131,6 +142,6 @@ Staveništní odběr viz krok zarizeni-staveniste (krátkodobé připojení, § 
   přípojku do 50 m a písm. c) jen území mimo zastavitelné; kdo zřizuje přípojku nad 50 m v zastavitelném území, text
   výslovně neřeší. Ověřit výklad u distributora.
 - Zda se podíl na oprávněných nákladech fakturuje s DPH, žádný z přečtených primárních zdrojů neuvádí.
-- Postup EG.D ověřen na egd.cz 19. 12. 2026; konkrétní požadavky EG.D na umístění rozvaděče (PDF Připojovací podmínky NN
-  od 1. 1. 2026) se z cloudu nepodařilo stáhnout. ČEZ a PRE ověřeny z jejich dokumentů (18. 12. 2026), zákon a vyhláška
-  v e-Sbírce.
+- Postup EG.D ověřen na egd.cz 19. 12. 2026, požadavky EG.D na umístění rozvaděče z PDF Připojovacích podmínek NN
+  (od 1. 1. 2026) přečteny v prohlížeči 21. 12. 2026. ČEZ a PRE ověřeny z jejich dokumentů (18. 12. 2026), zákon
+  a vyhláška v e-Sbírce.
