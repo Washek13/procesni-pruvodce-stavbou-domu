@@ -43,9 +43,15 @@ zdroje:
   - nazev: Pražská plynárenská Distribuce – Domácnosti a podnikatelé (žádost o připojení DOM, e-portál, plánek u neplynofikovaného pozemku)
     url: https://www.ppdistribuce.cz/zakaznik/domacnosti-podnikatele
     paragraf: "celá stránka (načteno 19. 12. 2026)"
-  - nazev: Pražská plynárenská Distribuce – Řád provozovatele distribuční soustavy a příloha č. 2 Podmínky připojení (od 1. 7. 2024)
+  - nazev: Pražská plynárenská Distribuce – Řád provozovatele distribuční soustavy, přehled dokumentů (Řád, přílohy 1–7, rozhodnutí ERÚ)
     url: https://www.ppdistribuce.cz/distribucni-soustava/rad-provozovatele-ds
-    paragraf: "příloha č. 2"
+    paragraf: "celá stránka (načteno v prohlížeči 21. 12. 2026)"
+  - nazev: Pražská plynárenská Distribuce – příloha č. 2 Řádu PDS „Podmínky připojení k distribuční soustavě“ (platné znění zveřejněné PPD, soubor z 1. 7. 2026)
+    url: https://www.ppdistribuce.cz/sites/default/files/dokumenty/Distribucni-soustava/rad-provozovatele-ds/PPD_RadPDS_Priloha_2_Podminky_pripojeni_k_distribucni_soustave_01072024.pdf
+    paragraf: "odst. 1.1, 1.2, 2.1–2.8 (PDF načteno v prohlížeči 21. 12. 2026)"
+  - nazev: ERÚ – rozhodnutí ze dne 19. 8. 2024, sp. zn. OSS-09562/2024-ERU, č. j. 09532-3/2024-ERU, kterým se schvaluje Řád PDS Pražské plynárenské Distribuce ve znění předloženém 15. 7. 2024
+    url: https://www.ppdistribuce.cz/sites/default/files/dokumenty/Distribucni-soustava/rad-provozovatele-ds/ERU_rozhodnuti_schvaleniRadu.pdf
+    paragraf: "výrok; odůvodnění (návrh zveřejněn 23. 7. 2024, připomínky nebyly) – sken načten v prohlížeči 21. 12. 2026"
   - nazev: ERÚ – návrh změn přílohy č. 2 Řádu PPD „Podmínky připojení k distribuční soustavě“ (verze 1. 7. 2024 s vyznačením navrhovaných změn)
     url: https://eru.gov.cz/sites/default/files/obsah/prilohy/priloha2-podminkypripojenikdistribucnisoustave01072024svyznacenimnavrhovanychzmen.pdf
     paragraf: "odst. 1.1, 1.2, 2.1–2.8"
@@ -122,12 +128,13 @@ stav: rozpracovano
      Před jakýmikoli náklady doporučuje počkat na výsledek posouzení. Žádost může podat i projektant nebo stavební firma
      na plnou moc.
    - **PPD (Praha):** formulář „Žádost o připojení DOM“ nebo e-portál PPD; u neplynofikovaného pozemku je třeba přiložit
-     plánek nebo situaci s návrhem místa připojení a hranicí pozemku. Příloha č. 2 Řádu PPD (text s vyznačenými změnami
-     uveřejněný ERÚ) jako podmínky připojení uvádí žádost, nenarušení bezpečného provozu soustavy a smlouvu o připojení
+     plánek nebo situaci s návrhem místa připojení a hranicí pozemku. Příloha č. 2 Řádu PPD (platné znění na ppdistribuce.cz,
+     schválené rozhodnutím ERÚ z 19. 8. 2024) jako podmínky připojení uvádí žádost, nenarušení bezpečného provozu soustavy a smlouvu o připojení
      (odst. 1.1, s odkazem na § 3 vyhl. 488/2021) a navíc dodržení technických podmínek ze smlouvy, platnou zprávu
      o kladné revizi odběrného plynového zařízení a u plynárenského zařízení, které nestavěla PPD, pravomocný kolaudační
-     souhlas tam, kde se nevydává jiný doklad o oprávnění užívat stavbu (odst. 1.2). Smlouva o připojení určuje mimo jiné
-     místo připojení, předpokládaný termín, materiál přípojky, tlakovou úroveň, kapacitu, umístění HUP, typ a umístění
+     souhlas tam, kde se nevydává jiný doklad o oprávnění užívat stavbu (odst. 1.2). Návrh smlouvy je závazný 60 dnů od doručení
+     (odst. 2.7, odkaz na § 7 odst. 4 vyhl. 488/2021). Smlouva o připojení určuje mimo jiné
+     místo připojení, materiál plynovodu a přípojky, tlakovou úroveň, kapacitu, umístění HUP, typ a umístění
      měření a majetkoprávní vypořádání nově postaveného zařízení (odst. 2.8).
    - Podrobná pravidla stanoví Řád provozovatele distribuční soustavy (GasNet účinný od 2. 4. 2026, PPD od 1. 7. 2024,
      příloha č. 2 Podmínky připojení), který odkazuje na vyhl. 488/2021 Sb.
@@ -178,30 +185,22 @@ stav: rozpracovano
    vytápěním, musí počítat s tím, že dotace na kotel nedostane.
 
 ## Otevřené otázky
-- Řády distributorů a postupy ověřeny 19. 12. 2026 v prohlížeči (GasNet, Gas Distribution, PPD). Přílohu č. 2 Řádu PPD
-  se podařilo přečíst jen ve verzi s vyznačenými navrhovanými změnami na webu ERÚ. Porovnáním s výchozím zněním, které ERÚ
-  zveřejnilo spolu s návrhem (navrh-radu-pds-ppd.pdf, 20. 12. 2026), je zřejmé, co je škrtnuté a co nové: výchozí znění
-  odkazuje jen na zrušenou vyhl. 62/2011 Sb. (odst. 1.1, 2.4, 2.5) a v odst. 2.7 ukládá vrátit podepsanou smlouvu do 30 dnů
-  od odeslání; návrh tyto odkazy nahrazuje vyhl. 488/2021 Sb. a 30denní lhůtu nahrazuje 60denní závazností návrhu smlouvy
-  podle § 7 odst. 4 vyhl. 488/2021. Pro stavebníka rozhoduje v každém případě vyhláška (60 dnů), ne starší text Řádu.
-  Neověřeno: zda a s jakou účinností ERÚ návrh schválil a jaké je konečné znění na ppdistribuce.cz (web z cloudu 20. 12. 2026
-  stále nedostupný, HTTP 503; 20. 12. 2026 8:05 UTC curl bez odpovědi, WebFetch 503, Wayback z cloudu blokován) a technické
-  požadavky na umístění HUP a skříně (řeší technické podmínky ve smlouvě o připojení a TPG normy, které jsou placené).
-  Nepřímé vodítko (20. 12. 2026): ERÚ k návrhu z roku 2024 vypořádání připomínek nezveřejnilo, ale další konzultace ke Řádu PPD
-  (15. 4. 2026) se týkala už jen přílohy č. 3 o kvalitě plynu; přílohu č. 2 tedy PPD v roce 2026 znovu neměnila. Rozhodnutí
-  ERÚ o schválení změn z roku 2024 na webu ERÚ dohledáno nebylo.
+- **Vyřešeno 21. 12. 2026 (prohlížeč):** Řád PPD a příloha č. 2 na ppdistribuce.cz jsou ve znění schváleném rozhodnutím
+  ERÚ z 19. 8. 2024 (OSS-09562/2024-ERU; Řád schválen ve znění předloženém 15. 7. 2024, k návrhu nepřišly připomínky).
+  Příloha č. 2 už odkazuje jen na vyhl. 488/2021 Sb. (§ 3, § 5, příloha č. 5) a v odst. 2.7 uvádí 60denní závaznost
+  návrhu smlouvy podle § 7 odst. 4 vyhlášky; 30denní lhůta ze starého textu tedy neplatí. Soubory na webu PPD nesou
+  v názvu datum 1. 7. 2024 (změněny 1. 7. 2026). Technické požadavky na umístění HUP a skříně příloha č. 2 neobsahuje,
+  určuje je smlouva o připojení (odst. 2.8) a TPG normy (placené, neověřeno).
 - Jak GasNet od 1. 1. 2027 sjednotí portál a postupy na území bývalé Gas Distribution, zatím web neuvádí podrobně
   (jen že požadavky se od 1. 1. 2027 vyřizují přes portály a kontakty GasNet). Podle přehledu konzultací ERÚ (stav k 20. 12. 2026,
   nejnovější položka 9. 12. 2026) proběhly v roce 2026 jen samostatné konzultace změn Řádu GasNet a Řádu Gas Distribution
   (obě 3. 2. 2026); konzultace ke společnému Řádu GasNet po fúzi tam není. Který Řád bude od 1. 1. 2027 platit na území bývalé
   Gas Distribution, není ověřeno (gasnet.cz z cloudu vrací 403).
-- Česká transpozice EPBD IV: MPO podle tisku poslalo návrh novely zákona č. 406/2000 Sb. do meziresortního připomínkového řízení
-  (termín ani obsah standardu budovy s nulovými emisemi nejsou ověřené v primárním zdroji, eKLEP není veřejně dostupný). Ve Sněmovně
-  k 19. 12. 2026 žádný tisk transponující EPBD IV není; přehled tisků měnících zákon č. 406/2000 Sb. obsahuje jen tisk 64
-  (související s novým zákonem o účetnictví, 2. čtení) a tisk 113 (ekodesign, vyhlášen jako 220/2026 Sb.), ověřeno
-  v prohlížeči 19. 12. 2026 (https://www.psp.cz/sqw/tisky.sqw?idsb=657). Od kdy a zda bude
-  plynový kotel v novém RD v ČR fakticky vyloučen, není do schválení novely jisté.
+- Česká transpozice EPBD IV (ověřeno v prohlížeči 21. 12. 2026, eKLEP https://odok.gov.cz/portal/veklep/material/ALBSDXYE4JRJ/ a psp.cz):
+  Návrh MPO (eKLEP, PID ALBSDXYE4JRJ, čj. MPO 108577/26/41300/01000, autorizován 21. 9. 2026) je k 21. 12. 2026 ve stavu „3 – připomínkové řízení ukončeno“ (poslední úprava 21. 10. 2026), vládě zatím předložen nebyl; Sněmovna k zákonu č. 406/2000 Sb. stále eviduje jen tisky 64 a 113 (psp.cz 21. 12. 2026). Podle textu návrhu: požadavky na novou budovu by se řídily právním stavem ke dni podání žádosti o povolení záměru (dnes právní moci povolení); ke kolaudaci by stavebník dokládal PENB podle skutečného provedení s hodnocením budovy s téměř nulovou spotřebou, emisní stopy za životní cyklus a u veřejných budov i budovy s nulovými emisemi; později by požadavek budovy s nulovými emisemi platil pro všechny nové budovy (nové znění § 7 odst. 1). Budova s nulovými emisemi = nulové emise uhlíku z fosilních paliv na místě a spotřeba primární energie pokrytá bezemisním zdrojem (nové § 2 písm. t), u)). Účinnost podle čl. IV návrhu: první den měsíce po vyhlášení, čl. I bod 22 od 1. 1. 2028 a body 23 a 24 od 1. 1. 2030; že jde o oba kroky změny § 7 odst. 1, odvozujeme z pořadí novelizačních bodů (číslování v DOCX nevidíme). Text se může po vypořádání připomínek a ve vládě změnit.
+  Plynový kotel v novém RD by tak podle návrhu přestal vyhovovat u žádostí o povolení podaných od 1. 1. 2030;
+  dokud zákon není schválený, není to jisté.
 - Ověřeno 19. 12. 2026 přes e-Sbírku: zákon č. 458/2000 Sb., vyhláška č. 488/2021 Sb., NV č. 191/2022 Sb. a zákon č. 250/2021 Sb.
   nemají vyhlášené zrušení a citovaná ustanovení energetického zákona se k 1. 1. 2027 ani k 1. 1. 2028 nemění. Sbírka zákonů
   k 20. 12. 2026 (8:05 UTC) stále končí číslem 283/2026 (284/2026 = DOKUMENT_NENALEZEN), žádný nový předpis k EPBD nevyšel. Krok zůstává
-  rozpracovaný kvůli nejisté transpozici EPBD a neověřenému konečnému znění Řádu PPD.
+  rozpracovaný jen kvůli nejisté transpozici EPBD (Řád PPD ověřen 21. 12. 2026).
