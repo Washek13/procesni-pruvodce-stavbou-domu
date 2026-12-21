@@ -46,3 +46,14 @@ def test_cyklus_pridat_vzit_hotovo(tmp_path):
     u = fr.nacti(s)["ukoly"][0]
     assert u["stav"] == "hotovo" and u["vysledek"] == "ok"
     assert fr.main(["--soubor", str(s), "--kontrola"]) == 0
+
+
+def test_od_data_a_po_ukolech():
+    data = {"ukoly": [ukol("a", od="2027-01-01"), ukol("b"), ukol("c", po=["b"]),
+                      ukol("d", po=["smazany"])]}
+    assert [u["id"] for u in fr.k_dispozici(data, 6, NYNI)] == ["b", "d"]
+    pozdeji = datetime(2027, 1, 1, 0, 5, tzinfo=timezone.utc)
+    data["ukoly"][1]["stav"] = "hotovo"
+    assert [u["id"] for u in fr.k_dispozici(data, 6, pozdeji)] == ["a", "c", "d"]
+    assert fr.zkontroluj(data) == []
+    assert any("pole od" in c for c in fr.zkontroluj({"ukoly": [ukol("x", od="zítra")]}))

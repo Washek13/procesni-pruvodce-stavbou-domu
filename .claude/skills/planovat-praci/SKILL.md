@@ -49,6 +49,9 @@ Pravidla úkolu:
   jako práci pro ruční vlákno s prohlížečem (skill `overit-blokovane-weby`).
 - Velké nové celky (nové větve průvodce, nové funkce webu, přestavba dat) zakládej s `--schvaleni`: je to jen návrh,
   včeličky ho neberou, dokud ho Václav neschválí.
+- Práci, která dává smysl až od určitého dne (účinnost předpisu), zakládej s `--od RRRR-MM-DD`; navazující části
+  většího celku s `--po ID1,ID2` (nabídne se, až jsou ty úkoly hotové). Schválený návrh rozděl na úkoly po jednom běhu,
+  původní návrh uzavři `--hotovo ID --poznamka "Schváleno, rozděleno na …"`.
 - Nic neměň v krocích ani ve skriptech; pokud je oprava triviální (překlep), stejně ji dej do fronty.
 
 ```bash

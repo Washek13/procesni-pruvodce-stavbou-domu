@@ -220,9 +220,11 @@ ukoly:
     jen jako přechodná poznámka (rozpracovaná řízení). Plánovačka 3. 1. 2027 by po schválení rozdělila na úkoly.'
   kroky: []
   priorita: 70
-  stav: ceka
+  stav: hotovo
   zalozeno: 2026-12-20T19:47Z
-  schvaleni: potreba
+  schvaleni: ano
+  hotovo: 2026-12-21T08:13Z
+  vysledek: Václav schválil 21. 12. 2026, rozděleno na menší úkoly (viz u20261221-*).
 - id: u20261220-16
   typ: doplneni
   nazev: Napojit revize FVE a tepelného čerpadla na revize a kolaudaci
@@ -237,7 +239,7 @@ ukoly:
   priorita: 50
   stav: ceka
   zalozeno: 2026-12-20T19:47Z
-  schvaleni: potreba
+  schvaleni: ano
 - id: u20261220-17
   typ: doplneni
   nazev: 'Podprocesy volitelných větví: studna, domovní ČOV, vsakování'
@@ -246,9 +248,11 @@ ukoly:
     povolení). Po schválení plánovačka rozdělí na úkoly po jedné větvi.'
   kroky: []
   priorita: 40
-  stav: ceka
+  stav: hotovo
   zalozeno: 2026-12-20T19:47Z
-  schvaleni: potreba
+  schvaleni: ano
+  hotovo: 2026-12-21T08:13Z
+  vysledek: Václav schválil 21. 12. 2026, rozděleno na menší úkoly (viz u20261221-*).
 - id: u20261220-18
   typ: sprava
   nazev: Web pro běžného stavebníka
@@ -256,6 +260,369 @@ ukoly:
     (dnes vázané na text položky, změna textu smaže stav). Po schválení rozdělit na 3–4 úkoly.'
   kroky: []
   priorita: 30
-  stav: ceka
+  stav: hotovo
   zalozeno: 2026-12-20T19:47Z
-  schvaleni: potreba
+  schvaleni: ano
+  hotovo: 2026-12-21T08:13Z
+  vysledek: Václav schválil 21. 12. 2026, rozděleno na menší úkoly (viz u20261221-*).
+- id: u20261221-01
+  typ: sprava
+  nazev: 'Přepis na stav po 1. 1. 2027: pozemek'
+  popis: 'Od 1. 1. 2027 je účinná většina zák. 215/2026 Sb. Přepiš kroky tak, aby hlavní text (popis, vstupy, výstupy,
+    zdroje, lhůty, poplatky) popisoval stav platný od 1. 1. 2027 a znění do 31. 12. 2026 zůstalo jen jako krátká
+    poznámka „Přechodně (řízení zahájená do 2026)“. Nemaž výjimky, které platí déle (např. KHS podle dosavadního
+    § 77 z. 258/2000 do 1. 1. 2028, krajské úřady povolují od 1. 1. 2028, JES zrušen až 2028, tříleté lhůty čl.
+    II od 1. 1. 2027). Ověř v e-Sbírce, že předpisy, na které krok odkazuje, k 1. 1. 2027 platí (metadata datumZruseni),
+    a že mezitím nevyšly prováděcí předpisy (NV k § 333/1 SZ apod.) – pokud ano, zapracuj je. Pole planovane_zmeny
+    zkrať na to, co ještě účinnosti nenabylo. Hotovo: v krocích nezůstane věta, která popisuje stav do 2026 jako
+    aktuální; skripty/kontrola.sh projde. Kroky: overeni-uzemniho-planu, proverka-rizik-pozemku, deleni-sceleni-pozemku,
+    financovani-koupe, uverova-a-zastavni-smlouva, overeni-siti-a-pristupu, vyhledani-pozemku, kupni-smlouva, koupe-pozemku,
+    overeni-katastru, rezervacni-smlouva, zamer-a-pozadavky.'
+  kroky:
+  - overeni-uzemniho-planu
+  - proverka-rizik-pozemku
+  - deleni-sceleni-pozemku
+  - financovani-koupe
+  - uverova-a-zastavni-smlouva
+  - overeni-siti-a-pristupu
+  - vyhledani-pozemku
+  - kupni-smlouva
+  - koupe-pozemku
+  - overeni-katastru
+  - rezervacni-smlouva
+  - zamer-a-pozadavky
+  priorita: 70
+  stav: ceka
+  zalozeno: 2026-12-21T08:13Z
+  schvaleni: ano
+  od: '2027-01-01'
+- id: u20261221-02
+  typ: sprava
+  nazev: 'Přepis na stav po 1. 1. 2027: příprava – dokumentace'
+  popis: 'Od 1. 1. 2027 je účinná většina zák. 215/2026 Sb. Přepiš kroky tak, aby hlavní text (popis, vstupy, výstupy,
+    zdroje, lhůty, poplatky) popisoval stav platný od 1. 1. 2027 a znění do 31. 12. 2026 zůstalo jen jako krátká
+    poznámka „Přechodně (řízení zahájená do 2026)“. Nemaž výjimky, které platí déle (např. KHS podle dosavadního
+    § 77 z. 258/2000 do 1. 1. 2028, krajské úřady povolují od 1. 1. 2028, JES zrušen až 2028, tříleté lhůty čl.
+    II od 1. 1. 2027). Ověř v e-Sbírce, že předpisy, na které krok odkazuje, k 1. 1. 2027 platí (metadata datumZruseni),
+    a že mezitím nevyšly prováděcí předpisy (NV k § 333/1 SZ apod.) – pokud ano, zapracuj je. Pole planovane_zmeny
+    zkrať na to, co ještě účinnosti nenabylo. Hotovo: v krocích nezůstane věta, která popisuje stav do 2026 jako
+    aktuální; skripty/kontrola.sh projde. Kroky: dokumentace-pro-povoleni-stavby, energeticke-hodnoceni-v-projektu,
+    provadeci-dokumentace, zamer-a-zadani, vyber-projektanta, architektonicka-studie, zamereni-pozemku, geologicky-a-radonovy-pruzkum.'
+  kroky:
+  - dokumentace-pro-povoleni-stavby
+  - energeticke-hodnoceni-v-projektu
+  - provadeci-dokumentace
+  - zamer-a-zadani
+  - vyber-projektanta
+  - architektonicka-studie
+  - zamereni-pozemku
+  - geologicky-a-radonovy-pruzkum
+  priorita: 70
+  stav: ceka
+  zalozeno: 2026-12-21T08:13Z
+  schvaleni: ano
+  od: '2027-01-01'
+- id: u20261221-03
+  typ: sprava
+  nazev: 'Přepis na stav po 1. 1. 2027: příprava – průzkumy, sítě, smlouvy'
+  popis: 'Od 1. 1. 2027 je účinná většina zák. 215/2026 Sb. Přepiš kroky tak, aby hlavní text (popis, vstupy, výstupy,
+    zdroje, lhůty, poplatky) popisoval stav platný od 1. 1. 2027 a znění do 31. 12. 2026 zůstalo jen jako krátká
+    poznámka „Přechodně (řízení zahájená do 2026)“. Nemaž výjimky, které platí déle (např. KHS podle dosavadního
+    § 77 z. 258/2000 do 1. 1. 2028, krajské úřady povolují od 1. 1. 2028, JES zrušen až 2028, tříleté lhůty čl.
+    II od 1. 1. 2027). Ověř v e-Sbírce, že předpisy, na které krok odkazuje, k 1. 1. 2027 platí (metadata datumZruseni),
+    a že mezitím nevyšly prováděcí předpisy (NV k § 333/1 SZ apod.) – pokud ano, zapracuj je. Pole planovane_zmeny
+    zkrať na to, co ještě účinnosti nenabylo. Hotovo: v krocích nezůstane věta, která popisuje stav do 2026 jako
+    aktuální; skripty/kontrola.sh projde. Kroky: hydrogeologicky-pruzkum, vyjadreni-spravcu-siti, smlouvy-o-pripojeni,
+    rozpocet-stavby, vyber-zhotovitele, smlouva-o-dilo, financovani-stavby, dotace-nzu.'
+  kroky:
+  - hydrogeologicky-pruzkum
+  - vyjadreni-spravcu-siti
+  - smlouvy-o-pripojeni
+  - rozpocet-stavby
+  - vyber-zhotovitele
+  - smlouva-o-dilo
+  - financovani-stavby
+  - dotace-nzu
+  priorita: 70
+  stav: ceka
+  zalozeno: 2026-12-21T08:13Z
+  schvaleni: ano
+  od: '2027-01-01'
+- id: u20261221-04
+  typ: sprava
+  nazev: 'Přepis na stav po 1. 1. 2027: povolení – stanoviska a vody'
+  popis: 'Od 1. 1. 2027 je účinná většina zák. 215/2026 Sb. Přepiš kroky tak, aby hlavní text (popis, vstupy, výstupy,
+    zdroje, lhůty, poplatky) popisoval stav platný od 1. 1. 2027 a znění do 31. 12. 2026 zůstalo jen jako krátká
+    poznámka „Přechodně (řízení zahájená do 2026)“. Nemaž výjimky, které platí déle (např. KHS podle dosavadního
+    § 77 z. 258/2000 do 1. 1. 2028, krajské úřady povolují od 1. 1. 2028, JES zrušen až 2028, tříleté lhůty čl.
+    II od 1. 1. 2027). Ověř v e-Sbírce, že předpisy, na které krok odkazuje, k 1. 1. 2027 platí (metadata datumZruseni),
+    a že mezitím nevyšly prováděcí předpisy (NV k § 333/1 SZ apod.) – pokud ano, zapracuj je. Pole planovane_zmeny
+    zkrať na to, co ještě účinnosti nenabylo. Hotovo: v krocích nezůstane věta, která popisuje stav do 2026 jako
+    aktuální; skripty/kontrola.sh projde. Kroky: zavazna-stanoviska-dotcenych-organu, povoleni-nakladani-s-vodami,
+    predbezna-informace, souhlasy-ucastniku-rizeni.'
+  kroky:
+  - zavazna-stanoviska-dotcenych-organu
+  - povoleni-nakladani-s-vodami
+  - predbezna-informace
+  - souhlasy-ucastniku-rizeni
+  priorita: 70
+  stav: ceka
+  zalozeno: 2026-12-21T08:13Z
+  schvaleni: ano
+  od: '2027-01-01'
+- id: u20261221-05
+  typ: sprava
+  nazev: 'Přepis na stav po 1. 1. 2027: povolení – žádost a řízení'
+  popis: 'Od 1. 1. 2027 je účinná většina zák. 215/2026 Sb. Přepiš kroky tak, aby hlavní text (popis, vstupy, výstupy,
+    zdroje, lhůty, poplatky) popisoval stav platný od 1. 1. 2027 a znění do 31. 12. 2026 zůstalo jen jako krátká
+    poznámka „Přechodně (řízení zahájená do 2026)“. Nemaž výjimky, které platí déle (např. KHS podle dosavadního
+    § 77 z. 258/2000 do 1. 1. 2028, krajské úřady povolují od 1. 1. 2028, JES zrušen až 2028, tříleté lhůty čl.
+    II od 1. 1. 2027). Ověř v e-Sbírce, že předpisy, na které krok odkazuje, k 1. 1. 2027 platí (metadata datumZruseni),
+    a že mezitím nevyšly prováděcí předpisy (NV k § 333/1 SZ apod.) – pokud ano, zapracuj je. Pole planovane_zmeny
+    zkrať na to, co ještě účinnosti nenabylo. Hotovo: v krocích nezůstane věta, která popisuje stav do 2026 jako
+    aktuální; skripty/kontrola.sh projde. Kroky: zadost-o-povoleni-stavby, povoleni-zameru, zmena-povoleni, povolovaci-rizeni.'
+  kroky:
+  - zadost-o-povoleni-stavby
+  - povoleni-zameru
+  - zmena-povoleni
+  - povolovaci-rizeni
+  priorita: 70
+  stav: ceka
+  zalozeno: 2026-12-21T08:13Z
+  schvaleni: ano
+  od: '2027-01-01'
+- id: u20261221-06
+  typ: sprava
+  nazev: 'Přepis na stav po 1. 1. 2027: realizace – technika a přípojky'
+  popis: 'Od 1. 1. 2027 je účinná většina zák. 215/2026 Sb. Přepiš kroky tak, aby hlavní text (popis, vstupy, výstupy,
+    zdroje, lhůty, poplatky) popisoval stav platný od 1. 1. 2027 a znění do 31. 12. 2026 zůstalo jen jako krátká
+    poznámka „Přechodně (řízení zahájená do 2026)“. Nemaž výjimky, které platí déle (např. KHS podle dosavadního
+    § 77 z. 258/2000 do 1. 1. 2028, krajské úřady povolují od 1. 1. 2028, JES zrušen až 2028, tříleté lhůty čl.
+    II od 1. 1. 2027). Ověř v e-Sbírce, že předpisy, na které krok odkazuje, k 1. 1. 2027 platí (metadata datumZruseni),
+    a že mezitím nevyšly prováděcí předpisy (NV k § 333/1 SZ apod.) – pokud ano, zapracuj je. Pole planovane_zmeny
+    zkrať na to, co ještě účinnosti nenabylo. Hotovo: v krocích nezůstane věta, která popisuje stav do 2026 jako
+    aktuální; skripty/kontrola.sh projde. Kroky: tepelne-cerpadlo, fotovoltaika, pripojka-plynu, pripojka-elektro,
+    pripojky-vody-a-kanalizace.'
+  kroky:
+  - tepelne-cerpadlo
+  - fotovoltaika
+  - pripojka-plynu
+  - pripojka-elektro
+  - pripojky-vody-a-kanalizace
+  priorita: 70
+  stav: ceka
+  zalozeno: 2026-12-21T08:13Z
+  schvaleni: ano
+  od: '2027-01-01'
+- id: u20261221-07
+  typ: sprava
+  nazev: 'Přepis na stav po 1. 1. 2027: realizace – stavba'
+  popis: 'Od 1. 1. 2027 je účinná většina zák. 215/2026 Sb. Přepiš kroky tak, aby hlavní text (popis, vstupy, výstupy,
+    zdroje, lhůty, poplatky) popisoval stav platný od 1. 1. 2027 a znění do 31. 12. 2026 zůstalo jen jako krátká
+    poznámka „Přechodně (řízení zahájená do 2026)“. Nemaž výjimky, které platí déle (např. KHS podle dosavadního
+    § 77 z. 258/2000 do 1. 1. 2028, krajské úřady povolují od 1. 1. 2028, JES zrušen až 2028, tříleté lhůty čl.
+    II od 1. 1. 2027). Ověř v e-Sbírce, že předpisy, na které krok odkazuje, k 1. 1. 2027 platí (metadata datumZruseni),
+    a že mezitím nevyšly prováděcí předpisy (NV k § 333/1 SZ apod.) – pokud ano, zapracuj je. Pole planovane_zmeny
+    zkrať na to, co ještě účinnosti nenabylo. Hotovo: v krocích nezůstane věta, která popisuje stav do 2026 jako
+    aktuální; skripty/kontrola.sh projde. Kroky: vedlejsi-stavby-a-oploceni, oznameni-zahajeni-stavby, provedeni-stavby,
+    stavebni-denik, stavbyvedouci-a-dozor, dokonceni-stavby, kontrolni-prohlidky-stavby, vytyceni-stavby, zarizeni-staveniste.'
+  kroky:
+  - vedlejsi-stavby-a-oploceni
+  - oznameni-zahajeni-stavby
+  - provedeni-stavby
+  - stavebni-denik
+  - stavbyvedouci-a-dozor
+  - dokonceni-stavby
+  - kontrolni-prohlidky-stavby
+  - vytyceni-stavby
+  - zarizeni-staveniste
+  priorita: 70
+  stav: ceka
+  zalozeno: 2026-12-21T08:13Z
+  schvaleni: ano
+  od: '2027-01-01'
+- id: u20261221-08
+  typ: sprava
+  nazev: 'Přepis na stav po 1. 1. 2027: kolaudace – řízení'
+  popis: 'Od 1. 1. 2027 je účinná většina zák. 215/2026 Sb. Přepiš kroky tak, aby hlavní text (popis, vstupy, výstupy,
+    zdroje, lhůty, poplatky) popisoval stav platný od 1. 1. 2027 a znění do 31. 12. 2026 zůstalo jen jako krátká
+    poznámka „Přechodně (řízení zahájená do 2026)“. Nemaž výjimky, které platí déle (např. KHS podle dosavadního
+    § 77 z. 258/2000 do 1. 1. 2028, krajské úřady povolují od 1. 1. 2028, JES zrušen až 2028, tříleté lhůty čl.
+    II od 1. 1. 2027). Ověř v e-Sbírce, že předpisy, na které krok odkazuje, k 1. 1. 2027 platí (metadata datumZruseni),
+    a že mezitím nevyšly prováděcí předpisy (NV k § 333/1 SZ apod.) – pokud ano, zapracuj je. Pole planovane_zmeny
+    zkrať na to, co ještě účinnosti nenabylo. Hotovo: v krocích nezůstane věta, která popisuje stav do 2026 jako
+    aktuální; skripty/kontrola.sh projde. Kroky: zadost-o-kolaudaci, kolaudacni-rozhodnuti, stanoviska-a-souvisejici-povoleni,
+    zaverecna-kontrolni-prohlidka, predcasne-uzivani, kolaudace-autorizovanym-inspektorem.'
+  kroky:
+  - zadost-o-kolaudaci
+  - kolaudacni-rozhodnuti
+  - stanoviska-a-souvisejici-povoleni
+  - zaverecna-kontrolni-prohlidka
+  - predcasne-uzivani
+  - kolaudace-autorizovanym-inspektorem
+  priorita: 70
+  stav: ceka
+  zalozeno: 2026-12-21T08:13Z
+  schvaleni: ano
+  od: '2027-01-01'
+- id: u20261221-09
+  typ: sprava
+  nazev: 'Přepis na stav po 1. 1. 2027: kolaudace – dokumenty a zápis'
+  popis: 'Od 1. 1. 2027 je účinná většina zák. 215/2026 Sb. Přepiš kroky tak, aby hlavní text (popis, vstupy, výstupy,
+    zdroje, lhůty, poplatky) popisoval stav platný od 1. 1. 2027 a znění do 31. 12. 2026 zůstalo jen jako krátká
+    poznámka „Přechodně (řízení zahájená do 2026)“. Nemaž výjimky, které platí déle (např. KHS podle dosavadního
+    § 77 z. 258/2000 do 1. 1. 2028, krajské úřady povolují od 1. 1. 2028, JES zrušen až 2028, tříleté lhůty čl.
+    II od 1. 1. 2027). Ověř v e-Sbírce, že předpisy, na které krok odkazuje, k 1. 1. 2027 platí (metadata datumZruseni),
+    a že mezitím nevyšly prováděcí předpisy (NV k § 333/1 SZ apod.) – pokud ano, zapracuj je. Pole planovane_zmeny
+    zkrať na to, co ještě účinnosti nenabylo. Hotovo: v krocích nezůstane věta, která popisuje stav do 2026 jako
+    aktuální; skripty/kontrola.sh projde. Kroky: dokumentace-skutecneho-provedeni, voda-a-odpadni-vody, zamereni-a-geometricky-plan,
+    penb, zapis-do-katastru, zkusebni-provoz, revize-a-zkousky.'
+  kroky:
+  - dokumentace-skutecneho-provedeni
+  - voda-a-odpadni-vody
+  - zamereni-a-geometricky-plan
+  - penb
+  - zapis-do-katastru
+  - zkusebni-provoz
+  - revize-a-zkousky
+  priorita: 70
+  stav: ceka
+  zalozeno: 2026-12-21T08:13Z
+  schvaleni: ano
+  od: '2027-01-01'
+- id: u20261221-10
+  typ: sprava
+  nazev: 'Přepis na stav po 1. 1. 2027: varianty, seznamy a web'
+  popis: 'Po přepisu všech kroků projdi data/varianty.yaml, data/lhuty.yaml, data/pozor-na.yaml, data/registr-dokumentu.yaml,
+    dokumenty.yaml a README: texty „do 2026 / od 1. 1. 2027“ převeď na platný stav (přechodná ustanovení jen jako
+    poznámka), přegeneruj seznamy a web (generuj_seznamy.py, generuj_web.py, varianty.py). Projdi grep -rn ''2026''
+    kroky/ data/ a zkontroluj zbytky. Hotovo: kontrola.sh projde, na webu se stav do 2026 neukazuje jako aktuální.'
+  kroky: []
+  priorita: 60
+  stav: ceka
+  zalozeno: 2026-12-21T08:13Z
+  schvaleni: ano
+  od: '2027-01-01'
+  po:
+  - u20261221-01
+  - u20261221-02
+  - u20261221-03
+  - u20261221-04
+  - u20261221-05
+  - u20261221-06
+  - u20261221-07
+  - u20261221-08
+  - u20261221-09
+- id: u20261221-11
+  typ: doplneni
+  nazev: 'Podkroky volitelné větve: studna'
+  popis: 'Rozlož volitelnou větev na samostatné volitelné kroky (kroky/<id>.md, stejný formát a pole jako ostatní
+    kroky, stav rozpracovano nebo overeno s odkazy na předpisy), propoj vstupy/výstupy přes dokumenty.yaml a zavisi_na,
+    uprav možnost ve data/varianty.yaml (pole kroky) a stávající souhrnné kroky zkrať na odkazy na nové podkroky.
+    Piš rovnou stav platný od 1. 1. 2027 (zák. 215/2026 Sb., vodní dílo nelze svépomocí – § 159/2 SZ), stav do 2026
+    jen jako přechodnou poznámku. Hotovo: navaznosti.py a varianty.py --kontrola bez chyb, kontrola.sh projde. Studna:
+    hydrogeologický průzkum (existuje hydrogeologicky-pruzkum) → povolení vodního díla a povolení k odběru podzemní
+    vody (dnes v povoleni-nakladani-s-vodami) → provedení vrtu/studny → rozbor kvality vody (vyhl. 252/2004) → užívání/kolaudace
+    studny. Zdroje: z. 254/2001 (§ 8, § 15, § 55), z. 62/1988, vyhl. 252/2004, ČSN 75 5115.'
+  kroky:
+  - hydrogeologicky-pruzkum
+  - povoleni-nakladani-s-vodami
+  - voda-a-odpadni-vody
+  priorita: 45
+  stav: ceka
+  zalozeno: 2026-12-21T08:13Z
+  schvaleni: ano
+- id: u20261221-12
+  typ: doplneni
+  nazev: 'Podkroky volitelné větve: žumpa a domovní ČOV'
+  popis: 'Rozlož volitelnou větev na samostatné volitelné kroky (kroky/<id>.md, stejný formát a pole jako ostatní
+    kroky, stav rozpracovano nebo overeno s odkazy na předpisy), propoj vstupy/výstupy přes dokumenty.yaml a zavisi_na,
+    uprav možnost ve data/varianty.yaml (pole kroky) a stávající souhrnné kroky zkrať na odkazy na nové podkroky.
+    Piš rovnou stav platný od 1. 1. 2027 (zák. 215/2026 Sb., vodní dílo nelze svépomocí – § 159/2 SZ), stav do 2026
+    jen jako přechodnou poznámku. Hotovo: navaznosti.py a varianty.py --kontrola bez chyb, kontrola.sh projde. ČOV/žumpa:
+    volba (žumpa × ČOV, kapacita EO) → návrh a dokumentace → povolení vypouštění odpadních vod (§ 8/1 c) VZ, NV
+    57/2016 a jeho novela – ověř, zda vyšla) → realizace → zkušební provoz a provozní řád, rozbory, revize (§ 38
+    VZ). Žumpa: vývoz a doklady (§ 38/8 VZ).'
+  kroky:
+  - povoleni-nakladani-s-vodami
+  - voda-a-odpadni-vody
+  - zkusebni-provoz
+  priorita: 45
+  stav: ceka
+  zalozeno: 2026-12-21T08:13Z
+  schvaleni: ano
+  po:
+  - u20261221-11
+- id: u20261221-13
+  typ: doplneni
+  nazev: 'Podkroky volitelné větve: vsakování dešťové vody'
+  popis: 'Rozlož volitelnou větev na samostatné volitelné kroky (kroky/<id>.md, stejný formát a pole jako ostatní
+    kroky, stav rozpracovano nebo overeno s odkazy na předpisy), propoj vstupy/výstupy přes dokumenty.yaml a zavisi_na,
+    uprav možnost ve data/varianty.yaml (pole kroky) a stávající souhrnné kroky zkrať na odkazy na nové podkroky.
+    Piš rovnou stav platný od 1. 1. 2027 (zák. 215/2026 Sb., vodní dílo nelze svépomocí – § 159/2 SZ), stav do 2026
+    jen jako přechodnou poznámku. Hotovo: navaznosti.py a varianty.py --kontrola bez chyb, kontrola.sh projde. Vsakování:
+    hydrogeologický posudek vsakovacích poměrů (ČSN 75 9010) → návrh vsakovacího zařízení (TNV 75 9011) → posouzení,
+    zda jde o vodní dílo / nakládání s vodami → realizace. Navázat na hospodaření se srážkovými vodami v požadavcích
+    na výstavbu (§ 20/5 c) vyhl. 501/2006, resp. stav od 2027) a na kroky dokumentace a povolení. Pokud nevznikne
+    samostatná varianta ve varianty.yaml, přidej ji.'
+  kroky:
+  - hydrogeologicky-pruzkum
+  - dokumentace-pro-povoleni-stavby
+  priorita: 40
+  stav: ceka
+  zalozeno: 2026-12-21T08:13Z
+  schvaleni: ano
+  po:
+  - u20261221-12
+- id: u20261221-14
+  typ: sprava
+  nazev: 'Web: stabilní ID zaškrtnutí v seznamech'
+  popis: 'Web: skripty/web_sablona.html + skripty/generuj_web.py → docs/index.html. Po změně přegeneruj, ověř v
+    Chromiu (Playwright, desktop i mobil iPhone 13) a doplň test do tests/test_skripty.py, pokud jde. Hotovo: kontrola.sh
+    projde. Zaškrtnutí v kontrolním seznamu (localStorage ppsd-ukoly) je dnes vázané na text položky – změna textu
+    stav smaže. Dej položkám stabilní id (v datech nebo hash z id kroku + klíče), převeď stará uložená data (migrace
+    při načtení) a zachovej export/import zálohy.'
+  kroky: []
+  priorita: 35
+  stav: ceka
+  zalozeno: 2026-12-21T08:13Z
+  schvaleni: ano
+- id: u20261221-15
+  typ: sprava
+  nazev: 'Web: hledání napříč celým průvodcem'
+  popis: 'Web: skripty/web_sablona.html + skripty/generuj_web.py → docs/index.html. Po změně přegeneruj, ověř v
+    Chromiu (Playwright, desktop i mobil iPhone 13) a doplň test do tests/test_skripty.py, pokud jde. Hotovo: kontrola.sh
+    projde. Hledání dnes filtruje jen kroky v diagramu. Rozšiř ho na seznamy (kontrolní seznam, registr dokumentů,
+    lhůty a poplatky, pozor na, varianty) s výsledky a odkazem na místo; bez diakritiky, česky.'
+  kroky: []
+  priorita: 30
+  stav: ceka
+  zalozeno: 2026-12-21T08:13Z
+  schvaleni: ano
+- id: u20261221-16
+  typ: doplneni
+  nazev: 'Web: slovníček pojmů'
+  popis: 'Web: skripty/web_sablona.html + skripty/generuj_web.py → docs/index.html. Po změně přegeneruj, ověř v
+    Chromiu (Playwright, desktop i mobil iPhone 13) a doplň test do tests/test_skripty.py, pokud jde. Hotovo: kontrola.sh
+    projde. Založ data/slovnicek.yaml (pojem, vysvětlení pro laika, odkaz na předpis) s ~40 pojmy (ÚRÚ, dotčený
+    orgán, závazné stanovisko, DUR/DSP/DPS/DSPS, EED, PENB, AI, kolaudace, BOZP koordinátor, EO…), záložku Slovníček
+    na webu a zvýraznění pojmů v detailu kroku s vysvětlivkou. Ke kontrole dat přidej validaci v kontrola.sh.'
+  kroky: []
+  priorita: 30
+  stav: ceka
+  zalozeno: 2026-12-21T08:13Z
+  schvaleni: ano
+- id: u20261221-17
+  typ: sprava
+  nazev: 'Web: pohodlné ovládání na mobilu'
+  popis: 'Web: skripty/web_sablona.html + skripty/generuj_web.py → docs/index.html. Po změně přegeneruj, ověř v
+    Chromiu (Playwright, desktop i mobil iPhone 13) a doplň test do tests/test_skripty.py, pokud jde. Hotovo: kontrola.sh
+    projde. Projdi web na šířce 390 px: ovládání diagramu (dotyk, zoom), detail kroku jako celoobrazovkový panel,
+    záložky a seznamy bez vodorovného posouvání, velikost dotykových prvků ≥ 44 px. Přilož do commitu popis změn.'
+  kroky: []
+  priorita: 30
+  stav: ceka
+  zalozeno: 2026-12-21T08:13Z
+  schvaleni: ano
+  po:
+  - u20261221-14

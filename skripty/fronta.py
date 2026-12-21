@@ -14,7 +14,7 @@ Použití:
     python skripty/fronta.py --hotovo ID --beh BEH --poznamka "co se udělalo"
     python skripty/fronta.py --vratit ID --poznamka "proč nedokončeno"
     python skripty/fronta.py --pridat --typ oprava --nazev "..." --popis "..." \
-        [--kroky a,b] [--priorita 50] [--schvaleni]
+        [--kroky a,b] [--priorita 50] [--schvaleni] [--od 2027-01-01] [--po u20261221-01]
     python skripty/fronta.py --uklid [--dny 28]     # smaže hotové úkoly starší než N dní
     python skripty/fronta.py --kontrola             # validace souboru (CI)
 
@@ -22,13 +22,16 @@ Převzetí úkolu musí být commitnuté a pushnuté do main, stejně jako zámk
 Úkol ve stavu probiha starší než --platnost hodin se považuje za opuštěný a nabízí se znovu.
 Úkol s „schvaleni: potreba“ je jen návrh pro Václava; včeličky ho neberou, dokud
 ho Václav neschválí (pole se smaže nebo nastaví na „ano“).
+Úkol s polem „od: RRRR-MM-DD“ se nabízí až od toho dne (UTC), např. práce, která
+dává smysl až po nabytí účinnosti předpisu. Úkol s polem „po: [ID, ...]“ se nabízí
+až poté, co jsou všechny uvedené úkoly hotové (navazující části většího celku).
 """
 from __future__ import annotations
 
 import argparse
 import json
 import sys
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import yaml
@@ -60,6 +63,17 @@ def parsuj_cas(text) -> datetime | None:
     except ValueError:
         return None
     return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+
+
+def parsuj_datum(text) -> date | None:
+    if isinstance(text, datetime):
+        return text.date()
+    if isinstance(text, date):
+        return text
+    try:
+        return date.fromisoformat(str(text))
+    except ValueError:
+        return None
 
 
 def nacti(soubor: Path = SOUBOR) -> dict:
@@ -101,12 +115,22 @@ def zkontroluj(data: dict) -> list[str]:
             chyby.append(f"{oznaceni}: kroky musí být seznam")
         if u.get("stav") == "probiha" and not u.get("beh"):
             chyby.append(f"{oznaceni}: stav probiha bez pole beh")
+        if "od" in u and parsuj_datum(u["od"]) is None:
+            chyby.append(f"{oznaceni}: pole od musí být datum RRRR-MM-DD")
+        if not isinstance(u.get("po", []), list):
+            chyby.append(f"{oznaceni}: po musí být seznam id úkolů")
     return chyby
 
 
-def je_k_dispozici(u: dict, platnost_h: float, nyni: datetime | None = None) -> bool:
+def je_k_dispozici(u: dict, platnost_h: float, nyni: datetime | None = None,
+                   hotove: set | None = None) -> bool:
     nyni = nyni or ted()
     if u.get("schvaleni") == "potreba":
+        return False
+    od = parsuj_datum(u.get("od")) if u.get("od") else None
+    if od and nyni.date() < od:
+        return False
+    if u.get("po") and hotove is not None and not set(u["po"]) <= hotove:
         return False
     if u.get("stav") == "ceka":
         return True
@@ -117,8 +141,17 @@ def je_k_dispozici(u: dict, platnost_h: float, nyni: datetime | None = None) -> 
 
 
 def k_dispozici(data: dict, platnost_h: float, nyni: datetime | None = None) -> list[dict]:
-    ukoly = [u for u in data["ukoly"] if je_k_dispozici(u, platnost_h, nyni)]
+    hotove = hotova_id(data)
+    ukoly = [u for u in data["ukoly"] if je_k_dispozici(u, platnost_h, nyni, hotove)]
     return sorted(ukoly, key=lambda u: (-u.get("priorita", 0), str(u.get("zalozeno", ""))))
+
+
+def hotova_id(data: dict) -> set:
+    """Id hotových úkolů; úkol smazaný úklidem (v souboru už není) se bere jako hotový."""
+    vsechna = {u.get("id") for u in data["ukoly"]}
+    hotova = {u.get("id") for u in data["ukoly"] if u.get("stav") == "hotovo"}
+    odkazovana = {p for u in data["ukoly"] for p in (u.get("po") or [])}
+    return hotova | (odkazovana - vsechna)
 
 
 def najdi(data: dict, uid: str) -> dict:
@@ -143,6 +176,10 @@ def vypis(ukoly: list[dict]) -> None:
         return
     for u in ukoly:
         znacka = " [čeká na schválení]" if u.get("schvaleni") == "potreba" else ""
+        if u.get("od"):
+            znacka += f" [od {u['od']}]"
+        if u.get("po"):
+            znacka += f" [po {', '.join(u['po'])}]"
         kroky = f" ({', '.join(u['kroky'])})" if u.get("kroky") else ""
         print(f"{u['priorita']:>4}  {u['id']}  {u['stav']:<8} {u['typ']:<9} {u['nazev']}{kroky}{znacka}")
 
@@ -167,6 +204,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--kroky", default="")
     p.add_argument("--priorita", type=int, default=50)
     p.add_argument("--schvaleni", action="store_true", help="úkol je jen návrh, čeká na Václava")
+    p.add_argument("--od", help="úkol nabízet až od data RRRR-MM-DD")
+    p.add_argument("--po", default="", help="úkol nabízet až po dokončení úkolů (id oddělená čárkou)")
     p.add_argument("--platnost", type=float, default=6.0, help="po kolika hodinách propadne převzetí")
     p.add_argument("--dny", type=int, default=28)
     a = p.parse_args(argv)
@@ -191,7 +230,7 @@ def main(argv: list[str] | None = None) -> int:
 
     if a.vzit:
         u = najdi(data, a.vzit)
-        if not je_k_dispozici(u, a.platnost, nyni):
+        if not je_k_dispozici(u, a.platnost, nyni, hotova_id(data)):
             print(f"Úkol {a.vzit} nelze převzít (stav {u.get('stav')}, beh {u.get('beh')}).", file=sys.stderr)
             return 1
         if not a.beh:
@@ -231,6 +270,12 @@ def main(argv: list[str] | None = None) -> int:
              "priorita": a.priorita, "stav": "ceka", "zalozeno": iso(nyni)}
         if a.schvaleni:
             u["schvaleni"] = "potreba"
+        if a.od:
+            if parsuj_datum(a.od) is None:
+                raise SystemExit("--od musí být datum RRRR-MM-DD")
+            u["od"] = a.od
+        if a.po:
+            u["po"] = [x.strip() for x in a.po.split(",") if x.strip()]
         data["ukoly"].append(u)
         uloz(data, a.soubor)
         print(f"Přidáno: {u['id']}")
