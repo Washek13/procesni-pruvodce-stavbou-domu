@@ -428,8 +428,8 @@ lhuty:
   - co: "Povolení k vypouštění odpadních vod z ČOV nad 50 EO nebo bez CE – doba platnosti"
     lhuta: "nejvýše 10 let"
     kdo: "vodoprávní úřad / vlastník (hlídá obnovu)"
-    krok: povoleni-nakladani-s-vodami
-    paragraf: "§ 8 odst. 1 písm. c) VZ"
+    krok: povoleni-domovni-cov
+    paragraf: "§ 9 odst. 2 VZ"
     url: "https://e-sbirka.gov.cz/sb/2001/254"
     poznamka: "Pro domovní ČOV do 50 EO s CE od 1. 1. 2027 desetiletý limit neplatí."
 
@@ -590,10 +590,16 @@ lhuty:
   - co: "Technická revize domovní ČOV do 50 EO s CE (od 1. 1. 2027)"
     lhuta: "poprvé do 6 měsíců od zprovoznění, poté jednou za 2 roky; výsledek vodoprávnímu úřadu do 30 pracovních dnů; závady odstranit do 60 dnů"
     kdo: "vlastník (revize osobou pověřenou MŽP)"
-    krok: voda-a-odpadni-vody
+    krok: provoz-domovni-cov
     paragraf: "§ 59 odst. 1 písm. l) VZ"
     url: "https://e-sbirka.gov.cz/sb/2001/254"
-    poznamka: "Totéž v kroku povoleni-nakladani-s-vodami."
+
+  - co: "Doklady o vývozu žumpy"
+    lhuta: "uchovat za poslední 2 kalendářní roky, předložit na výzvu"
+    kdo: "vlastník žumpy"
+    krok: provedeni-zumpy
+    paragraf: "§ 38 odst. 7 VZ"
+    url: "https://e-sbirka.gov.cz/sb/2001/254"
 
   - co: "Platnost průkazu energetické náročnosti budovy (PENB)"
     lhuta: "10 let od vyhotovení, nebo do větší změny / změny způsobu vytápění, chlazení, přípravy TV"

@@ -382,12 +382,23 @@ rozhodnuti:
         kroky: [hydrogeologicky-pruzkum, povoleni-studny, provedeni-studny, rozbor-vody-ze-studny, uzivani-studny]
         rizika:
           - Od 1. 1. 2027 ne svépomocí (vodní dílo, § 159 odst. 2 SZ).
-      - id: zumpa-nebo-cov
-        nazev: Žumpa nebo domovní ČOV
-        popis: Bez kanalizace; ČOV do 50 EO je jednoduchá stavba, vypouštění do vod nebo vsakování podle vodního zákona.
-        kroky: [voda-a-odpadni-vody, povoleni-nakladani-s-vodami]
+      - id: domovni-cov
+        nazev: Domovní ČOV
+        popis: Bez kanalizace; čistírna do 50 EO je jednoduchá stavba, vyčištěná voda jde do potoka nebo se vsakuje.
+        kroky: [volba-zumpa-nebo-cov, povoleni-domovni-cov, provedeni-domovni-cov, provoz-domovni-cov]
+        vyhody:
+          - Nižší provozní náklady než žumpa; s výrobkem CE do 50 EO od 1. 1. 2027 bez samostatného povolení k vypouštění (§ 9 odst. 10 VZ).
         rizika:
           - Od 1. 1. 2027 ne svépomocí (vodní dílo, § 159 odst. 2 SZ).
+          - Vsakování jen se souhlasným vyjádřením hydrogeologa (§ 38 odst. 8 VZ).
+      - id: zumpa
+        nazev: Žumpa (bezodtoková jímka)
+        popis: Až poslední možnost, když není kanalizace a ČOV je technicky neproveditelná (§ 5 odst. 3 VZ).
+        kroky: [volba-zumpa-nebo-cov, provedeni-zumpy]
+        vyhody:
+          - Není vodní dílo, nepotřebuje povolení k nakládání s vodami.
+        rizika:
+          - Vysoké náklady na vývoz; doklady o vývozu za poslední 2 kalendářní roky (§ 38 odst. 7 VZ).
 
   - id: vedlejsi-stavby
     nazev: Garáž, oplocení a další vedlejší stavby

@@ -34,6 +34,7 @@ flowchart TD
     rozpocet_stavby["Rozpočet stavby"]
     smlouva_o_dilo["Smlouva o dílo se zhotovitelem stavby"]
     smlouvy_o_pripojeni["Žádosti a smlouvy o připojení k sítím (elektřina, voda, kanalizace, plyn)"]
+    volba_zumpa_nebo_cov["Volba žumpy nebo domovní ČOV (volitelné)"]
     vyber_projektanta["Výběr projektanta a smlouva o projektových službách"]
     vyber_zhotovitele["Výběr zhotovitele a způsobu realizace stavby"]
     vyjadreni_spravcu_siti["Vyjádření vlastníků a správců technické infrastruktury"]
@@ -41,7 +42,8 @@ flowchart TD
     zamereni_pozemku["Zaměření pozemku (polohopis, výškopis, hranice)"]
   end
   subgraph faze_povoleni["3. Povolení stavby"]
-    povoleni_nakladani_s_vodami["Povolení vodního díla a nakládání s vodami (volitelné – studna, ČOV, vsak)"]
+    povoleni_domovni_cov["Povolení domovní ČOV a vypouštění (volitelné)"]
+    povoleni_nakladani_s_vodami["Jaká povolení k vodám potřebujete (volitelné – studna, ČOV, vsak)"]
     povoleni_studny["Povolení studny a odběru podzemní vody (volitelné)"]
     povoleni_zameru["Rozhodnutí o povolení stavby a nabytí právní moci"]
     povolovaci_rizeni["Řízení o povolení stavby (vyrozumění, námitky, posouzení)"]
@@ -58,9 +60,11 @@ flowchart TD
     oznameni_zahajeni_stavby["Oznámení zahájení stavby a štítek na staveništi"]
     pripojka_elektro["Připojení k distribuční soustavě elektřiny"]
     pripojka_plynu["Připojení k plynárenské distribuční soustavě (volitelné)"]
-    pripojky_vody_a_kanalizace["Provedení přípojek vody a kanalizace, případně jímky nebo ČOV"]
+    pripojky_vody_a_kanalizace["Provedení přípojek vody a kanalizace"]
+    provedeni_domovni_cov["Provedení domovní ČOV (volitelné)"]
     provedeni_stavby["Provedení stavby (zemní práce, hrubá stavba, dokončovací práce)"]
     provedeni_studny["Provedení studny (volitelné)"]
+    provedeni_zumpy["Provedení žumpy a její vyvážení (volitelné)"]
     stavbyvedouci_a_dozor["Stavbyvedoucí, dozory a BOZP před nástupem na stavbu"]
     stavebni_denik["Založení a vedení stavebního deníku"]
     tepelne_cerpadlo["Tepelné čerpadlo (volitelné)"]
@@ -74,6 +78,7 @@ flowchart TD
     kolaudacni_rozhodnuti["Vydání kolaudačního rozhodnutí"]
     penb["Průkaz energetické náročnosti budovy (PENB)"]
     predcasne_uzivani["Povolení předčasného užívání (volitelné)"]
+    provoz_domovni_cov["Zprovoznění, revize a provoz domovní ČOV (volitelné)"]
     revize_a_zkousky["Revize, zkoušky a měření technických zařízení"]
     rozbor_vody_ze_studny["Rozbor vody ze studny (volitelné)"]
     stanoviska_a_souvisejici_povoleni["Stanoviska dotčených orgánů a splnění podmínek povolení"]
@@ -99,6 +104,7 @@ flowchart TD
   vyjadreni_spravcu_siti --> dokumentace_pro_povoleni_stavby
   energeticke_hodnoceni_v_projektu --> dokumentace_pro_povoleni_stavby
   hydrogeologicky_pruzkum -.-> dokumentace_pro_povoleni_stavby
+  volba_zumpa_nebo_cov -.-> dokumentace_pro_povoleni_stavby
   zamereni_a_geometricky_plan --> dokumentace_skutecneho_provedeni
   energeticke_hodnoceni_v_projektu -.-> dotace_nzu
   architektonicka_studie --> energeticke_hodnoceni_v_projektu
@@ -108,6 +114,7 @@ flowchart TD
   smlouvy_o_pripojeni -.-> fotovoltaika
   koupe_pozemku --> geologicky_a_radonovy_pruzkum
   architektonicka_studie -.-> hydrogeologicky_pruzkum
+  volba_zumpa_nebo_cov -.-> hydrogeologicky_pruzkum
   penb -.-> kolaudace_autorizovanym_inspektorem
   stanoviska_a_souvisejici_povoleni -.-> kolaudace_autorizovanym_inspektorem
   voda_a_odpadni_vody -.-> kolaudace_autorizovanym_inspektorem
@@ -124,6 +131,8 @@ flowchart TD
   vyhledani_pozemku --> overeni_uzemniho_planu
   stavbyvedouci_a_dozor --> oznameni_zahajeni_stavby
   dokumentace_skutecneho_provedeni --> penb
+  povoleni_nakladani_s_vodami -.-> povoleni_domovni_cov
+  volba_zumpa_nebo_cov -.-> povoleni_domovni_cov
   dokumentace_pro_povoleni_stavby -.-> povoleni_nakladani_s_vodami
   povoleni_nakladani_s_vodami -.-> povoleni_studny
   hydrogeologicky_pruzkum -.-> povoleni_studny
@@ -137,10 +146,13 @@ flowchart TD
   smlouvy_o_pripojeni --> pripojky_vody_a_kanalizace
   zarizeni_staveniste --> pripojky_vody_a_kanalizace
   dokumentace_pro_povoleni_stavby -.-> provadeci_dokumentace
+  zarizeni_staveniste -.-> provedeni_domovni_cov
   vytyceni_stavby --> provedeni_stavby
   povoleni_zameru -.-> provedeni_studny
+  zarizeni_staveniste -.-> provedeni_zumpy
   overeni_katastru --> proverka_rizik_pozemku
   overeni_uzemniho_planu --> proverka_rizik_pozemku
+  provedeni_domovni_cov -.-> provoz_domovni_cov
   dokonceni_stavby --> revize_a_zkousky
   fotovoltaika -.-> revize_a_zkousky
   tepelne_cerpadlo -.-> revize_a_zkousky
@@ -164,6 +176,9 @@ flowchart TD
   provedeni_stavby -.-> vedlejsi_stavby_a_oploceni
   revize_a_zkousky --> voda_a_odpadni_vody
   uzivani_studny -.-> voda_a_odpadni_vody
+  provedeni_zumpy -.-> voda_a_odpadni_vody
+  provoz_domovni_cov -.-> voda_a_odpadni_vody
+  architektonicka_studie -.-> volba_zumpa_nebo_cov
   zamer_a_zadani --> vyber_projektanta
   rozpocet_stavby --> vyber_zhotovitele
   zamer_a_pozadavky --> vyhledani_pozemku
@@ -172,10 +187,12 @@ flowchart TD
   penb --> zadost_o_kolaudaci
   stanoviska_a_souvisejici_povoleni --> zadost_o_kolaudaci
   voda_a_odpadni_vody --> zadost_o_kolaudaci
+  zkusebni_provoz -.-> zadost_o_kolaudaci
   zavazna_stanoviska_dotcenych_organu --> zadost_o_povoleni_stavby
   souhlasy_ucastniku_rizeni -.-> zadost_o_povoleni_stavby
   povoleni_nakladani_s_vodami -.-> zadost_o_povoleni_stavby
   povoleni_studny -.-> zadost_o_povoleni_stavby
+  povoleni_domovni_cov -.-> zadost_o_povoleni_stavby
   koupe_pozemku --> zamer_a_zadani
   dokonceni_stavby --> zamereni_a_geometricky_plan
   koupe_pozemku --> zamereni_pozemku
@@ -184,12 +201,13 @@ flowchart TD
   dokumentace_pro_povoleni_stavby --> zavazna_stanoviska_dotcenych_organu
   zadost_o_kolaudaci --> zaverecna_kontrolni_prohlidka
   dokonceni_stavby -.-> zkusebni_provoz
+  provedeni_domovni_cov -.-> zkusebni_provoz
   povoleni_zameru -.-> zmena_povoleni
   classDef kriticka fill:#fff3cd,stroke:#d39e00,stroke-width:2px
   class zamer_a_pozadavky,vyhledani_pozemku,overeni_katastru,overeni_siti_a_pristupu,kupni_smlouva,koupe_pozemku,zamer_a_zadani,vyber_projektanta,architektonicka_studie,vyjadreni_spravcu_siti,dokumentace_pro_povoleni_stavby,rozpocet_stavby,vyber_zhotovitele,financovani_stavby,smlouva_o_dilo,stavbyvedouci_a_dozor,oznameni_zahajeni_stavby,stavebni_denik,zarizeni_staveniste,vytyceni_stavby,provedeni_stavby,dokonceni_stavby,zamereni_a_geometricky_plan,dokumentace_skutecneho_provedeni,penb,zadost_o_kolaudaci,zaverecna_kontrolni_prohlidka,kolaudacni_rozhodnuti,zapis_do_katastru kriticka
   classDef volitelny fill:#f8f9fa,stroke:#999,stroke-dasharray: 3 3
-  class deleni_sceleni_pozemku,dotace_nzu,fotovoltaika,hydrogeologicky_pruzkum,kolaudace_autorizovanym_inspektorem,kontrolni_prohlidky_stavby,povoleni_nakladani_s_vodami,povoleni_studny,predbezna_informace,predcasne_uzivani,pripojka_plynu,provadeci_dokumentace,provedeni_studny,rezervacni_smlouva,rozbor_vody_ze_studny,souhlasy_ucastniku_rizeni,tepelne_cerpadlo,uverova_a_zastavni_smlouva,uzivani_studny,vedlejsi_stavby_a_oploceni,zkusebni_provoz,zmena_povoleni volitelny
-  linkStyle 0,4,11,14,18,26,28,29,34,35,37,38,52,61,63,67,69,79,80,81,82,83,84,91,92,94,95,97 stroke:#d39e00,stroke-width:3px
+  class deleni_sceleni_pozemku,dotace_nzu,fotovoltaika,hydrogeologicky_pruzkum,kolaudace_autorizovanym_inspektorem,kontrolni_prohlidky_stavby,povoleni_domovni_cov,povoleni_nakladani_s_vodami,povoleni_studny,predbezna_informace,predcasne_uzivani,pripojka_plynu,provadeci_dokumentace,provedeni_domovni_cov,provedeni_studny,provedeni_zumpy,provoz_domovni_cov,rezervacni_smlouva,rozbor_vody_ze_studny,souhlasy_ucastniku_rizeni,tepelne_cerpadlo,uverova_a_zastavni_smlouva,uzivani_studny,vedlejsi_stavby_a_oploceni,volba_zumpa_nebo_cov,zkusebni_provoz,zmena_povoleni volitelny
+  linkStyle 0,4,11,15,19,28,30,31,36,37,39,40,57,68,70,74,76,89,90,91,92,93,94,103,104,106,107,109 stroke:#d39e00,stroke-width:3px
   click architektonicka_studie "kroky/architektonicka-studie.md"
   click deleni_sceleni_pozemku "kroky/deleni-sceleni-pozemku.md"
   click dokonceni_stavby "kroky/dokonceni-stavby.md"
@@ -212,6 +230,7 @@ flowchart TD
   click overeni_uzemniho_planu "kroky/overeni-uzemniho-planu.md"
   click oznameni_zahajeni_stavby "kroky/oznameni-zahajeni-stavby.md"
   click penb "kroky/penb.md"
+  click povoleni_domovni_cov "kroky/povoleni-domovni-cov.md"
   click povoleni_nakladani_s_vodami "kroky/povoleni-nakladani-s-vodami.md"
   click povoleni_studny "kroky/povoleni-studny.md"
   click povoleni_zameru "kroky/povoleni-zameru.md"
@@ -222,9 +241,12 @@ flowchart TD
   click pripojka_plynu "kroky/pripojka-plynu.md"
   click pripojky_vody_a_kanalizace "kroky/pripojky-vody-a-kanalizace.md"
   click provadeci_dokumentace "kroky/provadeci-dokumentace.md"
+  click provedeni_domovni_cov "kroky/provedeni-domovni-cov.md"
   click provedeni_stavby "kroky/provedeni-stavby.md"
   click provedeni_studny "kroky/provedeni-studny.md"
+  click provedeni_zumpy "kroky/provedeni-zumpy.md"
   click proverka_rizik_pozemku "kroky/proverka-rizik-pozemku.md"
+  click provoz_domovni_cov "kroky/provoz-domovni-cov.md"
   click revize_a_zkousky "kroky/revize-a-zkousky.md"
   click rezervacni_smlouva "kroky/rezervacni-smlouva.md"
   click rozbor_vody_ze_studny "kroky/rozbor-vody-ze-studny.md"
@@ -240,6 +262,7 @@ flowchart TD
   click uzivani_studny "kroky/uzivani-studny.md"
   click vedlejsi_stavby_a_oploceni "kroky/vedlejsi-stavby-a-oploceni.md"
   click voda_a_odpadni_vody "kroky/voda-a-odpadni-vody.md"
+  click volba_zumpa_nebo_cov "kroky/volba-zumpa-nebo-cov.md"
   click vyber_projektanta "kroky/vyber-projektanta.md"
   click vyber_zhotovitele "kroky/vyber-zhotovitele.md"
   click vyhledani_pozemku "kroky/vyhledani-pozemku.md"

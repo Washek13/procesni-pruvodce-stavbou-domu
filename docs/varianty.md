@@ -13,7 +13,7 @@
 | [Zděná stavba, nebo montovaná dřevostavba](#konstrukce) | Zděná (mokrý proces) · Montovaná dřevostavba (prefabrikované panely) | [Stavební záměr a zadání pro projektanta](../kroky/zamer-a-zadani.md), [Architektonická studie domu](../kroky/architektonicka-studie.md) |
 | [Kdo vydá kolaudační rozhodnutí](#kolaudace-kdo) | Stavební úřad · Autorizovaný inspektor | [Dokončení stavebních prací a převzetí díla](../kroky/dokonceni-stavby.md) |
 | [Vytápění a vlastní výroba energie](#energie) | Tepelné čerpadlo · Fotovoltaika (případně s baterií) · Plynový kotel · Jiné zdroje (biomasa, elektrokotel, solární ohřev) *(lze kombinovat)* | [Stavební záměr a zadání pro projektanta](../kroky/zamer-a-zadani.md), [Energetické hodnocení a PENB v projektu](../kroky/energeticke-hodnoceni-v-projektu.md) |
-| [Zásobování vodou a odpadní vody](#voda-a-odpady) | Veřejný vodovod a kanalizace · Vlastní studna · Žumpa nebo domovní ČOV *(lze kombinovat)* | [Ověření přístupu a dostupnosti sítí](../kroky/overeni-siti-a-pristupu.md), [Stavební záměr a zadání pro projektanta](../kroky/zamer-a-zadani.md) |
+| [Zásobování vodou a odpadní vody](#voda-a-odpady) | Veřejný vodovod a kanalizace · Vlastní studna · Domovní ČOV · Žumpa (bezodtoková jímka) *(lze kombinovat)* | [Ověření přístupu a dostupnosti sítí](../kroky/overeni-siti-a-pristupu.md), [Stavební záměr a zadání pro projektanta](../kroky/zamer-a-zadani.md) |
 | [Garáž, oplocení a další vedlejší stavby](#vedlejsi-stavby) | Povolit spolu s domem · Postavit později jako drobné stavby | [Stavební záměr a zadání pro projektanta](../kroky/zamer-a-zadani.md) |
 
 <a id="zpusob-realizace"></a>
@@ -338,7 +338,7 @@ Přehled variant, které podrobně řeší kroky o vodě. Zdroj vody a likvidace
 
 Přípojky na veřejné sítě; nejjednodušší varianta, pokud jsou sítě u pozemku.
 
-**Kroky varianty:** [Provedení přípojek vody a kanalizace, případně jímky nebo ČOV](../kroky/pripojky-vody-a-kanalizace.md)
+**Kroky varianty:** [Provedení přípojek vody a kanalizace](../kroky/pripojky-vody-a-kanalizace.md)
 
 ### Vlastní studna
 
@@ -350,15 +350,34 @@ Studna jako vodní dílo; odběr podzemní vody vždy s povolením vodoprávníh
 
 **Kroky varianty:** [Hydrogeologický průzkum (volitelné)](../kroky/hydrogeologicky-pruzkum.md), [Povolení studny a odběru podzemní vody (volitelné)](../kroky/povoleni-studny.md), [Provedení studny (volitelné)](../kroky/provedeni-studny.md), [Rozbor vody ze studny (volitelné)](../kroky/rozbor-vody-ze-studny.md), [Dokončení a užívání studny (volitelné)](../kroky/uzivani-studny.md)
 
-### Žumpa nebo domovní ČOV
+### Domovní ČOV
 
-Bez kanalizace; ČOV do 50 EO je jednoduchá stavba, vypouštění do vod nebo vsakování podle vodního zákona.
+Bez kanalizace; čistírna do 50 EO je jednoduchá stavba, vyčištěná voda jde do potoka nebo se vsakuje.
+
+**Výhody:**
+
+- Nižší provozní náklady než žumpa; s výrobkem CE do 50 EO od 1. 1. 2027 bez samostatného povolení k vypouštění (§ 9 odst. 10 VZ).
 
 **Rizika a na co si dát pozor:**
 
 - Od 1. 1. 2027 ne svépomocí (vodní dílo, § 159 odst. 2 SZ).
+- Vsakování jen se souhlasným vyjádřením hydrogeologa (§ 38 odst. 8 VZ).
 
-**Kroky varianty:** [Zásobování vodou a odpadní vody – dokončení a doklady](../kroky/voda-a-odpadni-vody.md), [Povolení vodního díla a nakládání s vodami (volitelné – studna, ČOV, vsak)](../kroky/povoleni-nakladani-s-vodami.md)
+**Kroky varianty:** [Volba žumpy nebo domovní ČOV (volitelné)](../kroky/volba-zumpa-nebo-cov.md), [Povolení domovní ČOV a vypouštění (volitelné)](../kroky/povoleni-domovni-cov.md), [Provedení domovní ČOV (volitelné)](../kroky/provedeni-domovni-cov.md), [Zprovoznění, revize a provoz domovní ČOV (volitelné)](../kroky/provoz-domovni-cov.md)
+
+### Žumpa (bezodtoková jímka)
+
+Až poslední možnost, když není kanalizace a ČOV je technicky neproveditelná (§ 5 odst. 3 VZ).
+
+**Výhody:**
+
+- Není vodní dílo, nepotřebuje povolení k nakládání s vodami.
+
+**Rizika a na co si dát pozor:**
+
+- Vysoké náklady na vývoz; doklady o vývozu za poslední 2 kalendářní roky (§ 38 odst. 7 VZ).
+
+**Kroky varianty:** [Volba žumpy nebo domovní ČOV (volitelné)](../kroky/volba-zumpa-nebo-cov.md), [Provedení žumpy a její vyvážení (volitelné)](../kroky/provedeni-zumpy.md)
 
 <a id="vedlejsi-stavby"></a>
 ## Garáž, oplocení a další vedlejší stavby

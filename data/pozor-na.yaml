@@ -136,6 +136,10 @@ pozor_na:
     krok: povoleni-nakladani-s-vodami
     dusledek: "propadlé povolení k nakládání s vodami, nutnost opakovat řízení"
     zdroj: "§ 9 odst. 9, § 115b vodního zákona"
+  - text: "Žumpu nemůžeš zvolit jen proto, že je jednodušší: úřad ji povolí, až když není kanalizace a čistírna je technicky neproveditelná. U ČOV si předem ověř, že její podstatnou součástí je výrobek s CE. Bez něj potřebuješ samostatné povolení k vypouštění na nejvýše 10 let a pravidelné rozbory."
+    krok: volba-zumpa-nebo-cov
+    dusledek: "nepovolená stavba, další řízení, dražší provoz"
+    zdroj: "§ 5 odst. 3, § 9 odst. 2 a 10 vodního zákona"
   - text: "Povolení stavby platí 2 roky od právní moci. Zahájením stavby v době platnosti se platnost prodlužuje na 10 let. Prodloužení žádej před uplynutím platnosti, vždy nejvýše o 2 roky. Po uplynutí platnosti povolení zanikne."
     krok: povoleni-zameru
     dusledek: "zánik povolení a nové řízení"

@@ -14,7 +14,7 @@ vstupy:
 vystupy:
   - "Provedená studna (vystrojená, utěsněná, s čerpadlem)"
   - "Protokol o čerpací zkoušce (vydatnost, hladina vody)"
-  - "Technický popis studny od firmy (hloubka, vystrojení, geologický profil) a jednoduchý záznam o stavbě"
+  - "Technický popis studny od firmy (hloubka, vystrojení, zastižené horniny) a jednoduchý záznam o stavbě"
 zavisi_na:
   - povoleni-zameru
 zdroje:

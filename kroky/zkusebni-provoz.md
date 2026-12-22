@@ -17,6 +17,7 @@ vystupy:
   - Vyhodnocení zkušebního provozu (příloha žádosti o kolaudaci)
 zavisi_na:
   - dokonceni-stavby
+  - provedeni-domovni-cov        # volitelné, zkušební provoz ČOV
 zdroje:
   - nazev: Zákon č. 283/2021 Sb. – zkušební provoz
     url: https://e-sbirka.gov.cz/sb/2021/283
@@ -59,6 +60,8 @@ stav: overeno
 ---
 
 ## Poznámky
+- U rodinného domu jde nejčastěji o domovní ČOV. Její spuštění, revize a měření popisuje krok
+  [provoz-domovni-cov](provoz-domovni-cov.md).
 - Účastníci: stavebník a vlastník stavby (§ 237 odst. 5).
 - Poplatek: položka 18 bod 8 – 1 000 Kč (jednoduchá stavba) / 2 000 Kč; prodloužení bod 9 – 2 000 Kč.
 - Prodloužení na žádost (u zkušebního provozu i z moci úřední stavebním úřadem), celkem max. 3 roky

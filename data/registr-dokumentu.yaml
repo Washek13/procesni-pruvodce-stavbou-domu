@@ -191,6 +191,10 @@ dokumenty:
     platnost: "Povolení k nakládání pozbývá platnosti, nenabude-li do 3 let od jeho právní moci právní moci povolení záměru (§ 9 odst. 9 VZ); povolení k vypouštění z ČOV nejvýše 10 let (§ 9 odst. 2 VZ)"
     poznamka: "ČOV do 50 EO s CE: od 1. 1. 2027 se vypouštění povoluje povolením záměru bez časového omezení a bez samostatného rozhodnutí"
     zdroj: "kroky povoleni-nakladani-s-vodami, voda-a-odpadni-vody"
+  povoleni-vypousteni:
+    vydava: "Vodoprávní úřad obce s rozšířenou působností (jen ČOV bez výrobku CE nebo nad 50 EO)"
+    platnost: "Nejvýše 10 let (§ 9 odst. 2 VZ)"
+    zdroj: "krok povoleni-domovni-cov"
   povoleni-odberu:
     vydava: "Vodoprávní úřad obce s rozšířenou působností"
     platnost: "Doba určená v povolení (§ 9 odst. 1 VZ); propadne, nenabude-li do 3 let právní moci povolení záměru (§ 9 odst. 9 VZ)"
@@ -286,9 +290,35 @@ dokumenty:
     platnost: "—"
     zdroj: "krok uzivani-studny"
   pripojka-kanal:
-    vydava: "Provozovatel kanalizace (kontrola před zásypem); jímka nebo ČOV podle povolení vodoprávního úřadu a stavebního úřadu"
-    platnost: "Povolení k vypouštění z ČOV bez CE nebo nad 50 EO nejvýše 10 let; ČOV do 50 EO s CE bez časového omezení, ale technická revize do 6 měsíců a pak každé 2 roky (od 2027)"
-    zdroj: "kroky pripojky-vody-a-kanalizace, voda-a-odpadni-vody, povoleni-nakladani-s-vodami"
+    vydava: "Provozovatel kanalizace (kontrola před zásypem)"
+    platnost: "—"
+    zdroj: "kroky pripojky-vody-a-kanalizace, voda-a-odpadni-vody"
+  provedena-cov:
+    vydava: "Stavební podnikatel (od 1. 1. 2027 nelze svépomocí)"
+    platnost: "—"
+    zdroj: "krok provedeni-domovni-cov"
+  doklady-cov:
+    vydava: "Výrobce nebo dodavatel ČOV"
+    platnost: "—"
+    poznamka: "Označení CE rozhoduje, zda je potřeba samostatné povolení k vypouštění (§ 9 odst. 10 VZ)"
+    zdroj: "kroky povoleni-domovni-cov, provedeni-domovni-cov"
+  oznameni-cov:
+    vydava: "Stavebník; podává se neprodleně po dokončení stavebnímu úřadu"
+    platnost: "—"
+    zdroj: "krok provoz-domovni-cov"
+  revize-cov:
+    vydava: "Odborně způsobilá osoba pověřená Ministerstvem životního prostředí"
+    platnost: "2 roky; první do 6 měsíců od zprovoznění"
+    poznamka: "Předat vodoprávnímu úřadu do 30 pracovních dnů (§ 59 odst. 1 písm. l) VZ)"
+    zdroj: "krok provoz-domovni-cov"
+  provedena-zumpa:
+    vydava: "Zhotovitel stavby"
+    platnost: "—"
+    zdroj: "krok provedeni-zumpy"
+  vodotesnost-zumpy:
+    vydava: "Zhotovitel nebo zkušební firma"
+    platnost: "neuvedeno"
+    zdroj: "krok provedeni-zumpy"
   dokoncena-stavba:
     vydava: "Zhotovitel dokončí a zapíše do stavebního deníku (u svépomoci stavebník)"
     platnost: "—"

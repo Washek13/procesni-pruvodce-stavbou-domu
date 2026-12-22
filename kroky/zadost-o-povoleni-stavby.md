@@ -24,6 +24,7 @@ zavisi_na:
   - souhlasy-ucastniku-rizeni
   - povoleni-nakladani-s-vodami
   - povoleni-studny              # volitelné
+  - povoleni-domovni-cov         # volitelné
 zdroje:
   - nazev: Zákon č. 283/2021 Sb., stavební zákon – forma podání, digitální úkon, Portál stavebníka, formulář
     url: https://e-sbirka.gov.cz/sb/2021/283

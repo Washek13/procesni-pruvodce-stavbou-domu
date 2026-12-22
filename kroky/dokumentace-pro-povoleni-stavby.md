@@ -17,6 +17,7 @@ vstupy:
   - Polohopisné a výškopisné zaměření pozemku, zpráva o inženýrskogeologickém průzkumu, protokol o stanovení radonového indexu pozemku, případně hydrogeologický posudek
   - Vyjádření vlastníků technické infrastruktury, případně smlouvy o připojení (pro DPP nejsou povinné, ale jejich technické podmínky se do projektu promítají)
   - Projektový PENB (energetické hodnocení)
+  - Případně volba žumpy nebo domovní ČOV (volba-zumpa-nebo-cov)
   - Souhlas vlastníka pozemku (není-li stavebník vlastníkem)
   - Případně předběžná informace stavebního úřadu nebo dotčeného orgánu (predbezna-informace)
 vystupy:
@@ -30,6 +31,7 @@ zavisi_na:
   - vyjadreni-spravcu-siti
   - energeticke-hodnoceni-v-projektu
   - hydrogeologicky-pruzkum
+  - volba-zumpa-nebo-cov         # volitelné
 zdroje:
   - nazev: Zákon č. 283/2021 Sb., stavební zákon – projektová činnost (DPP rodinného domu jen projektant)
     url: https://e-sbirka.gov.cz/sb/2021/283

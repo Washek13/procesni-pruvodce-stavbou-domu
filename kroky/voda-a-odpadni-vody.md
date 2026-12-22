@@ -12,23 +12,26 @@ popis: >
   Varianty – srážková voda: akumulace a využití, vsakování na pozemku, výpar, regulovaný odvod.
 vstupy:
   - Volba varianty vody a odpadních vod (z dokumentace pro povolení stavby)
-  - Vodovodní přípojka, kanalizační přípojka, jímka nebo domovní ČOV (pripojky-vody-a-kanalizace)
+  - "Případně vodovodní přípojka a kanalizační přípojka (varianty A, C; pripojky-vody-a-kanalizace)"
   - Povolení záměru (RD a vodní díla jako soubor staveb)
   - "Případně B: povolení k odběru podzemní vody (povoleni-studny)"
   - "Případně B: oznámení o dokončení studny, protokol o čerpací zkoušce a rozbor vody (uzivani-studny)"
-  - "E, F: povolení k vypouštění odpadních vod, nebo u ČOV do 50 EO s CE povolení záměru, které od 1. 1. 2027 vypouštění zahrnuje (§ 9 odst. 10 VZ)"
+  - "Případně D: protokol o zkoušce vodotěsnosti žumpy a smlouva o vývozu (provedeni-zumpy)"
+  - "Případně E, F: oznámení o dokončení ČOV a doklady výrobce ČOV (provoz-domovni-cov)"
+  - "Případně E, F: povolení k vypouštění odpadních vod (jen ČOV bez výrobku CE, povoleni-domovni-cov)"
   - Smlouvy s vlastníkem či provozovatelem vodovodu nebo kanalizace (varianty A, C)
 vystupy:
   - "A: protokol o tlakové zkoušce přípojky, osazený vodoměr, písemná smlouva o dodávce vody"
   - "B: doklady o studni převzaté z kroku uzivani-studny (studna sama se nekolauduje)"
   - "C: protokol o zkoušce vodotěsnosti přípojky, písemná smlouva o odvádění odpadních vod"
   - "D: doklad o vodotěsnosti jímky; v provozu doklady o vývozu za poslední 2 kalendářní roky (§ 38 odst. 7 VZ)"
-  - "E, F: dokončená ČOV, doklady výrobku (CE, prohlášení o vlastnostech), zkouška vodotěsnosti, případně provozní řád a vyhodnocení zkušebního provozu"
-  - "E, F s CE do 50 EO: první technická revize do 6 měsíců od zprovoznění, výsledek vodoprávnímu úřadu do 30 pracovních dnů (§ 59 odst. 1 písm. l) VZ)"
+  - "E, F: doklady o čistírně převzaté z kroku provoz-domovni-cov (ČOV do 50 EO se nekolauduje)"
   - Doklady k žádosti o kolaudační rozhodnutí RD (§ 232 odst. 2 písm. d) a e) SZ)
 zavisi_na:
   - revize-a-zkousky
   - uzivani-studny               # volitelné, jen varianta B
+  - provedeni-zumpy              # volitelné, jen varianta D
+  - provoz-domovni-cov           # volitelné, jen varianty E, F
 zdroje:
   - nazev: Zákon č. 254/2001 Sb., vodní zákon – povinnost zabezpečit vodu, odpadní a srážkové vody; podmínka povolení užívání
     url: https://e-sbirka.gov.cz/sb/2001/254
@@ -95,17 +98,9 @@ doba:
   min: 7
   obvykle: 21
   max: 60
-  poznamka: 'Závisí na variantě: přípojky - zkoušky a smlouvy jednotky týdnů; studna/ČOV s povolením k
-    nakládání s vodami podstatně déle (v některých případech i měsíce).'
+  poznamka: Shromáždění dokladů a smluv podle varianty. Doby pro studnu, žumpu a ČOV jsou u jejich vlastních kroků.
   zdroj: https://e-sbirka.gov.cz/sb/2001/254
 naklady:
-  - polozka: Správní poplatek za povolení k nakládání s vodami / kolaudace vodního díla
-    typ: poplatek
-    min: 0
-    max: 5000
-    volitelne: true
-    poznamka: Částku jsem v sazebníku neověřil; použije se jen u studny a ČOV.
-    zdroj: https://www.zakonyprolidi.cz/cs/2004-634
   - polozka: Zkoušky těsnosti a tlakové zkoušky přípojek, doklady provozovatele
     typ: jine
     min: 0
@@ -174,32 +169,15 @@ pripojky-vody-a-kanalizace.
   (§ 12 odst. 1 písm. b) VZ).
 
 ### D – žumpa
-- Žumpa musí být vodotěsná, bez odtoku, odvětraná a navržená s ohledem na pozdější připojení
-  na kanalizaci. Objem musí odpovídat počtu osob, spotřebě a cyklu vyprazdňování (§ 42 vyhl.
-  č. 146/2024 Sb.). Doklad o vodotěsnosti (zkouška) se předkládá ke kolaudaci RD.
-- V provozu: vývoz smí provádět jen provozovatel ČOV nebo osoba s živnostenským oprávněním.
-  Ten, kdo vývoz provede, vydá doklad (jméno, lokalita jímky, množství, datum, odvozce, cílová
-  ČOV). Doklady za **poslední 2 kalendářní roky** je třeba předložit na výzvu vodoprávního
-  úřadu nebo ČIŽP (§ 38 odst. 7 VZ). Dřívější odkaz na „§ 5 odst. 3“ byl nepřesný: ten stanoví
-  jen podmínky, kdy je žumpa přípustná.
-- Žumpa nevyžaduje povolení k nakládání s vodami ani vlastní kolaudaci.
+- Doklady: protokol o zkoušce vodotěsnosti a sjednaný vývoz. Žumpa se posoudí v kolaudaci domu, povolení k nakládání
+  s vodami nepotřebuje. Požadavky a pravidla vývozu jsou v kroku [provedeni-zumpy](provedeni-zumpy.md).
 
 ### E, F – domovní ČOV
-- **ČOV do 50 EO s výrobkem s CE (od 1. 1. 2027):** vypouštění povoluje samo povolení záměru
-  (§ 9 odst. 10 VZ). Neplatí povinnost měřit znečištění (§ 38 odst. 15). Ke kolaudaci RD stačí
-  povolení záměru a doklady výrobku. Po zprovoznění je nutná **technická revize do 6 měsíců**,
-  pak každé 2 roky, s předáním výsledku vodoprávnímu úřadu do 30 pracovních dnů a odstraněním
-  závad do 60 dnů (§ 59 odst. 1 písm. l). Za porušení hrozí přestupek (§ 119 odst. 4 písm. j)
-  VZ).
-- **Ostatní ČOV:** povolení k vypouštění od vodoprávního úřadu na nejvýše 10 let (§ 9 odst. 2 VZ),
-  s emisními limity (NV č. 401/2015 Sb. pro povrchové vody, NV č. 57/2016 Sb. pro podzemní
-  vody). Vlastník musí měřit a předávat výsledky (§ 38 odst. 6 VZ). Před uplynutím platnosti
-  je třeba požádat o prodloužení. Povolení nezanikne, dokud se o včas podané žádosti
-  nerozhodne (§ 12 odst. 4).
-- **F (vsak):** přímé vypouštění do podzemních vod je zakázáno. Vypouštění přes půdní vrstvy
-  lze povolit jen tehdy, když nejde vypouštět do povrchových vod. Podmínkou je souhlasné
-  vyjádření hydrogeologa a nejvýše 15 m³/den (§ 38 odst. 8 VZ). Dřívější odkaz „§ 38 odst. 7“
-  byl chybný: odst. 7 upravuje žumpy.
+- Doklady: povolení záměru (u ČOV bez výrobku CE i povolení k vypouštění), prohlášení o vlastnostech, protokol o vodotěsnosti,
+  oznámení dokončení a případně provozní řád a vyhodnocení zkušebního provozu.
+- Technická revize ČOV s výrobkem CE se dělá do 6 měsíců od zprovoznění, ke kolaudaci domu tedy být hotová nemusí.
+- Podrobnosti jsou v krocích [povoleni-domovni-cov](povoleni-domovni-cov.md),
+  [provedeni-domovni-cov](provedeni-domovni-cov.md) a [provoz-domovni-cov](provoz-domovni-cov.md).
 
 ### Srážková voda
 - Od 1. 12. 2026 vsakování ani akumulace srážkové vody nepotřebují povolení k nakládání
@@ -237,4 +215,3 @@ pripojky-vody-a-kanalizace.
 ## Sledovat
 - Nařízení vlády podle § 38 odst. 15 VZ a nařízení vlády nahrazující vyhl. č. 146/2024 Sb.
   (nejpozději od 1. 1. 2028).
-- Další rozklad na podprocesy podle varianty až podle potřeby (rozhodnutí Václava, 18. 12. 2026).

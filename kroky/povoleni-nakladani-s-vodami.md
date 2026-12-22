@@ -1,9 +1,10 @@
 ---
 id: povoleni-nakladani-s-vodami
-nazev: Povolení vodního díla a nakládání s vodami (volitelné – studna, ČOV, vsak)
+nazev: Jaká povolení k vodám potřebujete (volitelné – studna, ČOV, vsak)
 faze: povoleni
 popis: >
-  Volitelná větev pro pozemky bez veřejného vodovodu nebo kanalizace. Studna a domovní ČOV
+  Rozcestník pro pozemky bez veřejného vodovodu nebo kanalizace: určí, která povolení potřebujete, a odkáže
+  na kroky pro studnu a domovní ČOV. Studna a domovní ČOV
   jsou vodní díla (§ 55 odst. 1 vodního zákona). Jejich stavbu povoluje stavební úřad, obvykle
   spolu s domem jako soubor staveb. Odběr podzemní vody ze studny a vypouštění odpadních vod
   z ČOV jsou nakládání s vodami (§ 8 vodního zákona). Povolení k nim vydává zvlášť vodoprávní
@@ -12,14 +13,10 @@ popis: >
   (§ 9 odst. 10). Žumpa, přípojky a vsakování srážkové vody povolení k nakládání nepotřebují.
 vstupy:
   - Dokumentace pro povolení stavby s řešením zásobování vodou, odpadních a srážkových vod (vodní dílo projektuje autorizovaná osoba, § 156 odst. 2 SZ)
-  - "ČOV → povrchové vody: vyjádření správce vodního toku; ČOV → podzemní vody (vsak): souhlasné vyjádření hydrogeologa (§ 38 odst. 8)"
-  - "ČOV do 50 EO s CE: doklady o výrobku (CE, prohlášení o vlastnostech) a náležitosti podle § 9a odst. 2 písm. e) nebo h) přímo v žádosti o povolení záměru (§ 9 odst. 11)"
-  - Souhlas vlastníka pozemku nebo vodního díla, není-li jím žadatel (§ 9a odst. 2 písm. b)
+  - Volba varianty vody a odpadních vod
 vystupy:
-  - "Přehled, která povolení k vodám dům potřebuje (studnu dál řeší krok povoleni-studny)"
-  - "ČOV bez CE nebo nad 50 EO: povolení k vypouštění odpadních vod (§ 8 odst. 1 písm. c) na nejvýše 10 let, s emisními limity a povinností měření"
-  - "ČOV do 50 EO s CE: bez samostatného rozhodnutí. Vypouštění je povolené dnem právní moci povolení záměru, bez časového omezení"
-  - Povolení záměru vodního díla (zpravidla jako součást souboru staveb s rodinným domem)
+  - "Přehled, která povolení k vodám dům potřebuje (studnu dál řeší krok povoleni-studny, čistírnu povoleni-domovni-cov)"
+  - "Případně povolení k nakládání s vodami pro jiný účel (např. tepelné čerpadlo voda–voda)"
 zavisi_na:
   - dokumentace-pro-povoleni-stavby
 zdroje:
@@ -88,39 +85,19 @@ planovane_zmeny:
     ucinnost: "2028-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
 doba:
-  min: 30
-  obvykle: 60
-  max: 120
-  zakonna_lhuta: Dle správního řádu 30 dnů, ve složitých případech 60 dnů (§ 71 zákona 500/2004 Sb.);
-    ověřit ve vodním zákoně po novele 215/2026 Sb.
+  min: 1
+  obvykle: 7
+  max: 30
   volitelne: true
-  poznamka: Doba závisí na hydrogeologickém posudku a vyjádřeních správce toku; vodoprávní úřad řízení
-    často spojuje s povolením stavby.
-  zdroj: https://www.zakonyprolidi.cz/cs/2001-254
+  poznamka: Odhad pro zjištění, co je potřeba (projektant, dotaz u vodoprávního úřadu). Lhůty řízení jsou u kroků jednotlivých větví.
 naklady:
-  - polozka: Hydrogeologický posudek (studna, ČOV, vsak)
-    typ: sluzba
-    min: 10000
-    max: 20000
-    volitelne: true
-    poznamka: Nabídky 9 990 Kč bez DPH (samotný posudek) až cca 15 000 Kč bez DPH vč. sondy (https://trigy.cz/hydrogeologicky-posudek/);
-      kombinovaný posudek 12 947 Kč vč. DPH (https://eshop.destovka.eu/studna--vrt/).
-    zdroj: https://vodohospodar.cz/cenik/
-  - polozka: Projektová dokumentace vodního díla (studna / domovní ČOV) vč. podkladů pro povolení
-    typ: sluzba
-    min: 8000
-    max: 30000
-    volitelne: true
-    poznamka: Odhad podle ceníků projektů domovních ČOV; závisí na typu díla a dodavateli.
-    zdroj: https://vodohospodar.cz/blog/projekt-domovni-cov-v-roce-2026-kompletni-cenik-a-co-vsechno-platite/
-  - polozka: Správní poplatek za povolení k nakládání s vodami
+  - polozka: Povolení k nakládání s vodami
     typ: poplatek
     min: 0
-    max: 5000
+    max: 0
     volitelne: true
-    poznamka: Sazba dle položky sazebníku 634/2004 Sb. (nakládání s vodami); přesnou položku a výši pro
-      domácnost jsem neověřil, rozpětí je odhad.
-    zdroj: https://www.zakonyprolidi.cz/cs/2004-634
+    poznamka: Sazebník správních poplatků pro ně položku nemá. Náklady na projekt a posudek jsou u kroků jednotlivých větví.
+    zdroj: https://e-sbirka.gov.cz/sb/2004/634
 stav: overeno
 ---
 
@@ -152,45 +129,21 @@ s vodami**, i pro jednu domácnost (§ 8 odst. 1 písm. b) bod 1 VZ). Větev má
 5. [uzivani-studny](uzivani-studny.md) – oznámení dokončení a povinnosti vlastníka.
 
 ## Větev E/F – domovní ČOV
-ČOV je vodní dílo (§ 55 odst. 1 písm. c) VZ). Do kapacity 50 EO je jednoduchou stavbou
-(příloha č. 2 odst. 1 písm. p) SZ). Vypouštění vyčištěných vod je nakládání s vodami
-(§ 8 odst. 1 písm. c) VZ).
+Čistírna je vodní dílo a do 50 EO jednoduchá stavba. Rozhoduje, zda je její podstatnou součástí výrobek s CE:
+- **do 50 EO s CE:** od 1. 1. 2027 je vypouštění povolené povolením záměru (§ 9 odst. 10 VZ),
+- **ostatní:** samostatné povolení vodoprávního úřadu nejvýše na 10 let (§ 9 odst. 2 VZ).
 
-**E1/F1 – ČOV do 50 EO, jejíž podstatnou součástí je výrobek s CE (od 1. 1. 2027)**
-- Vypouštění se považuje za povolené dnem právní moci povolení záměru ČOV (§ 9 odst. 10 VZ).
-  Samostatné řízení u vodoprávního úřadu odpadá a neplatí ani limit 10 let.
-- Žádost o povolení záměru musí navíc obsahovat náležitosti podle § 9a odst. 2 písm. e) nebo h)
-  (§ 9 odst. 11). U vypouštění do vodního toku jde o vyjádření správce vodního toku,
-  u vypouštění do podzemních vod o vyjádření hydrogeologa.
-- U vsaku do podzemních vod se použije obdobně § 38 odst. 8. Vsak je přípustný jen tehdy,
-  když vypouštění do povrchových vod není možné nebo žádoucí. Hydrogeolog musí vydat souhlasné
-  vyjádření. Ze staveb pro bydlení lze vypouštět nejvýše 15 m³/den.
-- Odpadá povinnost měřit objem a znečištění (§ 38 odst. 15). Místo ní platí povinnost
-  technické revize podle § 59 odst. 1 písm. l): poprvé do 6 měsíců od zprovoznění, pak jednou
-  za 2 roky. Revizi provádí osoba pověřená MŽP. Výsledek se předává vodoprávnímu úřadu
-  do 30 pracovních dnů a závady se musí odstranit do 60 dnů.
-
-**E2/F2 – ČOV bez výrobku s CE nebo nad 50 EO**
-- Je potřeba samostatné povolení k vypouštění od vodoprávního úřadu ORP, nejvýše na 10 let
-  (§ 9 odst. 2 VZ).
-- Vodoprávní úřad stanoví emisní limity (§ 38 odst. 9).
-  - Povrchové vody: emisní standardy podle NV č. 401/2015 Sb., příloha č. 1, tabulka 1a.
-    Pro kategorii < 500 EO platí CHSKCr 150/220 mg/l, BSK5 40/80 mg/l, NL 50/80 mg/l
-    (hodnoty „p“/„m“).
-  - Podzemní vody: NV č. 57/2016 Sb., § 3 odst. 1 a tabulka 1 A přílohy č. 1. Měření se
-    provádí nejméně 2× ročně, vzorek typu A (§ 2 odst. 2).
-- Vypouštějící musí měřit a předávat výsledky (§ 38 odst. 6), vzorky rozbírá oprávněná laboratoř.
-- Pro vsak do podzemních vod platí podmínky § 38 odst. 8 (viz výše).
-- Formuláře: vypouštění do povrchových vod příloha č. 3, do podzemních vod příloha č. 4
-  vyhl. č. 429/2024 Sb.
-- Povolení přechází na nového vlastníka domu. Ten musí převod oznámit vodoprávnímu úřadu
-  do 2 měsíců (§ 11 odst. 1 VZ).
+Větev má vlastní kroky:
+1. [volba-zumpa-nebo-cov](volba-zumpa-nebo-cov.md) – pořadí podle zákona a porovnání,
+2. [povoleni-domovni-cov](povoleni-domovni-cov.md) – povolení, limity, formuláře,
+3. [provedeni-domovni-cov](provedeni-domovni-cov.md) – osazení a zkoušky,
+4. [provoz-domovni-cov](provoz-domovni-cov.md) – oznámení dokončení, revize, měření.
 
 ## Větev D – žumpa; větev C – kanalizace
 - Bezodtoková jímka včetně přítokového potrubí **není vodní dílo** (§ 55 odst. 3 VZ)
   a nepotřebuje povolení k nakládání. Povoluje se v rámci povolení domu. Je přípustná jen
   tehdy, když není k dispozici kanalizace a čištění s vypouštěním je technicky neproveditelné
-  (§ 5 odst. 3 věta třetí VZ). Doklady o vývozu viz krok voda-a-odpadni-vody.
+  (§ 5 odst. 3 věta třetí VZ). Provedení a vývoz řeší krok [provedeni-zumpy](provedeni-zumpy.md).
 - Odvádění odpadních i srážkových vod do kanalizace k tomu určené není nakládáním s vodami
   (§ 8 odst. 5 VZ, od 1. 12. 2026). Přípojky nejsou vodní díla (§ 3 odst. 1 a 2 zák.
   č. 274/2001 Sb.).

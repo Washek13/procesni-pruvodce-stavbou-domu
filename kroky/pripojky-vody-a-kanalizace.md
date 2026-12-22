@@ -1,6 +1,6 @@
 ---
 id: pripojky-vody-a-kanalizace
-nazev: Provedení přípojek vody a kanalizace, případně jímky nebo ČOV
+nazev: Provedení přípojek vody a kanalizace
 faze: realizace
 popis: >
   Provedení zvolené varianty zásobování vodou a odkanalizování. Varianty – voda:
@@ -9,13 +9,12 @@ popis: >
   Dešťová voda: vsakování, akumulace, nebo odvod do kanalizace. Přípojky pořizuje na své náklady
   stavebník a je jejich vlastníkem; vodoměr osazuje provozovatel vodovodu.
 vstupy:
-  - Rozhodnutí o povolení záměru (přípojky a vodní díla jsou jeho součástí), u ČOV bez CE povolení k nakládání s vodami (povoleni-nakladani-s-vodami)
+  - Rozhodnutí o povolení záměru (přípojky a vodní díla jsou jeho součástí)
   - Vyjádření a technické podmínky vlastníka/provozovatele vodovodu a kanalizace (varianty A, C) (smlouvy-o-pripojeni)
   - Předané staveniště (zarizeni-staveniste), případně povolení zvláštního užívání komunikace pro výkop v silnici
 vystupy:
   - "A: vodovodní přípojka po vodoměr, protokol o tlakové zkoušce, osazený vodoměr"
   - "C: kanalizační přípojka, protokol o zkoušce vodotěsnosti, kontrola provozovatelem před zásypem"
-  - "D–F: osazená jímka nebo ČOV, zkouška vodotěsnosti, doklady výrobce"
   - Smlouva o dodávce vody a odvádění odpadních vod (varianty A, C)
   - Geodetické zaměření přípojek před zásypem (podklad pro dokumentaci skutečného provedení)
 zavisi_na:
@@ -67,13 +66,6 @@ naklady:
     volitelne: true
     poznamka: Hrubý odhad; závisí na hloubce, délce a povrchu.
     zdroj: https://www.nejremeslnici.cz/blog/kolik-stoji-stavba-domu-cena-za-jednotlive-casti-stavby/
-  - polozka: Bezodtoková jímka nebo domovní ČOV (alternativa ke kanalizaci)
-    typ: stavba
-    min: 60000
-    max: 300000
-    volitelne: true
-    poznamka: Velmi hrubé rozpětí bez ověřeného ceníku; závisí na typu a kapacitě ČOV nebo objemu jímky.
-    zdroj: https://www.nejremeslnici.cz/blog/kolik-stoji-stavba-domu-cena-za-jednotlive-casti-stavby/
   - polozka: Geodetické zaměření přípojek před zásypem
     typ: sluzba
     min: 3000
@@ -97,12 +89,10 @@ stav: overeno
 4. Provozovatel osadí vodoměr (§ 28 odst. 1 vyhl. 428/2001 Sb.); s vlastníkem nebo provozovatelem se uzavírá
    písemná smlouva o dodávce vody, resp. o odvádění odpadních vod (§ 8 odst. 6, náležitosti odst. 16 a 17).
 
-## Varianty B, D, E, F
-Studna (odběr podzemních vod) a ČOV (vypouštění odpadních vod do vod povrchových nebo podzemních) vyžadují kromě
-povolení stavby i povolení k nakládání s vodami (§ 8 odst. 1 písm. b) bod 1 a písm. c) vodního zákona). K vsakování
-srážkové vody ani k její akumulaci a využití povolení k nakládání s vodami třeba není (§ 8 odst. 3 písm. i) a j)).
-Studna do 6 000 m³/rok (nebo 500 m³ v každém měsíci) a ČOV do 50 EO jsou jednoduché stavby (příloha č. 2 odst. 1
-písm. o) a p) stavebního zákona). Studnu řeší samostatná větev, viz krok [provedeni-studny](provedeni-studny.md). Doklady ke kolaudaci řeší krok voda-a-odpadni-vody.
+## Když přípojka není možná
+Studnu, žumpu a domovní ČOV řeší samostatné větve: [provedeni-studny](provedeni-studny.md),
+[volba-zumpa-nebo-cov](volba-zumpa-nebo-cov.md), [provedeni-zumpy](provedeni-zumpy.md)
+a [provedeni-domovni-cov](provedeni-domovni-cov.md). Doklady ke kolaudaci řeší krok voda-a-odpadni-vody.
 
 ## Otevřené otázky
 - Zkoušky přípojek nestanoví zákon č. 274/2001 Sb.; řídí se normami (ČSN EN 805, ČSN EN 1610, ČSN 75 6909)

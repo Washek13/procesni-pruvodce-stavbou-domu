@@ -29,6 +29,7 @@ zavisi_na:
   - penb
   - stanoviska-a-souvisejici-povoleni
   - voda-a-odpadni-vody
+  - zkusebni-provoz              # volitelné
 zdroje:
   - nazev: Zákon č. 283/2021 Sb., stavební zákon – povinnost kolaudace, kdo vydává
     url: https://e-sbirka.gov.cz/sb/2021/283

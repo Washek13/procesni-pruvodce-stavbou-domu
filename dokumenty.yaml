@@ -67,6 +67,8 @@ dokumenty:
     vzory: [volba varianty vody, zvolená varianta zásobování vodou, rozhodnutí o variantě likvidace odpadních vod, zvolená varianta:]
 
   # ------------------------------------------------------------------ 2. Příprava
+  volba-zumpa-cov:
+    nazev: Volba žumpy nebo domovní ČOV
   zadani-stavby:
     nazev: Zadání stavby (stavební program)
     vzory: [písemné zadání, zadání (stavební program), záměr a zadání stavby, zadání a regulativy]
@@ -138,7 +140,9 @@ dokumenty:
     vzory: [souhlasy všech účastníků, souhlasy účastníků, písemné souhlasy všech účastníků]
   povoleni-vody:
     nazev: Povolení k nakládání s vodami
-    vzory: [povolení k vypouštění odpadních vod, povolení stavby vodního díla, povolení vodního díla]
+    vzory: [povolení stavby vodního díla, povolení vodního díla]
+  povoleni-vypousteni:
+    nazev: Povolení k vypouštění odpadních vod
   povoleni-odberu:
     nazev: Povolení k odběru podzemní vody
   zadost-o-povoleni:
@@ -200,8 +204,22 @@ dokumenty:
   oznameni-studna:
     nazev: Oznámení o dokončení studny
   pripojka-kanal:
-    nazev: Kanalizační přípojka, jímka nebo domovní ČOV
-    vzory: [kanalizační přípojka, osazená jímka nebo ČOV]
+    nazev: Kanalizační přípojka
+  provedena-cov:
+    nazev: Provedená domovní ČOV
+  doklady-cov:
+    nazev: Doklady výrobce ČOV
+    vzory: [doklady výrobce]
+  oznameni-cov:
+    nazev: Oznámení o dokončení ČOV
+  revize-cov:
+    nazev: Zpráva o technické revizi ČOV
+    koncovy: true
+  provedena-zumpa:
+    nazev: Provedená žumpa
+    koncovy: true
+  vodotesnost-zumpy:
+    nazev: Protokol o zkoušce vodotěsnosti žumpy
   dokoncena-stavba:
     nazev: Dokončená stavba
   predavaci-protokol:

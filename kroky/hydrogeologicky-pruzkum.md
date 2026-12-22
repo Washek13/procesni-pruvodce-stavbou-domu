@@ -17,6 +17,7 @@ vystupy:
   - Podklad pro žádost o povolení k nakládání s vodami (podává se vodoprávnímu úřadu, řeší fáze povolení)
 zavisi_na:
   - architektonicka-studie
+  - volba-zumpa-nebo-cov         # volitelné, jen u ČOV se vsakem
 zdroje:
   - nazev: Zákon č. 254/2001 Sb. - čerpací pokusy při hydrogeologickém průzkumu kratší než 14 dnů s odběrem nejvýš 1 l/s nevyžadují povolení k nakládání s vodami (znění 2026 i od 1. 1. 2027)
     url: https://e-sbirka.gov.cz/sb/2001/254
