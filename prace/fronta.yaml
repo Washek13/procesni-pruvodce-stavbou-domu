@@ -30,12 +30,13 @@ ukoly:
     1005/25; vlada.gov.cz výsledky jednání, bod 37). Nařízení podle § 38 odst. 15 vodního zákona (výrobky CE pro
     domovní ČOV do 50 EO, účinnost 1. 1. 2027) zatím nevyšlo. Zkontroluj nová čísla ve Sbírce 2026 (od 284) a 2027
     přes e-Sbírka API (sbr-cache/dokumenty-sbirky/%2Fsb%2F<rok>%2F<n>) a metadata NV 57/2016 (novelizace). Když
-    vyšla: doplň číslo, účinnost a obsah (limity, požadavky na vsak) do kroků hydrogeologicky-pruzkum, povoleni-nakladani-s-vodami,
-    voda-a-odpadni-vody a uzavři otevřené otázky. Jinak zapiš stav s datem do jednoho kroku a úkol vrať.'
+    vyšla: doplň číslo, účinnost a obsah (limity, požadavky na vsak) do kroků hydrogeologicky-pruzkum, povoleni-domovni-cov
+    (limity, klasifikace CE; pak stav overeno), povoleni-nakladani-s-vodami a uzavři otevřené otázky. Jinak zapiš
+    stav s datem do jednoho kroku a úkol vrať.'
   kroky:
   - hydrogeologicky-pruzkum
   - povoleni-nakladani-s-vodami
-  - voda-a-odpadni-vody
+  - povoleni-domovni-cov
   priorita: 60
   stav: ceka
   zalozeno: 2026-12-20T19:47Z
@@ -78,8 +79,10 @@ ukoly:
   - energeticke-hodnoceni-v-projektu
   - penb
   priorita: 40
-  stav: ceka
+  stav: probiha
   zalozeno: 2026-12-20T19:47Z
+  beh: vcelka-20261222T2305
+  prevzato: 2026-12-22T23:22Z
 - id: u20261220-05
   typ: oprava
   nazev: Sladit hygienu (KHS, hluk) v závazných stanoviscích s krokem tepelného čerpadla
