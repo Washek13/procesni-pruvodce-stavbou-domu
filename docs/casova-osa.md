@@ -23,11 +23,11 @@ Scénáře počítají s tím, že kroky bez vzájemné závislosti běží soub
 | Druh nákladů | Základ min | Základ max | Volitelné min | Volitelné max |
 |---|---:|---:|---:|---:|
 | Cena pozemku | 700 000 Kč | 10 000 000 Kč | 0 Kč | 0 Kč |
-| Stavba (zhotovitel) | 4 575 000 Kč | 7 110 000 Kč | 1 037 000 Kč | 2 690 000 Kč |
-| Služby (projekce, geodet, právník, revize…) | 199 500 Kč | 803 500 Kč | 517 000 Kč | 1 572 900 Kč |
-| Správní a jiné poplatky | 23 850 Kč | 46 940 Kč | 12 500 Kč | 347 500 Kč |
+| Stavba (zhotovitel) | 4 575 000 Kč | 7 110 000 Kč | 1 102 000 Kč | 2 915 000 Kč |
+| Služby (projekce, geodet, právník, revize…) | 199 500 Kč | 803 500 Kč | 528 750 Kč | 1 604 900 Kč |
+| Správní a jiné poplatky | 23 850 Kč | 46 940 Kč | 12 500 Kč | 352 500 Kč |
 | Ostatní | 0 Kč | 194 500 Kč | 10 000 Kč | 103 000 Kč |
-| **Celkem** | **5 498 350 Kč** | **18 154 940 Kč** | **1 576 500 Kč** | **4 713 400 Kč** |
+| **Celkem** | **5 498 350 Kč** | **18 154 940 Kč** | **1 653 250 Kč** | **4 975 400 Kč** |
 
 Vedlejší náklady bez ceny pozemku a stavby (základ): **223 350 Kč až 1 044 940 Kč**.
 
@@ -110,7 +110,7 @@ gantt
   Založení a vedení stavebního deníku :crit, stavebni_denik, 2028-08-13, 1d
   Předání a zařízení staveniště :crit, zarizeni_staveniste, 2028-08-14, 10d
   Připojení k distribuční soustavě elektřiny :pripojka_elektro, 2028-08-24, 120d
-  Provedení přípojek vody a kanalizace, případně studny, jímky nebo ČOV :pripojky_vody_a_kanalizace, 2028-08-24, 30d
+  Provedení přípojek vody a kanalizace, případně jímky nebo ČOV :pripojky_vody_a_kanalizace, 2028-08-24, 30d
   Vytyčení prostorové polohy stavby :crit, vytyceni_stavby, 2028-08-24, 5d
   Provedení stavby (zemní práce, hrubá stavba, dokončovací práce) :crit, provedeni_stavby, 2028-08-29, 365d
   Dokončení stavebních prací a převzetí díla :crit, dokonceni_stavby, 2029-08-29, 21d
@@ -148,7 +148,7 @@ gantt
 | [Výběr projektanta a smlouva o projektových službách](../kroky/vyber-projektanta.md) | 2. Příprava a projekt | 14–30–60 |  | – | kritická cesta |
 | [Architektonická studie domu](../kroky/architektonicka-studie.md) | 2. Příprava a projekt | 21–45–120 |  | 30 000 Kč – 150 000 Kč | kritická cesta |
 | [Energetické hodnocení a PENB v projektu](../kroky/energeticke-hodnoceni-v-projektu.md) | 2. Příprava a projekt | 7–14–30 |  | 5 000 Kč – 20 000 Kč |  |
-| [Hydrogeologický průzkum (volitelné)](../kroky/hydrogeologicky-pruzkum.md) | 2. Příprava a projekt | 14–30–60 |  | 4 500 Kč – 35 000 Kč | volitelný |
+| [Hydrogeologický průzkum (volitelné)](../kroky/hydrogeologicky-pruzkum.md) | 2. Příprava a projekt | 14–30–60 |  | 3 000 Kč – 30 000 Kč | volitelný |
 | [Vyjádření vlastníků a správců technické infrastruktury](../kroky/vyjadreni-spravcu-siti.md) | 2. Příprava a projekt | 14–30–60 |  | 0 Kč – 5 000 Kč | kritická cesta |
 | [Dotace Nová zelená úsporám (volitelné)](../kroky/dotace-nzu.md) | 2. Příprava a projekt | 1–3–14 |  | – | volitelný |
 | [Dokumentace pro povolení stavby (DPP)](../kroky/dokumentace-pro-povoleni-stavby.md) | 2. Příprava a projekt | 30–75–150 |  | 100 000 Kč – 350 000 Kč | kritická cesta |
@@ -160,12 +160,14 @@ gantt
 | [Smlouva o dílo se zhotovitelem stavby](../kroky/smlouva-o-dilo.md) | 2. Příprava a projekt | 7–21–45 |  | 3 000 Kč – 20 000 Kč | kritická cesta |
 | [Předběžná informace stavebního úřadu a dotčených orgánů (volitelné)](../kroky/predbezna-informace.md) | 3. Povolení stavby | 7–20–30 | 30 dnů od požádání (§ 174 odst. 1 a 2 stavebního zákona; od 1. 1. 2027 § 174 odst. 2 a 3, lhůta beze změny) | 1 000 Kč – 1 000 Kč | volitelný |
 | [Povolení vodního díla a nakládání s vodami (volitelné – studna, ČOV, vsak)](../kroky/povoleni-nakladani-s-vodami.md) | 3. Povolení stavby | 30–60–120 | Dle správního řádu 30 dnů, ve složitých případech 60 dnů (§ 71 zákona 500/2004 Sb.); ověřit ve vodním zákoně po novele 215/2026 Sb. | 18 000 Kč – 55 000 Kč | volitelný |
+| [Povolení studny a odběru podzemní vody (volitelné)](../kroky/povoleni-studny.md) | 3. Povolení stavby | 14–60–90 | Povolení k odběru: v jednoduchých věcech bezodkladně, jinak do 60 dnů, ve zvlášť složitých případech do 3 měsíců (§ 115 odst. 9 VZ) | 9 000 Kč – 30 000 Kč | volitelný |
 | [Souhlasy sousedů a dalších účastníků pro zrychlené řízení (volitelné)](../kroky/souhlasy-ucastniku-rizeni.md) | 3. Povolení stavby | 7–21–60 |  | 0 Kč – 3 000 Kč | volitelný |
 | [Závazná stanoviska a vyjádření dotčených orgánů](../kroky/zavazna-stanoviska-dotcenych-organu.md) | 3. Povolení stavby | 30–45–90 | 30 dnů pro dotčený orgán; marným uplynutím vzniká fikce souhlasného stanoviska bez podmínek (§ 175-179a stavebního zákona; po novele 215/2026 Sb. nelze lhůtu prodloužit) | 5 000 Kč – 30 000 Kč |  |
 | [Podání žádosti o povolení stavby](../kroky/zadost-o-povoleni-stavby.md) | 3. Povolení stavby | 1–3–14 |  | 10 000 Kč – 18 000 Kč |  |
 | [Řízení o povolení stavby (vyrozumění, námitky, posouzení)](../kroky/povolovaci-rizeni.md) | 3. Povolení stavby | 15–30–90 | 30 dnů od zahájení řízení u jednoduché stavby (rodinný dům), ve složitějších případech nebo při ústním jednání lze prodloužit až o 30 dnů (§ 196 stavebního zákona); lhůta neběží při vyžádání chybějících stanovisek; od 1. 1. 2027 nelze u jednoduchých staveb prodloužit (ověřit znění § 196) | – |  |
 | [Rozhodnutí o povolení stavby a nabytí právní moci](../kroky/povoleni-zameru.md) | 3. Povolení stavby | 15–20–45 | Odvolání do 15 dnů od doručení rozhodnutí (§ 83 správního řádu); doba na rozhodnutí je započtena v kroku povolovaci-rizeni | – |  |
 | [Změna povolení (změna stavby před dokončením, volitelné)](../kroky/zmena-povoleni.md) | 3. Povolení stavby | 14–30–60 | 30 dnů u jednoduché stavby, ve složitějších případech až 60 dnů (§ 196 stavebního zákona; ověřit znění po novele 215/2026 Sb.) | 7 500 Kč – 42 500 Kč | volitelný |
+| [Provedení studny (volitelné)](../kroky/provedeni-studny.md) | 4. Realizace | 3–21–60 |  | 70 000 Kč – 237 000 Kč | volitelný |
 | [Stavbyvedoucí, dozory a BOZP před nástupem na stavbu](../kroky/stavbyvedouci-a-dozor.md) | 4. Realizace | 7–14–45 |  | 135 000 Kč – 425 000 Kč | kritická cesta |
 | [Oznámení zahájení stavby a štítek na staveništi](../kroky/oznameni-zahajeni-stavby.md) | 4. Realizace | 1–3–14 |  | 0 Kč – 0 Kč | kritická cesta |
 | [Založení a vedení stavebního deníku](../kroky/stavebni-denik.md) | 4. Realizace | 1–1–3 |  | 0 Kč – 1 500 Kč | kritická cesta |
@@ -173,19 +175,21 @@ gantt
 | [Předání a zařízení staveniště](../kroky/zarizeni-staveniste.md) | 4. Realizace | 3–10–30 |  | 15 000 Kč – 100 000 Kč | kritická cesta |
 | [Připojení k distribuční soustavě elektřiny](../kroky/pripojka-elektro.md) | 4. Realizace | 30–120–540 |  | 33 750 Kč – 92 640 Kč |  |
 | [Připojení k plynárenské distribuční soustavě (volitelné)](../kroky/pripojka-plynu.md) | 4. Realizace | 30–60–365 |  | 33 000 Kč – 108 000 Kč | volitelný |
-| [Provedení přípojek vody a kanalizace, případně studny, jímky nebo ČOV](../kroky/pripojky-vody-a-kanalizace.md) | 4. Realizace | 14–30–90 |  | 123 000 Kč – 530 000 Kč |  |
+| [Provedení přípojek vody a kanalizace, případně jímky nebo ČOV](../kroky/pripojky-vody-a-kanalizace.md) | 4. Realizace | 14–30–90 |  | 123 000 Kč – 530 000 Kč |  |
 | [Vytyčení prostorové polohy stavby](../kroky/vytyceni-stavby.md) | 4. Realizace | 1–5–14 |  | 8 000 Kč – 25 000 Kč | kritická cesta |
 | [Provedení stavby (zemní práce, hrubá stavba, dokončovací práce)](../kroky/provedeni-stavby.md) | 4. Realizace | 180–365–720 |  | 4 560 000 Kč – 7 050 000 Kč | kritická cesta |
 | [Dokončení stavebních prací a převzetí díla](../kroky/dokonceni-stavby.md) | 4. Realizace | 7–21–60 |  | 0 Kč – 50 000 Kč | kritická cesta |
 | [Fotovoltaická elektrárna a baterie (volitelné)](../kroky/fotovoltaika.md) | 4. Realizace | 14–45–120 |  | 190 000 Kč – 380 000 Kč | volitelný |
 | [Tepelné čerpadlo (volitelné)](../kroky/tepelne-cerpadlo.md) | 4. Realizace | 7–30–150 |  | 844 000 Kč – 1 280 000 Kč | volitelný |
 | [Garáž, vedlejší stavby, oplocení a zpevněné plochy (volitelné)](../kroky/vedlejsi-stavby-a-oploceni.md) | 4. Realizace | 0–30–120 |  | 50 000 Kč – 800 000 Kč | volitelný |
+| [Rozbor vody ze studny (volitelné)](../kroky/rozbor-vody-ze-studny.md) | 5. Dokončení a kolaudace | 7–14–30 |  | 1 250 Kč – 6 000 Kč | volitelný |
+| [Dokončení a užívání studny (volitelné)](../kroky/uzivani-studny.md) | 5. Dokončení a kolaudace | 1–3–14 |  | 0 Kč – 0 Kč | volitelný |
 | [Revize, zkoušky a měření technických zařízení](../kroky/revize-a-zkousky.md) | 5. Dokončení a kolaudace | 7–21–45 |  | 7 000 Kč – 26 500 Kč |  |
 | [Zaměření stavby, geometrický plán a údaje do DTM](../kroky/zamereni-a-geometricky-plan.md) | 5. Dokončení a kolaudace | 14–30–60 |  | 3 000 Kč – 14 000 Kč | kritická cesta |
 | [Zkušební provoz (jen je-li nařízen nebo potřeba)](../kroky/zkusebni-provoz.md) | 5. Dokončení a kolaudace | 30–180–365 |  | 1 000 Kč – 2 000 Kč | volitelný |
 | [Povolení předčasného užívání (volitelné)](../kroky/predcasne-uzivani.md) | 5. Dokončení a kolaudace | 15–30–45 |  | 1 000 Kč – 2 000 Kč | volitelný |
 | [Stanoviska dotčených orgánů a splnění podmínek povolení](../kroky/stanoviska-a-souvisejici-povoleni.md) | 5. Dokončení a kolaudace | 0–7–30 |  | 0 Kč – 5 000 Kč | volitelný |
-| [Zásobování vodou a odpadní vody – dokončení a doklady](../kroky/voda-a-odpadni-vody.md) | 5. Dokončení a kolaudace | 7–21–60 |  | 2 000 Kč – 16 000 Kč |  |
+| [Zásobování vodou a odpadní vody – dokončení a doklady](../kroky/voda-a-odpadni-vody.md) | 5. Dokončení a kolaudace | 7–21–60 |  | 0 Kč – 10 000 Kč |  |
 | [Dokumentace skutečného provedení / vyznačení odchylek](../kroky/dokumentace-skutecneho-provedeni.md) | 5. Dokončení a kolaudace | 3–7–30 |  | 15 000 Kč – 75 000 Kč | kritická cesta |
 | [Průkaz energetické náročnosti budovy (PENB)](../kroky/penb.md) | 5. Dokončení a kolaudace | 3–7–21 |  | 4 000 Kč – 15 000 Kč | kritická cesta |
 | [Kolaudace u autorizovaného inspektora (alternativa)](../kroky/kolaudace-autorizovanym-inspektorem.md) | 5. Dokončení a kolaudace | 15–30–60 |  | 15 000 Kč – 60 000 Kč | volitelný |

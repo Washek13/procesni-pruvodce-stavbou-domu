@@ -379,7 +379,7 @@ rozhodnuti:
       - id: studna
         nazev: Vlastní studna
         popis: Studna jako vodní dílo; odběr podzemní vody vždy s povolením vodoprávního úřadu.
-        kroky: [hydrogeologicky-pruzkum, povoleni-nakladani-s-vodami, voda-a-odpadni-vody]
+        kroky: [hydrogeologicky-pruzkum, povoleni-studny, provedeni-studny, rozbor-vody-ze-studny, uzivani-studny]
         rizika:
           - Od 1. 1. 2027 ne svépomocí (vodní dílo, § 159 odst. 2 SZ).
       - id: zumpa-nebo-cov

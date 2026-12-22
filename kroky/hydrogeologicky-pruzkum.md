@@ -118,13 +118,6 @@ naklady:
     poznamka: Jediná nalezená cena je 3 000 Kč za jednoduchý průzkum; horní mez je odhad pro studnu s
       čerpací zkouškou.
     zdroj: https://www.nejremeslnici.cz/t/3361-hydrogeologicky-pruzkum/praha/celakovice
-  - polozka: Rozbor vody ze studny
-    typ: sluzba
-    min: 1500
-    max: 5000
-    volitelne: true
-    poznamka: Odhad; zdroj uvádí rozbor jen jako součást nákladů studny (celkem 100 až 300 tis. Kč).
-    zdroj: https://www.estav.cz/cz/10798.zdrazovani-vody-zvysuje-v-poslednich-letech-zajem-o-domaci-studny
 stav: rozpracovano
 ---
 
@@ -133,19 +126,11 @@ Krok je **volitelný**. Přeskočte ho při napojení na veřejný vodovod, kana
 bez vsaku. Dělá se podle variant (viz též kroky povoleni-nakladani-s-vodami a voda-a-odpadni-vody):
 
 ## Varianty
-- **A. Vlastní studna** - hydrogeolog posoudí zdroj (vydatnost, jakost, ochrana). Odběr podzemní vody je nakládání s vodami
-  podléhající povolení (§ 8 odst. 1 písm. b) bod 1 vodního zákona) a podkladem povolení je vyjádření osoby s odbornou způsobilostí
-  (§ 9 odst. 1, součást žádosti podle § 9a odst. 2 písm. h)); vodoprávní úřad může ve výjimečných případech rozhodnout jinak (§ 9 odst. 1).
-  Povolení **vyžaduje i odběr pro jednu domácnost**: § 8 odst. 3 (výčet případů bez povolení) výjimku pro domácnosti neobsahuje – ani ve znění od 1. 1. 2027 – a § 9a odst. 2 písm. d)
-  s odběrem „pro potřeby domácností" počítá (u nich odpadá jen stanovisko správce povodí, stejně § 55a odst. 1 u studen individuálního zásobování).
-  Samostatný souhlas podle § 17 se pro studnu nevyžaduje (výčet v § 17 odst. 1); týká se jen staveb v ochranných pásmech vodních zdrojů (písm. e)
-  a geologických prací s cílem následně využít průzkumné dílo jako studnu (písm. i) – žádost podle § 17a odst. 2 nese projekt geologických prací, ne dokumentaci). Stavba studny (do 6 000 m3/rok a 500 m3/měsíc) je jednoduchá stavba (příloha č. 2 odst. 1 písm. o) stavebního
-  zákona) – povolení stavby i vodoprávní povolení se tedy řeší přes vodoprávní úřad/stavební úřad (fáze povolení). Konstrukce
-  a vzdálenosti od zdrojů znečištění: § 79 vyhl. 146/2024 Sb., příloha č. 8 část 10 (od žumpy, ČOV do 50 EO a kanalizační přípojky
-  12 m v málo propustném a 30 m v propustném prostředí; veřejná komunikace 12 / 30 m). Rozbor pitné vody se dělá až po realizaci.
-  Ustanovení § 15 vodního zákona v platném znění neexistuje (zrušeno), proto se o něj nelze opírat. Studna je vodní dílo (§ 55 odst. 1 písm. j)); povolení
-  nakládání s vodami, které lze vykonávat jen užíváním vodního díla, je podmínkou vykonatelnosti povolení záměru vodního díla a po 3 letech od právní moci
-  pozbývá platnosti, nenabude-li právní moci povolení záměru (§ 9 odst. 9).
+- **A. Vlastní studna** - hydrogeolog posoudí zdroj (vydatnost, jakost, ochrana, vliv na sousední studny). Jeho vyjádření je podkladem
+  povolení k odběru podzemní vody (§ 9 odst. 1, § 9a odst. 2 písm. h) vodního zákona); vodoprávní úřad může ve výjimečných případech rozhodnout jinak.
+  Povolení potřebuje i odběr pro jednu domácnost. Povolení, vzdálenosti od zdrojů znečištění a formulář řeší krok povoleni-studny, vrtání krok
+  provedeni-studny a kvalitu vody krok rozbor-vody-ze-studny. Samostatný souhlas podle § 17 se týká jen staveb v ochranných pásmech vodních zdrojů
+  (odst. 1 písm. e) a průzkumného vrtu, ze kterého má později být studna (písm. i), viz Postup bod 2).
 - **B. Vsak dešťové vody** - § 5 odst. 3 vodního zákona ukládá stavebníkovi omezit odtok srážkových vod (akumulace a využití, vsak,
   výpar, případně zadržení a řízený odvod). Stavební zákon požaduje vyřešit hospodaření se srážkovými vodami už při vymezení
   stavebního pozemku, vsak jen „pokud to hydrogeologické poměry, velikost pozemku a jeho výhledové využití umožňují a nejsou ohroženy

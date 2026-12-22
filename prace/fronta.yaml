@@ -551,11 +551,15 @@ ukoly:
   - povoleni-nakladani-s-vodami
   - voda-a-odpadni-vody
   priorita: 45
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-21T08:13Z
   schvaleni: ano
   beh: vcelka-20261222T2305
   prevzato: 2026-12-22T23:06Z
+  hotovo: 2026-12-22T23:15Z
+  vysledek: 'Větev studna rozložena na povoleni-studny, provedeni-studny, rozbor-vody-ze-studny, uzivani-studny;
+    souhrnné kroky zkráceny, slovník, varianty, lhůty, registr a pozor-na doplněny. Otevřené: kopané studny a báňský
+    úřad, zápis studny do DTM.'
 - id: u20261221-12
   typ: doplneni
   nazev: 'Podkroky volitelné větve: žumpa a domovní ČOV'

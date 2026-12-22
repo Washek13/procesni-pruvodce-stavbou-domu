@@ -118,8 +118,12 @@ Kroky jsou seřazené po fázích a v nich v pořadí, v jakém na sebe navazuj�
 ## 3. Povolení stavby
 
 - [ ] **[Povolení vodního díla a nakládání s vodami (volitelné – studna, ČOV, vsak)](../kroky/povoleni-nakladani-s-vodami.md)** – *volitelné*, obvykle 2 měs.
-  - Mít připraveno: Dokumentace pro povolení stavby; Rozhodnutí o povolení záměru; Hydrogeologický posudek; Zpráva o inženýrskogeologickém průzkumu
+  - Mít připraveno: Dokumentace pro povolení stavby; Rozhodnutí o povolení záměru
   - [ ] Získat: **Povolení k nakládání s vodami** – Vodoprávní úřad obce s rozšířenou působností (§ 104 odst. 2 písm. c), § 106 VZ)
+  - [ ] Získat: **Rozhodnutí o povolení záměru** – Stavební úřad (od 1. 1. 2028 územní pracoviště úřadu rozvoje území kraje)
+- [ ] **[Povolení studny a odběru podzemní vody (volitelné)](../kroky/povoleni-studny.md)** – *volitelné*, obvykle 2 měs.
+  - Mít připraveno: Hydrogeologický posudek; Dokumentace pro povolení stavby; Zpráva o inženýrskogeologickém průzkumu
+  - [ ] Získat: **Povolení k odběru podzemní vody** – Vodoprávní úřad obce s rozšířenou působností
   - [ ] Získat: **Rozhodnutí o povolení záměru** – Stavební úřad (od 1. 1. 2028 územní pracoviště úřadu rozvoje území kraje)
 - [ ] **[Předběžná informace stavebního úřadu a dotčených orgánů (volitelné)](../kroky/predbezna-informace.md)** – *volitelné*, obvykle 20 dnů
   - [ ] Získat: **Předběžná informace stavebního úřadu** – Stavební úřad, dotčený orgán, od 1. 1. 2027 i pořizovatel územního plánu (§ 174 SZ)
@@ -148,6 +152,12 @@ Kroky jsou seřazené po fázích a v nich v pořadí, v jakém na sebe navazuj�
 
 ## 4. Realizace
 
+- [ ] **[Provedení studny (volitelné)](../kroky/provedeni-studny.md)** – *volitelné*, obvykle 21 dnů
+  - Mít připraveno: Rozhodnutí o povolení záměru; Povolení k odběru podzemní vody; Dokumentace pro povolení stavby; Hydrogeologický posudek
+  - [ ] Získat: **Provedená studna** – Vrtná nebo studnařská firma (stavební podnikatel; nad 30 m s oprávněním báňského úřadu)
+  - [ ] Získat: **Protokol o čerpací zkoušce** – Vrtná firma nebo hydrogeolog
+  - [ ] Získat: **Zpráva o inženýrskogeologickém průzkumu** – Geolog / geotechnik (zpracovatel průzkumu)
+  - [ ] Získat: **Stavební deník** – Zhotovitel vede od předání staveniště do dokončení stavby (v českém jazyce), poté předá originál stavebníkovi
 - [ ] **[Stavbyvedoucí, dozory a BOZP před nástupem na stavbu](../kroky/stavbyvedouci-a-dozor.md)** – obvykle 14 dnů
   - Mít připraveno: Smlouva o dílo; Rozhodnutí o způsobu realizace; Rozhodnutí o povolení záměru; Štítek o povolení stavby; Ověřená dokumentace pro povolení stavby
   - [ ] Získat: **Stavbyvedoucí** – Autorizovaná osoba (ČKAIT nebo ČKA) – stavbyvedoucí; stavebník s ním uzavírá smlouvu, zejména při svépomoci
@@ -174,9 +184,9 @@ Kroky jsou seřazené po fázích a v nich v pořadí, v jakém na sebe navazuj�
   - Mít připraveno: Smlouva o připojení; Předané staveniště
   - [ ] Získat: **Plynovodní přípojka** – Distributor plynu (smlouva o připojení, osazení plynoměru); přípojku staví odborná firma na náklady stavebníka
   - [ ] Získat: **Revizní zprávy a protokoly o zkouškách** – Revizní technik s příslušným oprávněním (elektro, plyn, spalinová cesta), zhotovitel (tlakové zkoušky, vodotěsnost)
-- [ ] **[Provedení přípojek vody a kanalizace, případně studny, jímky nebo ČOV](../kroky/pripojky-vody-a-kanalizace.md)** – obvykle 30 dnů
+- [ ] **[Provedení přípojek vody a kanalizace, případně jímky nebo ČOV](../kroky/pripojky-vody-a-kanalizace.md)** – obvykle 30 dnů
   - Mít připraveno: Rozhodnutí o povolení záměru; Povolení k nakládání s vodami; Vyjádření vlastníků technické infrastruktury; Předané staveniště
-  - [ ] Získat: **Vodovodní přípojka nebo studna** – Provozovatel vodovodu (vodoměr); u studny vodoprávní úřad (povolení k odběru)
+  - [ ] Získat: **Vodovodní přípojka** – Provozovatel vodovodu (vodoměr)
   - [ ] Získat: **Kanalizační přípojka, jímka nebo domovní ČOV** – Provozovatel kanalizace (kontrola před zásypem); jímka nebo ČOV podle povolení vodoprávního úřadu a stavebního úřadu
 - [ ] **[Vytyčení prostorové polohy stavby](../kroky/vytyceni-stavby.md)** – obvykle 5 dnů
   - Mít připraveno: Ověřená dokumentace pro povolení stavby; Dokumentace pro provádění stavby; Předané staveniště
@@ -219,11 +229,17 @@ Kroky jsou seřazené po fázích a v nich v pořadí, v jakém na sebe navazuj�
 - [ ] **[Povolení předčasného užívání (volitelné)](../kroky/predcasne-uzivani.md)** – *volitelné*, obvykle 30 dnů
   - Mít připraveno: Revizní zprávy a protokoly o zkouškách
   - [ ] Získat: **Povolení předčasného užívání** – Stavební úřad nebo autorizovaný inspektor (rozhodnutí prvním úkonem v řízení)
+- [ ] **[Rozbor vody ze studny (volitelné)](../kroky/rozbor-vody-ze-studny.md)** – *volitelné*, obvykle 14 dnů
+  - Mít připraveno: Provedená studna
+  - [ ] Získat: **Protokol o rozboru vody ze studny** – Akreditovaná nebo autorizovaná laboratoř
 - [ ] **[Stanoviska dotčených orgánů a splnění podmínek povolení](../kroky/stanoviska-a-souvisejici-povoleni.md)** – *volitelné*, obvykle 7 dnů
   - Mít připraveno: Rozhodnutí o povolení záměru; Revizní zprávy a protokoly o zkouškách; Přípojka elektřiny a elektroměr; Plynovodní přípojka; Smlouva o připojení
   - [ ] Získat: **Doklady o splnění podmínek povolení** – Distributoři a provozovatelé sítí, obec, příslušné úřady (podle podmínek povolení)
+- [ ] **[Dokončení a užívání studny (volitelné)](../kroky/uzivani-studny.md)** – *volitelné*, obvykle 3 dny
+  - Mít připraveno: Provedená studna; Protokol o čerpací zkoušce; Povolení k odběru podzemní vody; Protokol o rozboru vody ze studny
+  - [ ] Získat: **Oznámení o dokončení studny** – Stavebník; podává se neprodleně po dokončení stavebnímu úřadu
 - [ ] **[Zásobování vodou a odpadní vody – dokončení a doklady](../kroky/voda-a-odpadni-vody.md)** – obvykle 21 dnů
-  - Mít připraveno: Volba varianty vody a odpadních vod; Dokumentace pro povolení stavby; Vodovodní přípojka nebo studna; Kanalizační přípojka, jímka nebo domovní ČOV; Rozhodnutí o povolení záměru; Povolení k nakládání s vodami
+  - Mít připraveno: Volba varianty vody a odpadních vod; Dokumentace pro povolení stavby; Vodovodní přípojka; Kanalizační přípojka, jímka nebo domovní ČOV; Rozhodnutí o povolení záměru; Povolení k odběru podzemní vody; Oznámení o dokončení studny; Protokol o čerpací zkoušce; Protokol o rozboru vody ze studny; Povolení k nakládání s vodami
   - [ ] Získat: **Vyhodnocení zkušebního provozu** – Stavební úřad nebo autorizovaný inspektor povolí či nařídí; vyhodnocení zpracovává stavebník, zhotovitel nebo odborná osoba
   - [ ] Získat: **Revizní zprávy a protokoly o zkouškách** – Revizní technik s příslušným oprávněním (elektro, plyn, spalinová cesta), zhotovitel (tlakové zkoušky, vodotěsnost)
   - [ ] Získat: **Kolaudační rozhodnutí** – Stavební úřad (od 1. 1. 2028 územní pracoviště úřadu rozvoje území kraje) nebo autorizovaný inspektor

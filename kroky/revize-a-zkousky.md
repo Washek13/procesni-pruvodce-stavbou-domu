@@ -21,7 +21,6 @@ vystupy:
   - Zpráva o zkoušce a výchozí revizi vyhrazeného plynového zařízení (je-li plyn)
   - Zpráva o revizi spalinové cesty před uvedením do provozu (je-li komín / kouřovod)
   - Protokol o tlakové zkoušce vodovodu a o zkoušce těsnosti kanalizace / přípojek (podle projektu a ČSN – viz otevřené otázky)
-  - Případně rozbor vody z vlastní studny (jen je-li podmínkou povolení; zákon ho u studny pro vlastní RD nevyžaduje)
   - Doklady k požární bezpečnosti (autonomní hlásič kouře, prohlášení o vlastnostech výrobků, PBŘ je-li)
 zavisi_na:
   - dokonceni-stavby

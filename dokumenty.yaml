@@ -138,7 +138,9 @@ dokumenty:
     vzory: [souhlasy všech účastníků, souhlasy účastníků, písemné souhlasy všech účastníků]
   povoleni-vody:
     nazev: Povolení k nakládání s vodami
-    vzory: [povolení k odběru podzemní vody, povolení k vypouštění odpadních vod, povolení stavby vodního díla, povolení vodního díla]
+    vzory: [povolení k vypouštění odpadních vod, povolení stavby vodního díla, povolení vodního díla]
+  povoleni-odberu:
+    nazev: Povolení k odběru podzemní vody
   zadost-o-povoleni:
     nazev: Žádost o povolení záměru
     vzory: [podaná úplná žádost o povolení záměru, podaná žádost o povolení záměru]
@@ -186,8 +188,17 @@ dokumenty:
   pripojka-plyn:
     nazev: Plynovodní přípojka
   pripojka-voda:
-    nazev: Vodovodní přípojka nebo studna
-    vzory: [vodovodní přípojka, vyhloubená studna]
+    nazev: Vodovodní přípojka
+    vzory: [vodovodní přípojka]
+  studna:
+    nazev: Provedená studna
+  cerpaci-zkouska:
+    nazev: Protokol o čerpací zkoušce
+  rozbor-vody:
+    nazev: Protokol o rozboru vody ze studny
+    vzory: [rozbor vody]
+  oznameni-studna:
+    nazev: Oznámení o dokončení studny
   pripojka-kanal:
     nazev: Kanalizační přípojka, jímka nebo domovní ČOV
     vzory: [kanalizační přípojka, osazená jímka nebo ČOV]

@@ -23,6 +23,7 @@ zavisi_na:
   - zavazna-stanoviska-dotcenych-organu
   - souhlasy-ucastniku-rizeni
   - povoleni-nakladani-s-vodami
+  - povoleni-studny              # volitelné
 zdroje:
   - nazev: Zákon č. 283/2021 Sb., stavební zákon – forma podání, digitální úkon, Portál stavebníka, formulář
     url: https://e-sbirka.gov.cz/sb/2021/283

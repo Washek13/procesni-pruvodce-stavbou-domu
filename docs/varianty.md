@@ -338,7 +338,7 @@ Přehled variant, které podrobně řeší kroky o vodě. Zdroj vody a likvidace
 
 Přípojky na veřejné sítě; nejjednodušší varianta, pokud jsou sítě u pozemku.
 
-**Kroky varianty:** [Provedení přípojek vody a kanalizace, případně studny, jímky nebo ČOV](../kroky/pripojky-vody-a-kanalizace.md)
+**Kroky varianty:** [Provedení přípojek vody a kanalizace, případně jímky nebo ČOV](../kroky/pripojky-vody-a-kanalizace.md)
 
 ### Vlastní studna
 
@@ -348,7 +348,7 @@ Studna jako vodní dílo; odběr podzemní vody vždy s povolením vodoprávníh
 
 - Od 1. 1. 2027 ne svépomocí (vodní dílo, § 159 odst. 2 SZ).
 
-**Kroky varianty:** [Hydrogeologický průzkum (volitelné)](../kroky/hydrogeologicky-pruzkum.md), [Povolení vodního díla a nakládání s vodami (volitelné – studna, ČOV, vsak)](../kroky/povoleni-nakladani-s-vodami.md), [Zásobování vodou a odpadní vody – dokončení a doklady](../kroky/voda-a-odpadni-vody.md)
+**Kroky varianty:** [Hydrogeologický průzkum (volitelné)](../kroky/hydrogeologicky-pruzkum.md), [Povolení studny a odběru podzemní vody (volitelné)](../kroky/povoleni-studny.md), [Provedení studny (volitelné)](../kroky/provedeni-studny.md), [Rozbor vody ze studny (volitelné)](../kroky/rozbor-vody-ze-studny.md), [Dokončení a užívání studny (volitelné)](../kroky/uzivani-studny.md)
 
 ### Žumpa nebo domovní ČOV
 

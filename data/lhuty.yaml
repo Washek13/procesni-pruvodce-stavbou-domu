@@ -440,6 +440,20 @@ lhuty:
     paragraf: "§ 11 odst. 1 VZ"
     url: "https://e-sbirka.gov.cz/sb/2001/254"
 
+  - co: "Oznámení dokončení studny stavebnímu úřadu"
+    lhuta: "neprodleně po dokončení"
+    kdo: "stavebník"
+    krok: uzivani-studny
+    paragraf: "§ 230 odst. 3 SZ"
+    url: "https://e-sbirka.gov.cz/sb/2021/283"
+
+  - co: "Ohlášení vrtu nad 30 m obvodnímu báňskému úřadu"
+    lhuta: "nejméně 8 dní před zahájením"
+    kdo: "vrtná firma"
+    krok: provedeni-studny
+    paragraf: "§ 13 odst. 1 vyhl. 104/1988 Sb."
+    url: "https://e-sbirka.gov.cz/sb/1988/104"
+
   - co: "Čerpací pokusy při hydrogeologickém průzkumu bez povolení k nakládání s vodami"
     lhuta: "méně než 14 dní, nejvýše 1 l/s"
     kdo: "organizace provádějící průzkum"

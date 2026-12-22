@@ -1,6 +1,6 @@
 ---
 id: pripojky-vody-a-kanalizace
-nazev: Provedení přípojek vody a kanalizace, případně studny, jímky nebo ČOV
+nazev: Provedení přípojek vody a kanalizace, případně jímky nebo ČOV
 faze: realizace
 popis: >
   Provedení zvolené varianty zásobování vodou a odkanalizování. Varianty – voda:
@@ -9,12 +9,11 @@ popis: >
   Dešťová voda: vsakování, akumulace, nebo odvod do kanalizace. Přípojky pořizuje na své náklady
   stavebník a je jejich vlastníkem; vodoměr osazuje provozovatel vodovodu.
 vstupy:
-  - Rozhodnutí o povolení záměru (přípojky a vodní díla jsou jeho součástí), u studny a ČOV povolení k nakládání s vodami (povoleni-nakladani-s-vodami)
+  - Rozhodnutí o povolení záměru (přípojky a vodní díla jsou jeho součástí), u ČOV bez CE povolení k nakládání s vodami (povoleni-nakladani-s-vodami)
   - Vyjádření a technické podmínky vlastníka/provozovatele vodovodu a kanalizace (varianty A, C) (smlouvy-o-pripojeni)
   - Předané staveniště (zarizeni-staveniste), případně povolení zvláštního užívání komunikace pro výkop v silnici
 vystupy:
   - "A: vodovodní přípojka po vodoměr, protokol o tlakové zkoušce, osazený vodoměr"
-  - "B: vyhloubená studna, čerpací zkouška, rozbor vody"
   - "C: kanalizační přípojka, protokol o zkoušce vodotěsnosti, kontrola provozovatelem před zásypem"
   - "D–F: osazená jímka nebo ČOV, zkouška vodotěsnosti, doklady výrobce"
   - Smlouva o dodávce vody a odvádění odpadních vod (varianty A, C)
@@ -41,9 +40,6 @@ zdroje:
   - nazev: Vyhláška č. 31/1995 Sb. – zaměření podzemních vedení před zakrytím
     url: https://e-sbirka.gov.cz/sb/1995/31
     paragraf: "§ 13 odst. 3"
-  - nazev: Nařízení vlády č. 591/2006 Sb. – studnařské práce jako práce se zvýšeným ohrožením (plán BOZP)
-    url: https://e-sbirka.gov.cz/sb/2006/591
-    paragraf: "příloha č. 5 bod 7"
 planovane_zmeny:
   - popis: "Novela 215/2026 Sb.: stavby vodních děl nelze od 1. 1. 2027 provádět svépomocí (nové znění § 159 odst. 2 písm. b). Týká se studny a ČOV (vodní díla podle § 55 odst. 1 písm. c) a j) vodního zákona); vodovodní a kanalizační přípojka ani bezodtoková jímka vodním dílem nejsou (§ 3 odst. 1 a 2 zák. 274/2001 Sb., § 55 odst. 3 vodního zákona). U vsakovacího objektu viz Otevřené otázky."
     ucinnost: "2027-01-01"
@@ -71,12 +67,12 @@ naklady:
     volitelne: true
     poznamka: Hrubý odhad; závisí na hloubce, délce a povrchu.
     zdroj: https://www.nejremeslnici.cz/blog/kolik-stoji-stavba-domu-cena-za-jednotlive-casti-stavby/
-  - polozka: Studna, bezodtoková jímka nebo domovní ČOV (alternativa k síti)
+  - polozka: Bezodtoková jímka nebo domovní ČOV (alternativa ke kanalizaci)
     typ: stavba
     min: 60000
     max: 300000
     volitelne: true
-    poznamka: Velmi hrubé rozpětí bez ověřeného ceníku; závisí na hloubce vrtu, typu ČOV a geologii.
+    poznamka: Velmi hrubé rozpětí bez ověřeného ceníku; závisí na typu a kapacitě ČOV nebo objemu jímky.
     zdroj: https://www.nejremeslnici.cz/blog/kolik-stoji-stavba-domu-cena-za-jednotlive-casti-stavby/
   - polozka: Geodetické zaměření přípojek před zásypem
     typ: sluzba
@@ -106,8 +102,7 @@ Studna (odběr podzemních vod) a ČOV (vypouštění odpadních vod do vod povr
 povolení stavby i povolení k nakládání s vodami (§ 8 odst. 1 písm. b) bod 1 a písm. c) vodního zákona). K vsakování
 srážkové vody ani k její akumulaci a využití povolení k nakládání s vodami třeba není (§ 8 odst. 3 písm. i) a j)).
 Studna do 6 000 m³/rok (nebo 500 m³ v každém měsíci) a ČOV do 50 EO jsou jednoduché stavby (příloha č. 2 odst. 1
-písm. o) a p) stavebního zákona). Vrtání studny je práce, pro kterou se zpracovává plán BOZP (příloha č. 5 bod 7
-NV 591/2006 Sb.). Doklady ke kolaudaci řeší krok voda-a-odpadni-vody.
+písm. o) a p) stavebního zákona). Studnu řeší samostatná větev, viz krok [provedeni-studny](provedeni-studny.md). Doklady ke kolaudaci řeší krok voda-a-odpadni-vody.
 
 ## Otevřené otázky
 - Zkoušky přípojek nestanoví zákon č. 274/2001 Sb.; řídí se normami (ČSN EN 805, ČSN EN 1610, ČSN 75 6909)

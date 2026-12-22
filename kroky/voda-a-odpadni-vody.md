@@ -12,14 +12,15 @@ popis: >
   Varianty – srážková voda: akumulace a využití, vsakování na pozemku, výpar, regulovaný odvod.
 vstupy:
   - Volba varianty vody a odpadních vod (z dokumentace pro povolení stavby)
-  - Vodovodní přípojka nebo studna, kanalizační přípojka, jímka nebo domovní ČOV (pripojky-vody-a-kanalizace)
+  - Vodovodní přípojka, kanalizační přípojka, jímka nebo domovní ČOV (pripojky-vody-a-kanalizace)
   - Povolení záměru (RD a vodní díla jako soubor staveb)
-  - "B: povolení k odběru podzemní vody (vodoprávní úřad ORP)"
+  - "Případně B: povolení k odběru podzemní vody (povoleni-studny)"
+  - "Případně B: oznámení o dokončení studny, protokol o čerpací zkoušce a rozbor vody (uzivani-studny)"
   - "E, F: povolení k vypouštění odpadních vod, nebo u ČOV do 50 EO s CE povolení záměru, které od 1. 1. 2027 vypouštění zahrnuje (§ 9 odst. 10 VZ)"
   - Smlouvy s vlastníkem či provozovatelem vodovodu nebo kanalizace (varianty A, C)
 vystupy:
   - "A: protokol o tlakové zkoušce přípojky, osazený vodoměr, písemná smlouva o dodávce vody"
-  - "B: dokončená studna, čerpací zkouška, rozbor vody, oznámení dokončení studny stavebnímu úřadu (jednoduchá stavba bez kolaudace)"
+  - "B: doklady o studni převzaté z kroku uzivani-studny (studna sama se nekolauduje)"
   - "C: protokol o zkoušce vodotěsnosti přípojky, písemná smlouva o odvádění odpadních vod"
   - "D: doklad o vodotěsnosti jímky; v provozu doklady o vývozu za poslední 2 kalendářní roky (§ 38 odst. 7 VZ)"
   - "E, F: dokončená ČOV, doklady výrobku (CE, prohlášení o vlastnostech), zkouška vodotěsnosti, případně provozní řád a vyhodnocení zkušebního provozu"
@@ -27,6 +28,7 @@ vystupy:
   - Doklady k žádosti o kolaudační rozhodnutí RD (§ 232 odst. 2 písm. d) a e) SZ)
 zavisi_na:
   - revize-a-zkousky
+  - uzivani-studny               # volitelné, jen varianta B
 zdroje:
   - nazev: Zákon č. 254/2001 Sb., vodní zákon – povinnost zabezpečit vodu, odpadní a srážkové vody; podmínka povolení užívání
     url: https://e-sbirka.gov.cz/sb/2001/254
@@ -97,13 +99,6 @@ doba:
     nakládání s vodami podstatně déle (v některých případech i měsíce).'
   zdroj: https://e-sbirka.gov.cz/sb/2001/254
 naklady:
-  - polozka: Rozbor vody ze studny
-    typ: sluzba
-    min: 2000
-    max: 6000
-    volitelne: true
-    poznamka: Cenu jsem neověřil, hrubý odhad podle rozsahu rozboru.
-    zdroj: https://e-sbirka.gov.cz/sb/2001/254
   - polozka: Správní poplatek za povolení k nakládání s vodami / kolaudace vodního díla
     typ: poplatek
     min: 0
@@ -165,13 +160,10 @@ Doklady jsou protokol o tlakové zkoušce, osazený vodoměr a smlouva. Podrobno
 pripojky-vody-a-kanalizace.
 
 ### B – vlastní studna
-- Doklady: povolení k odběru podzemní vody (§ 8 odst. 1 písm. b) bod 1 VZ), které je **vždy
-  potřeba**, protože domácí odběr bez povolení zákon nezná. Dále čerpací zkouška, rozbor vody
-  a oznámení dokončení.
-- Odstupy studny od žumpy, ČOV a kanalizační přípojky jsou 12 m nebo 30 m (příloha č. 8 část 10
-  vyhl. č. 146/2024 Sb.).
-- Odebírá-li domácnost nejvýše 6 000 m³/rok nebo 500 m³ měsíčně, neplatí poplatek za odběr
-  (§ 88b VZ). Od 1 000 m³/rok musí odběr měřit a hlásit správci povodí (§ 10 odst. 1 písm. a).
+- Doklady: povolení k odběru podzemní vody (**vždy potřeba**), protokol o čerpací zkoušce, oznámení dokončení a případně
+  rozbor vody. Připravují je kroky [povoleni-studny](povoleni-studny.md), [provedeni-studny](provedeni-studny.md),
+  [rozbor-vody-ze-studny](rozbor-vody-ze-studny.md) a [uzivani-studny](uzivani-studny.md).
+- Studna se nekolauduje, její dokončení se jen oznámí stavebnímu úřadu (§ 230 odst. 2 a 3 SZ).
 
 ### C – přípojka kanalizace
 - Doklady jsou zkouška vodotěsnosti a smlouva o odvádění odpadních vod. Odvádění do kanalizace
@@ -234,12 +226,8 @@ pripojky-vody-a-kanalizace.
   9. 11. 2026 (usnesení č. 749, k 21. 12. 2026 nevyhlášena, účinnost 15. dnem po vyhlášení; eKLEP
   https://odok.gov.cz/portal/veklep/material/KORNDJZGXARG/). Podrobněji v kroku povoleni-nakladani-s-vodami
   a hydrogeologicky-pruzkum.
-- **Rozbor vody ze soukromé studny:** jakost pitné vody (vyhl. č. 252/2004 Sb.) musí ze zákona
-  zajistit jen osoby podle § 3 odst. 2 zák. č. 258/2000 Sb.: provozovatel veřejného vodovodu,
-  podnikatel vyrábějící pitnou vodu z individuálního zdroje, zásobování veřejných objektů apod.
-  Vlastník studny pro vlastní RD mezi ně nepatří. **Rozbor proto není zákonnou podmínkou
-  kolaudace.** Doporučuje se kvůli zdraví a bývá požadován bankou nebo v podmínkách povolení
-  stavby. Pak se dokládá podle § 232 odst. 2 písm. e) SZ.
+- **Rozbor vody ze soukromé studny** není zákonnou podmínkou kolaudace (§ 3 odst. 2 zák. č. 258/2000 Sb.),
+  viz krok rozbor-vody-ze-studny.
 - **Vsakovací objekt srážkové vody:** vsakování nevyžaduje povolení k nakládání (§ 8 odst. 3
   písm. i) VZ), a proto nespadá pod § 55 odst. 1 písm. l) (stavby k povolovanému nakládání).
   Jednoduchá zařízení k zachycení vody na pozemcích nejsou vodními díly (§ 55 odst. 3 VZ).

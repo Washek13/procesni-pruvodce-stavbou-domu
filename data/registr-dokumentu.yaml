@@ -191,6 +191,11 @@ dokumenty:
     platnost: "Povolení k nakládání pozbývá platnosti, nenabude-li do 3 let od jeho právní moci právní moci povolení záměru (§ 9 odst. 9 VZ); povolení k vypouštění z ČOV nejvýše 10 let (§ 9 odst. 2 VZ)"
     poznamka: "ČOV do 50 EO s CE: od 1. 1. 2027 se vypouštění povoluje povolením záměru bez časového omezení a bez samostatného rozhodnutí"
     zdroj: "kroky povoleni-nakladani-s-vodami, voda-a-odpadni-vody"
+  povoleni-odberu:
+    vydava: "Vodoprávní úřad obce s rozšířenou působností"
+    platnost: "Doba určená v povolení (§ 9 odst. 1 VZ); propadne, nenabude-li do 3 let právní moci povolení záměru (§ 9 odst. 9 VZ)"
+    poznamka: "Potřeba i pro jednu domácnost; formulář příloha č. 2 vyhl. 429/2024 Sb."
+    zdroj: "krok povoleni-studny"
   zadost-o-povoleni:
     vydava: "Stavebník (nebo projektant na základě plné moci); podává se na formuláři, od 1. 1. 2027 elektronicky přes Portál stavebníka"
     platnost: "—"
@@ -259,9 +264,27 @@ dokumenty:
     platnost: "neuvedeno"
     zdroj: "krok pripojka-plynu"
   pripojka-voda:
-    vydava: "Provozovatel vodovodu (vodoměr); u studny vodoprávní úřad (povolení k odběru)"
-    platnost: "Povolení k odběru z vlastní studny: podle povolení; viz povoleni-vody"
-    zdroj: "kroky pripojky-vody-a-kanalizace, povoleni-nakladani-s-vodami"
+    vydava: "Provozovatel vodovodu (vodoměr)"
+    platnost: "—"
+    zdroj: "krok pripojky-vody-a-kanalizace"
+  studna:
+    vydava: "Vrtná nebo studnařská firma (stavební podnikatel; nad 30 m s oprávněním báňského úřadu)"
+    platnost: "—"
+    poznamka: "Od 1. 1. 2027 nelze svépomocí (§ 159 odst. 2 písm. b) SZ)"
+    zdroj: "krok provedeni-studny"
+  cerpaci-zkouska:
+    vydava: "Vrtná firma nebo hydrogeolog"
+    platnost: "neuvedeno"
+    zdroj: "krok provedeni-studny"
+  rozbor-vody:
+    vydava: "Akreditovaná nebo autorizovaná laboratoř"
+    platnost: "Zákon ji pro vlastní studnu nestanoví; rozbor pravidelně opakujte"
+    poznamka: "U studny jen pro vlastní dům není povinný (§ 3 odst. 2 zák. 258/2000 Sb.)"
+    zdroj: "krok rozbor-vody-ze-studny"
+  oznameni-studna:
+    vydava: "Stavebník; podává se neprodleně po dokončení stavebnímu úřadu"
+    platnost: "—"
+    zdroj: "krok uzivani-studny"
   pripojka-kanal:
     vydava: "Provozovatel kanalizace (kontrola před zásypem); jímka nebo ČOV podle povolení vodoprávního úřadu a stavebního úřadu"
     platnost: "Povolení k vypouštění z ČOV bez CE nebo nad 50 EO nejvýše 10 let; ČOV do 50 EO s CE bez časového omezení, ale technická revize do 6 měsíců a pak každé 2 roky (od 2027)"

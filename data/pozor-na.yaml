@@ -64,9 +64,13 @@ pozor_na:
     dusledek: "nesprávně navržená izolace, pokuta až 500 000 Kč projektantovi/firmě"
     zdroj: "§ 98 zák. 263/2016 Sb.; § 193 odst. 4"
   - text: "Studna a domovní ČOV jsou vodní díla. Nespoléhej na to, že studnu vykopeš bez povolení: odběr podzemní vody vždy vyžaduje povolení k nakládání s vodami a podkladem je vyjádření hydrogeologa. Dodrž vzdálenosti od žumpy, ČOV a komunikace (12 m / 30 m)."
-    krok: hydrogeologicky-pruzkum
-    dusledek: "zamítnutí povolení, nelegální studna, sankce"
-    zdroj: "§ 8 odst. 1, § 9 vodního zákona; příloha č. 8 vyhl. 146/2024 Sb."
+    krok: povoleni-studny
+    dusledek: "zamítnutí povolení, nelegální studna, pokuta 70 Kč za m³ (nejvýše 500 000 Kč)"
+    zdroj: "§ 8 odst. 1, § 9, § 116 odst. 4 vodního zákona; příloha č. 8 vyhl. 146/2024 Sb."
+  - text: "Studnu od 1. 1. 2027 nesmíš stavět svépomocí. Na vrt delší než 30 m musí mít firma oprávnění báňského úřadu, nech si ho ukázat před podpisem smlouvy. Před vrtáním zapiš hladinu v sousedních studnách a nech si ji od sousedů podepsat."
+    krok: provedeni-studny
+    dusledek: "nepovolená činnost, spor se sousedy o ztrátu vody bez důkazů"
+    zdroj: "§ 159 odst. 2 písm. b) SZ; § 3 písm. f), § 5 odst. 2 zák. 61/1988 Sb."
   - text: "Vyjádření správců sítí si žádej včas a doložením úplných podkladů; sdělení s dovětkem „nelze použít pro povolení“ není vyjádření. Od 2027 platí fikce souhlasu po 30 dnech, doklad o doručení žádosti si uschovej."
     krok: vyjadreni-spravcu-siti
     dusledek: "odložení žádosti o povolení, nutnost opakovat vyjádření"

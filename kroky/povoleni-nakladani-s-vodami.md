@@ -12,13 +12,11 @@ popis: >
   (§ 9 odst. 10). Žumpa, přípojky a vsakování srážkové vody povolení k nakládání nepotřebují.
 vstupy:
   - Dokumentace pro povolení stavby s řešením zásobování vodou, odpadních a srážkových vod (vodní dílo projektuje autorizovaná osoba, § 156 odst. 2 SZ)
-  - "Studna: vyjádření osoby s odbornou způsobilostí (hydrogeolog), údaje o množství odběru (m³/rok, m³/měsíc)"
   - "ČOV → povrchové vody: vyjádření správce vodního toku; ČOV → podzemní vody (vsak): souhlasné vyjádření hydrogeologa (§ 38 odst. 8)"
   - "ČOV do 50 EO s CE: doklady o výrobku (CE, prohlášení o vlastnostech) a náležitosti podle § 9a odst. 2 písm. e) nebo h) přímo v žádosti o povolení záměru (§ 9 odst. 11)"
   - Souhlas vlastníka pozemku nebo vodního díla, není-li jím žadatel (§ 9a odst. 2 písm. b)
-  - "Je-li studna vrtána jako hydrogeologický průzkumný vrt: souhlas vodoprávního úřadu k geologickým pracím (§ 17 odst. 1 písm. i)"
 vystupy:
-  - "Studna: povolení k odběru podzemní vody (§ 8 odst. 1 písm. b) bod 1). Vždy, limit pro domácnost bez povolení zákon nezná"
+  - "Přehled, která povolení k vodám dům potřebuje (studnu dál řeší krok povoleni-studny)"
   - "ČOV bez CE nebo nad 50 EO: povolení k vypouštění odpadních vod (§ 8 odst. 1 písm. c) na nejvýše 10 let, s emisními limity a povinností měření"
   - "ČOV do 50 EO s CE: bez samostatného rozhodnutí. Vypouštění je povolené dnem právní moci povolení záměru, bez časového omezení"
   - Povolení záměru vodního díla (zpravidla jako součást souboru staveb s rodinným domem)
@@ -145,24 +143,13 @@ stanovisko správce povodí, ani k povolení záměru (§ 55a odst. 1 VZ), ani k
 k nakládání (§ 9a odst. 2 písm. d) VZ).
 
 ## Větev B – vlastní studna
-- Studna je vodní dílo (§ 55 odst. 1 písm. j) VZ). Studna k odběru do 6 000 m³/rok nebo
-  500 m³ v každém měsíci je jednoduchou stavbou (příloha č. 2 odst. 1 písm. o) SZ). Vyžaduje
-  povolení stavby, nevyžaduje kolaudační rozhodnutí (§ 230 odst. 2 SZ).
-- **Odběr podzemní vody vždy vyžaduje povolení k nakládání s vodami** (§ 8 odst. 1 písm. b)
-  bod 1 VZ). Výjimky v § 8 odst. 3 se na domácnost nevztahují. Bez povolení lze jen krátkodobé
-  čerpací pokusy při průzkumu (méně než 14 dní, nejvýše 1 l/s, § 8 odst. 3 písm. a). Hranice
-  „6 m³/den“ v zákoně není. Číselné hranice v textu jsou tyto: 6 000 m³/rok nebo 500 m³/měsíc
-  pro jednoduchou stavbu a pro osvobození od poplatku za odběr (§ 88b VZ). Od 1 000 m³/rok
-  nebo 100 m³/měsíc vzniká povinnost měřit a hlásit odběr správci povodí (§ 10 odst. 1 písm. a).
-- Podkladem je vyjádření osoby s odbornou způsobilostí (hydrogeologa) (§ 9 odst. 1, § 9a
-  odst. 2 písm. h). Povolení se vydává na dobu určitou (§ 9 odst. 1). Účastníky řízení
-  o povolení k odběru podzemní vody jsou žadatel, dotčené obce a případně spolky (§ 115 odst. 13).
-- Formulář: žádost o povolení k odběru podzemních vod pro potřeby domácností, příloha č. 2
-  vyhl. č. 429/2024 Sb. Podání na formuláři je povinné (§ 115b odst. 1 VZ).
-- Konstrukce a odstupy: § 79 a příloha č. 8 část 10 vyhl. č. 146/2024 Sb. Od žumpy, ČOV
-  do 50 EO a kanalizační přípojky musí být studna vzdálena 12 m v málo propustném prostředí
-  a 30 m v propustném. Vyhláška se podle čl. II bodu 53 zák. 215/2026 Sb. používá
-  nejdéle do 31. 12. 2027.
+Studna je vodní dílo a jednoduchá stavba. **Odběr podzemní vody vždy vyžaduje povolení k nakládání
+s vodami**, i pro jednu domácnost (§ 8 odst. 1 písm. b) bod 1 VZ). Větev má vlastní kroky:
+1. [hydrogeologicky-pruzkum](hydrogeologicky-pruzkum.md) – vyjádření hydrogeologa,
+2. [povoleni-studny](povoleni-studny.md) – povolení odběru a stavby, vzdálenosti, formulář,
+3. [provedeni-studny](provedeni-studny.md) – vrtání a čerpací zkouška,
+4. [rozbor-vody-ze-studny](rozbor-vody-ze-studny.md) – kvalita vody,
+5. [uzivani-studny](uzivani-studny.md) – oznámení dokončení a povinnosti vlastníka.
 
 ## Větev E/F – domovní ČOV
 ČOV je vodní dílo (§ 55 odst. 1 písm. c) VZ). Do kapacity 50 EO je jednoduchou stavbou
