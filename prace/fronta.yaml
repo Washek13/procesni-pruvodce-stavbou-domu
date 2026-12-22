@@ -576,11 +576,13 @@ ukoly:
   - voda-a-odpadni-vody
   - zkusebni-provoz
   priorita: 45
-  stav: ceka
+  stav: probiha
   zalozeno: 2026-12-21T08:13Z
   schvaleni: ano
   po:
   - u20261221-11
+  beh: vcelka-20261222T2305
+  prevzato: 2026-12-22T23:16Z
 - id: u20261221-13
   typ: doplneni
   nazev: 'Podkroky volitelné větve: vsakování dešťové vody'
