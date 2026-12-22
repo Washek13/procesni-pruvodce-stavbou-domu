@@ -74,6 +74,12 @@ zdroje:
   - nazev: Evropská komise – výzvy všem členským státům k transpozici EPBD (15. 7. 2026)
     url: https://transition-pathways.europa.eu/construction/news/commission-urges-eu-countries-implement-reinforced-building-energy-rules
     paragraf: ""
+  - nazev: Evropská komise – odůvodněná stanoviska k netransponované EPBD deseti státům, Česko mezi nimi není (16. 12. 2026)
+    url: https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en
+    paragraf: ""
+  - nazev: Vláda ČR – výsledky jednání 21. 12. 2026 (novela zákona č. 406/2000 Sb. mezi body není)
+    url: https://vlada.gov.cz/cz/media-centrum/aktualne/x-230784/
+    paragraf: ""
   - nazev: Zákon č. 406/2000 Sb. – evidence ministerstva o provedených činnostech energetických specialistů (číslo dokumentu na PENB, průběžné předávání údajů o průkazu)
     url: https://e-sbirka.gov.cz/sb/2000/406
     paragraf: "§ 10 odst. 7 písm. c), d); § 11 odst. 1 písm. n)"
@@ -178,6 +184,10 @@ stav: rozpracovano
   znovu uloženými kvůli nedodržené implementační lhůtě EPBD není. Úkol tak formálně zůstává z plánu na zbývající část
   roku 2026 (MPO, položka 5) bez nového termínu. Otevřená otázka: zda a kdy vláda návrh schválí a jaké datum účinnosti
   v něm bude; z dostupných dokumentů vlády nelze odhadnout ani rok.
+- **Stav k 23. 12. 2026: beze změny, EPBD do českého práva převedena není.** Vláda novelu neprojednala ani 21. 12. 2026,
+  Sněmovna má k zákonu č. 406/2000 Sb. stále jen tisky 64 a 113 a návrh v eKLEP zůstává ve stavu „připomínkové řízení ukončeno“.
+  Evropská komise 16. 12. 2026 poslala odůvodněná stanoviska (druhý stupeň řízení) deseti státům; Česko mezi nimi není.
+  Neznamená to, že je řízení s Českem ukončené, jeho stav jsme nezjistili.
 - Kontrola 20. 12. 2026 2:05 UTC: Sbírka stále končí č. 283/2026 Sb. (č. 284–286 a 290 nenalezena), psp.cz beze změny
   (jen tisky 64 a 113). Vláda novelu zákona č. 406/2000 Sb. neprojednala na jednáních 19. 11., 23. 11., 30. 11. ani
   14. 12. 2026 (výsledky jednání na vlada.gov.cz; výsledky z jednání 7. 12. 2026 se dohledat nepodařilo). Návrh není ani

@@ -79,10 +79,14 @@ ukoly:
   - energeticke-hodnoceni-v-projektu
   - penb
   priorita: 40
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-20T19:47Z
   beh: vcelka-20261222T2305
   prevzato: 2026-12-22T23:22Z
+  hotovo: 2026-12-22T23:23Z
+  vysledek: 'K 23. 12. 2026 beze změny: vláda 21. 12. novelu neprojednala, PSP jen tisky 64 a 113, eKLEP připomínky
+    ukončeny, LRV 7. 1. 2027 ji nemá. Komise 16. 12. poslala odůvodněná stanoviska 10 státům, Česko mezi nimi není.
+    Další kontrolu ať plánovačka založí po polovině ledna 2027.'
 - id: u20261220-05
   typ: oprava
   nazev: Sladit hygienu (KHS, hluk) v závazných stanoviscích s krokem tepelného čerpadla
