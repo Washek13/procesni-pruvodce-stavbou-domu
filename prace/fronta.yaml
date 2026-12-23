@@ -140,8 +140,10 @@ ukoly:
   kroky:
   - pripojky-vody-a-kanalizace
   priorita: 40
-  stav: ceka
+  stav: probiha
   zalozeno: 2026-12-20T19:47Z
+  beh: vcelka-20261223T2305
+  prevzato: 2026-12-23T23:06Z
 - id: u20261220-08
   typ: overeni
   nazev: Poplatek za předběžnou informaci a pořizovatel ÚP od 2027
@@ -155,8 +157,10 @@ ukoly:
   - overeni-uzemniho-planu
   - predbezna-informace
   priorita: 40
-  stav: ceka
+  stav: probiha
   zalozeno: 2026-12-20T19:47Z
+  beh: vcelka-20261223T2305
+  prevzato: 2026-12-23T23:06Z
 - id: u20261220-09
   typ: overeni
   nazev: Otevřené otázky u dělení a scelení pozemků
@@ -169,8 +173,10 @@ ukoly:
   kroky:
   - deleni-sceleni-pozemku
   priorita: 40
-  stav: ceka
+  stav: probiha
   zalozeno: 2026-12-20T19:47Z
+  beh: vcelka-20261223T2305
+  prevzato: 2026-12-23T23:06Z
 - id: u20261220-10
   typ: overeni
   nazev: 'PRE: mikrozdroj do 10 kW × 10,8 kW podle EZ'
