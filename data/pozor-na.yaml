@@ -46,10 +46,10 @@ pozor_na:
     krok: kupni-smlouva
     dusledek: "zaplacená cena bez vlastnického práva, zástava přechází na tebe"
     zdroj: "§ 1105 OZ"
-  - text: "Dělení pozemku: od 2027 ho stavební úřad předem neprověří. Pokud nový pozemek nesplní § 139–140 SZ (přístup, umístění domu, voda), zjistí se to až v řízení o povolení domu. Před podpisem zvaž předběžnou informaci."
+  - text: "Dělení pozemku: od 2027 ho stavební úřad předem neprověří. Pokud nový pozemek nesplní § 139–140 SZ (přístup, umístění domu, voda), zjistí se to až v řízení o povolení domu. Před podpisem zvaž předběžnou informaci. Vlastní pozemek bez převodu nebo změny druhu či využití katastr od 2027 nerozdělí."
     krok: deleni-sceleni-pozemku
     dusledek: "koupený pozemek, na kterém nelze dům povolit"
-    zdroj: "§ 139, § 140, § 174 SZ"
+    zdroj: "§ 139, § 140, § 174 SZ; § 2 písm. a) zák. 256/2013 Sb., sdělení ČÚZK-078663/2026"
   # ---- priprava
   - text: "Ověř autorizaci projektanta v seznamech ČKA nebo ČKAIT. Dokumentaci pro povolení rodinného domu smí zpracovat jen autorizovaná osoba. Od 2027 stavební úřad technické požadavky nekontroluje, odpovídá za ně projektant – vyžaduj jeho prohlášení o souladu a doklad o pojištění."
     krok: vyber-projektanta
@@ -161,7 +161,7 @@ pozor_na:
     krok: vytyceni-stavby
     dusledek: "nelze zaměřit, zdržení kolaudace, vykopávání přípojky"
     zdroj: "§ 13 odst. 3 vyhl. 31/1995 Sb."
-  - text: "Stavební odpad musíš mít předaný na základě písemné smlouvy sjednané předem (i jako nepodnikající stavebník), pokud ho nezpracuješ sám. Zvláštní užívání komunikace (kontejner, výkop) vyžaduje povolení silničního správního úřadu."
+  - text: "Stavební odpad musíš mít předaný na základě písemné smlouvy sjednané předem (i jako nepodnikající stavebník), pokud ho nezpracuješ sám. Zvláštní užívání komunikace (kontejner, výkop pro přípojku do 100 m v silnici nebo chodníku) vyžaduje povolení silničního správního úřadu."
     krok: zarizeni-staveniste
     dusledek: "pokuta za nakládání s odpady, pokuta za užívání komunikace bez povolení"
     zdroj: "§ 15 zák. 541/2020 Sb.; § 25 zák. 13/1997 Sb."

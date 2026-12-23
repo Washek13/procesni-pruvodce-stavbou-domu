@@ -33,7 +33,6 @@ Kroky jsou seřazené po fázích a v nich v pořadí, v jakém na sebe navazuj�
   - [ ] Získat: **Povolení dělení nebo scelení pozemků** – Do 31. 12. 2026 stavební úřad (nestavební záměr, § 216–217 SZ); od 1. 1. 2027 se nevydává
   - [ ] Získat: **Kupní smlouva** – Prodávající a kupující (smluvní strany), zpravidla s advokátem nebo notářem
   - [ ] Získat: **Geometrický plán pro vyznačení budovy** – Autorizovaný zeměměřický inženýr vyhotoví, katastrální úřad potvrdí
-  - [ ] Získat: **Návrh na vklad** – Kupující (účastník) podává katastrálnímu úřadu; poplatek 2 000 Kč (položka 120 sazebníku)
 - [ ] **[Orientační prověrka rizik a omezení pozemku](../kroky/proverka-rizik-pozemku.md)** – obvykle 7 dnů
   - Mít připraveno: Užší výběr pozemků; Výsledek ověření územního plánu
   - [ ] Získat: **Seznam omezení a rizik** – Stavebník sám z veřejných map a podkladů (ZPF, záplavy, ochranná pásma, radon, příroda, les, archeologie)

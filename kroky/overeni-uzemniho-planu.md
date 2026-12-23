@@ -49,6 +49,18 @@ zdroje:
   - nazev: Národní geoportál územního plánování
     url: https://uzemniplanovani.gov.cz/
     paragraf: ""
+  - nazev: Zákon č. 634/2004 Sb. – poplatky jen za výkon státní správy
+    url: https://e-sbirka.gov.cz/sb/2004/634
+    paragraf: "§ 1, § 2 odst. 1"
+  - nazev: Zákon č. 128/2000 Sb., o obcích – působnost neoznačená jako přenesená je samostatná
+    url: https://e-sbirka.gov.cz/sb/2000/128
+    paragraf: "§ 8"
+  - nazev: Zákon č. 283/2021 Sb. (znění od 1. 1. 2027) – obec pořizuje územní plán v samostatné působnosti
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 26, § 46 odst. 1"
+  - nazev: MMR – metodické sdělení k účinnosti a přechodným ustanovením novely (listopad 2026), přechod pořizování územních plánů
+    url: https://novystavebnizakon.gov.cz/media/bikddige/metodicke-sdeleni-k-ucinnosti-a-prechodnym-ustanovenim.pdf
+    paragraf: "s. 12–13 (čl. II bod 12)"
 planovane_zmeny:
   - popis: "Novela 215/2026 Sb. přepracovává § 12: místo zastavěného území a nezastavěného území zavádí zastavitelné území (vymezené územním plánem, obsahuje zastavitelné a nestavební plochy, nebo vymezené samostatně podle § 116–121) a nezastavitelné území. Dosavadní pojmy v ÚP se čtou jako nové (čl. II bod 24); pro účely § 194, příloh 1 a 2 SZ, ochrany přírody a ZPF platí nové pojmy už od prvního dne měsíce po vyhlášení novely (čl. II bod 56). V nezastavitelném území nelze povolit rodinný dům (§ 122)."
     ucinnost: "2027-01-01"
@@ -66,8 +78,7 @@ doba:
   zakonna_lhuta: Předběžná informace stavebního úřadu do 30 dnů (§ 174 stavebního zákona č. 283/2021 Sb.);
     od 2028 ji bude vydávat státní stavební správa (novela 215/2026 Sb.)
   poznamka: Vlastní studium územního plánu na geoportálu trvá hodiny až dny; pokud se žádá o předběžnou
-    informaci nebo územně plánovací informaci, je to až cca 30 dnů (lhůtu u ÚPI po novele 215/2026 Sb.
-    ověřit).
+    informaci, je to až 30 dnů.
   zdroj: https://www.zakonyprolidi.cz/cs/2021-283
 naklady:
   - polozka: Správní poplatek za vydání předběžné informace stavebního úřadu (položka 17 sazebníku)
@@ -78,14 +89,6 @@ naklady:
     poznamka: 1 000 Kč podle sazebníku zákona 634/2004 Sb. (aktuální znění viz e-sbirka.gov.cz/sb/2004/634);
       0 Kč pokud žádost nepodáte a plán prostudujete sami. Pro rok 2026 nebyla nalezena změna sazby.
     zdroj: https://www.brno.cz/w/zadost-o-vydani-predbezne-informace
-  - polozka: Územně plánovací informace od úřadu územního plánování (poplatek)
-    typ: poplatek
-    min: 0
-    max: 1000
-    volitelne: true
-    poznamka: Výše poplatku za ÚPI v aktuálním sazebníku nebyla v tomto průzkumu ověřena a po novele 215/2026
-      Sb. se postup může měnit; odhad, ověřit na úřadu.
-    zdroj: https://e-sbirka.gov.cz/sb/2004/634
 stav: overeno
 ---
 
@@ -127,10 +130,19 @@ stav: overeno
 - Od 1. 1. 2027 plní obdobnou roli předběžná informace pořizovatele (§ 174 odst. 5).
   Výraz „územně plánovací informace“ se v zákoně ani v novele 215/2026 Sb. nevyskytuje.
 
+## Poplatek a adresát předběžné informace od 2027
+Správní poplatky se platí jen za výkon státní správy (§ 1 a § 2 odst. 1 zák. 634/2004 Sb.). Položka 17 bod 3
+(1 000 Kč) mezi poskytovateli nerozlišuje, z působnosti úřadů ale vyplývá (náš výklad, metodika to neřeší):
+- **stavební úřad:** poplatek 1 000 Kč;
+- **obec nebo kraj** (§ 174 odst. 4) a **obec jako pořizovatel vlastního územního plánu** (§ 174 odst. 5): bez poplatku.
+  Obec pořizuje územní plán v samostatné působnosti (§ 26 SZ) a působnost, kterou zákon výslovně neoznačí za
+  přenesenou, je samostatná (§ 8 zák. 128/2000 Sb.).
+
 ## Otevřená otázka
-- Správní poplatek za předběžnou informaci pořizovatele (§ 174 odst. 5) a obce (§ 174
-  odst. 4). Položka 17 bod 3 zákona 634/2004 Sb. zní obecně „Vydání předběžné informace
-  1 000 Kč“, ale pořizovatelem je od 2027 typicky obec v samostatné působnosti, kde se
-  správní poplatky podle tohoto zákona nevybírají. Ověřit praxi a metodiku ÚRÚ.
-- Kdo v roce 2027 odpovídá podle § 174 odst. 5 za územní plán, který pro obec pořídila
-  obec s rozšířenou působností (čl. II bod 12 zákona 215/2026 Sb.). Ověřit metodiku ÚRÚ.
+- Výslovné potvrzení MMR nebo ÚRÚ, že se za předběžnou informaci pořizovatele a obce poplatek nevybírá, jsme
+  k 24. 12. 2026 nenašli; školení MMR pro územní plánování (2. 12. 2026) § 174 odst. 5 cituje, poplatek nezmiňuje.
+- Kdo podle § 174 odst. 5 odpovídá za **už vydaný** územní plán, který obci pořídil úřad obce s rozšířenou působností (ORP),
+  zákon výslovně neřeší. Čl. II bod 12 zákona 215/2026 Sb. nechává ORP do konce roku 2027 jen pořizování na žádost jiné
+  obce (pak přechází na úřad rozvoje území kraje), „v ostatních případech“ přešla působnost 1. 1. 2027 na obec. Spíš tedy
+  odpovídá obec, slova „které pořídil“ ale mohou ukazovat i na ORP. Prakticky: zeptejte se obce, nebo stavebního úřadu,
+  který informuje i o souladu záměru s územním plánem (§ 174 odst. 2 písm. a)).

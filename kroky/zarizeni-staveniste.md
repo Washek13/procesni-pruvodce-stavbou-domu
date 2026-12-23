@@ -45,7 +45,10 @@ zdroje:
     paragraf: "kap. 13 (PDF načteno v prohlížeči 21. 12. 2026)"
   - nazev: Zákon č. 13/1997 Sb., o pozemních komunikacích – zvláštní užívání
     url: https://e-sbirka.gov.cz/sb/1997/13
-    paragraf: "§ 25 odst. 1 a 2"
+    paragraf: "§ 25 odst. 1, 2 a 6 písm. c)"
+  - nazev: Zákon č. 565/1990 Sb., o místních poplatcích – užívání veřejného prostranství
+    url: https://e-sbirka.gov.cz/sb/1990/565
+    paragraf: "§ 4 odst. 1 a 4"
   - nazev: Zákon č. 541/2020 Sb., o odpadech – povinnosti původce stavebního a demoličního odpadu (písm. b) a c) i nepodnikající FO)
     url: https://e-sbirka.gov.cz/sb/2020/541
     paragraf: "§ 15 odst. 2 písm. b), c) a f)"
@@ -109,7 +112,10 @@ stav: overeno
    rozhodnutím na písemnou žádost, na dobu určitou, s předchozím souhlasem vlastníka komunikace a případně
    Policie ČR (§ 25 odst. 1 a 2 zák. 13/1997 Sb.). Zvláštním užíváním je podle § 25 odst. 6 písm. c) umístění
    zařízení staveniště nebo skládky (bod 2), ale provádění stavebních prací jen tehdy, nepodléhají-li povolení
-   záměru (bod 3). Obec může vybírat místní poplatek za užívání veřejného prostranství.
+   záměru (bod 3). Přípojka do 100 m je drobná stavba bez povolení záměru, výkop pro ni v silnici nebo chodníku proto povolení
+   zvláštního užívání potřebuje; podrobnosti v kroku [pripojky-vody-a-kanalizace](pripojky-vody-a-kanalizace.md).
+   Obec může vybírat místní poplatek za užívání veřejného prostranství (výkopy, skládky, stavební zařízení),
+   nejvýš 10 Kč za m² a den (§ 4 odst. 1 a 4 zák. 565/1990 Sb.).
 5. Odpady: i nepodnikající stavebník (svépomoc) musí mít předání stavebního a demoličního odpadu zajištěno
    písemnou smlouvou předem a umět předání doložit, pokud množství přesáhne to, co lze odevzdat obci
    (§ 15 odst. 2 písm. b) a c) zák. 541/2020 Sb.). Při provádění stavby je třeba upřednostnit opětovné použití
@@ -120,8 +126,5 @@ stav: overeno
    se řeší v rámci povolení záměru.
 
 ## Otevřené otázky
-- Místní poplatek za užívání veřejného prostranství (zák. 565/1990 Sb.) a sazby obce neověřeny.
+- Sazbu místního poplatku za užívání veřejného prostranství stanoví obec vyhláškou; ověřte u své obce.
 - Podmínky krátkodobého připojení u PREdistribuce neověřeny (EG.D ověřeno 19. 12. 2026).
-- Zda výkop přípojky v silnici vyžaduje povolení zvláštního užívání: podle § 25 odst. 6 písm. c) bodu 3
-  zák. 13/1997 Sb. jsou stavební práce zvláštním užíváním, jen nepodléhají-li povolení záměru; přípojky
-  povolené spolu s RD tedy možná ne, zábor pro skládku a mechanizaci ano. Praxe silničních úřadů neověřena.

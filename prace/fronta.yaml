@@ -140,10 +140,15 @@ ukoly:
   kroky:
   - pripojky-vody-a-kanalizace
   priorita: 40
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-20T19:47Z
   beh: vcelka-20261223T2305
   prevzato: 2026-12-23T23:06Z
+  hotovo: 2026-12-23T23:12Z
+  vysledek: 'Potvrzeno s citací: přípojka do 100 m je drobná stavba bez povolení záměru, výkop v silnici/MK/chodníku
+    proto vyžaduje povolení zvláštního užívání (§ 25/6 c) bod 3 z. 13/1997), souhlas vlastníka komunikace nestačí
+    a u drobné přípojky se nevyžaduje. Nad 100 m ne. Doplněn úřad, lhůta, poplatky; poznámky v pripojka-elektro,
+    pripojka-plynu, zarizeni-staveniste. Zbývá: praxe úřadů u přípojky zahrnuté do povolení RD.'
 - id: u20261220-08
   typ: overeni
   nazev: Poplatek za předběžnou informaci a pořizovatel ÚP od 2027
@@ -157,10 +162,14 @@ ukoly:
   - overeni-uzemniho-planu
   - predbezna-informace
   priorita: 40
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-20T19:47Z
   beh: vcelka-20261223T2305
   prevzato: 2026-12-23T23:06Z
+  hotovo: 2026-12-23T23:12Z
+  vysledek: 'Zúženo: poplatek jen za výkon státní správy (§ 1, § 2/1 z. 634/2004), u obce a obce-pořizovatele tedy
+    ne (výklad, metodika mlčí). Kdo odpovídá za vydaný ÚP pořízený ORP, zákon ani metodika MMR výslovně neřeší;
+    zapsáno s výkladem. Odstraněn neexistující poplatek za ÚPI.'
 - id: u20261220-09
   typ: overeni
   nazev: Otevřené otázky u dělení a scelení pozemků
@@ -173,10 +182,14 @@ ukoly:
   kroky:
   - deleni-sceleni-pozemku
   priorita: 40
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-20T19:47Z
   beh: vcelka-20261223T2305
   prevzato: 2026-12-23T23:06Z
+  hotovo: 2026-12-23T23:12Z
+  vysledek: 'Uzavřeno: ČÚZK-078663/2026 (19. 11. 2026) – od 2027 katastr rozdělení bez jiné změny neprovede, doklad
+    SÚ nechce; oprava chyby v kroku (prohlášení vlastníka). Zastavení řízení podle čl. II bodu 46 potvrzuje metodika
+    MMR. Zbývá: žádosti podané v prosinci 2026, sloučení parcel bez výslovného sdělení ČÚZK.'
 - id: u20261220-10
   typ: overeni
   nazev: 'PRE: mikrozdroj do 10 kW × 10,8 kW podle EZ'

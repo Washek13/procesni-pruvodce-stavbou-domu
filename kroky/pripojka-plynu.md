@@ -156,7 +156,8 @@ stav: rozpracovano
    zák. 250/2021 Sb. (§ 7, § 8). Přípojka do 4 bar a 100 m se souhlasem distributora je drobná stavba
    (příloha č. 1 odst. 1 písm. a) bod 31 stavebního zákona). Delší přípojka nebo přípojka bez souhlasu distributora
    je jednoduchá stavba (příloha č. 2 odst. 1 písm. g)). Obě přílohy zůstávají po novele 215/2026 Sb. od 1. 1. 2027
-   v tomto bodě beze změny.
+   v tomto bodě beze změny. Výkop pro drobnou přípojku v silnici, místní komunikaci nebo chodníku potřebuje povolení
+   zvláštního užívání, viz [pripojky-vody-a-kanalizace](pripojky-vody-a-kanalizace.md).
 6. Přípojka končí hlavním uzávěrem plynu, za ním začíná odběrné plynové zařízení (§ 2 odst. 2 písm. b) bod 2
    energetického zákona). HUP a měření bývají ve skříni na hranici pozemku, přesné umístění určí distributor.
 7. Domovní plynovod (skupina F, rozvod plynů) a kotel (skupina G, spotřeba plynu spalováním) jsou vyhrazená plynová

@@ -181,7 +181,7 @@ stav: overeno
   (položka H bod 1).
 - **Rozdělení pozemku:** kupuje-li se část parcely, musí být s kupní smlouvou spojen geometrický plán,
   který se považuje za součást listiny (§ 7 odst. 3 zák. 256/2013 Sb.). Od 1. 1. 2027 se k tomu
-  nepředkládá povolení dělení stavebním úřadem, viz [deleni-sceleni-pozemku](deleni-sceleni-pozemku.md).
+  nepředkládá povolení dělení stavebním úřadem; bez převodu nebo jiné změny katastr rozdělení nezapíše, viz [deleni-sceleni-pozemku](deleni-sceleni-pozemku.md).
 
 ## Otevřená otázka
 - Konkrétní odměnu advokáta za sepsání smlouvy a úschovu a poplatek banky za bankovní úschovu je třeba

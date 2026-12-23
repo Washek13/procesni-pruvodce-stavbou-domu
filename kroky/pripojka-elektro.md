@@ -134,6 +134,10 @@ stav: overeno
 7. Smlouva s obchodníkem s elektřinou (smlouva o sdružených službách), který zajistí i distribuci; distributor
    pak osadí elektroměr.
 
+Vede-li přípojka NN do 100 m (drobná stavba) přes silnici, místní komunikaci nebo chodník, potřebují výkopové práce
+povolení zvláštního užívání; žádá o ně zhotovitel, u přípojky stavěné distributorem tedy jeho dodavatel. Podrobnosti
+v kroku [pripojky-vody-a-kanalizace](pripojky-vody-a-kanalizace.md).
+
 Staveništní odběr viz krok zarizeni-staveniste (krátkodobé připojení, § 15 vyhl. 16/2016 Sb.).
 
 ## Otevřené otázky

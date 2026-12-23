@@ -25,9 +25,9 @@ Scénáře počítají s tím, že kroky bez vzájemné závislosti běží soub
 | Cena pozemku | 700 000 Kč | 10 000 000 Kč | 0 Kč | 0 Kč |
 | Stavba (zhotovitel) | 4 575 000 Kč | 7 110 000 Kč | 1 197 000 Kč | 3 050 000 Kč |
 | Služby (projekce, geodet, právník, revize…) | 199 500 Kč | 803 500 Kč | 525 750 Kč | 1 599 900 Kč |
-| Správní a jiné poplatky | 23 850 Kč | 46 940 Kč | 12 500 Kč | 347 500 Kč |
+| Správní a jiné poplatky | 23 850 Kč | 46 940 Kč | 12 600 Kč | 347 000 Kč |
 | Ostatní | 0 Kč | 194 500 Kč | 39 000 Kč | 168 000 Kč |
-| **Celkem** | **5 498 350 Kč** | **18 154 940 Kč** | **1 774 250 Kč** | **5 165 400 Kč** |
+| **Celkem** | **5 498 350 Kč** | **18 154 940 Kč** | **1 774 350 Kč** | **5 164 900 Kč** |
 
 Vedlejší náklady bez ceny pozemku a stavby (základ): **223 350 Kč až 1 044 940 Kč**.
 
@@ -134,7 +134,7 @@ gantt
 | [Předschválení financování koupě](../kroky/financovani-koupe.md) | 1. Pozemek | 7–21–45 |  | 0 Kč – 0 Kč | volitelný |
 | [Vyhledání a předvýběr pozemku](../kroky/vyhledani-pozemku.md) | 1. Pozemek | 14–120–365 |  | – | kritická cesta |
 | [Prověření katastru a právních vad pozemku](../kroky/overeni-katastru.md) | 1. Pozemek | 1–3–14 |  | 0 Kč – 5 300 Kč | kritická cesta |
-| [Ověření územního plánu a regulací](../kroky/overeni-uzemniho-planu.md) | 1. Pozemek | 1–7–45 | Předběžná informace stavebního úřadu do 30 dnů (§ 174 stavebního zákona č. 283/2021 Sb.); od 2028 ji bude vydávat státní stavební správa (novela 215/2026 Sb.) | 0 Kč – 2 000 Kč |  |
+| [Ověření územního plánu a regulací](../kroky/overeni-uzemniho-planu.md) | 1. Pozemek | 1–7–45 | Předběžná informace stavebního úřadu do 30 dnů (§ 174 stavebního zákona č. 283/2021 Sb.); od 2028 ji bude vydávat státní stavební správa (novela 215/2026 Sb.) | 0 Kč – 1 000 Kč |  |
 | [Ověření přístupu a dostupnosti sítí](../kroky/overeni-siti-a-pristupu.md) | 1. Pozemek | 7–21–60 |  | 2 000 Kč – 15 000 Kč | kritická cesta |
 | [Rezervační smlouva nebo smlouva o smlouvě budoucí (volitelné)](../kroky/rezervacni-smlouva.md) | 1. Pozemek | 1–5–14 |  | 13 000 Kč – 110 000 Kč | volitelný |
 | [Úvěrová a zástavní smlouva (při financování úvěrem)](../kroky/uverova-a-zastavni-smlouva.md) | 1. Pozemek | 14–30–60 |  | 2 000 Kč – 13 900 Kč | volitelný |
@@ -177,7 +177,7 @@ gantt
 | [Předání a zařízení staveniště](../kroky/zarizeni-staveniste.md) | 4. Realizace | 3–10–30 |  | 15 000 Kč – 100 000 Kč | kritická cesta |
 | [Připojení k distribuční soustavě elektřiny](../kroky/pripojka-elektro.md) | 4. Realizace | 30–120–540 |  | 33 750 Kč – 92 640 Kč |  |
 | [Připojení k plynárenské distribuční soustavě (volitelné)](../kroky/pripojka-plynu.md) | 4. Realizace | 30–60–365 |  | 33 000 Kč – 108 000 Kč | volitelný |
-| [Provedení přípojek vody a kanalizace](../kroky/pripojky-vody-a-kanalizace.md) | 4. Realizace | 14–30–90 |  | 63 000 Kč – 230 000 Kč |  |
+| [Provedení přípojek vody a kanalizace](../kroky/pripojky-vody-a-kanalizace.md) | 4. Realizace | 14–30–90 |  | 63 100 Kč – 230 500 Kč |  |
 | [Provedení domovní ČOV (volitelné)](../kroky/provedeni-domovni-cov.md) | 4. Realizace | 2–14–45 |  | 100 000 Kč – 275 000 Kč | volitelný |
 | [Provedení žumpy a její vyvážení (volitelné)](../kroky/provedeni-zumpy.md) | 4. Realizace | 2–14–30 |  | 80 000 Kč – 210 000 Kč | volitelný |
 | [Vytyčení prostorové polohy stavby](../kroky/vytyceni-stavby.md) | 4. Realizace | 1–5–14 |  | 8 000 Kč – 25 000 Kč | kritická cesta |

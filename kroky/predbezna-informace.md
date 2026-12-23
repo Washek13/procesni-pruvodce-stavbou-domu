@@ -67,5 +67,9 @@ stav: overeno
 Předběžná informace není rozhodnutím a nenahrazuje povolení ani stanoviska; slouží k odhadu
 rizik před dokončením projektu.
 
+Poplatek 1 000 Kč se platí stavebnímu úřadu. Za předběžnou informaci obce, kraje nebo obce jako pořizovatele územního
+plánu (§ 174 odst. 4 a 5 od 1. 1. 2027) se podle našeho výkladu neplatí, protože nejde o výkon státní správy; viz
+[overeni-uzemniho-planu](overeni-uzemniho-planu.md).
+
 ## Nejistoty
 - Hranice s fází přípravy: krok může být zařazen i tam; nyní je v povolení, protože jde o úkon před zahájením řízení podle hlavy II části šesté zákona.
