@@ -72,7 +72,7 @@ zdroje:
     url: https://vlada.gov.cz/cz/media-centrum/aktualne/x-230562/
     paragraf: "341. zasedání: x-230420"
   - nazev: Evropská komise – výzvy všem členským státům k transpozici EPBD (15. 7. 2026)
-    url: https://transition-pathways.europa.eu/construction/news/commission-urges-eu-countries-implement-reinforced-building-energy-rules
+    url: https://energy.ec.europa.eu/news/commission-calls-eu-countries-transpose-reinforced-rules-energy-performance-buildings-2026-07-15_en
     paragraf: ""
   - nazev: Evropská komise – odůvodněná stanoviska k netransponované EPBD deseti státům, Česko mezi nimi není (16. 12. 2026)
     url: https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en
