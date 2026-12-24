@@ -201,8 +201,10 @@ ukoly:
   kroky:
   - fotovoltaika
   priorita: 40
-  stav: ceka
+  stav: probiha
   zalozeno: 2026-12-20T19:47Z
+  beh: vcelka-20261224T2305
+  prevzato: 2026-12-24T23:06Z
 - id: u20261220-11
   typ: overeni
   nazev: 'Namátková kontrola: souhlasy účastníků a předběžná informace'
@@ -644,9 +646,11 @@ ukoly:
     při načtení) a zachovej export/import zálohy.'
   kroky: []
   priorita: 35
-  stav: ceka
+  stav: probiha
   zalozeno: 2026-12-21T08:13Z
   schvaleni: ano
+  beh: vcelka-20261224T2305
+  prevzato: 2026-12-24T23:06Z
 - id: u20261221-15
   typ: sprava
   nazev: 'Web: hledání napříč celým průvodcem'
