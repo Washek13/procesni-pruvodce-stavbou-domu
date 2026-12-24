@@ -140,6 +140,10 @@ pozor_na:
     krok: volba-zumpa-nebo-cov
     dusledek: "nepovolená stavba, další řízení, dražší provoz"
     zdroj: "§ 5 odst. 3, § 9 odst. 2 a 10 vodního zákona"
+  - text: "Dešťovou vodu ze střech musíš vyřešit na vlastním pozemku už v projektu, jinak úřad dům nepovolí. Vsak nenavrhuj odhadem: na jílu nebo u vysoké podzemní vody nefunguje a může podmáčet dům i souseda. Nech udělat vsakovací zkoušku."
+    krok: pruzkum-vsakovani
+    dusledek: "nepovolená stavba, podmáčený dům, spor se sousedem"
+    zdroj: "§ 5 odst. 3 vodního zákona, § 140 odst. 3 písm. c) SZ, § 1019 občanského zákoníku"
   - text: "Povolení stavby platí 2 roky od právní moci. Zahájením stavby v době platnosti se platnost prodlužuje na 10 let. Prodloužení žádej před uplynutím platnosti, vždy nejvýše o 2 roky. Po uplynutí platnosti povolení zanikne."
     krok: povoleni-zameru
     dusledek: "zánik povolení a nové řízení"

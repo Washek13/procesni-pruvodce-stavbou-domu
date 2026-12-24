@@ -19,6 +19,7 @@ vstupy:
   - "Případně D: protokol o zkoušce vodotěsnosti žumpy a smlouva o vývozu (provedeni-zumpy)"
   - "Případně E, F: oznámení o dokončení ČOV a doklady výrobce ČOV (provoz-domovni-cov)"
   - "Případně E, F: povolení k vypouštění odpadních vod (jen ČOV bez výrobku CE, povoleni-domovni-cov)"
+  - "Případně srážková voda: doklady o vsaku a nádrži (provedeni-vsakovani)"
   - Smlouvy s vlastníkem či provozovatelem vodovodu nebo kanalizace (varianty A, C)
 vystupy:
   - "A: protokol o tlakové zkoušce přípojky, osazený vodoměr, písemná smlouva o dodávce vody"
@@ -32,6 +33,7 @@ zavisi_na:
   - uzivani-studny               # volitelné, jen varianta B
   - provedeni-zumpy              # volitelné, jen varianta D
   - provoz-domovni-cov           # volitelné, jen varianty E, F
+  - provedeni-vsakovani          # volitelné, jen vsak nebo nádrž na dešťovou vodu
 zdroje:
   - nazev: Zákon č. 254/2001 Sb., vodní zákon – povinnost zabezpečit vodu, odpadní a srážkové vody; podmínka povolení užívání
     url: https://e-sbirka.gov.cz/sb/2001/254
@@ -210,7 +212,8 @@ pripojky-vody-a-kanalizace.
   písm. i) VZ), a proto nespadá pod § 55 odst. 1 písm. l) (stavby k povolovanému nakládání).
   Jednoduchá zařízení k zachycení vody na pozemcích nejsou vodními díly (§ 55 odst. 3 VZ).
   Běžný vsakovací objekt u RD tedy vodním dílem není. V pochybnostech rozhodne místně
-  příslušný stavební úřad (§ 55 odst. 4 VZ ve znění od 1. 1. 2027).
+  příslušný stavební úřad (§ 55 odst. 4 VZ ve znění od 1. 1. 2027). Podrobněji krok
+  [navrh-vsakovani](navrh-vsakovani.md).
 
 ## Sledovat
 - Nařízení vlády podle § 38 odst. 15 VZ a nařízení vlády nahrazující vyhl. č. 146/2024 Sb.

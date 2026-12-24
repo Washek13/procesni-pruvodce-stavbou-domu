@@ -77,6 +77,12 @@ Kroky jsou seřazené po fázích a v nich v pořadí, v jakém na sebe navazuj�
 - [ ] **[Dotace Nová zelená úsporám (volitelné)](../kroky/dotace-nzu.md)** – *volitelné*, obvykle 3 dny
   - Mít připraveno: Projektový PENB
   - [ ] Získat: **Rozhodnutí o dostupnosti dotace NZÚ** – Stavebník sám ověřuje podle závazných pokynů SFŽP (žádosti posuzuje SFŽP)
+- [ ] **[Průzkum vsakování dešťové vody (volitelné)](../kroky/pruzkum-vsakovani.md)** – *volitelné*, obvykle 30 dnů
+  - Mít připraveno: Architektonická studie; Volba varianty vody a odpadních vod; Zpráva o inženýrskogeologickém průzkumu
+  - [ ] Získat: **Posudek vsakovacích poměrů** – Hydrogeolog (odpovědný řešitel geologických prací s osvědčením)
+- [ ] **[Návrh vsaku a nádrže na dešťovou vodu (volitelné)](../kroky/navrh-vsakovani.md)** – *volitelné*, obvykle 14 dnů
+  - Mít připraveno: Posudek vsakovacích poměrů; Architektonická studie
+  - [ ] Získat: **Návrh hospodaření se srážkovou vodou** – Projektant (součást dokumentace pro povolení stavby)
 - [ ] **[Volba žumpy nebo domovní ČOV (volitelné)](../kroky/volba-zumpa-nebo-cov.md)** – *volitelné*, obvykle 14 dnů
   - Mít připraveno: Volba varianty vody a odpadních vod; Architektonická studie
   - [ ] Získat: **Volba žumpy nebo domovní ČOV**
@@ -88,7 +94,7 @@ Kroky jsou seřazené po fázích a v nich v pořadí, v jakém na sebe navazuj�
   - Mít připraveno: Architektonická studie; Polohopisné a výškopisné zaměření pozemku; Údaje z digitální technické mapy
   - [ ] Získat: **Vyjádření vlastníků technické infrastruktury** – Vlastníci a správci technické a dopravní infrastruktury zapsaní v DTM (elektřina, plyn, voda, kanalizace, telekomunikace)
 - [ ] **[Dokumentace pro povolení stavby (DPP)](../kroky/dokumentace-pro-povoleni-stavby.md)** – obvykle 2 měs.
-  - Mít připraveno: Architektonická studie; Polohopisné a výškopisné zaměření pozemku; Zpráva o inženýrskogeologickém průzkumu; Protokol o stanovení radonového indexu pozemku; Hydrogeologický posudek; Vyjádření vlastníků technické infrastruktury; Smlouva o připojení; Dokumentace pro povolení stavby; Projektový PENB; Volba žumpy nebo domovní ČOV; Předběžná informace stavebního úřadu
+  - Mít připraveno: Architektonická studie; Polohopisné a výškopisné zaměření pozemku; Zpráva o inženýrskogeologickém průzkumu; Protokol o stanovení radonového indexu pozemku; Hydrogeologický posudek; Vyjádření vlastníků technické infrastruktury; Smlouva o připojení; Dokumentace pro povolení stavby; Projektový PENB; Volba žumpy nebo domovní ČOV; Návrh hospodaření se srážkovou vodou; Předběžná informace stavebního úřadu
   - [ ] Získat: **Dokumentace pro povolení stavby** – Projektant (autorizovaná osoba) podle § 158 SZ a přílohy č. 1 vyhl. 131/2024 Sb.; vkládá se do EED přes Portál stavebníka
   - [ ] Získat: **Závazná stanoviska dotčených orgánů** – Dotčené orgány (např. obecní úřad ORP – JES, HZS kraje, KHS, silniční správní úřad, památková péče)
 - [ ] **[Dokumentace pro provádění stavby (DPS)](../kroky/provadeci-dokumentace.md)** – *volitelné*, obvykle 2 měs.
@@ -196,6 +202,10 @@ Kroky jsou seřazené po fázích a v nich v pořadí, v jakém na sebe navazuj�
   - Mít připraveno: Rozhodnutí o povolení záměru; Povolení k vypouštění odpadních vod; Dokumentace pro povolení stavby; Předané staveniště
   - [ ] Získat: **Provedená domovní ČOV** – Stavební podnikatel (od 1. 1. 2027 nelze svépomocí)
   - [ ] Získat: **Doklady výrobce ČOV** – Výrobce nebo dodavatel ČOV
+- [ ] **[Provedení vsaku a nádrže na dešťovou vodu (volitelné)](../kroky/provedeni-vsakovani.md)** – *volitelné*, obvykle 4 dny
+  - Mít připraveno: Rozhodnutí o povolení záměru; Návrh hospodaření se srážkovou vodou; Předané staveniště
+  - [ ] Získat: **Provedený vsak nebo nádrž na dešťovou vodu** – Zhotovitel stavby
+  - [ ] Získat: **Doklady o vsaku a nádrži** – Zhotovitel stavby
 - [ ] **[Provedení žumpy a její vyvážení (volitelné)](../kroky/provedeni-zumpy.md)** – *volitelné*, obvykle 14 dnů
   - Mít připraveno: Rozhodnutí o povolení záměru; Volba žumpy nebo domovní ČOV; Předané staveniště
   - [ ] Získat: **Provedená žumpa** – Zhotovitel stavby
@@ -255,7 +265,7 @@ Kroky jsou seřazené po fázích a v nich v pořadí, v jakém na sebe navazuj�
   - Mít připraveno: Provedená studna; Protokol o čerpací zkoušce; Povolení k odběru podzemní vody; Protokol o rozboru vody ze studny
   - [ ] Získat: **Oznámení o dokončení studny** – Stavebník; podává se neprodleně po dokončení stavebnímu úřadu
 - [ ] **[Zásobování vodou a odpadní vody – dokončení a doklady](../kroky/voda-a-odpadni-vody.md)** – obvykle 21 dnů
-  - Mít připraveno: Volba varianty vody a odpadních vod; Dokumentace pro povolení stavby; Vodovodní přípojka; Kanalizační přípojka; Rozhodnutí o povolení záměru; Povolení k odběru podzemní vody; Oznámení o dokončení studny; Protokol o čerpací zkoušce; Protokol o rozboru vody ze studny; Protokol o zkoušce vodotěsnosti žumpy; Oznámení o dokončení ČOV; Doklady výrobce ČOV; Povolení k vypouštění odpadních vod
+  - Mít připraveno: Volba varianty vody a odpadních vod; Dokumentace pro povolení stavby; Vodovodní přípojka; Kanalizační přípojka; Rozhodnutí o povolení záměru; Povolení k odběru podzemní vody; Oznámení o dokončení studny; Protokol o čerpací zkoušce; Protokol o rozboru vody ze studny; Protokol o zkoušce vodotěsnosti žumpy; Oznámení o dokončení ČOV; Doklady výrobce ČOV; Povolení k vypouštění odpadních vod; Doklady o vsaku a nádrži
   - [ ] Získat: **Kolaudační rozhodnutí** – Stavební úřad (od 1. 1. 2028 územní pracoviště úřadu rozvoje území kraje) nebo autorizovaný inspektor
 - [ ] **[Zaměření stavby, geometrický plán a údaje do DTM](../kroky/zamereni-a-geometricky-plan.md)** – obvykle 30 dnů
   - Mít připraveno: Dokončená stavba; Rozhodnutí o povolení záměru; Ověřená dokumentace pro povolení stavby

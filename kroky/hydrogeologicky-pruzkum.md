@@ -3,17 +3,16 @@ id: hydrogeologicky-pruzkum
 nazev: Hydrogeologický průzkum (volitelné)
 faze: priprava
 popis: >
-  Krok je potřeba jen při vlastním zdroji vody nebo při nakládání s vodami na pozemku: vlastní studna,
-  vsakování dešťové vody a vypouštění přečištěných odpadních vod z domovní ČOV do půdy (podzemních vod).
-  Hydrogeolog (osoba s odbornou způsobilostí podle zákona o geologických pracích) zjistí, zda to podmínky pozemku
-  dovolí, a vypracuje posudek/vyjádření pro vodoprávní úřad a projektanta.
+  Krok je potřeba jen při vlastní studni nebo při vypouštění přečištěných odpadních vod z domovní ČOV do půdy
+  (podzemních vod). Hydrogeolog (osoba s odbornou způsobilostí podle zákona o geologických pracích) zjistí, zda to
+  podmínky pozemku dovolí, a vypracuje posudek/vyjádření pro vodoprávní úřad a projektanta. Vsakování dešťové vody
+  má vlastní krok pruzkum-vsakovani.
 vstupy:
   - Architektonická studie (poloha domu, zpevněných ploch, předpokládaný počet osob, plocha střech)
-  - "Volba varianty vody a odpadních vod: studna, vsak dešťové vody, ČOV se vsakem"
+  - "Volba varianty vody a odpadních vod: studna, ČOV se vsakem"
   - Případně zpráva o inženýrskogeologickém průzkumu (pokud už existuje)
 vystupy:
-  - "Hydrogeologický posudek (podle varianty: využitelnost zdroje vody, vsakovací poměry, vliv vypouštění na podzemní vodu)"
-  - Výsledky vsakovací zkoušky (koeficient filtrace) pro návrh vsaku
+  - "Hydrogeologický posudek (podle varianty: využitelnost zdroje vody, vliv vypouštění na podzemní vodu)"
   - Podklad pro žádost o povolení k nakládání s vodami (podává se vodoprávnímu úřadu, řeší fáze povolení)
 zavisi_na:
   - architektonicka-studie
@@ -91,9 +90,6 @@ zdroje:
   - nazev: Návrh novely NV 57/2016 Sb. (MŽP, 2025) – text návrhu z připomínkového řízení
     url: https://www.vakinfo.cz/navrh-narizeni-vlady-kterym-se-meni-narizeni-vlady-c-57-2016-sb-o-ukazatelich-a-hodnotach-pripustneho-znecisteni-odpadnich-vod-a-nalezitostech-povoleni-k-vypousteni-odpadnich-vod-do-vod-podzemnich/
     paragraf: "§ 2 odst. 2, § 3 (navrhované znění)"
-  - nazev: ČSN 75 9010 Vsakovací zařízení srážkových vod (anotace)
-    url: https://www.tzb-info.cz/normy/csn-75-9010-2012-02
-    paragraf: ""
 planovane_zmeny:
   - popis: "Zákon č. 215/2026 Sb. (čl. XLVII – změna vodního zákona): již účinné (první den měsíce po vyhlášení) je, že vsakování srážkové vody a její akumulace s využitím nebo řízeným odvedením do kanalizace nevyžadují povolení k nakládání s vodami (§ 8 odst. 3 písm. i), j)) a že odvádění vod do kanalizace není nakládání s vodami (§ 8 odst. 5). Od 1. 1. 2027: domovní ČOV do 50 EO s výrobkem CE – nakládání s vodami se považuje za povolené dnem právní moci povolení záměru podle stavebního zákona, § 38 odst. 8 se použije obdobně (§ 9 odst. 10), žádost o povolení záměru musí obsahovat i náležitosti podle § 9a odst. 2 písm. e) nebo h) (§ 9 odst. 11); povinná technická revize ČOV do 6 měsíců od zprovoznění a pak jednou za 2 roky (§ 59 odst. 1 písm. l)). Vyjádření vodoprávního úřadu k záměrům povolovaným podle stavebního zákona jako podklad rozhodnutí stavebního úřadu (§ 104 odst. 4); působnost stavebních úřadů ve věcech vodních děl (§ 107a). Obecní a krajské stavební úřady zanikají 31. 12. 2027, od 1. 1. 2028 působí úřady rozvoje území krajů (215/2026, čl. II body 9 a 10). Účinnost: zákon č. 215/2026 Sb. byl vyhlášen 18. 11. 2026 (částka 215; metadata e-Sbírky) a podle čl. LXXXV písm. a) nabývá čl. XLVII body 2–4 účinnosti 1. 12. 2026 (první den měsíce po vyhlášení) – vodní zákon je v e-Sbírce od 1. 12. 2026 ve znění s § 8 odst. 3 písm. i), j) a odst. 5; ostatní body čl. XLVII (včetně § 9 odst. 10, 11, § 17 odst. 4 a 7 (body 8 a 9) – souhlas vodoprávního úřadu k záměru povolovanému podle stavebního zákona se vydává jako vyjádření, které je podkladem rozhodnutí o záměru, a dosavadní pravidlo, že u záměru s jednotným environmentálním stanoviskem se souhlas nevydává, z § 17 vypadá; zákon č. 148/2023 Sb. o JES se ruší až k 1. 1. 2028; § 38 odst. 15, § 59 odst. 1 písm. l), § 104 odst. 4, § 107a) 1. 1. 2027."
     ucinnost: "2027-01-01"
@@ -109,9 +105,9 @@ doba:
   obvykle: 30
   max: 60
   volitelne: true
-  poznamka: Závisí na tom, zda jde o posudek vsakování, nebo o zkoušku vydatnosti studny s rozborem vody.
+  poznamka: Závisí na tom, zda jde o posudek pro ČOV, nebo o zkoušku vydatnosti studny s rozborem vody.
 naklady:
-  - polozka: Hydrogeologický posudek (vsakování, studna, ČOV)
+  - polozka: Hydrogeologický posudek (studna, ČOV)
     typ: sluzba
     min: 3000
     max: 30000
@@ -123,8 +119,7 @@ stav: rozpracovano
 ---
 
 ## Kdy se krok dělá
-Krok je **volitelný**. Přeskočte ho při napojení na veřejný vodovod, kanalizaci a při odvodu dešťovky
-bez vsaku. Dělá se podle variant (viz též kroky povoleni-nakladani-s-vodami a voda-a-odpadni-vody):
+Krok je **volitelný**. Přeskočte ho při napojení na veřejný vodovod a kanalizaci. Dělá se podle variant (viz též kroky povoleni-nakladani-s-vodami a voda-a-odpadni-vody):
 
 ## Varianty
 - **A. Vlastní studna** - hydrogeolog posoudí zdroj (vydatnost, jakost, ochrana, vliv na sousední studny). Jeho vyjádření je podkladem
@@ -132,12 +127,9 @@ bez vsaku. Dělá se podle variant (viz též kroky povoleni-nakladani-s-vodami 
   Povolení potřebuje i odběr pro jednu domácnost. Povolení, vzdálenosti od zdrojů znečištění a formulář řeší krok povoleni-studny, vrtání krok
   provedeni-studny a kvalitu vody krok rozbor-vody-ze-studny. Samostatný souhlas podle § 17 se týká jen staveb v ochranných pásmech vodních zdrojů
   (odst. 1 písm. e) a průzkumného vrtu, ze kterého má později být studna (písm. i), viz Postup bod 2).
-- **B. Vsak dešťové vody** - § 5 odst. 3 vodního zákona ukládá stavebníkovi omezit odtok srážkových vod (akumulace a využití, vsak,
-  výpar, případně zadržení a řízený odvod). Stavební zákon požaduje vyřešit hospodaření se srážkovými vodami už při vymezení
-  stavebního pozemku, vsak jen „pokud to hydrogeologické poměry, velikost pozemku a jeho výhledové využití umožňují a nejsou ohroženy
-  okolní stavby či pozemky“ (§ 140 odst. 3 písm. c)). Samotné vsakování a akumulace srážkové vody **nevyžadují povolení k nakládání
-  s vodami** (§ 8 odst. 3 písm. i), j)). Pro návrh vsaku se dělá **vsakovací zkouška** a průzkum geologických poměrů; postup
-  stanoví ČSN 75 9010 (podle anotace; text je placený). Bez vhodných zemin (jíly, vysoká hladina vody) vsak nelze.
+- **B. Vsak dešťové vody** - má vlastní kroky [pruzkum-vsakovani](pruzkum-vsakovani.md), [navrh-vsakovani](navrh-vsakovani.md)
+  a [provedeni-vsakovani](provedeni-vsakovani.md). Povolení k nakládání s vodami nepotřebuje (§ 8 odst. 3 písm. i) vodního zákona).
+  Hydrogeolog může posoudit studnu, ČOV i dešťovou vodu najednou.
 - **C. ČOV se vsakem přečištěné vody** - přímé vypouštění do podzemních vod je zakázáno; vypouštění přes půdní vrstvy lze povolit jen
   tehdy, když vypouštění do povrchových vod není technicky možné nebo žádoucí; povolení nelze vydat bez souhlasného vyjádření osoby
   s odbornou způsobilostí (hydrogeolog), která posoudí vliv na jakost podzemních vod; limit 15 m3/den z jedné nebo několika
@@ -187,10 +179,6 @@ bez vsaku. Dělá se podle variant (viz též kroky povoleni-nakladani-s-vodami 
 - Novela NV 57/2016 Sb. (MŽP, čj. 1005/25): Ověřeno v eKLEP v prohlížeči 21. 12. 2026 (materiál KORNDJZGXARG, čj. 1005/25): vláda návrh schválila usnesením č. 749 ze dne 9. 11. 2026 s úpravami podle připomínek ve stanovisku předsedy Legislativní rady vlády a podle závěrů vlády; záznam z jednání vlády (bod 32) uvádí jen, že materiál byl upraven podle písemného podkladu ministra životního prostředí, obsah úprav zveřejněn není. Usnesení navíc ukládá MŽP s MMR do dvou let od účinnosti analyzovat zjednodušení odběru vzorků u zdrojů do 50 EO. Poslední zveřejněná verze návrhu (Změna, 16. 10. 2026): u zdrojů do 50 EO nejméně 2 měření ročně, ne při teplotě odpadní vody pod 12 °C, prostý jednorázový vzorek; nad 50 EO 4× ročně (§ 2 odst. 2); při vypouštění na povrch terénu se vznikem aerosolu stanoví vodoprávní úřad vždy limity E. coli 150 a enterokoky 100 KTJ/100 ml (nový § 3 odst. 4, podle čl. II bodu 2 od 1. 1. 2027); tabulka 1 A pro stavby pro bydlení: do 10 EO CHSKCr 150, BSK5 40, N-NH4+ 15 (dnes 20), NL 30 mg/l; 10–50 EO septik s dalším stupněm čištění bez aktivace CHSKCr 150, BSK5 40, NL 30, Ncelk 30 mg/l; ostatní ČOV 10–50 EO jako do 10 EO; příloha č. 2 (klasifikace výrobků CE) se zrušuje; zahájená řízení se dokončí podle dosavadního znění (čl. II bod 1). Účinnost 15. dnem po vyhlášení (čl. III). K 21. 12. 2026 ve Sbírce není (e-Sbírka končí 283/2026 Sb.).
   Konečné znění po úpravách vlády zveřejněno není, proto krok dál vychází z NV 57/2016 Sb. ve znění od 1. 3. 2016.
   Po vyhlášení novely přepsat variantu C (limity, četnost a způsob odběru vzorků, mikrobiologie u vypouštění na povrch terénu).
-- Prezentace MZe/MŽP odkazuje na „§ 8 vyhl. 146/2024“ o srážkových vodách; v textu vyhlášky je § 8 o parkování kol, proto se neuvádí.
-  Hospodaření se srážkovými vodami je ve stavebním zákoně (§ 140 odst. 3 písm. c)) a vodním zákoně (§ 5 odst. 3).
-- Ustanovení § 20 odst. 5 vyhl. 501/2006 Sb. není ověřeno (vyhláška nahrazena novou úpravou) – neuvádí se.
-- Hranice vsaku (ČSN 75 9010) a ceny nejsou uvedeny; text normy je placený.
 - Otevřená otázka (zúžená 20. 12. 2026): zda „geologickými pracemi … jejichž cílem je následné využití průzkumného díla“ (§ 17 odst. 1 písm. i)) je i běžné vyvrtání
   studny bez předchozího průzkumu, nebo jen průzkumný vrt, který se studnou stane dodatečně. Zákon to nerozlišuje; materiály MŽP pro vodoprávní úřady (2021, 2025) popisují
   písm. i) jen jako průzkumný vrt s cílem budoucí studny, po němž následuje řízení o stavbě studny a nakládání s vodami, a k vrtání povolené studny se nevyjadřují.

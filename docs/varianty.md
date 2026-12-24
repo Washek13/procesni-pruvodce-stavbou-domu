@@ -13,7 +13,7 @@
 | [Zděná stavba, nebo montovaná dřevostavba](#konstrukce) | Zděná (mokrý proces) · Montovaná dřevostavba (prefabrikované panely) | [Stavební záměr a zadání pro projektanta](../kroky/zamer-a-zadani.md), [Architektonická studie domu](../kroky/architektonicka-studie.md) |
 | [Kdo vydá kolaudační rozhodnutí](#kolaudace-kdo) | Stavební úřad · Autorizovaný inspektor | [Dokončení stavebních prací a převzetí díla](../kroky/dokonceni-stavby.md) |
 | [Vytápění a vlastní výroba energie](#energie) | Tepelné čerpadlo · Fotovoltaika (případně s baterií) · Plynový kotel · Jiné zdroje (biomasa, elektrokotel, solární ohřev) *(lze kombinovat)* | [Stavební záměr a zadání pro projektanta](../kroky/zamer-a-zadani.md), [Energetické hodnocení a PENB v projektu](../kroky/energeticke-hodnoceni-v-projektu.md) |
-| [Zásobování vodou a odpadní vody](#voda-a-odpady) | Veřejný vodovod a kanalizace · Vlastní studna · Domovní ČOV · Žumpa (bezodtoková jímka) *(lze kombinovat)* | [Ověření přístupu a dostupnosti sítí](../kroky/overeni-siti-a-pristupu.md), [Stavební záměr a zadání pro projektanta](../kroky/zamer-a-zadani.md) |
+| [Zásobování vodou, odpadní a dešťová voda](#voda-a-odpady) | Veřejný vodovod a kanalizace · Vlastní studna · Domovní ČOV · Žumpa (bezodtoková jímka) · Vsak nebo nádrž na dešťovou vodu *(lze kombinovat)* | [Ověření přístupu a dostupnosti sítí](../kroky/overeni-siti-a-pristupu.md), [Stavební záměr a zadání pro projektanta](../kroky/zamer-a-zadani.md) |
 | [Garáž, oplocení a další vedlejší stavby](#vedlejsi-stavby) | Povolit spolu s domem · Postavit později jako drobné stavby | [Stavební záměr a zadání pro projektanta](../kroky/zamer-a-zadani.md) |
 
 <a id="zpusob-realizace"></a>
@@ -328,9 +328,9 @@ Kotel na pelety nebo krbová kamna s výměníkem, přímotopy nebo elektrokotel
 - [Průkaz energetické náročnosti budovy (PENB)](../kroky/penb.md): Volba zdroje rozhoduje o splnění požadavků na energetickou náročnost.
 
 <a id="voda-a-odpady"></a>
-## Zásobování vodou a odpadní vody
+## Zásobování vodou, odpadní a dešťová voda
 
-Přehled variant, které podrobně řeší kroky o vodě. Zdroj vody a likvidace odpadních vod se volí podle dostupnosti sítí na pozemku.
+Přehled variant, které podrobně řeší kroky o vodě. Zdroj vody a likvidace odpadních vod se volí podle dostupnosti sítí na pozemku, způsob hospodaření s dešťovou vodou podle zeminy.
 
 *Možnosti lze kombinovat.*
 
@@ -378,6 +378,33 @@ Až poslední možnost, když není kanalizace a ČOV je technicky neprovediteln
 - Vysoké náklady na vývoz; doklady o vývozu za poslední 2 kalendářní roky (§ 38 odst. 7 VZ).
 
 **Kroky varianty:** [Volba žumpy nebo domovní ČOV (volitelné)](../kroky/volba-zumpa-nebo-cov.md), [Provedení žumpy a její vyvážení (volitelné)](../kroky/provedeni-zumpy.md)
+
+### Vsak nebo nádrž na dešťovou vodu
+
+Dešťová voda ze střech se zachytí a využije na zahradě či v domě, zbytek se vsákne na pozemku. Zákon tento způsob upřednostňuje před odvodem do potoka nebo kanalizace.
+
+**Vhodné, když:** Zemina vodu propouští, podzemní voda je hluboko a na pozemku je dost místa.
+
+**Výhody:**
+
+- Povolení k nakládání s vodami není potřeba (§ 8 odst. 3 písm. i) a j) VZ).
+- Nádrž šetří pitnou vodu na zalévání a splachování.
+
+**Rizika a na co si dát pozor:**
+
+- Na jílu nebo u vysoké podzemní vody vsak nefunguje, proto je nutná vsakovací zkouška.
+- Vsak blízko domu může podmáčet základy, špatný přeliv souseda.
+
+**Kroky varianty:** [Průzkum vsakování dešťové vody (volitelné)](../kroky/pruzkum-vsakovani.md), [Návrh vsaku a nádrže na dešťovou vodu (volitelné)](../kroky/navrh-vsakovani.md), [Provedení vsaku a nádrže na dešťovou vodu (volitelné)](../kroky/provedeni-vsakovani.md)
+
+**Dopady na další kroky:**
+
+- [Dokumentace pro povolení stavby (DPP)](../kroky/dokumentace-pro-povoleni-stavby.md): Návrh vsaku a nádrže s výpočtem patří do celkového vodohospodářského řešení (část B.8).
+- [Zásobování vodou a odpadní vody – dokončení a doklady](../kroky/voda-a-odpadni-vody.md): Ke kolaudaci doložit, že je dešťová voda vyřešená (§ 5 odst. 3 VZ).
+
+**Zdroje:**
+
+- [Zákon č. 254/2001 Sb., vodní zákon – srážková voda](https://e-sbirka.gov.cz/sb/2001/254), § 5 odst. 3; § 8 odst. 3 písm. i) a j)
 
 <a id="vedlejsi-stavby"></a>
 ## Garáž, oplocení a další vedlejší stavby

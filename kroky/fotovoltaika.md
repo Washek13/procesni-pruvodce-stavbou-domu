@@ -77,6 +77,12 @@ zdroje:
   - nazev: "PREdistribuce – Připojení zařízení pro ukládání elektřiny (ZUE): jednotný formulář pro výrobnu, ZUE nebo výrobnu se ZUE; nad 100 kW smlouva o smlouvě budoucí"
     url: https://www.predistribuce.cz/cs/potrebuji-zaridit/vyrobci/pripojeni-zarizeni-pro-ukladani-elektriny-zue/
     paragraf: "načteno 20. 12. 2026"
+  - nazev: "PREdistribuce – Pravidla provozování distribuční soustavy, příloha 4 (schválil ERÚ 2. 7. 2025): mikrozdroj do 10 kW, připojení na základě oznámení"
+    url: https://www.predistribuce.cz/Files/legislativa/ppds-priloha-4/
+    paragraf: "kap. 1, 4.2, 4.4 a 4.6 (načteno 25. 12. 2026)"
+  - nazev: "PREdistribuce – Změny procesu připojení výrobních modulů: od 1. 1. 2027 jen osvědčení akreditované zkušebny nebo výjimka ERÚ"
+    url: https://www.predistribuce.cz/Files/vyrobci/zmeny-procesu-pripojeni-vm-predi/
+    paragraf: "písm. a) body 2–4 (načteno 25. 12. 2026)"
   - nazev: "Zákon č. 235/2004 Sb., o dani z přidané hodnoty – stavba pro sociální bydlení (RD do 350 m2), snížená sazba 12 % u výstavby a u prací na stavbě pro bydlení, základ daně u zabudovaných zařízení"
     url: "https://e-sbirka.gov.cz/sb/2004/235"
     paragraf: "§ 36 odst. 3 písm. d), § 47, § 48, § 48a odst. 1 písm. b), § 49 odst. 1 a 4"
@@ -204,7 +210,16 @@ stav: rozpracovano
     elektroměr za elektroměr s průběhovým měřením; výrobnu (i úložiště) lze uvést do provozu až po obdržení **potvrzeného
     provozního oznámení o prvním paralelním připojení** (souhlas PDS). Zjednodušený režim bez přetoků vyžaduje před žádostí
     změřit impedanci proudové smyčky (limity jako § 16 odst. 3 vyhl. 16/2016); při hodnotě rovné nebo vyšší než limit jen
-    standardní připojení. Pozor: web PRE uvádí mikrozdroj „do 10 kW“, zákon a vyhláška pracují s 10,8 kW (§ 28 odst. 5 EZ).
+    standardní připojení.
+    **Hranice 10 × 10,8 kW:** web PRE i příloha 4 jejích Pravidel provozování (schválil ERÚ 2. 7. 2025) označují za mikrozdroj
+    výrobnu do 10 kW. Tatáž příloha ale připouští i připojení na oznámení podle § 28 odst. 5 EZ (kap. 4.6), kde vlastní nižší
+    hranici nemá, a jako výkonnější skupinu uvádí výrobny od 10,8 do 100 kW (kap. 4.4.6). Zákon i § 16 vyhl. 16/2016 dávají
+    zákazníkovi právo do 10,8 kW a pravidla distributora ho zúžit nemohou (náš výklad). U výkonu 10–10,8 kW proto
+    v žádosti nebo oznámení odkažte na § 28 odst. 5 EZ. Samostatný formulář oznámení jsme na webu PRE nenašli, žádost
+    o připojení na hladině NN nabízí jen „standardní“ a „zjednodušené“ připojení.
+    **Certifikát střídače od 1. 1. 2027:** PRE uzná u výroben A1 a A2 (nad 800 W) už jen osvědčení o souladu od akreditované
+    zkušebny nebo výjimku ERÚ. Protokoly odborných laboratoří přijímá jen do 31. 12. 2026. Platný certifikát si nechte
+    potvrdit ve smlouvě s instalační firmou.
 11. **Smlouvy s obchodníkem:** dodávky přebytků smí zákazník prodávat jen obchodníkovi nebo na organizovaný trh (§ 28 odst. 10 EZ);
     odpovědnost za odchylku zajišťuje obchodník. Sdílení elektřiny (aktivní zákazník, Elektroenergetické datové centrum) je možné podle
     § 28 odst. 8–9 EZ. Předpokladem je registrace přiřazení předávacích míst do skupiny sdílení u datového centra (EDC)
@@ -246,8 +261,8 @@ stav: rozpracovano
   měření výrobny musí být trvale přístupné zvenku z veřejného prostranství, úpravu místa pro měření platí výrobce,
   umístění určí smlouva o připojení (kap. 15.2) a k připojení mikrozdroje či výrobny chce EG.D celou zprávu o výchozí
   revizi podle ČSN 33 1500 a NV 190/2022 Sb. (kap. 19.2). Postup žádosti EG.D o zjednodušené připojení mikrozdroje
-  (formulář na webu) neověřen. Otevřená otázka: zda PRE u mikrozdroje 10–10,8 kW postupuje podle
-  zákona (10,8 kW), nebo podle textu webu (10 kW); ověřit dotazem na PRE.
+  (formulář na webu) neověřen.
+- **Vyřešeno (25. 12. 2026):** PRE a výkon 10–10,8 kW, viz bod 10a. Praxi PRE u těchto výkonů potvrdí jen dotaz na info@predistribuce.cz.
 - **Částečně vyřešeno:** baterie do 100 kW bez podnikání licenci nepotřebuje (webinář ERÚ 3. 6. 2026). Otevřená otázka: zda
   druhé, samostatně připojené úložiště v tomtéž odběrném místě (např. druhý hybridní střídač s vlastní baterií, později
   obousměrné nabíjení elektromobilu) je „jiné zařízení pro ukládání“ podle § 3 odst. 3 písm. d) EZ; ERÚ výklad

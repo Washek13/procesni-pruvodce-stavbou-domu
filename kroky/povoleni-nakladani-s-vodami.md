@@ -152,7 +152,8 @@ Větev má vlastní kroky:
 Vsakování srážkové vody ani její akumulace a využití nevyžadují od 1. 12. 2026 povolení
 k nakládání (§ 8 odst. 3 písm. i), j) VZ). Řešení hospodaření se srážkovými vodami
 podle § 5 odst. 3 VZ a § 140 odst. 3 písm. c) SZ musí být v dokumentaci, jinak nelze stavbu
-povolit.
+povolit. Postup popisují kroky [pruzkum-vsakovani](pruzkum-vsakovani.md), [navrh-vsakovani](navrh-vsakovani.md)
+a [provedeni-vsakovani](provedeni-vsakovani.md).
 
 ## Poplatky
 - Povolení stavby jednoduché stavby stojí 5 000 Kč (položka 18 bod 1 písm. a). U souboru

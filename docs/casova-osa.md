@@ -23,11 +23,11 @@ Scénáře počítají s tím, že kroky bez vzájemné závislosti běží soub
 | Druh nákladů | Základ min | Základ max | Volitelné min | Volitelné max |
 |---|---:|---:|---:|---:|
 | Cena pozemku | 700 000 Kč | 10 000 000 Kč | 0 Kč | 0 Kč |
-| Stavba (zhotovitel) | 4 575 000 Kč | 7 110 000 Kč | 1 197 000 Kč | 3 050 000 Kč |
-| Služby (projekce, geodet, právník, revize…) | 199 500 Kč | 803 500 Kč | 525 750 Kč | 1 599 900 Kč |
+| Stavba (zhotovitel) | 4 575 000 Kč | 7 110 000 Kč | 1 287 000 Kč | 3 290 000 Kč |
+| Služby (projekce, geodet, právník, revize…) | 199 500 Kč | 803 500 Kč | 530 750 Kč | 1 624 900 Kč |
 | Správní a jiné poplatky | 23 850 Kč | 46 940 Kč | 12 600 Kč | 347 000 Kč |
 | Ostatní | 0 Kč | 194 500 Kč | 39 000 Kč | 168 000 Kč |
-| **Celkem** | **5 498 350 Kč** | **18 154 940 Kč** | **1 774 350 Kč** | **5 164 900 Kč** |
+| **Celkem** | **5 498 350 Kč** | **18 154 940 Kč** | **1 869 350 Kč** | **5 429 900 Kč** |
 
 Vedlejší náklady bez ceny pozemku a stavby (základ): **223 350 Kč až 1 044 940 Kč**.
 
@@ -149,6 +149,8 @@ gantt
 | [Architektonická studie domu](../kroky/architektonicka-studie.md) | 2. Příprava a projekt | 21–45–120 |  | 30 000 Kč – 150 000 Kč | kritická cesta |
 | [Energetické hodnocení a PENB v projektu](../kroky/energeticke-hodnoceni-v-projektu.md) | 2. Příprava a projekt | 7–14–30 |  | 5 000 Kč – 20 000 Kč |  |
 | [Hydrogeologický průzkum (volitelné)](../kroky/hydrogeologicky-pruzkum.md) | 2. Příprava a projekt | 14–30–60 |  | 3 000 Kč – 30 000 Kč | volitelný |
+| [Návrh vsaku a nádrže na dešťovou vodu (volitelné)](../kroky/navrh-vsakovani.md) | 2. Příprava a projekt | 7–14–30 |  | 0 Kč – 10 000 Kč | volitelný |
+| [Průzkum vsakování dešťové vody (volitelné)](../kroky/pruzkum-vsakovani.md) | 2. Příprava a projekt | 14–30–60 |  | 5 000 Kč – 15 000 Kč | volitelný |
 | [Volba žumpy nebo domovní ČOV (volitelné)](../kroky/volba-zumpa-nebo-cov.md) | 2. Příprava a projekt | 3–14–30 |  | 0 Kč – 5 000 Kč | volitelný |
 | [Vyjádření vlastníků a správců technické infrastruktury](../kroky/vyjadreni-spravcu-siti.md) | 2. Příprava a projekt | 14–30–60 |  | 0 Kč – 5 000 Kč | kritická cesta |
 | [Dotace Nová zelená úsporám (volitelné)](../kroky/dotace-nzu.md) | 2. Příprava a projekt | 1–3–14 |  | – | volitelný |
@@ -179,6 +181,7 @@ gantt
 | [Připojení k plynárenské distribuční soustavě (volitelné)](../kroky/pripojka-plynu.md) | 4. Realizace | 30–60–365 |  | 33 000 Kč – 108 000 Kč | volitelný |
 | [Provedení přípojek vody a kanalizace](../kroky/pripojky-vody-a-kanalizace.md) | 4. Realizace | 14–30–90 |  | 63 100 Kč – 230 500 Kč |  |
 | [Provedení domovní ČOV (volitelné)](../kroky/provedeni-domovni-cov.md) | 4. Realizace | 2–14–45 |  | 100 000 Kč – 275 000 Kč | volitelný |
+| [Provedení vsaku a nádrže na dešťovou vodu (volitelné)](../kroky/provedeni-vsakovani.md) | 4. Realizace | 1–4–14 |  | 90 000 Kč – 240 000 Kč | volitelný |
 | [Provedení žumpy a její vyvážení (volitelné)](../kroky/provedeni-zumpy.md) | 4. Realizace | 2–14–30 |  | 80 000 Kč – 210 000 Kč | volitelný |
 | [Vytyčení prostorové polohy stavby](../kroky/vytyceni-stavby.md) | 4. Realizace | 1–5–14 |  | 8 000 Kč – 25 000 Kč | kritická cesta |
 | [Provedení stavby (zemní práce, hrubá stavba, dokončovací práce)](../kroky/provedeni-stavby.md) | 4. Realizace | 180–365–720 |  | 4 560 000 Kč – 7 050 000 Kč | kritická cesta |

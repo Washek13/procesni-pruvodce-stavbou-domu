@@ -144,15 +144,12 @@ Povolení zvláštního užívání je potřeba, když stavební práce v komuni
 ## Když přípojka není možná
 Studnu, žumpu a domovní ČOV řeší samostatné větve: [provedeni-studny](provedeni-studny.md),
 [volba-zumpa-nebo-cov](volba-zumpa-nebo-cov.md), [provedeni-zumpy](provedeni-zumpy.md)
-a [provedeni-domovni-cov](provedeni-domovni-cov.md). Doklady ke kolaudaci řeší krok voda-a-odpadni-vody.
+a [provedeni-domovni-cov](provedeni-domovni-cov.md). Dešťovou vodu řeší
+[navrh-vsakovani](navrh-vsakovani.md). Doklady ke kolaudaci řeší krok voda-a-odpadni-vody.
 
 ## Otevřené otázky
 - Zda silniční úřad vyžaduje zvláštní užívání i tehdy, když je drobná přípojka do 100 m zahrnuta do povolení rodinného domu.
   Podle doslovného znění ano (drobná stavba povolení záměru „nepodléhá“), výklad ministerstva jsme nehledali; ověřte u úřadu.
 - Zkoušky přípojek nestanoví zákon č. 274/2001 Sb.; řídí se normami (ČSN EN 805, ČSN EN 1610, ČSN 75 6909)
   a podmínkami provozovatele. Aktuální vydání norem neověřeno.
-- Zda je vsakovací objekt pro srážkovou vodu vodním dílem (a tedy od 1. 1. 2027 nejde stavět svépomocí), z textu
-  jednoznačně neplyne: vsakování srážkové vody nevyžaduje povolení k nakládání s vodami (§ 8 odst. 3 písm. i) vodního
-  zákona), takže nespadá pod § 55 odst. 1 písm. l); může jít o „jednoduché zařízení … k zachycení vody“ (§ 55 odst. 3).
-  V pochybnostech rozhoduje vodoprávní úřad (§ 55 odst. 4).
 - Zda je jedna smlouva pro vodu i odvádění odpadních vod, nebo dvě, záleží na provozovateli (zákon počítá s oběma, § 8 odst. 16 a 17).

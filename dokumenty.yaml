@@ -89,7 +89,11 @@ dokumenty:
     vzory: [radonový průzkum, radonového průzkumu, radon]
   hg-posudek:
     nazev: Hydrogeologický posudek
-    vzory: [hydrogeologický průzkum, hydrogeologické posouzení, výsledky vsakovací zkoušky]
+    vzory: [hydrogeologický průzkum, hydrogeologické posouzení]
+  posudek-vsakovani:
+    nazev: Posudek vsakovacích poměrů
+  navrh-srazkova-voda:
+    nazev: Návrh hospodaření se srážkovou vodou
   studie:
     nazev: Architektonická studie
     vzory: [odsouhlasená studie, studie a energetický koncept, koncept dokumentace pro povolení]
@@ -220,6 +224,11 @@ dokumenty:
     koncovy: true
   vodotesnost-zumpy:
     nazev: Protokol o zkoušce vodotěsnosti žumpy
+  provedeny-vsak:
+    nazev: Provedený vsak nebo nádrž na dešťovou vodu
+    koncovy: true
+  doklady-vsak:
+    nazev: Doklady o vsaku a nádrži
   dokoncena-stavba:
     nazev: Dokončená stavba
   predavaci-protokol:

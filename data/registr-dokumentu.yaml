@@ -113,6 +113,14 @@ dokumenty:
     platnost: "neuvedeno"
     poznamka: "Podklad pro projektanta a pro žádost o povolení k nakládání s vodami"
     zdroj: "kroky hydrogeologicky-pruzkum, povoleni-nakladani-s-vodami"
+  posudek-vsakovani:
+    vydava: "Hydrogeolog (odpovědný řešitel geologických prací s osvědčením)"
+    platnost: "neuvedeno"
+    zdroj: "krok pruzkum-vsakovani"
+  navrh-srazkova-voda:
+    vydava: "Projektant (součást dokumentace pro povolení stavby)"
+    platnost: "—"
+    zdroj: "krok navrh-vsakovani"
   studie:
     vydava: "Projektant (autorizovaný architekt nebo inženýr)"
     platnost: "—"
@@ -319,6 +327,15 @@ dokumenty:
     vydava: "Zhotovitel nebo zkušební firma"
     platnost: "neuvedeno"
     zdroj: "krok provedeni-zumpy"
+  provedeny-vsak:
+    vydava: "Zhotovitel stavby"
+    platnost: "—"
+    zdroj: "krok provedeni-vsakovani"
+  doklady-vsak:
+    vydava: "Zhotovitel stavby"
+    platnost: "—"
+    poznamka: "Fotografie před zásypem, zaměření, záznam o zkoušce, pokyny k údržbě; zákon jejich podobu nestanoví"
+    zdroj: "krok provedeni-vsakovani"
   dokoncena-stavba:
     vydava: "Zhotovitel dokončí a zapíše do stavebního deníku (u svépomoci stavebník)"
     platnost: "—"

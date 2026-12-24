@@ -365,10 +365,10 @@ rozhodnuti:
             text: Volba zdroje rozhoduje o splnění požadavků na energetickou náročnost.
 
   - id: voda-a-odpady
-    nazev: Zásobování vodou a odpadní vody
+    nazev: Zásobování vodou, odpadní a dešťová voda
     popis: >
       Přehled variant, které podrobně řeší kroky o vodě. Zdroj vody a likvidace odpadních vod
-      se volí podle dostupnosti sítí na pozemku.
+      se volí podle dostupnosti sítí na pozemku, způsob hospodaření s dešťovou vodou podle zeminy.
     rozhoduje_se_v: [overeni-siti-a-pristupu, zamer-a-zadani]
     vice_moznosti: true
     moznosti:
@@ -399,6 +399,28 @@ rozhodnuti:
           - Není vodní dílo, nepotřebuje povolení k nakládání s vodami.
         rizika:
           - Vysoké náklady na vývoz; doklady o vývozu za poslední 2 kalendářní roky (§ 38 odst. 7 VZ).
+      - id: vsak-destove-vody
+        nazev: Vsak nebo nádrž na dešťovou vodu
+        popis: >
+          Dešťová voda ze střech se zachytí a využije na zahradě či v domě, zbytek se vsákne na pozemku. Zákon tento způsob
+          upřednostňuje před odvodem do potoka nebo kanalizace.
+        vhodne_kdyz: Zemina vodu propouští, podzemní voda je hluboko a na pozemku je dost místa.
+        kroky: [pruzkum-vsakovani, navrh-vsakovani, provedeni-vsakovani]
+        vyhody:
+          - Povolení k nakládání s vodami není potřeba (§ 8 odst. 3 písm. i) a j) VZ).
+          - Nádrž šetří pitnou vodu na zalévání a splachování.
+        rizika:
+          - Na jílu nebo u vysoké podzemní vody vsak nefunguje, proto je nutná vsakovací zkouška.
+          - Vsak blízko domu může podmáčet základy, špatný přeliv souseda.
+        dopady:
+          - krok: dokumentace-pro-povoleni-stavby
+            text: Návrh vsaku a nádrže s výpočtem patří do celkového vodohospodářského řešení (část B.8).
+          - krok: voda-a-odpadni-vody
+            text: Ke kolaudaci doložit, že je dešťová voda vyřešená (§ 5 odst. 3 VZ).
+        zdroje:
+          - nazev: Zákon č. 254/2001 Sb., vodní zákon – srážková voda
+            url: https://e-sbirka.gov.cz/sb/2001/254
+            paragraf: "§ 5 odst. 3; § 8 odst. 3 písm. i) a j)"
 
   - id: vedlejsi-stavby
     nazev: Garáž, oplocení a další vedlejší stavby

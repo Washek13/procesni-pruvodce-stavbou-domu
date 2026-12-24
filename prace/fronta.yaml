@@ -201,10 +201,14 @@ ukoly:
   kroky:
   - fotovoltaika
   priorita: 40
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-20T19:47Z
   beh: vcelka-20261224T2305
   prevzato: 2026-12-24T23:06Z
+  hotovo: 2026-12-24T23:14Z
+  vysledek: 'PRE: příloha 4 PPDS (ERÚ 2. 7. 2025) definuje mikrozdroj do 10 kW, ale připouští i oznámení podle §
+    28/5 EZ (do 10,8 kW) bez vlastní nižší hranice; zapsáno v bodě 10a. Navíc od 1. 1. 2027 PRE uzná jen osvědčení
+    akreditované zkušebny nebo výjimku ERÚ.'
 - id: u20261220-11
   typ: overeni
   nazev: 'Namátková kontrola: souhlasy účastníků a předběžná informace'
@@ -631,13 +635,17 @@ ukoly:
   - hydrogeologicky-pruzkum
   - dokumentace-pro-povoleni-stavby
   priorita: 40
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-21T08:13Z
   schvaleni: ano
   po:
   - u20261221-12
   beh: vcelka-20261224T2305
   prevzato: 2026-12-24T23:09Z
+  hotovo: 2026-12-24T23:14Z
+  vysledek: 'Nové kroky pruzkum-vsakovani, navrh-vsakovani, provedeni-vsakovani + možnost ve varianty.yaml. Vyhl.
+    501/2006 je zrušená, proto se § 20 necituje. Zbývá: výklad ministerstva, zda je vsak/velká nádrž vodním dílem,
+    nenalezen; text ČSN 75 9010 placený.'
 - id: u20261221-14
   typ: sprava
   nazev: 'Web: stabilní ID zaškrtnutí v seznamech'
