@@ -240,11 +240,15 @@ function slug(t) {
   return String(t).normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 }
 
+// Zaškrtávací položka může končit značkou „ {id=…}“ (stabilní id z generuj_seznamy.py).
+const ID_POLOZKY = /\s*\{id=([\w:\/-]+)\}\s*$/;
+
 function polozkaSeznamu(p) {
   const m = p.text.match(/^\[([ xX])\]\s+(.*)$/);
   const styl = p.odsazeni >= 2 ? ' style="margin-left:18px"' : "";
   if (!m) return `<li${styl}>${inline(p.text)}</li>`;
-  return `<li class="ukol"${styl}><label><input type="checkbox" data-ukol="${esc(m[2])}"${m[1] !== " " ? " checked" : ""}><span>${inline(m[2])}</span></label></li>`;
+  const text = m[2].replace(ID_POLOZKY, ""), id = (m[2].match(ID_POLOZKY) || [])[1] || text;
+  return `<li class="ukol"${styl}><label><input type="checkbox" data-ukol="${esc(id)}"${m[1] !== " " ? " checked" : ""}><span>${inline(text)}</span></label></li>`;
 }
 
 function markdown(src) {
@@ -670,7 +674,44 @@ $("#hledat").addEventListener("keydown", (e) => {
 // ---------- Přehledy pro stavebníka (záložky) ----------
 let aktivniSeznam = null;
 const ULOZISTE = "ppsd-ukoly";
-const nactiUkoly = () => { try { return JSON.parse(localStorage.getItem(ULOZISTE) || "{}"); } catch { return {}; } };
+const nactiUkoly = () => { try { return JSON.parse(localStorage.getItem(ULOZISTE) || "{}") || {}; } catch { return {}; } };
+
+// Dříve se zaškrtnutí ukládalo pod textem položky. Migrace takové klíče převede na stabilní id:
+// podle shodného textu, u položky kroku i podle odkazu na krok (text se mohl změnit o dobu či poplatek).
+// Tentýž text u více kroků (stejný dokument) zaškrtne všechny, jako se zobrazovaly dřív.
+// Nerozpoznané klíče zůstávají. Převedený klíč se smaže, takže opakované spuštění nic nemění.
+function migrujUkoly(vse) {
+  let zmena = false;
+  for (const [sid, ulozene] of Object.entries(vse || {})) {
+    const s = SEZNAMY.get(sid);
+    if (!s || !ulozene || typeof ulozene !== "object") continue;
+    const podleTextu = new Map(), idcka = new Set();
+    for (const radek of s.md.split("\n")) {
+      const m = radek.match(/^\s*[-*+]\s+\[[ xX]\]\s+(.*)$/), id = m && m[1].match(ID_POLOZKY);
+      if (!id) continue;
+      const text = m[1].replace(ID_POLOZKY, "");
+      idcka.add(id[1]);
+      podleTextu.set(text, [...(podleTextu.get(text) || []), id[1]]);
+    }
+    for (const klic of Object.keys(ulozene)) {
+      let cile = podleTextu.get(klic);
+      if (!cile) {
+        const k = klic.match(/^\*\*\[.*\]\(\.\.\/kroky\/([\w-]+)\.md\)\*\*/);
+        if (k && idcka.has("k:" + k[1])) cile = ["k:" + k[1]];
+      }
+      if (!cile) continue;
+      for (const id of cile) ulozene[id] = ulozene[klic];
+      delete ulozene[klic];
+      zmena = true;
+    }
+  }
+  return zmena;
+}
+function migrujUlozene() {
+  const vse = nactiUkoly();
+  if (!migrujUkoly(vse)) return;
+  try { localStorage.setItem(ULOZISTE, JSON.stringify(vse)); } catch { /* bez úložiště */ }
+}
 
 function zalozky() {
   const nav = $("#zalozky");
@@ -781,6 +822,7 @@ $("#import-soubor").addEventListener("change", async (e) => {
   try { obsah = JSON.parse(await soubor.text()); } catch { return zprava("Soubor nejde přečíst – není to platný JSON."); }
   const data = obsah && obsah.format === FORMAT && obsah.data && typeof obsah.data === "object" ? obsah.data : null;
   if (!data || Object.keys(data).some((k) => !k.startsWith(PREDPONA))) return zprava("Soubor není export z tohoto průvodce.");
+  migrujUkoly(data[ULOZISTE]);  // záloha může pocházet ze starší verze stránky
   const stary = pocetUkolu(ulozenaData()), novy = pocetUkolu(data);
   if (stary && !confirm("Import nahradí současná zaškrtnutí (" + stary + ") daty ze souboru (" + novy + "). Pokračovat?")) return;
   try {
@@ -792,6 +834,7 @@ $("#import-soubor").addEventListener("change", async (e) => {
 });
 window.addEventListener("hashchange", podleHashe);
 
+migrujUlozene();
 vykresli();
 podleHashe();
 prizpusobPrvni();

@@ -158,6 +158,54 @@ def test_web_obsahuje_seznamy():
     assert [s["id"] for s in data["seznamy"]] == ["kontrolni-seznam", "registr-dokumentu", "lhuty-a-poplatky", "pozor-na", "varianty"]
 
 
+def _id_polozek(md):
+    """{id: text} zaškrtávacích položek; každá položka musí mít id."""
+    import re
+    radky = [r for r in md.splitlines() if re.match(r"\s*- \[ \] ", r)]
+    nalezy = [re.match(r"\s*- \[ \] (.*?) \{id=([\w:/-]+)\}$", r) for r in radky]
+    assert radky and all(nalezy)
+    ids = [m[2] for m in nalezy]
+    assert len(ids) == len(set(ids)), "duplicitní id položky"
+    return {m[2]: m[1] for m in nalezy}
+
+
+def test_kontrolni_seznam_id_unikatni_a_deterministicka():
+    import generuj_seznamy as gs
+    md = gs.vygeneruj_vse(s_id=True)[0]["kontrolni-seznam"]
+    assert md == gs.vygeneruj_vse(s_id=True)[0]["kontrolni-seznam"]
+    _id_polozek(md)
+    # bez značek je to přesně text v docs/, tedy i klíče, pod kterými web ukládal dřív
+    import re
+    assert re.sub(r" \{id=[^}]+\}", "", md) == gs.vygeneruj_vse()[0]["kontrolni-seznam"]
+
+
+def test_kontrolni_seznam_id_nezavisi_na_textu():
+    import generuj_seznamy as gs
+    d = gs.Data()
+    pred = _id_polozek(gs.kontrolni_seznam(d, s_id=True))
+    for kid, k in d.kroky.items():
+        k["nazev"] = "Jiný název " + kid
+        d.odhady[kid] = {"doba": {"obvykle": 999}, "naklady": []}
+    for dok in d.slovnik_raw.values():
+        dok["nazev"] = "Přejmenovaný dokument"
+    for info in d.registr.values():
+        info["vydava"] = "Někdo jiný"
+    po = _id_polozek(gs.kontrolni_seznam(d, s_id=True))
+    assert set(po) == set(pred)
+    assert all(po[i] != pred[i] for i in pred if not i.endswith("/vysledek"))
+
+
+def test_kontrolni_seznam_id_nezavisi_na_ostatnich_polozkach():
+    import generuj_seznamy as gs
+    d = gs.Data()
+    pred = set(_id_polozek(gs.kontrolni_seznam(d, s_id=True)))
+    kid, k = next((kid, k) for kid, k in d.nk.items() if len({x for p in k.vystupy for x in p.dokumenty}) > 1)
+    prvni = next(x for p in k.vystupy for x in p.dokumenty)
+    for p in k.vystupy:
+        p.dokumenty = [x for x in p.dokumenty if x != prvni]
+    assert set(_id_polozek(gs.kontrolni_seznam(d, s_id=True))) == pred - {f"k:{kid}/dok:{prvni}"}
+
+
 def test_odkazy_do_vlastniho_repozitare_se_neoveruji():
     import kontrola_odkazu as ko
     assert ko.je_vyjimka("https://github.com/Washek13/procesni-pruvodce-stavbou-domu/actions/workflows/kontrola.yml/badge.svg?branch=main")

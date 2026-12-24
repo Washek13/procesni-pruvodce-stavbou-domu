@@ -83,7 +83,7 @@ def priprav_data(kroky: list[dict], kriticka: list[str]) -> dict:
 
 def priprav_seznamy() -> list[dict]:
     """Přehledy pro stavebníka (kontrolní seznam, registr dokumentů…) jako Markdown pro záložky."""
-    texty, _ = generuj_seznamy.vygeneruj_vse()
+    texty, _ = generuj_seznamy.vygeneruj_vse(s_id=True)
     return [{"id": sid, "nazev": generuj_seznamy.SEZNAMY[sid],
              "md": text.replace(generuj_seznamy.HLAVICKA, "", 1).strip()}
             for sid, text in texty.items()]

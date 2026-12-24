@@ -181,7 +181,18 @@ def dny(n) -> str:
 
 # ---------------------------------------------------------------- 1. kontrolní seznam
 
-def kontrolni_seznam(d: Data) -> str:
+def kontrolni_seznam(d: Data, s_id: bool = False) -> str:
+    """S s_id=True (web) končí každá zaškrtávací položka značkou „ {id=…}“.
+
+    Pod tímto id ukládá web zaškrtnutí, proto se skládá jen z id kroku a id dokumentu
+    (dokumenty.yaml), nikdy z textu položky:
+        k:<krok>                  – krok
+        k:<krok>/dok:<dokument>   – získaný dokument
+        k:<krok>/vysledek         – výsledek kroku, u kterého není rozpoznaný žádný dokument
+    """
+    def znacka(ident: str) -> str:
+        return f" {{id={ident}}}" if s_id else ""
+
     r = [HLAVICKA, "# Kontrolní seznam stavebníka", "", UPOZORNENI, "",
          "Kroky jsou seřazené po fázích a v nich v pořadí, v jakém na sebe navazují. U každého kroku je, "
          "co musíte mít připravené (vstupy) a co má z kroku vzejít (výstupy) včetně toho, kdo dokument "
@@ -205,7 +216,8 @@ def kontrolni_seznam(d: Data) -> str:
             if poplatky:
                 stitky.append("poplatky " + rozpeti_kc(sum(p.get("min", 0) for p in poplatky),
                                                      sum(p.get("max", 0) for p in poplatky)))
-            r.append(f"- [ ] **{d.odkaz(kid)}**" + (" – " + ", ".join(stitky) if stitky else ""))
+            r.append(f"- [ ] **{d.odkaz(kid)}**" + (" – " + ", ".join(stitky) if stitky else "")
+                     + znacka(f"k:{kid}"))
             vstupy = []
             for p in k.vstupy:
                 for did in p.dokumenty:
@@ -221,9 +233,10 @@ def kontrolni_seznam(d: Data) -> str:
             if vystupy:
                 for did in vystupy:
                     vydava = (d.registr.get(did) or {}).get("vydava")
-                    r.append(f"  - [ ] Získat: **{md_bunka(d.dok_nazev(did))}**" + (f" – {md_bunka(vydava)}" if vydava else ""))
+                    r.append(f"  - [ ] Získat: **{md_bunka(d.dok_nazev(did))}**" + (f" – {md_bunka(vydava)}" if vydava else "")
+                             + znacka(f"k:{kid}/dok:{did}"))
             elif k.vystupy:
-                r.append("  - [ ] Výsledek: " + md_bunka(k.vystupy[0].text))
+                r.append("  - [ ] Výsledek: " + md_bunka(k.vystupy[0].text) + znacka(f"k:{kid}/vysledek"))
         r.append("")
     return "\n".join(r)
 
@@ -364,11 +377,11 @@ def pozor_na(d: Data) -> str:
 
 # ---------------------------------------------------------------- hlavní část
 
-def vygeneruj_vse() -> tuple[dict[str, str], list[str]]:
-    """Vrátí ({id seznamu: Markdown}, varování). Používá i generuj_web.py."""
+def vygeneruj_vse(s_id: bool = False) -> tuple[dict[str, str], list[str]]:
+    """Vrátí ({id seznamu: Markdown}, varování). Používá i generuj_web.py (s id položek)."""
     d = Data()
     texty = {
-        "kontrolni-seznam": kontrolni_seznam(d),
+        "kontrolni-seznam": kontrolni_seznam(d, s_id),
         "registr-dokumentu": registr_dokumentu(d),
         "lhuty-a-poplatky": lhuty_a_poplatky(d),
         "pozor-na": pozor_na(d),
