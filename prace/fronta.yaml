@@ -631,11 +631,13 @@ ukoly:
   - hydrogeologicky-pruzkum
   - dokumentace-pro-povoleni-stavby
   priorita: 40
-  stav: ceka
+  stav: probiha
   zalozeno: 2026-12-21T08:13Z
   schvaleni: ano
   po:
   - u20261221-12
+  beh: vcelka-20261224T2305
+  prevzato: 2026-12-24T23:09Z
 - id: u20261221-14
   typ: sprava
   nazev: 'Web: stabilní ID zaškrtnutí v seznamech'
@@ -646,11 +648,15 @@ ukoly:
     při načtení) a zachovej export/import zálohy.'
   kroky: []
   priorita: 35
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-21T08:13Z
   schvaleni: ano
   beh: vcelka-20261224T2305
   prevzato: 2026-12-24T23:06Z
+  hotovo: 2026-12-24T23:09Z
+  vysledek: Položky kontrolního seznamu mají id k:<krok>[/dok:<dokument>|/vysledek]; stará data v localStorage i
+    staré zálohy se převedou. Ověřeno v Chromiu (desktop, iPhone 13). Stav se ztratí jen při přejmenování id kroku
+    nebo dokumentu.
 - id: u20261221-15
   typ: sprava
   nazev: 'Web: hledání napříč celým průvodcem'
