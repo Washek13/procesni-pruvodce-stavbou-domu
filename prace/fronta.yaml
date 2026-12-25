@@ -241,10 +241,13 @@ ukoly:
   - dokonceni-stavby
   - dokumentace-skutecneho-provedeni
   priorita: 30
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-20T19:47Z
   beh: vcelka-20261225T2306
   prevzato: 2026-12-25T23:08Z
+  hotovo: 2026-12-25T23:09Z
+  vysledek: 'Tři kroky prošlé, stav overeno potvrzen. Studie: znění § 138/2 od 2027 bylo vydáváno za dnešní, § 12
+    vyhl. 146/2024 opraven; dokončení: doplněny plánované změny; DSPS: pasport úřad nařídí (§ 245/3). Viz docs/kontrola-kvality.md.'
 - id: u20261220-13
   typ: sprava
   nazev: Uklidit data/odhady-cekajici (vše už je v krocích)
@@ -255,8 +258,10 @@ ukoly:
     nebo zdůvodněně ponechán, kontrola.sh a pytest projdou, vygenerované soubory beze změny obsahu odhadů.
   kroky: []
   priorita: 30
-  stav: ceka
+  stav: probiha
   zalozeno: 2026-12-20T19:47Z
+  beh: vcelka-20261225T2306
+  prevzato: 2026-12-25T23:09Z
 - id: u20261220-14
   typ: sprava
   nazev: Testy pro dalsi_krok.py a stahni_predpis.py
