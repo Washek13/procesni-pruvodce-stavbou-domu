@@ -258,10 +258,14 @@ ukoly:
     nebo zdůvodněně ponechán, kontrola.sh a pytest projdou, vygenerované soubory beze změny obsahu odhadů.
   kroky: []
   priorita: 30
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-20T19:47Z
   beh: vcelka-20261225T2306
   prevzato: 2026-12-25T23:09Z
+  hotovo: 2026-12-25T23:10Z
+  vysledek: Adresář odstraněn (všech 60 kroků má doba i naklady; u 8 se hodnoty lišily, platí krok), casova_osa.py,
+    generuj_seznamy.py a navaznosti.py ho už nečtou; dopln_odhady.py ponechán pro nové odhady. Vygenerované soubory
+    beze změny.
 - id: u20261220-14
   typ: sprava
   nazev: Testy pro dalsi_krok.py a stahni_predpis.py

@@ -85,7 +85,6 @@ data/registr-dokumentu.yaml kdo dokument vydává a jak dlouho platí (k id z do
 data/lhuty.yaml            zákonné a smluvní lhůty (s krokem a paragrafem)
 data/pozor-na.yaml         časté chyby a pasti (s krokem)
 skripty/dopln_odhady.py    vloží odhady doby a nákladů z YAML souboru do kroků
-data/odhady-cekajici/      odhady doby a nákladů, které ještě čekají na vložení do kroků
 skripty/dalsi_krok.py      výběr dalšího kroku k doplnění a zámky proti souběhu
 skripty/stahni_predpis.py  stažení aktuálního i budoucího znění předpisu z e-Sbírky
 skripty/pushni.sh          push do main při souběžné práci (přegeneruje diagram a web)
@@ -157,13 +156,13 @@ známý typ, zdroj u každé položky).
 ```bash
 python skripty/casova_osa.py              # kritická cesta a souhrn -> docs/casova-osa.md
 python skripty/casova_osa.py --vypis      # jen souhrn na výstup
-python skripty/dopln_odhady.py data/odhady-cekajici/*.yaml   # vloží čekající odhady (respektuje zámky)
+python skripty/dopln_odhady.py odhady.yaml   # vloží odhady ze souboru do kroků (respektuje zámky)
 ```
 
 `casova_osa.py` počítá tři scénáře (min, obvykle, max) metodou kritické cesty:
 krok začne, až skončí všechny jeho závislosti; nezávislé kroky běží souběžně.
 Volitelné kroky mají v základním odhadu nulovou dobu (`--s-volitelnymi` je započte).
-Kroky, které pole ještě nemají, vezme z `data/odhady-cekajici/` a v přehledu je označí.
+Kroky, které pole ještě nemají, v přehledu označí.
 
 ### Pravidla pro vstupy, výstupy a závislosti
 

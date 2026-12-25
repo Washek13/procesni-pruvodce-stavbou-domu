@@ -33,7 +33,7 @@ Projdi tyto zdroje a z každého nálezu udělej úkol (nebo ho přidej k existu
 | Návaznosti | `python skripty/navaznosti.py`, `python skripty/varianty.py --kontrola` | `oprava` |
 | Rozpracované kroky | `python skripty/dalsi_krok.py --pocet 20 --klid 0 --klid-faze 0` | `doplneni` |
 | Otevřené otázky | `grep -n "Otevřená otázka" kroky/*.md` | `overeni` / `hlidani` |
-| Čekající odhady | `ls data/odhady-cekajici/` a kroky bez polí `doba`/`naklady` | `doplneni` |
+| Chybějící odhady | kroky bez polí `doba`/`naklady` (`python skripty/casova_osa.py --vypis`) | `doplneni` |
 | Zastaralá data | kroky s „k <datu>“ nebo „stav k“ starším než ~4 týdny, nové předpisy ve Sbírce (`GET https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F<rok>%2F<n>` – DOKUMENT_NENALEZEN = nevyšlo) | `hlidani` |
 | Ověřené kroky | kroky `overeno`, které se dlouho neměnily nebo se jich týká nový předpis – namátková kontrola (2–3 týdně) | `overeni` |
 | Správa | duplicity ve skriptech, chybějící testy, generátory webu a seznamů, README, `dokumenty.yaml` | `sprava` |

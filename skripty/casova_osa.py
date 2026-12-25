@@ -2,8 +2,7 @@
 """Spočítá kritickou cestu a orientační odhad doby a nákladů od pozemku po kolaudaci.
 
 Vychází z nepovinných polí `doba` a `naklady` v krocích (viz README, „Doba a náklady“).
-Kroky, které pole ještě nemají, vezme z čekajících odhadů v data/odhady-cekajici/*.yaml
-(jsou-li tam) a označí je. Krok bez jakéhokoli odhadu se počítá s nulovou dobou.
+Krok bez odhadu se počítá s nulovou dobou a v přehledu je označen.
 
 Tři scénáře doby: optimistický (min), obvyklý (obvykle, jinak průměr min a max)
 a pesimistický (max). Volitelné kroky (`doba.volitelne: true` nebo `volitelny: true`) mají v základním
@@ -21,13 +20,11 @@ import sys
 from datetime import date, timedelta
 from pathlib import Path
 
-import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from generuj_diagram import FAZE, KOREN, je_volitelny, nacti_kroky  # noqa: E402
 
 VYSTUP = KOREN / "docs" / "casova-osa.md"
-CEKAJICI = KOREN / "data" / "odhady-cekajici"
 SCENARE = {"min": "optimistický", "obvykle": "obvyklý", "max": "pesimistický"}
 TYPY = {
     "pozemek": "Cena pozemku",
@@ -38,31 +35,18 @@ TYPY = {
 }
 
 
-def nacti_cekajici() -> dict[str, dict]:
-    odhady: dict[str, dict] = {}
-    for soubor in sorted(CEKAJICI.glob("*.yaml")):
-        odhady |= yaml.safe_load(soubor.read_text(encoding="utf-8")) or {}
-    return odhady
-
-
-def priprav(kroky: list[dict]) -> tuple[dict[str, dict], list[str], list[str]]:
-    """Doplní k_doba/k_naklady z kroku nebo z čekajících odhadů.
-    Vrátí (kroky podle id, id s čekajícím odhadem, id bez odhadu)."""
-    cekajici = nacti_cekajici()
-    podle_id, z_cekajicich, bez_odhadu = {}, [], []
+def priprav(kroky: list[dict]) -> tuple[dict[str, dict], list[str]]:
+    """Doplní k_doba/k_naklady z kroku. Vrátí (kroky podle id, id bez odhadu)."""
+    podle_id, bez_odhadu = {}, []
     for k in kroky:
         kid = k["id"]
         doba, naklady = k.get("doba"), k.get("naklady")
-        if (doba is None or naklady is None) and kid in cekajici:
-            doba = doba if doba is not None else cekajici[kid].get("doba")
-            naklady = naklady if naklady is not None else cekajici[kid].get("naklady")
-            z_cekajicich.append(kid)
         if doba is None:
             bez_odhadu.append(kid)
         k["k_doba"] = doba or {}
         k["k_naklady"] = naklady or []
         podle_id[kid] = k
-    return podle_id, z_cekajicich, bez_odhadu
+    return podle_id, bez_odhadu
 
 
 def volitelny(k: dict) -> bool:
@@ -148,7 +132,7 @@ def odkaz(k: dict) -> str:
     return f"[{k['nazev']}](../kroky/{k['_soubor']})"
 
 
-def vygeneruj(kroky, z_cekajicich, bez_odhadu, start: date, s_volitelnymi: bool) -> str:
+def vygeneruj(kroky, bez_odhadu, start: date, s_volitelnymi: bool) -> str:
     vysledky = {s: kriticka_cesta(kroky, s, s_volitelnymi) for s in SCENARE}
     zac, kon, cesta, celkem = vysledky["obvykle"]
     souhrn = souhrn_nakladu(kroky)
@@ -254,17 +238,14 @@ def vygeneruj(kroky, z_cekajicich, bez_odhadu, start: date, s_volitelnymi: bool)
                 pozn.append("volitelný")
             if k["id"] in na_ceste:
                 pozn.append("kritická cesta")
-            if k["id"] in z_cekajicich:
-                pozn.append("odhad čeká na vložení")
             if k["id"] in bez_odhadu:
                 pozn.append("bez odhadu")
             lhuta = str(d.get("zakonna_lhuta", "")).replace("|", "/")
             r.append(f"| {odkaz(k)} | {FAZE[faze]} | {doba} | {lhuta} | {cena} | {', '.join(pozn)} |")
-    if z_cekajicich or bez_odhadu:
+    if bez_odhadu:
         r += [
             "",
-            f"Odhad čeká na vložení do kroku: {len(z_cekajicich)} kroků (data/odhady-cekajici). "
-            f"Bez odhadu: {len(bez_odhadu)} kroků" + (f" ({', '.join(bez_odhadu)})" if bez_odhadu else "") + ".",
+            f"Bez odhadu: {len(bez_odhadu)} kroků ({', '.join(bez_odhadu)}).",
         ]
     return "\n".join(r) + "\n"
 
@@ -277,15 +258,15 @@ def main() -> int:
     parser.add_argument("--vypis", action="store_true", help="jen vypsat souhrn")
     args = parser.parse_args()
 
-    kroky, z_cekajicich, bez_odhadu = priprav(nacti_kroky())
+    kroky, bez_odhadu = priprav(nacti_kroky())
     if args.vypis:
         for s, nazev in SCENARE.items():
             _, _, cesta, celkem = kriticka_cesta(kroky, s, args.s_volitelnymi)
             print(f"{nazev}: {celkem} dní ({mesice(celkem)} měs.) – {' → '.join(cesta)}")
-        print(f"Z čekajících odhadů: {len(z_cekajicich)}, bez odhadu: {len(bez_odhadu)} {bez_odhadu}")
+        print(f"Bez odhadu: {len(bez_odhadu)} {bez_odhadu}")
         return 0
     VYSTUP.parent.mkdir(exist_ok=True)
-    VYSTUP.write_text(vygeneruj(kroky, z_cekajicich, bez_odhadu, args.start, args.s_volitelnymi), encoding="utf-8")
+    VYSTUP.write_text(vygeneruj(kroky, bez_odhadu, args.start, args.s_volitelnymi), encoding="utf-8")
     print(f"Zapsáno {VYSTUP.relative_to(KOREN)}.")
     return 0
 

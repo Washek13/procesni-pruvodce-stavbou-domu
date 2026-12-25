@@ -40,7 +40,6 @@ import yaml
 KOREN = Path(__file__).resolve().parent.parent
 ADRESAR_KROKU = KOREN / "kroky"
 SLOVNIK = KOREN / "dokumenty.yaml"
-CEKAJICI_ODHADY = KOREN / "data" / "odhady-cekajici"
 
 VOLITELNY_ZACATEK = ("pripadne", "volitelne", "pokud", "je-li", "jsou-li", "u studny", "u cov")
 VOLITELNY_KDEKOLI = ("(je-li", "(jsou-li", "(pokud", ", pokud", "je-li vyzad", "jsou-li jiz",
@@ -102,7 +101,7 @@ class Krok:
     faze: str
     volitelny: bool
     zavisi_na: list[str]
-    doba: dict = field(default_factory=dict)   # odhad doby (z kroku nebo z data/odhady-cekajici)
+    doba: dict = field(default_factory=dict)   # odhad doby
     vstupy: list[Polozka] = field(default_factory=list)
     vystupy: list[Polozka] = field(default_factory=list)
     soubor: Path | None = None
@@ -161,10 +160,6 @@ def nacti_kroky(slovnik: dict[str, Dokument], adresar: Path = ADRESAR_KROKU) -> 
         data["_soubor"] = soubor
         surova[data.get("id", soubor.stem)] = data
     ids = set(surova)
-    cekajici: dict = {}
-    if CEKAJICI_ODHADY.is_dir():
-        for soubor in sorted(CEKAJICI_ODHADY.glob("*.yaml")):
-            cekajici |= yaml.safe_load(soubor.read_text(encoding="utf-8")) or {}
     kroky = {}
     for kid, d in surova.items():
         nazev = str(d.get("nazev", kid))
@@ -174,7 +169,7 @@ def nacti_kroky(slovnik: dict[str, Dokument], adresar: Path = ADRESAR_KROKU) -> 
             faze=str(d.get("faze", "")),
             volitelny=krok_je_volitelny(d),
             zavisi_na=list(d.get("zavisi_na") or []),
-            doba=d.get("doba") or (cekajici.get(kid) or {}).get("doba") or {},
+            doba=d.get("doba") or {},
             soubor=d["_soubor"],
         )
         if k.doba.get("volitelne"):

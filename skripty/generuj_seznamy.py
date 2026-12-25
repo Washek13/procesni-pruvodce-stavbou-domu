@@ -10,7 +10,6 @@ Výstupy:
 Zdroje dat (jen se čtou):
     kroky/*.md                    – kroky (vstupy, výstupy, závislosti, planovane_zmeny, doba, naklady)
     dokumenty.yaml                – slovník dokumentů (navaznosti.py páruje vstupy a výstupy)
-    data/odhady-cekajici/*.yaml   – odhady doby a nákladů, které ještě nejsou v krocích
     data/registr-dokumentu.yaml   – kdo dokument vydává a jak dlouho platí
     data/lhuty.yaml               – zákonné a smluvní lhůty
     data/pozor-na.yaml            – časté chyby a pasti
@@ -36,7 +35,6 @@ from generuj_diagram import FAZE, KOREN, nacti_kroky
 
 DOCS = KOREN / "docs"
 DATA = KOREN / "data"
-CEKAJICI = DATA / "odhady-cekajici"
 
 SEZNAMY = {
     "kontrolni-seznam": "Kontrolní seznam",
@@ -73,12 +71,7 @@ class Data:
         self.registr = nacti_yaml(DATA / "registr-dokumentu.yaml").get("dokumenty") or {}
         self.lhuty = nacti_yaml(DATA / "lhuty.yaml").get("lhuty") or []
         self.pozor = nacti_yaml(DATA / "pozor-na.yaml").get("pozor_na") or []
-        cekajici: dict = {}
-        if CEKAJICI.is_dir():
-            for s in sorted(CEKAJICI.glob("*.yaml")):
-                cekajici |= nacti_yaml(s)
-        self.odhady = {kid: {"doba": k.get("doba") or (cekajici.get(kid) or {}).get("doba") or {},
-                             "naklady": k.get("naklady") or (cekajici.get(kid) or {}).get("naklady") or []}
+        self.odhady = {kid: {"doba": k.get("doba") or {}, "naklady": k.get("naklady") or []}
                        for kid, k in self.kroky.items()}
         self.poradi = self._poradi()
         self.vyrobci: dict[str, list[str]] = {}
@@ -130,7 +123,7 @@ class Data:
                     v.append(f"data/{soubor}: položka {i} odkazuje na neznámý krok '{p.get('krok')}'")
         for kid, o in self.odhady.items():
             if not o["doba"]:
-                v.append(f"kroky/{kid}.md: chybí odhad doby (pole doba ani data/odhady-cekajici)")
+                v.append(f"kroky/{kid}.md: chybí odhad doby (pole doba)")
             for z in self.kroky[kid].get("planovane_zmeny") or []:
                 if isinstance(z, dict) and not z.get("ucinnost"):
                     v.append(f"kroky/{kid}.md: plánovaná změna bez data účinnosti")

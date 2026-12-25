@@ -211,3 +211,11 @@ def test_odkazy_do_vlastniho_repozitare_se_neoveruji():
     assert ko.je_vyjimka("https://github.com/Washek13/procesni-pruvodce-stavbou-domu/actions/workflows/kontrola.yml/badge.svg?branch=main")
     assert ko.je_vyjimka("https://washek13.github.io/procesni-pruvodce-stavbou-domu/")
     assert not ko.je_vyjimka("https://github.com/jiny/repozitar")
+
+
+# --- casova_osa.priprav ------------------------------------------------------
+
+def test_priprav_oznaci_krok_bez_odhadu():
+    kroky, bez_odhadu = co.priprav([krok("a", doba={"min": 1, "max": 2}, naklady=[]), krok("b")])
+    assert bez_odhadu == ["b"]
+    assert kroky["b"]["k_doba"] == {} and kroky["b"]["k_naklady"] == []
