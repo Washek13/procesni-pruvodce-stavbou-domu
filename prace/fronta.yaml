@@ -221,8 +221,10 @@ ukoly:
   - souhlasy-ucastniku-rizeni
   - predbezna-informace
   priorita: 30
-  stav: ceka
+  stav: probiha
   zalozeno: 2026-12-20T19:47Z
+  beh: vcelka-20261225T2306
+  prevzato: 2026-12-25T23:06Z
 - id: u20261220-12
   typ: overeni
   nazev: 'Namátková kontrola: studie, dokončení stavby, DSPS'
