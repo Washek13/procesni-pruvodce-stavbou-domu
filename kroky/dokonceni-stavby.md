@@ -43,6 +43,18 @@ zdroje:
   - nazev: MMR – Kolaudační řízení krok za krokem (příručka ISSŘ)
     url: https://mmr.gov.cz/getmedia/c10337e2-1290-415e-8d71-d47ebfd2d064/Kolaudacni-rizeni-krok-za-krokem_1.pdf.aspx?ext=.pdf
     paragraf: ""
+planovane_zmeny:
+  - popis: >
+      Novela 215/2026 Sb. (čl. I bod 486) mění vymezení nepodstatných odchylek (§ 224 odst. 3): místo zásahu do
+      nosných konstrukcí a způsobu užívání rozhoduje mechanická odolnost a stabilita a účel užívání; nově
+      zahrnuje i „jiné nepodstatné změny“.
+    ucinnost: "2027-01-01"
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
+  - popis: >
+      U rodinného domu už zákon nevyžaduje dokumentaci pro provádění stavby (§ 160 odst. 2 písm. a), čl. I body
+      365 a 366 novely 215/2026 Sb.). Do 31. 12. 2026 je povinná.
+    ucinnost: "2027-01-01"
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
 doba:
   min: 7
   obvykle: 21
@@ -67,8 +79,10 @@ stav: overeno
   kolaudačního rozhodnutí (§ 167 písm. c). Viz krok stavebni-denik.
 - Stavebník uchovává od zahájení do dokončení všechny povinné doklady a dokumentace a není-li vlastníkem, předá
   je vlastníkovi nejpozději po dokončení nebo kolaudaci (§ 161 odst. 1). Vlastník uchovává ověřenou dokumentaci,
-  dokumentaci s vyznačením odchylek, rozhodnutí a další doklady po celou dobu trvání stavby (§ 167 písm. d).
-- Nepodstatné odchylky vymezuje § 224 odst. 3 (od 1. 1. 2027 v upraveném znění, viz krok provedeni-stavby);
+  dokumentaci pro provádění stavby, dokumentaci s vyznačením odchylek, rozhodnutí a další doklady po celou dobu
+  trvání stavby (§ 167 písm. d), od 1. 1. 2027 § 167 odst. 1 písm. d)).
+- Nepodstatné odchylky vymezuje § 224 odst. 3. Do 31. 12. 2026 nesmí měnit půdorys, výšku ani způsob užívání, zasahovat
+  do nosných konstrukcí a ovlivnit požární bezpečnost; od 1. 1. 2027 platí upravené znění (viz krok provedeni-stavby);
   stavební úřad nebo autorizovaný inspektor je posoudí při kolaudaci a uvede v kolaudačním rozhodnutí (§ 233 odst. 2).
 - Stavba se posuzuje podle požadavků na výstavbu a norem platných ke dni podání žádosti o povolení záměru (§ 233 odst. 3),
   takže zrušení vyhlášky 146/2024 Sb. od 1. 1. 2027 na již povolené stavby nedopadá.

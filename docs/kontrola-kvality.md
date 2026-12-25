@@ -59,6 +59,18 @@ jsou zapsané v sekci Nejistoty / Otevřené otázky jednotlivých kroků.
 - `pripojky-vody-a-kanalizace` počítá s povolením zvláštního užívání silnice pro výkop přípojky; u přípojky
   povolené spolu s domem to podle § 25 odst. 6 písm. c) bodu 3 zákona 13/1997 Sb. možná není nutné.
 
+## Druhé kolo: namátková kontrola 26. 12. 2026
+Pět kroků, které se od prvního kola skoro neměnily, znovu porovnáno s e-Sbírkou (znění k 26. 12. 2026 i k 1. 1. 2027).
+Všechny odkazy fungují. Všech pět zůstává `overeno`.
+
+| krok | nález a oprava |
+|---|---|
+| `souhlasy-ucastniku-rizeni` | Mezi účastníky chyběli držitelé věcných práv (§ 182 odst. 1 písm. c), d)). Ověření podpisu stojí 50 Kč, ne 30 Kč (položka 5 písm. a) sazebníku). Doplněna forma souhlasu vlastníka (§ 187 odst. 3, 4), vyloučení odvolání (§ 311 odst. 4, 5) a podnět k přezkumu osvědčení (§ 212a odst. 3–5). Nová otevřená otázka: souhlas u spoluvlastněného sousedního pozemku. |
+| `predbezna-informace` | Lhůty, poplatek i body novely 387–395 sedí. Doplněno omezení u řízení s velkým počtem účastníků, neformální konzultace a to, že informace o výjimkách a vázanost platí až od 2027. |
+| `architektonicka-studie` | Znění od 2027 vydávané za dnešní: odchylné požadavky dnes může stanovit jen ÚP s prvky regulačního plánu (§ 138 odst. 2). § 12 vyhl. 146/2024 upravuje vedení sítí pod terénem, ne napojení domu (to je § 143 odst. 2 SZ). Doplněny změny § 137, § 138 a § 157. |
+| `dokonceni-stavby` | Bez věcné chyby. Chyběly plánované změny (§ 224 odst. 3, dokumentace pro provádění u RD) a dnešní vymezení odchylek. |
+| `dokumentace-skutecneho-provedeni` | Pasport stavební úřad nařídí, neudělá-li ho vlastník sám (§ 245 odst. 3), ne „může nařídit“. Jinak sedí. |
+
 # Podrobné zprávy kontrolorů
 
 ## Fáze pozemek

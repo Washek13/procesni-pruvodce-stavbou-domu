@@ -221,10 +221,14 @@ ukoly:
   - souhlasy-ucastniku-rizeni
   - predbezna-informace
   priorita: 30
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-20T19:47Z
   beh: vcelka-20261225T2306
   prevzato: 2026-12-25T23:06Z
+  hotovo: 2026-12-25T23:08Z
+  vysledek: 'Oba kroky prošlé, stav overeno potvrzen. Opraveno: držitelé věcných práv jako účastníci, ověření podpisu
+    50 Kč, forma souhlasu vlastníka, zrychlené povolení bez odvolání. Otevřené: souhlas u spoluvlastněného sousedního
+    pozemku. Viz docs/kontrola-kvality.md.'
 - id: u20261220-12
   typ: overeni
   nazev: 'Namátková kontrola: studie, dokončení stavby, DSPS'
@@ -237,8 +241,10 @@ ukoly:
   - dokonceni-stavby
   - dokumentace-skutecneho-provedeni
   priorita: 30
-  stav: ceka
+  stav: probiha
   zalozeno: 2026-12-20T19:47Z
+  beh: vcelka-20261225T2306
+  prevzato: 2026-12-25T23:08Z
 - id: u20261220-13
   typ: sprava
   nazev: Uklidit data/odhady-cekajici (vše už je v krocích)

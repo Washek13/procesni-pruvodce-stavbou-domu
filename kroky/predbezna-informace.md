@@ -30,9 +30,10 @@ planovane_zmeny:
   - popis: >
       Od 1. 1. 2027 (novela 215/2026 Sb., čl. I body 387–395) se § 174 rozšiřuje: dosavadní odst. 1 (stavební úřad)
       se stává odst. 2 a předběžná informace nově zahrnuje i soulad záměru s územně plánovací
-      dokumentací, účastníky řízení, výklad požadavků na výstavbu podle § 137 a možnost výjimek
+      dokumentací, účastníky řízení (ne u řízení s velkým počtem účastníků), výklad požadavků na výstavbu podle § 137 a možnost výjimek
       podle § 138 odst. 1 a posouzení změn stavby podle § 224; dotčený orgán nově informuje
-      i o rozsahu potřebné dokumentace (odst. 3). Předběžnou informaci do 30 dnů nově
+      i o rozsahu potřebné dokumentace (odst. 3). Úřady, obce, kraje a pořizovatelé nově poskytují
+      také neformální konzultace (odst. 1). Předběžnou informaci do 30 dnů nově
       poskytují i obec a kraj (odst. 4) a pořizovatel (odst. 5). Od předběžné informace se lze
       odchýlit jen v případech podle § 174 odst. 7 (nové skutečnosti, změna okolností či
       předpisů, rozpor s předpisy nebo nesprávnost).
@@ -62,10 +63,12 @@ stav: overeno
 ## Kdy se hodí
 - Pozemek v obci bez územního plánu nebo na hraně zastavitelného území.
 - Nejasnost, které dotčené orgány se budou vyjadřovat (ochrana přírody, památky, ZPF).
-- Atypický dům (výška, odstupy), kde hrozí potřeba výjimky z požadavků na výstavbu.
+- Atypický dům (výška, odstupy), kde hrozí potřeba výjimky z požadavků na výstavbu. Informaci o výkladu požadavků
+  a možnosti výjimky musí úřad poskytnout až od 1. 1. 2027 (§ 174 odst. 2 písm. e)).
 
 Předběžná informace není rozhodnutím a nenahrazuje povolení ani stanoviska; slouží k odhadu
-rizik před dokončením projektu.
+rizik před dokončením projektu. Do 31. 12. 2026 zákon neříká, nakolik je jí úřad vázán; od 1. 1. 2027 se od ní lze
+odchýlit jen z důvodů v § 174 odst. 7.
 
 Poplatek 1 000 Kč se platí stavebnímu úřadu. Za předběžnou informaci obce, kraje nebo obce jako pořizovatele územního
 plánu (§ 174 odst. 4 a 5 od 1. 1. 2027) se podle našeho výkladu neplatí, protože nejde o výkon státní správy; viz

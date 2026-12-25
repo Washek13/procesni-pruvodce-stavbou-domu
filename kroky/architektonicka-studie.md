@@ -56,7 +56,10 @@ planovane_zmeny:
   - popis: "Novela č. 215/2026 Sb. (čl. I body 386–395): úřady, obce, kraje a pořizovatelé poskytují neformální konzultace (§ 174 odst. 1). Předběžná informace stavebního úřadu bude i o souladu záměru s ÚPD, o výkladu požadavků na výstavbu (§ 137) a o výjimkách (§ 138). Odchýlit se od ní lze jen ze zákonných důvodů (§ 174 odst. 7). Hodí se použít právě nad studií."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
-  - popis: "Novela č. 215/2026 Sb. (bod 352): údaje z digitální technické mapy kraje se projektantovi poskytují bez omezení na neveřejnou část (§ 156 odst. 3)."
+  - popis: "Novela č. 215/2026 Sb. (bod 352): údaje z digitální technické mapy kraje se projektantovi poskytují bez omezení na neveřejnou část (§ 156 odst. 3; do 31. 12. 2026 zákon mluví jen o údajích z neveřejné části)."
+    ucinnost: "2027-01-01"
+    zdroj: https://e-sbirka.gov.cz/sb/2026/215
+  - popis: "Novela č. 215/2026 Sb. (§ 137 a § 138): požadavky na výstavbu se použijí s ohledem na technickou, funkční a ekonomickou proveditelnost (§ 137 odst. 2), v proluce se některé neuplatní, brání-li tomu závažné důvody nebo zjevně nepřiměřené náklady (§ 137 odst. 4 písm. g)). Výjimku půjde povolit i tam, kde ji prováděcí předpis výslovně nepřipouští (§ 138 odst. 1), a odchylné požadavky může stanovit každý územní plán (§ 138 odst. 2)."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: "Vyhláška č. 146/2024 Sb. se novelou č. 215/2026 Sb. ruší a nahradí ji nařízení vlády. Do jeho účinnosti, nejdéle do 31. 12. 2027, se podle vyhlášky postupuje (čl. II bod 53). Studie zpracovaná v roce 2027 by měla počítat s možnou změnou požadavků (odstupy, parkování) do doby podání žádosti."
@@ -81,7 +84,8 @@ stav: overeno
 
 ## Je studie povinná?
 Není. Stavební zákon jmenuje jako projektovou dokumentaci jen dokumentaci pro povolení, provádění
-a odstranění stavby, rámcové povolení a změnu využití území (§ 157). Studie stavby mezi nimi
+a odstranění stavby, rámcové povolení a změnu využití území (§ 157; od 1. 1. 2027 se u rodinného domu
+dokumentace pro provádění a odstranění stavby už nevyžaduje, s výjimkou odstranění staveb s azbestem). Studie stavby mezi nimi
 není a obsah jí nestanoví ani vyhláška č. 131/2024 Sb. Nezaměňujte ji s **územní studií**
 (§ 67–68). Územní studii pořizuje pořizovatel, ne stavebník, a slouží jako podklad pro
 rozhodování v území. Pokud ji ÚP pro danou lokalitu vyžaduje, musí s ní být váš návrh v souladu.
@@ -96,17 +100,21 @@ Pořizovatel může uložit tomu, kdo hodlá změnu v území realizovat, aby ji
   stanovit stavební čáry, umístění a velikost stavby, výšku, tvar, odstupy a vzhled (§ 85). Studie
   ho musí respektovat. RP může jako podmínku rozhodování požadovat plánovací smlouvu nebo
   architektonickou soutěž (§ 86 odst. 3, 4).
-- **Odchylné požadavky:** ÚP nebo RP může stanovit požadavky na vymezování pozemků a umisťování
-  staveb odchylně od vyhlášky, pokud to vyhláška umožňuje (§ 138 odst. 2). Proto čtěte i textovou
+- **Odchylné požadavky:** RP nebo ÚP s prvky regulačního plánu může stanovit požadavky na vymezování
+  pozemků a umisťování staveb odchylně od vyhlášky, pokud to vyhláška umožňuje (§ 138 odst. 2).
+  Od 1. 1. 2027 to může každý ÚP. Proto čtěte i textovou
   část ÚP, ne jen vyhlášku.
 
 ## Postup
 1. **Podklady:** projektant převezme zaměření pozemku, výřez z digitální technické mapy kraje
    (§ 156 odst. 3), regulativy ÚP a zadání. Zkontroluje podle vyhl. č. 146/2024 Sb.:
-   - odstupy, zpravidla min. 2 m od hranice pozemku, s výjimkami (§ 11),
+   - odstupy, min. 2 m od hranice pozemku (neplatí k veřejnému prostranství a v případech podle § 11 odst. 3);
+     ve stěně přímo na hranici nesmějí být otvory (§ 11 odst. 4),
    - parkování (§ 7),
    - stavby na pozemku RD (§ 10),
-   - napojení na technickou infrastrukturu (§ 12).
+   - vedení sítí technické infrastruktury, v zastavěném území a zastavitelné ploše pod terénem (§ 12).
+
+   Napojení domu na sítě a komunikaci a přístup požární techniky požaduje přímo stavební zákon (§ 143 odst. 2).
 2. **Varianty a konzultace:** obvykle se zpracují 1–3 varianty osazení a dispozice a vybraná varianta
    se pak dopracuje. Počet kol připomínek má být dán smlouvou.
 3. **Technický koncept:** způsob založení podle geologie, radonové opatření, zdroj vody,
@@ -118,7 +126,7 @@ Pořizovatel může uložit tomu, kdo hodlá změnu v území realizovat, aby ji
 5. **Ověření u úřadů (doporučeno):** u nejasného regulativu nebo požadované výjimky požádejte
    s náčrtem studie o předběžnou informaci (§ 174, krok predbezna-informace). Lhůta je 30 dnů.
    Od 1. 1. 2027 lze žádat i o informaci o souladu s ÚPD a o výkladu požadavků na výstavbu.
-   Úřad se od ní může odchýlit jen z důvodů v § 174 odst. 7. Dále jsou k dispozici neformální
+   Úřad se od ní pak může odchýlit jen z důvodů v § 174 odst. 7. Od téhož dne jsou k dispozici i neformální
    konzultace (§ 174 odst. 1) a předběžná informace obce a pořizovatele (§ 174 odst. 4, 5).
 6. **Odsouhlasení studie** písemně (zápis / podpis) uzavře fázi a je podkladem pro fakturaci.
 
