@@ -275,8 +275,10 @@ ukoly:
     -p nebere paragrafy s písmenem (např. 7a) – oprav a otestuj. Hotovo = nové testy v tests/, kontrola.sh projde.'
   kroky: []
   priorita: 30
-  stav: ceka
+  stav: probiha
   zalozeno: 2026-12-20T19:47Z
+  beh: vcelka-20261226T2306
+  prevzato: 2026-12-26T23:06Z
 - id: u20261220-15
   typ: sprava
   nazev: Přepis kroků na stav po 1. 1. 2027
@@ -691,9 +693,11 @@ ukoly:
     lhůty a poplatky, pozor na, varianty) s výsledky a odkazem na místo; bez diakritiky, česky.'
   kroky: []
   priorita: 30
-  stav: ceka
+  stav: probiha
   zalozeno: 2026-12-21T08:13Z
   schvaleni: ano
+  beh: vcelka-20261226T2306
+  prevzato: 2026-12-26T23:06Z
 - id: u20261221-16
   typ: doplneni
   nazev: 'Web: slovníček pojmů'
@@ -704,9 +708,11 @@ ukoly:
     na webu a zvýraznění pojmů v detailu kroku s vysvětlivkou. Ke kontrole dat přidej validaci v kontrola.sh.'
   kroky: []
   priorita: 30
-  stav: ceka
+  stav: probiha
   zalozeno: 2026-12-21T08:13Z
   schvaleni: ano
+  beh: vcelka-20261226T2306
+  prevzato: 2026-12-26T23:06Z
 - id: u20261221-17
   typ: sprava
   nazev: 'Web: pohodlné ovládání na mobilu'
