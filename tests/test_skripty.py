@@ -158,6 +158,13 @@ def test_web_obsahuje_seznamy():
     assert [s["id"] for s in data["seznamy"]] == ["kontrolni-seznam", "registr-dokumentu", "lhuty-a-poplatky", "pozor-na", "varianty"]
 
 
+def test_web_hledani_mimo_ovladani_diagramu():
+    """Hledání musí být vidět i v přehledech, kde se ovládání diagramu (.ovladani) skrývá."""
+    html = gw.SABLONA.read_text(encoding="utf-8")
+    hledani, ovladani = html.index('<div class="hledani"'), html.index('<div class="ovladani"')
+    assert hledani < html.index('id="hledat"') < html.index('id="vysledky"') < ovladani
+
+
 def _id_polozek(md):
     """{id: text} zaškrtávacích položek; každá položka musí mít id."""
     import re

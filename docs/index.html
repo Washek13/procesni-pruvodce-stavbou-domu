@@ -23,6 +23,17 @@ header .souhrn { color: var(--muted); font-size: 13px; }
 .ovladani label { display: inline-flex; gap: 5px; align-items: center; cursor: pointer; white-space: nowrap; }
 input[type=search], select { font: inherit; padding: 4px 8px; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
 input[type=search] { width: 210px; }
+.hledani { position: relative; margin-left: auto; }
+.hledani + .ovladani { margin-left: 0; }
+#vysledky { position: absolute; right: 0; top: calc(100% + 6px); width: min(560px, 92vw); max-height: 70vh; overflow-y: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 8px 28px rgba(0,0,0,.22); padding: 6px 0 8px; z-index: 10; }
+#vysledky[hidden] { display: none; }
+#vysledky h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .5px; color: var(--muted); margin: 8px 14px 2px; }
+#vysledky a { display: block; padding: 7px 14px; color: inherit; text-decoration: none; border-left: 3px solid transparent; }
+#vysledky a:hover, #vysledky a:focus { background: #eef4ff; border-left-color: var(--anc); outline: none; }
+#vysledky a small { display: block; color: var(--muted); }
+#vysledky mark { background: #ffec99; color: inherit; padding: 0; }
+#vysledky button { font: inherit; font-size: 13px; border: 0; background: none; color: #1c5fc8; cursor: pointer; padding: 6px 14px; }
+#vysledky .prazdne { margin: 8px 14px; }
 .zoom { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
 .zoom button { font: inherit; border: 0; background: #fff; padding: 4px 9px; cursor: pointer; }
 .zoom button + button { border-left: 1px solid var(--line); }
@@ -99,7 +110,9 @@ aside .paticka { margin-top: 22px; font-size: 12.5px; color: var(--muted); }
 @media (max-width: 760px) {
   aside { position: absolute; inset: 0; width: auto; }
   input[type=search] { width: 150px; }
-  .ovladani { margin-left: 0; }
+  .ovladani, .hledani { margin-left: 0; }
+  .hledani, .hledani input[type=search] { width: 100%; }
+  #vysledky { left: 0; right: 0; width: auto; max-height: 60vh; }
   .legenda { display: none; }
 }
 .zalozky { display: flex; flex-wrap: wrap; gap: 4px; }
@@ -123,10 +136,11 @@ aside .paticka { margin-top: 22px; font-size: 12.5px; color: var(--muted); }
 #seznam li.ukol { list-style: none; margin-left: -20px; }
 #seznam li.ukol input { margin: 0 6px 0 0; vertical-align: -2px; }
 #seznam li.ukol.hotovo > span { color: var(--muted); text-decoration: line-through; }
+#seznam .nalezeno { background: #fff3bf; outline: 2px solid #ffd43b; outline-offset: 2px; }
 #seznam a.krok { color: inherit; text-decoration: none; border-bottom: 1px dotted currentColor; cursor: pointer; }
 #seznam a.krok:hover { color: #1c5fc8; }
 @media print {
-  header .ovladani, .legenda, .zalozky, #seznam .nastroje { display: none !important; }
+  header .ovladani, .hledani, .legenda, .zalozky, #seznam .nastroje { display: none !important; }
   body { display: block; height: auto; background: #fff; }
   body.rezim-seznam header { display: none; }
   #seznam { overflow: visible; padding: 0; }
@@ -142,8 +156,11 @@ aside .paticka { margin-top: 22px; font-size: 12.5px; color: var(--muted); }
   <h1>Procesní průvodce stavbou rodinného domu</h1>
   <span class="souhrn" id="souhrn"></span>
   <nav class="zalozky" id="zalozky" aria-label="Pohledy"></nav>
+  <div class="hledani" role="search">
+    <input type="search" id="hledat" placeholder="Hledat v průvodci…" aria-label="Hledat v krocích i přehledech" autocomplete="off">
+    <div id="vysledky" hidden></div>
+  </div>
   <div class="ovladani">
-    <input type="search" id="hledat" placeholder="Hledat krok…" aria-label="Hledat krok">
     <label><input type="checkbox" id="volitelne" checked> volitelné větve</label>
     <label title="Nejdelší řetězec povinných kroků"><input type="checkbox" id="kriticka" checked> kritická cesta</label>
     <label>stav <select id="stav" aria-label="Stav ověření">
@@ -665,12 +682,111 @@ document.addEventListener("keydown", (e) => {
 $("#volitelne").addEventListener("change", (e) => { stavUI.volitelne = e.target.checked; vykresli(); });
 $("#kriticka").addEventListener("change", (e) => { stavUI.kriticka = e.target.checked; document.body.classList.toggle("kriticka-zap", stavUI.kriticka); });
 $("#stav").addEventListener("change", (e) => { stavUI.stav = e.target.value; zvyrazni(); });
-$("#hledat").addEventListener("input", (e) => { stavUI.hledat = e.target.value.trim(); zvyrazni(); });
-$("#hledat").addEventListener("keydown", (e) => {
-  if (e.key !== "Enter") return;
-  const prvni = DATA.kroky.find((k) => VIDITELNE.has(k.id) && odpovidaFiltru(k));
-  if (prvni) vyber(prvni.id, true);
+// ---------- Hledání v krocích i přehledech ----------
+// Prohledávané kusy přehledů: položky seznamů, řádky tabulek a odstavce. Kus se odkazuje pořadím
+// v přehledu (#seznam=<id>&kus=<n>), protože vykreslení i index používají tentýž HTML výstup.
+const KUSY = "li, tbody tr, p, blockquote";
+const NA_SKUPINU = 6;
+let indexPrehledu = null;
+function sestavIndex() {
+  if (indexPrehledu) return indexPrehledu;
+  indexPrehledu = [];
+  for (const s of SEZNAMY.values()) {
+    const kusy = new DOMParser().parseFromString(markdown(s.md), "text/html").body;
+    let nadpis = "", rodic = "", n = 0;
+    for (const e of kusy.querySelectorAll("h2, h3, h4, " + KUSY)) {
+      if (/^H\d$/.test(e.tagName)) { nadpis = e.textContent; rodic = ""; continue; }
+      const vnorena = e.tagName === "LI" && e.hasAttribute("style");
+      const text = e.tagName === "TR" ? [...e.cells].map((b) => b.textContent.trim()).filter(Boolean).join(" · ") : e.textContent.trim();
+      indexPrehledu.push({ seznam: s.id, kus: n++, text, norma: normalizuj(text), kde: [nadpis, vnorena && rodic].filter(Boolean).join(" › ") });
+      if (e.tagName === "LI" && !vnorena) rodic = text.split(" – ")[0];
+    }
+  }
+  return indexPrehledu;
+}
+
+// Úryvek kolem prvního výskytu se zvýrazněnými slovy; hledá se bez diakritiky.
+function uryvek(text, slova, delka = 170) {
+  const znaky = [...text.normalize("NFC")], norma = znaky.map((z) => normalizuj(z)[0] || " ").join("");
+  const mista = slova.map((w) => norma.indexOf(w)).filter((i) => i >= 0);
+  const prvni = mista.length ? Math.min(...mista) : 0;
+  let od = Math.max(0, prvni - 50);
+  if (od) while (od < prvni && !/\s/.test(znaky[od - 1])) od++;  // nezačínat uprostřed slova
+  const po = Math.min(znaky.length, od + delka);
+  const zvyr = new Set();
+  for (const w of slova) for (let i = norma.indexOf(w, od); i >= 0 && i < po; i = norma.indexOf(w, i + w.length)) for (let j = 0; j < w.length; j++) zvyr.add(i + j);
+  let html = od ? "…" : "";
+  for (let i = od; i < po; i++) html += (zvyr.has(i) && !zvyr.has(i - 1) || zvyr.has(i) && i === od ? "<mark>" : "") + esc(znaky[i]) + (zvyr.has(i) && (!zvyr.has(i + 1) || i === po - 1) ? "</mark>" : "");
+  return html + (po < znaky.length ? "…" : "");
+}
+
+function hledej(dotaz) {
+  const slova = normalizuj(dotaz).split(/\s+/).filter(Boolean);
+  if (normalizuj(dotaz).trim().length < 2) return [];
+  const maVse = (t) => slova.every((w) => t.includes(w));
+  const kroky = [];
+  for (const k of DATA.kroky) {
+    const holeTelo = k.telo.replace(/\[([^\]]+)\]\([^)\s]+\)/g, "$1").replace(/[*`#|>]+/g, " ").replace(/\s+/g, " ");
+    const text = [k.popis, ...k.vstupy, ...k.vystupy, holeTelo].join(" · ");
+    if (!maVse(normalizuj([k.id, k.nazev, text].join(" ")))) continue;
+    const nazev = normalizuj(k.nazev);
+    kroky.push({ href: "#" + k.id, nadpis: uryvek(k.nazev, slova, 200), popis: esc(NAZEV_FAZE.get(k.faze) || k.faze) + " · " + uryvek(text, slova, 130),
+                 vaha: maVse(nazev) ? 2 : slova.some((w) => nazev.includes(w)) ? 1 : 0 });
+  }
+  kroky.sort((a, b) => b.vaha - a.vaha);
+  const skupiny = [{ nazev: "Kroky", polozky: kroky }];
+  for (const s of SEZNAMY.values())
+    skupiny.push({ nazev: s.nazev, polozky: sestavIndex().filter((x) => x.seznam === s.id && maVse(x.norma))
+      .map((x) => ({ href: `#seznam=${s.id}&kus=${x.kus}`, nadpis: uryvek(x.text, slova), popis: esc(x.kde) })) });
+  return skupiny.filter((s) => s.polozky.length);
+}
+
+const rozbalene = new Set();
+function vykresliVysledky() {
+  const panel = $("#vysledky"), dotaz = $("#hledat").value.trim();
+  if (dotaz.length < 2) { panel.hidden = true; panel.innerHTML = ""; return; }
+  const skupiny = hledej(dotaz);
+  panel.innerHTML = skupiny.map((s) => {
+    const vse = rozbalene.has(s.nazev), polozky = vse ? s.polozky : s.polozky.slice(0, NA_SKUPINU);
+    return `<h3>${esc(s.nazev)} (${s.polozky.length})</h3>` + polozky.map((p) => `<a href="${esc(p.href)}">${p.nadpis}${p.popis ? `<small>${p.popis}</small>` : ""}</a>`).join("")
+      + (polozky.length < s.polozky.length ? `<button type="button" data-skupina="${esc(s.nazev)}">Zobrazit všech ${s.polozky.length}</button>` : "");
+  }).join("") || '<p class="prazdne">Nic nenalezeno.</p>';
+  panel.hidden = false;
+}
+function skryjVysledky() { $("#vysledky").hidden = true; }
+function prejdi(href) {
+  skryjVysledky();
+  if (location.hash === href) podleHashe(); else location.hash = href;
+}
+
+let hledaniCasovac = 0;
+$("#hledat").addEventListener("input", (e) => {
+  stavUI.hledat = e.target.value.trim();
+  zvyrazni();
+  rozbalene.clear();
+  clearTimeout(hledaniCasovac);
+  hledaniCasovac = setTimeout(vykresliVysledky, 120);
 });
+$("#hledat").addEventListener("focus", () => { if ($("#vysledky").hidden) vykresliVysledky(); });
+$(".hledani").addEventListener("keydown", (e) => {
+  const odkazy = [...$("#vysledky").querySelectorAll("a")], i = odkazy.indexOf(document.activeElement);
+  if (e.key === "Escape") { e.stopPropagation(); $("#hledat").focus(); skryjVysledky(); }
+  else if (e.key === "ArrowDown" && odkazy.length) { e.preventDefault(); odkazy[Math.min(i + 1, odkazy.length - 1)].focus(); }
+  else if (e.key === "ArrowUp" && i >= 0) { e.preventDefault(); (odkazy[i - 1] || $("#hledat")).focus(); }
+  else if (e.key === "Enter" && e.target.id === "hledat") {
+    clearTimeout(hledaniCasovac);
+    vykresliVysledky();
+    const prvni = $("#vysledky a");
+    if (prvni) prejdi(prvni.getAttribute("href"));
+  }
+});
+$("#vysledky").addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-skupina]"), a = e.target.closest("a");
+  if (b) { e.stopPropagation(); rozbalene.add(b.dataset.skupina); vykresliVysledky(); }
+  else if (a) { e.preventDefault(); prejdi(a.getAttribute("href")); }
+});
+document.addEventListener("click", (e) => { if (!e.target.closest(".hledani")) skryjVysledky(); });
+
 // ---------- Přehledy pro stavebníka (záložky) ----------
 let aktivniSeznam = null;
 const ULOZISTE = "ppsd-ukoly";
@@ -725,7 +841,7 @@ function zalozky() {
   for (const s of SEZNAMY.values()) tl(s.id, s.nazev);
 }
 
-function rezim(id) {
+function rezim(id, kus) {
   aktivniSeznam = id && SEZNAMY.has(id) ? id : null;
   const seznam = !!aktivniSeznam;
   document.body.classList.toggle("rezim-seznam", seznam);
@@ -739,6 +855,8 @@ function rezim(id) {
       c.closest("li").classList.toggle("hotovo", c.checked);
     }
     $("#seznam").scrollTop = 0;
+    const cil = kus != null && $("#seznam-text").querySelectorAll(KUSY)[kus];
+    if (cil) { cil.classList.add("nalezeno"); cil.scrollIntoView({ block: "center" }); }
     document.title = s.nazev + " – průvodce stavbou rodinného domu";
   } else {
     document.title = "Procesní průvodce stavbou rodinného domu";
@@ -748,7 +866,8 @@ function rezim(id) {
 
 function podleHashe() {
   const h = decodeURIComponent(location.hash.slice(1));
-  if (h.startsWith("seznam=")) return rezim(h.slice(7));
+  const s = h.match(/^seznam=([\w-]+)(?:&kus=(\d+))?$/);
+  if (s) return rezim(s[1], s[2]);
   const bylSeznam = !!aktivniSeznam;
   rezim(null);
   if (bylSeznam) prizpusobPrvni();

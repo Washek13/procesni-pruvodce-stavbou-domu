@@ -696,11 +696,14 @@ ukoly:
     lhůty a poplatky, pozor na, varianty) s výsledky a odkazem na místo; bez diakritiky, česky.'
   kroky: []
   priorita: 30
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-21T08:13Z
   schvaleni: ano
   beh: vcelka-20261226T2306
   prevzato: 2026-12-26T23:06Z
+  hotovo: 2026-12-26T23:10Z
+  vysledek: 'Hledání ukazuje výsledky z kroků i ze všech přehledů (bez diakritiky, úryvek, odkaz na řádek #seznam=<id>&kus=<n>);
+    ověřeno v Chromiu na desktopu a iPhone 13. Nový přehled se prohledává automaticky.'
 - id: u20261221-16
   typ: doplneni
   nazev: 'Web: slovníček pojmů'
