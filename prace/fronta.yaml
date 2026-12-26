@@ -275,10 +275,13 @@ ukoly:
     -p nebere paragrafy s písmenem (např. 7a) – oprav a otestuj. Hotovo = nové testy v tests/, kontrola.sh projde.'
   kroky: []
   priorita: 30
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-20T19:47Z
   beh: vcelka-20261226T2306
   prevzato: 2026-12-26T23:06Z
+  hotovo: 2026-12-26T23:08Z
+  vysledek: Nové tests/test_dalsi_krok.py a tests/test_stahni_predpis.py (offline). stahni_predpis.py -p umí 7a,
+    rozsahy i seznam oddělený čárkami. dalsi_krok.py už nespadne na zámku se špatným tvarem JSON.
 - id: u20261220-15
   typ: sprava
   nazev: Přepis kroků na stav po 1. 1. 2027

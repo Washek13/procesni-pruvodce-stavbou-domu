@@ -93,7 +93,7 @@ def platne_zamky(platnost_h: float) -> dict[str, dict]:
         try:
             data = json.loads(soubor.read_text(encoding="utf-8"))
             zalozen = datetime.fromisoformat(data["zalozen"]).timestamp()
-        except (ValueError, KeyError, json.JSONDecodeError):
+        except (ValueError, KeyError, TypeError):
             continue
         if ted - zalozen < platnost_h * 3600:
             zamky[soubor.stem] = data

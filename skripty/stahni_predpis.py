@@ -4,7 +4,13 @@
 Použití:
   python skripty/stahni_predpis.py 283/2021                 # celý text na stdout
   python skripty/stahni_predpis.py 283/2021 -p 160-170      # jen vybrané paragrafy
+  python skripty/stahni_predpis.py 283/2021 -p 7a,10,160-162
   python skripty/stahni_predpis.py 131/2024 --datum 2026-12-18 -o /tmp/vyhl.txt
+
+Volba -p bere paragraf, rozsah nebo jejich seznam oddělený čárkami. Číslo bez písmene
+zahrnuje i všechny paragrafy s písmenem (7 = § 7, 7a, 7b…; 7-9 končí až za posledním § 9x),
+číslo s písmenem jen daný paragraf (7a; 7a-9 = od § 7a do konce § 9). Paragrafy se řadí
+podle čísla a pak abecedně podle písmen (10 < 10a < 10aa < 10b < 10z < 10za < 11).
 
 Používá veřejné API e-Sbírky (https://e-sbirka.gov.cz/sbr-cache/...). Weby zakonyprolidi.cz
 a epravo.cz bývají pro automatické klienty blokované, e-Sbírka ne.
@@ -20,6 +26,9 @@ import urllib.parse
 import urllib.request
 
 API = "https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/{kod}/fragmenty?cisloStranky={stranka}"
+
+PARAGRAF = r"([0-9]+)([a-z]{0,2})"
+VSECHNA_PISMENA = "{"  # v řazení až za „z“: horní mez bez písmene
 
 
 def platne_url(cislo: str, rok: str, datum: str) -> str:
@@ -61,30 +70,62 @@ def text(xhtml: str) -> str:
     return html.unescape(re.sub(r"<[^>]+>", "", xhtml or "")).strip()
 
 
+def rozsahy(text: str) -> list[tuple[tuple[int, str], tuple[int, str]]]:
+    """Převede zápis „7a,10,160-162“ na seznam mezí ((číslo, písmena) od, do), obě včetně."""
+    vysledek = []
+    for cast in text.split(","):
+        m = re.fullmatch(rf"\s*{PARAGRAF}(?:\s*-\s*{PARAGRAF})?\s*", cast)
+        if not m:
+            raise ValueError(f"nesrozumitelný zápis paragrafů „{text}“ "
+                             "(očekávám např. 7, 7a, 160-170 nebo 7a,10,160-162)")
+        cislo_od, pismena_od, cislo_do, pismena_do = m.groups()
+        if cislo_do is None:
+            cislo_do, pismena_do = cislo_od, pismena_od
+        od = (int(cislo_od), pismena_od)
+        do = (int(cislo_do), pismena_do or VSECHNA_PISMENA)
+        if od > do:
+            raise ValueError(f"rozsah paragrafů „{cast.strip()}“ má začátek za koncem")
+        vysledek.append((od, do))
+    return vysledek
+
+
+def vyber_paragrafy(radky: list[str], text: str) -> list[str]:
+    """Vybere z řádků předpisu paragrafy podle zápisu (viz rozsahy), v pořadí předpisu."""
+    meze = rozsahy(text)
+    vyber, uvnitr = [], False
+    for r in radky:
+        m = re.fullmatch(rf"§\s*{PARAGRAF}", r)
+        if m:
+            klic = (int(m.group(1)), m.group(2))
+            uvnitr = any(od <= klic <= do for od, do in meze)
+        if uvnitr:
+            vyber.append(r)
+    return vyber
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("predpis", help="číslo/rok, např. 283/2021")
     ap.add_argument("--datum", default=datetime.date.today().isoformat(), help="ke dni (ISO), výchozí dnes")
-    ap.add_argument("-p", "--paragrafy", help="rozsah paragrafů, např. 160-170 nebo 152")
+    ap.add_argument("-p", "--paragrafy", help="paragrafy, rozsahy a jejich seznam, např. 152, 7a, 160-170 nebo 7a,10,160-162")
     ap.add_argument("-o", "--vystup", help="soubor pro výstup (jinak stdout)")
     a = ap.parse_args()
-    cislo, rok = a.predpis.split("/")
+    m = re.fullmatch(r"\s*([0-9]+)/([0-9]{4})\s*", a.predpis)
+    if not m:
+        ap.error(f"předpis „{a.predpis}“ není ve tvaru číslo/rok, např. 283/2021")
+    cislo, rok = m.groups()
+    if a.paragrafy is not None:
+        try:
+            rozsahy(a.paragrafy)  # chybu ohlásit dřív, než se začne stahovat
+        except ValueError as e:
+            ap.error(str(e))
     radky = []
     for f in stahni(cislo, rok, a.datum):
         t = text(f.get("xhtml", ""))
         if t:
             radky.append(t)
-    if a.paragrafy:
-        od, _, do = a.paragrafy.partition("-")
-        od, do = int(od), int(do or od)
-        vyber, uvnitr = [], False
-        for r in radky:
-            m = re.fullmatch(r"§\s*(\d+)[a-z]?", r)
-            if m:
-                uvnitr = od <= int(m.group(1)) <= do
-            if uvnitr:
-                vyber.append(r)
-        radky = vyber
+    if a.paragrafy is not None:
+        radky = vyber_paragrafy(radky, a.paragrafy)
     out = "\n".join(radky) + "\n"
     if a.vystup:
         open(a.vystup, "w", encoding="utf-8").write(out)
