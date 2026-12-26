@@ -18,6 +18,7 @@ from pathlib import Path
 
 import generuj_seznamy
 import navaznosti
+import slovnicek
 import varianty
 from generuj_diagram import FAZE, KOREN, je_volitelny, nacti_kroky, zkontroluj
 
@@ -43,6 +44,7 @@ def telo_kroku(soubor: str) -> str:
 
 def priprav_data(kroky: list[dict], kriticka: list[str]) -> dict:
     rozhodnuti = varianty.nacti()
+    pojmy = slovnicek.serazene(slovnicek.nacti())
     podle_kroku = varianty.varianty_kroku(rozhodnuti)
     vystup = []
     for k in kroky:
@@ -77,7 +79,10 @@ def priprav_data(kroky: list[dict], kriticka: list[str]) -> dict:
         "kroky": vystup,
         "kriticka": kriticka,
         "repo": REPO_URL,
-        "seznamy": priprav_seznamy() + priprav_varianty(rozhodnuti, kroky),
+        "seznamy": priprav_seznamy() + priprav_varianty(rozhodnuti, kroky) + priprav_slovnicek(pojmy, kroky),
+        "pojmy": [{"pojem": p["pojem"], "tvary": p.get("tvary") or [], "vysvetleni": str(p["vysvetleni"]).strip(),
+                   "zdroje": [{pole: str(z.get(pole) or "") for pole in ("nazev", "url", "paragraf")} for z in p["zdroje"]]}
+                  for p in pojmy],
     }
 
 
@@ -95,6 +100,15 @@ def priprav_varianty(rozhodnuti: list[dict], kroky: list[dict]) -> list[dict]:
         return []
     nazvy = {k["id"]: str(k.get("nazev", k["id"])) for k in kroky}
     return [{"id": "varianty", "nazev": "Varianty", "md": varianty.vygeneruj_md(rozhodnuti, nazvy, web=True)}]
+
+
+def priprav_slovnicek(pojmy: list[dict], kroky: list[dict]) -> list[dict]:
+    """Záložka „Slovníček“ (data/slovnicek.yaml)."""
+    if not pojmy:
+        return []
+    nazvy = {k["id"]: str(k.get("nazev", k["id"])) for k in kroky}
+    md = slovnicek.vygeneruj_md(pojmy, nazvy).replace(slovnicek.HLAVICKA, "", 1).strip()
+    return [{"id": "slovnicek", "nazev": "Slovníček", "md": md}]
 
 
 def vygeneruj_html(data: dict) -> str:
@@ -118,6 +132,10 @@ def main() -> int:
     chyby_v = varianty.zkontroluj(varianty.nacti(), {k["id"] for k in kroky})
     if chyby_v:
         print("Chyby v data/varianty.yaml (spusť varianty.py --kontrola):", *chyby_v, sep="\n  - ", file=sys.stderr)
+        return 1
+    chyby_s = slovnicek.zkontroluj(slovnicek.nacti(), {k["id"] for k in kroky})
+    if chyby_s:
+        print("Chyby v data/slovnicek.yaml (spusť slovnicek.py --kontrola):", *chyby_s, sep="\n  - ", file=sys.stderr)
         return 1
     kriticka = navaznosti.kriticka_cesta(navaznosti.nacti_kroky(navaznosti.nacti_slovnik()))
     html = vygeneruj_html(priprav_data(kroky, kriticka))

@@ -1,0 +1,907 @@
+# Slovníček pojmů pro laiky. Kontrola a přehled: skripty/slovnicek.py (docs/slovnicek.md, záložka Slovníček na webu).
+#   pojem, zkratka (nepovinná), okruh (viz OKRUHY ve skriptu), vysvetleni (pro laika, 1–3 věty),
+#   tvary: co se na webu v detailu kroku zvýrazní; * = libovolná koncovka, zkratky velkými písmeny
+#          rozlišují velikost písmen; prázdný seznam = pojem se nezvýrazňuje,
+#   zdroje: předpis s paragrafem; kroky: kde se pojem řeší.
+pojmy:
+- pojem: Stavební úřad
+  okruh: urady
+  tvary:
+  - stavební* úřad*
+  vysvetleni: Úřad, který povoluje stavby, dohlíží na ně a kolauduje je. Do konce roku 2027 rozhodují o rodinných
+    domech dosavadní obecní stavební úřady, od 1. 1. 2028 úřady rozvoje území krajů. Kolaudovat může i autorizovaný
+    inspektor.
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 30
+  - nazev: Novela č. 215/2026 Sb.
+    url: https://e-sbirka.gov.cz/sb/2026/215
+    paragraf: čl. II
+  kroky:
+  - povolovaci-rizeni
+- pojem: Úřad rozvoje území
+  zkratka: ÚRÚ
+  okruh: urady
+  tvary:
+  - ÚRÚ
+  - Úřad* rozvoje území
+  vysvetleni: 'Nová státní stavební správa: ústřední Úřad rozvoje území České republiky, úřady rozvoje území krajů
+    a jejich územní pracoviště. Zřizuje se k 1. 1. 2027, stavby povolují krajské úřady rozvoje území od 1. 1. 2028.'
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 17, § 17a, § 17b (znění od 1. 1. 2027)
+  - nazev: Novela č. 215/2026 Sb.
+    url: https://e-sbirka.gov.cz/sb/2026/215
+    paragraf: čl. II
+  kroky:
+  - povolovaci-rizeni
+- pojem: Dotčený orgán
+  okruh: urady
+  tvary:
+  - dotčen* orgán*
+  vysvetleni: Úřad, který hájí jeden veřejný zájem (například hygiena, hasiči nebo ochrana přírody) a k vaší stavbě
+    vydává vyjádření nebo závazné stanovisko. O samotném povolení nerozhoduje.
+  zdroje:
+  - nazev: Správní řád č. 500/2004 Sb.
+    url: https://e-sbirka.gov.cz/sb/2004/500
+    paragraf: § 136
+  kroky:
+  - zavazna-stanoviska-dotcenych-organu
+- pojem: Účastník řízení
+  okruh: urady
+  tvary:
+  - účastní* řízení
+  - účastník* řízení
+  vysvetleni: 'Ten, kdo má v řízení o povolení právo nahlížet do spisu, podávat námitky a odvolat se: stavebník,
+    obec, vlastník pozemku a sousedé, jejichž práva může stavba přímo dotknout.'
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 182
+  kroky:
+  - souhlasy-ucastniku-rizeni
+  - povolovaci-rizeni
+- pojem: Stavebník
+  okruh: urady
+  tvary:
+  - stavebník*
+  - stavebníci
+  - stavebnících
+  vysvetleni: Ten, kdo pro sebe žádá o povolení stavby nebo ji provádí. Při stavbě vlastního domu jste to vy a odpovídáte
+    například za oznámení zahájení stavby.
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 14 písm. a), § 160
+  kroky:
+  - zamer-a-pozadavky
+- pojem: Projektant
+  okruh: urady
+  tvary:
+  - projektant*
+  vysvetleni: Autorizovaná osoba, která zpracuje projektovou dokumentaci a odpovídá za ni. U rodinného domu musí
+    projekt pro povolení zpracovat právě projektant.
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 14 písm. b), § 156, § 162
+  kroky:
+  - vyber-projektanta
+- pojem: Zhotovitel
+  okruh: urady
+  tvary:
+  - zhotovitel*
+  vysvetleni: 'Ten, kdo stavbu provádí: stavební firma, nebo při stavbě svépomocí sám stavebník.'
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 14 písm. e), § 163
+  kroky:
+  - vyber-zhotovitele
+- pojem: Stavbyvedoucí
+  okruh: urady
+  tvary:
+  - stavbyvedouc*
+  vysvetleni: Autorizovaná osoba, která odborně vede provádění stavby. U stavby pro bydlení ho potřebujete vždy,
+    i když stavíte svépomocí.
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 14 písm. f), § 159, § 164
+  kroky:
+  - stavbyvedouci-a-dozor
+- pojem: Stavební dozor
+  okruh: urady
+  tvary:
+  - stavební* dozor*
+  vysvetleni: Odborný dozor nad stavbou prováděnou svépomocí. U staveb pro bydlení nestačí, tam zákon žádá stavbyvedoucího;
+    stačí třeba u jednodušších vedlejších staveb.
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 14 písm. g), § 159 odst. 2
+  kroky:
+  - stavbyvedouci-a-dozor
+- pojem: Technický dozor stavebníka
+  zkratka: TDS
+  okruh: urady
+  tvary:
+  - TDS
+  - technick* dozor* stavebníka
+  vysvetleni: Odborník, kterého si najme stavebník, aby za něj hlídal kvalitu a postup prací. Povinný je jen u staveb
+    z veřejných peněz prováděných firmou, u soukromého domu je dobrovolný.
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 161 odst. 2
+  kroky:
+  - stavbyvedouci-a-dozor
+- pojem: Autorizovaný inspektor
+  zkratka: AI
+  okruh: urady
+  tvary:
+  - autorizovan* inspektor*
+  vysvetleni: Soukromý odborník s oprávněním od státu, který může místo stavebního úřadu vést kolaudaci a vydat
+    kolaudační rozhodnutí. Pracuje za sjednanou odměnu a nesmí posuzovat stavbu, na které se sám podílel.
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 230 odst. 1, § 283, § 284
+  kroky:
+  - kolaudace-autorizovanym-inspektorem
+- pojem: Koordinátor BOZP
+  okruh: urady
+  tvary:
+  - koordinátor* BOZP
+  - BOZP koordinátor*
+  - koordinátor* bezpečnosti
+  vysvetleni: Osoba, která hlídá bezpečnost práce, když na staveništi pracují zaměstnanci více firem. V takovém
+    případě ho musí písemně určit zadavatel stavby, tedy obvykle vy.
+  zdroje:
+  - nazev: Zákon č. 309/2006 Sb. (BOZP)
+    url: https://e-sbirka.gov.cz/sb/2006/309
+    paragraf: § 14, § 15
+  kroky:
+  - stavbyvedouci-a-dozor
+- pojem: Energetický specialista
+  okruh: urady
+  tvary:
+  - energetick* specialist*
+  vysvetleni: Osoba s oprávněním ministerstva, která smí zpracovat průkaz energetické náročnosti budovy.
+  zdroje:
+  - nazev: Zákon č. 406/2000 Sb., o hospodaření energií
+    url: https://e-sbirka.gov.cz/sb/2000/406
+    paragraf: § 10
+  kroky:
+  - energeticke-hodnoceni-v-projektu
+  - penb
+- pojem: Autorizovaný zeměměřický inženýr
+  zkratka: AZI
+  okruh: urady
+  tvary:
+  - AZI
+  - autorizovan* zeměměřick* inžen*
+  vysvetleni: Zeměměřič s autorizací, který ověřuje geometrický plán, vytyčení stavby a její zaměření. Bez jeho
+    ověření úřady výsledky nepřijmou.
+  zdroje:
+  - nazev: Zákon č. 200/1994 Sb., o zeměměřictví
+    url: https://e-sbirka.gov.cz/sb/1994/200
+    paragraf: § 12, § 16e, § 16f
+  kroky:
+  - zamereni-a-geometricky-plan
+  - vytyceni-stavby
+- pojem: Územní plán
+  zkratka: ÚP
+  okruh: pozemek
+  tvary:
+  - ÚP
+  - územní* plán*
+  vysvetleni: Základní dokument obce, který určuje, kde a co se smí stavět. Dům, který je s ním v rozporu, stavební
+    úřad nepovolí.
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 80, § 193
+  kroky:
+  - overeni-uzemniho-planu
+- pojem: Regulační plán
+  okruh: pozemek
+  tvary:
+  - regulační* plán*
+  vysvetleni: Podrobnější plán pro část obce. Může určit například stavební čáru nebo umístění a podobu staveb.
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 85
+  kroky:
+  - overeni-uzemniho-planu
+- pojem: Zastavitelná plocha
+  okruh: pozemek
+  tvary:
+  - zastaviteln* ploch*
+  vysvetleni: Plocha, kterou územní plán určil k zastavění. Inzerát „stavební pozemek“ sám o sobě nic nezaručuje,
+    vždy ověřte zařazení v územním plánu.
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 12
+  kroky:
+  - overeni-uzemniho-planu
+  - vyhledani-pozemku
+- pojem: Zastavěné a zastavitelné území
+  okruh: pozemek
+  tvary:
+  - zastavěn* územ*
+  - zastaviteln* územ*
+  vysvetleni: Zastavěné území je část obce, kterou jako zastavěnou vymezuje územní plán nebo samostatný postup.
+    Od 1. 1. 2027 ho zákon nahrazuje pojmem zastavitelné území, které zahrnuje zastavitelné i nestavební plochy.
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 12, § 116
+  kroky:
+  - overeni-uzemniho-planu
+- pojem: List vlastnictví
+  zkratka: LV
+  okruh: pozemek
+  tvary:
+  - LV
+  - list* vlastnictví
+  vysvetleni: 'Výpis z katastru, který ukazuje, kdo je vlastníkem, a co nemovitost zatěžuje: zástavy, věcná břemena,
+    exekuce nebo probíhající změny.'
+  zdroje:
+  - nazev: Katastrální zákon č. 256/2013 Sb.
+    url: https://e-sbirka.gov.cz/sb/2013/256
+    paragraf: § 55
+  kroky:
+  - overeni-katastru
+- pojem: Vklad do katastru
+  okruh: pozemek
+  tvary:
+  - vklad* do katastru
+  - vklad* vlastnick* práva
+  - návrh* na vklad
+  vysvetleni: Zápis, kterým se v katastru mění vlastnictví, zástavní právo a další věcná práva. Vlastníkem koupeného
+    pozemku se stanete až vkladem, ne podpisem smlouvy.
+  zdroje:
+  - nazev: Katastrální zákon č. 256/2013 Sb.
+    url: https://e-sbirka.gov.cz/sb/2013/256
+    paragraf: § 6, § 10, § 11
+  - nazev: Občanský zákoník č. 89/2012 Sb.
+    url: https://e-sbirka.gov.cz/sb/2012/89
+    paragraf: § 1105
+  kroky:
+  - koupe-pozemku
+- pojem: Plomba
+  okruh: pozemek
+  tvary:
+  - plomba
+  - plomby
+  - plombu
+  - plombou
+  - plombě
+  vysvetleni: Upozornění v katastru, že se u nemovitosti právě řeší nějaká změna. Katastr ji vyznačí nejpozději
+    následující pracovní den po doručení návrhu. Kvůli ní se vyplatí podívat se do katastru znovu těsně před podpisem.
+  zdroje:
+  - nazev: Katastrální zákon č. 256/2013 Sb.
+    url: https://e-sbirka.gov.cz/sb/2013/256
+    paragraf: § 9 odst. 1
+  kroky:
+  - overeni-katastru
+- pojem: Geometrický plán
+  zkratka: GP
+  okruh: pozemek
+  tvary:
+  - geometrick* plán*
+  vysvetleni: Technický podklad od zeměměřiče, podle kterého se do katastrální mapy zakreslí nová budova nebo rozdělený
+    pozemek. Musí ho ověřit autorizovaný zeměměřický inženýr.
+  zdroje:
+  - nazev: Katastrální zákon č. 256/2013 Sb.
+    url: https://e-sbirka.gov.cz/sb/2013/256
+    paragraf: § 48
+  - nazev: Zákon č. 200/1994 Sb., o zeměměřictví
+    url: https://e-sbirka.gov.cz/sb/1994/200
+    paragraf: § 4, § 16f
+  kroky:
+  - zamereni-a-geometricky-plan
+  - deleni-sceleni-pozemku
+- pojem: Služebnost (věcné břemeno)
+  okruh: pozemek
+  tvary:
+  - služebnost*
+  - věcn* břemen*
+  vysvetleni: Právo někoho jiného k vašemu pozemku, například vést přes něj kabel nebo chodit k sousednímu domu.
+    Přechází i na nového vlastníka, proto ho hledejte v katastru před koupí.
+  zdroje:
+  - nazev: Občanský zákoník č. 89/2012 Sb.
+    url: https://e-sbirka.gov.cz/sb/2012/89
+    paragraf: § 1257, § 1267
+  kroky:
+  - overeni-katastru
+  - overeni-siti-a-pristupu
+- pojem: Zástavní právo
+  okruh: pozemek
+  tvary:
+  - zástavní* práv*
+  vysvetleni: Zajištění dluhu nemovitostí. Když dlužník nesplácí, může věřitel, typicky banka, dosáhnout prodeje
+    zastavené nemovitosti.
+  zdroje:
+  - nazev: Občanský zákoník č. 89/2012 Sb.
+    url: https://e-sbirka.gov.cz/sb/2012/89
+    paragraf: § 1309
+  kroky:
+  - uverova-a-zastavni-smlouva
+- pojem: Závdavek a záloha
+  okruh: pozemek
+  tvary:
+  - závdav*
+  vysvetleni: 'Závdavek potvrzuje uzavření smlouvy: kdo ho dal a smlouvu nesplní, může o něj přijít; když ji nesplní
+    druhá strana, můžete žádat dvojnásobek. Co zaplatíte před uzavřením smlouvy, se považuje za zálohu.'
+  zdroje:
+  - nazev: Občanský zákoník č. 89/2012 Sb.
+    url: https://e-sbirka.gov.cz/sb/2012/89
+    paragraf: § 1807, § 1808
+  kroky:
+  - rezervacni-smlouva
+- pojem: LTV
+  okruh: pozemek
+  tvary:
+  - LTV
+  vysvetleni: Poměr výše úvěrů zajištěných nemovitostí k hodnotě zajištění. LTV 80 % znamená, že banka půjčí nejvýše
+    80 % hodnoty a zbytek musíte mít z vlastních peněz. Horní hranici může stanovit Česká národní banka.
+  zdroje:
+  - nazev: Zákon č. 6/1993 Sb., o České národní bance
+    url: https://e-sbirka.gov.cz/sb/1993/6
+    paragraf: § 45a, § 45b
+  kroky:
+  - financovani-koupe
+  - financovani-stavby
+- pojem: Zemědělský půdní fond
+  zkratka: ZPF
+  okruh: pozemek
+  tvary:
+  - ZPF
+  - zemědělsk* půdní* fond*
+  vysvetleni: 'Zemědělská půda chráněná zákonem: orná půda, zahrady, sady, louky a další. Abyste na ní mohli stavět,
+    potřebujete zpravidla souhlas s odnětím ze ZPF a obvykle zaplatíte odvod.'
+  zdroje:
+  - nazev: Zákon č. 334/1992 Sb., o ochraně ZPF
+    url: https://e-sbirka.gov.cz/sb/1992/334
+    paragraf: § 1, § 9, § 11
+  kroky:
+  - proverka-rizik-pozemku
+  - zavazna-stanoviska-dotcenych-organu
+- pojem: BPEJ
+  zkratka: BPEJ
+  okruh: pozemek
+  tvary:
+  - BPEJ
+  vysvetleni: 'Bonitovaná půdně ekologická jednotka: pětimístný kód kvality zemědělské půdy. Podle něj se určuje
+    třída ochrany půdy a počítá odvod za její odnětí.'
+  zdroje:
+  - nazev: Zákon č. 334/1992 Sb., o ochraně ZPF
+    url: https://e-sbirka.gov.cz/sb/1992/334
+    paragraf: § 9, příloha
+  - nazev: Vyhláška č. 48/2011 Sb., o třídách ochrany
+    url: https://e-sbirka.gov.cz/sb/2011/48
+    paragraf: příloha
+  kroky:
+  - proverka-rizik-pozemku
+- pojem: Ochranné pásmo
+  okruh: pozemek
+  tvary:
+  - ochrann* pás*
+  vysvetleni: Prostor kolem vedení, potrubí nebo jiného zařízení, kde se smí stavět jen za podmínek a obvykle se
+    souhlasem vlastníka nebo provozovatele.
+  zdroje:
+  - nazev: Energetický zákon č. 458/2000 Sb.
+    url: https://e-sbirka.gov.cz/sb/2000/458
+    paragraf: § 46, § 68
+  - nazev: Zákon č. 274/2001 Sb., o vodovodech a kanalizacích
+    url: https://e-sbirka.gov.cz/sb/2001/274
+    paragraf: § 23
+  kroky:
+  - vyjadreni-spravcu-siti
+  - proverka-rizik-pozemku
+- pojem: Radonový index
+  okruh: pozemek
+  tvary:
+  - radonov* index*
+  vysvetleni: 'Údaj o riziku pronikání radonu z podloží: nízký, střední, nebo vysoký. Kdo žádá o povolení nového
+    domu, musí ho až na výjimky nechat stanovit.'
+  zdroje:
+  - nazev: Atomový zákon č. 263/2016 Sb.
+    url: https://e-sbirka.gov.cz/sb/2016/263
+    paragraf: § 60, § 98
+  kroky:
+  - geologicky-a-radonovy-pruzkum
+- pojem: Digitální technická mapa
+  zkratka: DTM
+  okruh: pozemek
+  tvary:
+  - DTM
+  - digitální* technick* map*
+  vysvetleni: Mapa kraje s údaji o sítích technické infrastruktury, komunikacích a dalších objektech. Projektant
+    z ní čerpá podklady a nová stavba se do ní po dokončení zaměřuje.
+  zdroje:
+  - nazev: Zákon č. 200/1994 Sb., o zeměměřictví
+    url: https://e-sbirka.gov.cz/sb/1994/200
+    paragraf: § 2 písm. m), § 4b
+  kroky:
+  - vyjadreni-spravcu-siti
+  - zamereni-a-geometricky-plan
+- pojem: Záměr
+  okruh: povoleni
+  tvary: []
+  vysvetleni: 'Zákonné označení pro to, co chcete povolit: stavbu, soubor staveb, zařízení nebo změnu využití území.
+    Povolení vyžaduje každý záměr s výjimkou drobných staveb a některých změn využití území.'
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 171
+  kroky:
+  - zamer-a-pozadavky
+- pojem: Povolení záměru
+  okruh: povoleni
+  tvary:
+  - povolení záměru
+  - povolení stavby
+  vysvetleni: Jedno rozhodnutí stavebního úřadu, které nahradilo dřívější územní rozhodnutí a stavební povolení.
+    Bez něj nesmíte dům začít stavět.
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 171, § 211
+  kroky:
+  - povoleni-zameru
+  - zadost-o-povoleni-stavby
+- pojem: Jednoduchá stavba
+  okruh: povoleni
+  tvary:
+  - jednoduch* stav*
+  vysvetleni: Kategorie staveb s lehčími pravidly. Patří sem i rodinný dům s nejvýše dvěma nadzemními a jedním podzemním
+    podlažím a podkrovím nebo ustoupeným podlažím. Povolení i kolaudaci ale rodinný dům potřebuje.
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 5, příloha č. 2, § 230 odst. 2
+  kroky:
+  - zadost-o-povoleni-stavby
+- pojem: Drobná stavba
+  okruh: povoleni
+  tvary:
+  - drobn* stav*
+  vysvetleni: Malá stavba, která povolení nepotřebuje a lze ji užívat hned po dokončení. Od 1. 1. 2027 je to například
+    vedlejší stavba u domu do 60 m² zastavěné plochy a 5 m výšky. I ona musí dodržet územní plán a přiměřeně požadavky
+    na výstavbu.
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 5, § 171, § 230 odst. 4, příloha č. 1
+  kroky:
+  - vedlejsi-stavby-a-oploceni
+- pojem: Vyjádření
+  okruh: povoleni
+  tvary: []
+  vysvetleni: Názor dotčeného orgánu nebo správce sítě na váš záměr, případně s podmínkami. Na rozdíl od závazného
+    stanoviska není samo o sobě pro stavební úřad závazným výrokem.
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 175
+  kroky:
+  - vyjadreni-spravcu-siti
+  - zavazna-stanoviska-dotcenych-organu
+- pojem: Závazné stanovisko
+  okruh: povoleni
+  tvary:
+  - závazn* stanovis*
+  vysvetleni: Posouzení dotčeného orgánu, kterým je stavební úřad při rozhodování vázán. Nevydá-li ho orgán včas,
+    považuje se až na výjimky za souhlasné a bez podmínek.
+  zdroje:
+  - nazev: Správní řád č. 500/2004 Sb.
+    url: https://e-sbirka.gov.cz/sb/2004/500
+    paragraf: § 149
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 178
+  kroky:
+  - zavazna-stanoviska-dotcenych-organu
+- pojem: Jednotné environmentální stanovisko
+  zkratka: JES
+  okruh: povoleni
+  tvary:
+  - JES
+  - jednotn* environmentální* stanovis*
+  vysvetleni: Jedno závazné stanovisko k vlivům na životní prostředí, které nahrazuje řadu dílčích souhlasů, například
+    k odnětí půdy nebo kácení. Zákon o něm se ruší k 1. 1. 2028.
+  zdroje:
+  - nazev: Zákon č. 148/2023 Sb., o jednotném environmentálním stanovisku
+    url: https://e-sbirka.gov.cz/sb/2023/148
+    paragraf: § 1, § 2
+  - nazev: Novela č. 215/2026 Sb.
+    url: https://e-sbirka.gov.cz/sb/2026/215
+    paragraf: ''
+  kroky:
+  - zavazna-stanoviska-dotcenych-organu
+- pojem: Předběžná informace
+  okruh: povoleni
+  tvary:
+  - předběžn* informac*
+  vysvetleni: Písemná odpověď stavebního úřadu nebo dotčeného orgánu na dotaz, za jakých podmínek by váš záměr prošel.
+    Úřad ji má poskytnout do 30 dnů.
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 174
+  kroky:
+  - predbezna-informace
+- pojem: Zrychlené řízení
+  okruh: povoleni
+  tvary:
+  - zrychlen* řízení
+  vysvetleni: Povolení vydané jako první úkon úřadu, bez předchozího oznamování účastníkům. Musíte o ně požádat
+    a splnit podmínky, mimo jiné mít souhlasy účastníků a obec musí mít územní plán.
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 212
+  kroky:
+  - povolovaci-rizeni
+  - souhlasy-ucastniku-rizeni
+- pojem: Právní moc
+  okruh: povoleni
+  tvary:
+  - právní* moc*
+  - pravomocn*
+  vysvetleni: Stav, kdy je rozhodnutí oznámené a už se proti němu nelze odvolat. Stavět smíte až na základě pravomocného
+    povolení.
+  zdroje:
+  - nazev: Správní řád č. 500/2004 Sb.
+    url: https://e-sbirka.gov.cz/sb/2004/500
+    paragraf: § 73
+  kroky:
+  - povoleni-zameru
+- pojem: Portál stavebníka
+  okruh: povoleni
+  tvary:
+  - portál* stavebníka
+  vysvetleni: Státní web, přes který se podávají žádosti stavebním úřadům a dotčeným orgánům a vkládá dokumentace.
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 172, § 268
+  kroky:
+  - zadost-o-povoleni-stavby
+- pojem: Evidence elektronických dokumentací
+  zkratka: EED
+  okruh: povoleni
+  tvary:
+  - EED
+  - evidenc* elektronických dokumentací
+  vysvetleni: Státní úložiště, kam se přes portál stavebníka vkládá projektová dokumentace. Po povolení tam úřad
+    vloží její ověřenou verzi. Neplést s energetickým posudkem nebo průkazem.
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 271
+  kroky:
+  - dokumentace-pro-povoleni-stavby
+- pojem: Dokumentace pro povolení stavby
+  zkratka: DPP, dříve DSP
+  okruh: stavba
+  tvary:
+  - DSP
+  - DPP
+  - dokumentac* pro povolení stavby
+  vysvetleni: Projekt, který se přikládá k žádosti o povolení. Dříve se mu říkalo DSP (dokumentace pro stavební
+    povolení) a s DUR (dokumentací pro územní rozhodnutí) šlo o dva projekty, dnes stačí jeden.
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 157, § 158
+  kroky:
+  - dokumentace-pro-povoleni-stavby
+- pojem: Dokumentace pro provádění stavby
+  zkratka: DPS
+  okruh: stavba
+  tvary:
+  - DPS
+  - dokumentac* pro provádění stavby
+  vysvetleni: Podrobný projekt pro stavební firmu. Pro rodinný dům přestává být od 1. 1. 2027 povinná, pro přesnou
+    cenu a kontrolu kvality se ale pořád vyplatí.
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 157, § 160 odst. 2 písm. a)
+  kroky:
+  - provadeci-dokumentace
+- pojem: Dokumentace skutečného provedení
+  zkratka: DSPS
+  okruh: stavba
+  tvary:
+  - DSPS
+  - dokumentac* skutečného provedení
+  vysvetleni: Dokumentace toho, jak byl dům opravdu postaven. Ke kolaudaci rodinného domu obvykle stačí vyznačit
+    nepodstatné odchylky do povoleného projektu.
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 232 odst. 2 písm. a), § 167
+  kroky:
+  - dokumentace-skutecneho-provedeni
+- pojem: Požárně bezpečnostní řešení
+  zkratka: PBŘ
+  okruh: stavba
+  tvary:
+  - PBŘ
+  - požárně bezpečnostní* řešení*
+  vysvetleni: Část projektu, která prokazuje, že dům splňuje požadavky požární ochrany, například odstupy od sousedů.
+    Zpracuje ji osoba s příslušnou autorizací.
+  zdroje:
+  - nazev: Zákon č. 133/1985 Sb., o požární ochraně
+    url: https://e-sbirka.gov.cz/sb/1985/133
+    paragraf: § 40
+  kroky:
+  - dokumentace-pro-povoleni-stavby
+- pojem: Smlouva o dílo
+  okruh: stavba
+  tvary:
+  - smlouv* o dílo
+  vysvetleni: Smlouva se stavební firmou nebo projektantem. Firma se zavazuje dílo provést na svůj náklad a nebezpečí,
+    vy ho převzít a zaplatit.
+  zdroje:
+  - nazev: Občanský zákoník č. 89/2012 Sb.
+    url: https://e-sbirka.gov.cz/sb/2012/89
+    paragraf: § 2586
+  kroky:
+  - smlouva-o-dilo
+- pojem: Stavební deník
+  okruh: stavba
+  tvary:
+  - stavební* deník*
+  vysvetleni: Povinný průběžný záznam o stavbě. Zapisuje do něj hlavně stavbyvedoucí, zapisovat můžete i vy. Po
+    dokončení ho dostanete od zhotovitele a uchováváte 10 let.
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 166, § 167
+  kroky:
+  - stavebni-denik
+- pojem: Vytyčení stavby
+  okruh: stavba
+  tvary:
+  - vytyčení stavby
+  - vytyčení* prostorové polohy
+  vysvetleni: Přesné vyznačení polohy domu na pozemku před začátkem zemních prací. Zajišťuje ho zhotovitel a výsledek
+    ověřuje autorizovaný zeměměřický inženýr.
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 163
+  - nazev: Zákon č. 200/1994 Sb., o zeměměřictví
+    url: https://e-sbirka.gov.cz/sb/1994/200
+    paragraf: § 12 odst. 2
+  kroky:
+  - vytyceni-stavby
+- pojem: Kontrolní prohlídka
+  okruh: stavba
+  tvary:
+  - kontrolní* prohlíd*
+  vysvetleni: Návštěva stavebního úřadu na stavbě, při které ověřuje, zda se staví podle povolení. Závěrečná kontrolní
+    prohlídka se koná před kolaudací, je-li nezbytná.
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 227, § 234
+  kroky:
+  - kontrolni-prohlidky-stavby
+  - zaverecna-kontrolni-prohlidka
+- pojem: Výchozí revize
+  okruh: stavba
+  tvary:
+  - výchozí* reviz*
+  vysvetleni: První odborná kontrola nové elektroinstalace, plynového nebo jiného zařízení před uvedením do provozu.
+    Zprávu od revizního technika budete potřebovat ke kolaudaci.
+  zdroje:
+  - nazev: Nařízení vlády č. 190/2022 Sb. (elektrická zařízení)
+    url: https://e-sbirka.gov.cz/sb/2022/190
+    paragraf: příloha č. 2
+  kroky:
+  - revize-a-zkousky
+- pojem: Kolaudační rozhodnutí
+  okruh: stavba
+  tvary:
+  - kolaudační* rozhodnutí*
+  vysvetleni: Rozhodnutí, že dům můžete začít užívat, a k jakému účelu. Rodinný dům se bez něj užívat nesmí.
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 230
+  kroky:
+  - zadost-o-kolaudaci
+  - kolaudacni-rozhodnuti
+- pojem: Předčasné užívání
+  okruh: stavba
+  tvary:
+  - předčasn* užívání
+  vysvetleni: Povolení bydlet v domě ještě před jeho dokončením, pokud to neohrozí bezpečnost a zdraví osob ani
+    životní prostředí.
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 236
+  kroky:
+  - predcasne-uzivani
+- pojem: Zkušební provoz
+  okruh: stavba
+  tvary:
+  - zkušební* provoz*
+  vysvetleni: Dočasný provoz, kterým se ověřuje funkčnost dokončené stavby. U rodinného domu je výjimečný.
+  zdroje:
+  - nazev: Stavební zákon č. 283/2021 Sb.
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: § 237
+  kroky:
+  - zkusebni-provoz
+- pojem: Přípojka
+  okruh: site
+  tvary:
+  - vodovodní* přípoj*
+  - kanalizační* přípoj*
+  - elektrick* přípoj*
+  - plynovodní* přípoj*
+  vysvetleni: Úsek vedení mezi veřejnou sítí a vaším domem. U vody vede od odbočení z řadu k vodoměru, u elektřiny
+    od odbočení z distribuční soustavy k vašemu odběrnému zařízení.
+  zdroje:
+  - nazev: Zákon č. 274/2001 Sb., o vodovodech a kanalizacích
+    url: https://e-sbirka.gov.cz/sb/2001/274
+    paragraf: § 3
+  - nazev: Energetický zákon č. 458/2000 Sb.
+    url: https://e-sbirka.gov.cz/sb/2000/458
+    paragraf: § 2
+  kroky:
+  - pripojky-vody-a-kanalizace
+  - pripojka-elektro
+  - pripojka-plynu
+- pojem: Provozovatel distribuční soustavy
+  zkratka: PDS
+  okruh: site
+  tvary:
+  - PDS
+  - provozovatel* distribuční* soustav*
+  - distributor*
+  vysvetleni: Firma, která v dané oblasti provozuje rozvody elektřiny nebo plynu a uzavírá s vámi smlouvu o připojení.
+    Není to dodavatel, kterému platíte za odebranou energii.
+  zdroje:
+  - nazev: Energetický zákon č. 458/2000 Sb.
+    url: https://e-sbirka.gov.cz/sb/2000/458
+    paragraf: § 2
+  kroky:
+  - smlouvy-o-pripojeni
+- pojem: Hlavní uzávěr plynu
+  zkratka: HUP
+  okruh: site
+  tvary:
+  - HUP
+  - hlavní* uzávěr* plynu
+  vysvetleni: Armatura, která odděluje plynovou přípojku od rozvodů ve vašem domě. Všechno za ní už je vaše odběrné
+    zařízení.
+  zdroje:
+  - nazev: Energetický zákon č. 458/2000 Sb.
+    url: https://e-sbirka.gov.cz/sb/2000/458
+    paragraf: § 2
+  kroky:
+  - pripojka-plynu
+- pojem: Domovní čistírna odpadních vod
+  zkratka: ČOV
+  okruh: site
+  tvary:
+  - ČOV
+  - čistír* odpadních vod
+  vysvetleni: Zařízení, které čistí odpadní vodu z domu a vypouští ji do potoka nebo do půdy. Volí se tam, kde není
+    veřejná kanalizace.
+  zdroje:
+  - nazev: Vodní zákon č. 254/2001 Sb.
+    url: https://e-sbirka.gov.cz/sb/2001/254
+    paragraf: § 5, § 9
+  kroky:
+  - volba-zumpa-nebo-cov
+  - povoleni-domovni-cov
+- pojem: Žumpa
+  okruh: site
+  tvary:
+  - žump*
+  vysvetleni: Nepropustná jímka bez odtoku. Obsah se musí vyvážet na čistírnu a doklady o odvozu musíte umět předložit
+    za poslední dva kalendářní roky.
+  zdroje:
+  - nazev: Vodní zákon č. 254/2001 Sb.
+    url: https://e-sbirka.gov.cz/sb/2001/254
+    paragraf: § 5, § 38 odst. 7
+  kroky:
+  - volba-zumpa-nebo-cov
+  - provedeni-zumpy
+- pojem: Ekvivalentní obyvatel
+  zkratka: EO
+  okruh: site
+  tvary:
+  - EO
+  - ekvivalentní* obyvatel*
+  vysvetleni: Jednotka, kterou se udává velikost čistírny. Jeden EO odpovídá znečištění 60 g BSK5 za den, tedy zhruba
+    jednomu člověku.
+  zdroje:
+  - nazev: Nařízení vlády č. 401/2015 Sb.
+    url: https://e-sbirka.gov.cz/sb/2015/401
+    paragraf: příloha, poznámka 1
+  kroky:
+  - volba-zumpa-nebo-cov
+- pojem: Vsakování
+  okruh: site
+  tvary:
+  - vsakován*
+  - vsak
+  - vsaku
+  vysvetleni: 'Odvedení dešťové vody do půdy na vlastním pozemku. Stavebník musí s dešťovou vodou hospodařit: zachytit
+    a využít ji, nechat vsáknout nebo odpařit, a teprve pak ji řízeně odvádět.'
+  zdroje:
+  - nazev: Vodní zákon č. 254/2001 Sb.
+    url: https://e-sbirka.gov.cz/sb/2001/254
+    paragraf: § 5
+  kroky:
+  - navrh-vsakovani
+  - provedeni-vsakovani
+- pojem: Vodní dílo
+  okruh: site
+  tvary:
+  - vodní* díl*
+  vysvetleni: Stavba, která slouží k nakládání s vodami, například studna nebo čistírna. Povoluje a posuzuje se
+    i podle vodního zákona.
+  zdroje:
+  - nazev: Vodní zákon č. 254/2001 Sb.
+    url: https://e-sbirka.gov.cz/sb/2001/254
+    paragraf: § 55
+  kroky:
+  - povoleni-nakladani-s-vodami
+- pojem: Povolení k nakládání s vodami
+  okruh: site
+  tvary:
+  - povolení k nakládání s vodami
+  vysvetleni: Povolení potřebné například k odběru vody z vlastní studny nebo k vypouštění vyčištěné odpadní vody.
+    Je to něco jiného než povolení samotné stavby studny.
+  zdroje:
+  - nazev: Vodní zákon č. 254/2001 Sb.
+    url: https://e-sbirka.gov.cz/sb/2001/254
+    paragraf: § 8
+  kroky:
+  - povoleni-nakladani-s-vodami
+- pojem: Průkaz energetické náročnosti budovy
+  zkratka: PENB
+  okruh: site
+  tvary:
+  - PENB
+  - průkaz* energetické náročnosti
+  vysvetleni: Dokument, který hodnotí spotřebu energie domu a zařazuje ho do klasifikační třídy. U novostavby ho
+    zpracuje energetický specialista a přikládá se k žádosti o kolaudaci podle skutečného provedení.
+  zdroje:
+  - nazev: Zákon č. 406/2000 Sb., o hospodaření energií
+    url: https://e-sbirka.gov.cz/sb/2000/406
+    paragraf: § 2, § 7, § 7a
+  kroky:
+  - energeticke-hodnoceni-v-projektu
+  - penb
+- pojem: Budova s téměř nulovou spotřebou energie
+  zkratka: NZEB
+  okruh: site
+  tvary:
+  - NZEB
+  - téměř nulov* spotřeb*
+  vysvetleni: Standard s velmi nízkou spotřebou energie, který musí splnit každý nový dům. Neznamená to nulové účty
+    za energie.
+  zdroje:
+  - nazev: Zákon č. 406/2000 Sb., o hospodaření energií
+    url: https://e-sbirka.gov.cz/sb/2000/406
+    paragraf: § 7 odst. 1
+  kroky:
+  - energeticke-hodnoceni-v-projektu

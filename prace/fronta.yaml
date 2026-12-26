@@ -714,11 +714,15 @@ ukoly:
     na webu a zvýraznění pojmů v detailu kroku s vysvětlivkou. Ke kontrole dat přidej validaci v kontrola.sh.'
   kroky: []
   priorita: 30
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-21T08:13Z
   schvaleni: ano
   beh: vcelka-20261226T2306
   prevzato: 2026-12-26T23:06Z
+  hotovo: 2026-12-26T23:15Z
+  vysledek: data/slovnicek.yaml (66 pojmů), skripty/slovnicek.py (kontrola v kontrola.sh, docs/slovnicek.md), záložka
+    Slovníček, první výskyt pojmu v detailu kroku podtržený s vysvětlivkou; ověřeno v Chromiu na desktopu a iPhone
+    13. Po 1. 1. 2028 upravit pojmy Stavební úřad, ÚRÚ a JES.
 - id: u20261221-17
   typ: sprava
   nazev: 'Web: pohodlné ovládání na mobilu'

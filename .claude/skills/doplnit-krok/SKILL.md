@@ -59,6 +59,8 @@ python skripty/generuj_diagram.py
 python skripty/generuj_web.py
 python skripty/casova_osa.py
 python skripty/generuj_seznamy.py
+python skripty/varianty.py
+python skripty/slovnicek.py
 git add -A kroky DIAGRAM.md docs .vcelky prace
 git commit -m "Doplnit krok <id>: <co se změnilo>"
 git pull --rebase origin main && git push origin main

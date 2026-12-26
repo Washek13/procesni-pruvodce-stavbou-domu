@@ -69,6 +69,8 @@ kroky/                     jeden soubor = jeden krok procesu (Markdown s YAML hl
 dokumenty.yaml             slovník dokumentů, které si kroky předávají (jednotné názvy)
 data/varianty.yaml         rozhodovací body a varianty (svépomoc, dřevostavba, inspektor, OZE…)
 skripty/varianty.py        kontrola variant a přehled docs/varianty.md
+data/slovnicek.yaml        slovníček pojmů pro laiky (vysvětlení, předpis, tvary k podtržení na webu)
+skripty/slovnicek.py       kontrola slovníčku a přehled docs/slovnicek.md
 DIAGRAM.md                 vygenerovaný Mermaid diagram s kritickou cestou (needitovat ručně)
 docs/index.html            vygenerovaná webová verze (needitovat ručně)
 docs/casova-osa.md         vygenerovaná časová osa a náklady

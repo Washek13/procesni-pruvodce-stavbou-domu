@@ -34,6 +34,12 @@ input[type=search] { width: 210px; }
 #vysledky mark { background: #ffec99; color: inherit; padding: 0; }
 #vysledky button { font: inherit; font-size: 13px; border: 0; background: none; color: #1c5fc8; cursor: pointer; padding: 6px 14px; }
 #vysledky .prazdne { margin: 8px 14px; }
+.pojem { font: inherit; color: inherit; background: none; border: 0; border-bottom: 1px dashed #7048e8; padding: 0; margin: 0; cursor: help; text-align: inherit; display: inline; }
+.pojem:hover, .pojem:focus-visible { background: #f1ecfb; outline: none; }
+#vysvetlivka { position: fixed; z-index: 20; width: min(360px, calc(100vw - 24px)); background: var(--panel); border: 1px solid #b197fc; border-radius: 8px; box-shadow: 0 8px 28px rgba(0,0,0,.25); padding: 10px 14px; font-size: 13.5px; }
+#vysvetlivka[hidden] { display: none; }
+#vysvetlivka p { margin: 4px 0 8px; }
+#vysvetlivka small { color: var(--muted); display: block; margin-top: 2px; }
 .zoom { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
 .zoom button { font: inherit; border: 0; background: #fff; padding: 4px 9px; cursor: pointer; }
 .zoom button + button { border-left: 1px solid var(--line); }
@@ -195,6 +201,7 @@ aside .paticka { margin-top: 22px; font-size: 12.5px; color: var(--muted); }
     <div id="seznam-text"></div>
   </div>
 </section>
+<div id="vysvetlivka" role="dialog" aria-label="Vysvětlení pojmu" hidden></div>
 <script>
 "use strict";
 const DATA = /*__DATA__*/null;
@@ -585,7 +592,61 @@ function vykresliDetail() {
     ${k.telo ? `<h3>Podrobnosti</h3><div class="telo">${markdown(k.telo)}</div>` : ""}
     <p class="paticka">Zdrojový soubor: <a href="${esc(DATA.repo)}/blob/main/kroky/${esc(k.soubor)}" target="_blank" rel="noopener">kroky/${esc(k.soubor)}</a></p>`;
   aside.scrollTop = 0;
+  zvyrazniPojmy(aside);
 }
+
+// ---------- Slovníček: podtržení prvního výskytu pojmu v detailu kroku a vysvětlivka ----------
+const POJMY = DATA.pojmy || [];
+const VZOR_POJMU = (() => {
+  const tvary = POJMY.flatMap((p, i) => p.tvary.map((t) => ({ t, i }))).sort((a, b) => b.t.length - a.t.length);
+  if (!tvary.length) return null;
+  // Zkratky (samá velká písmena) přesně, u ostatních může první písmeno být malé i velké.
+  const zdroj = ({ t }) => (t === t.toUpperCase() ? t : `[${t[0].toLowerCase()}${t[0].toUpperCase()}]${t.slice(1)}`).replace(/\*/g, "\\p{L}*").replace(/ /g, "\\s+");
+  return { re: new RegExp("(?<![\\p{L}\\d])(?:" + tvary.map((x) => `(${zdroj(x)})`).join("|") + ")(?![\\p{L}\\d])", "gu"), pojem: tvary.map((x) => x.i) };
+})();
+function zvyrazniPojmy(koren) {
+  skryjVysvetlivku();
+  if (!VZOR_POJMU) return;
+  const pouzite = new Set(), uzly = [];
+  const chodec = document.createTreeWalker(koren, NodeFilter.SHOW_TEXT);
+  while (chodec.nextNode()) if (!chodec.currentNode.parentElement.closest("a, button, code, h2, h3, h4, .meta, .paticka")) uzly.push(chodec.currentNode);
+  for (const uzel of uzly) {
+    const text = uzel.data, cast = document.createDocumentFragment();
+    let konec = 0;
+    for (const m of text.matchAll(VZOR_POJMU.re)) {
+      const i = VZOR_POJMU.pojem[m.slice(1).findIndex((x) => x !== undefined)];
+      if (pouzite.has(i)) continue;
+      pouzite.add(i);
+      const b = el("button", "pojem", m[0]);
+      b.type = "button"; b.dataset.pojem = i; b.title = "Vysvětlit pojem";
+      cast.append(text.slice(konec, m.index), b);
+      konec = m.index + m[0].length;
+    }
+    if (konec) { cast.append(text.slice(konec)); uzel.replaceWith(cast); }
+  }
+}
+function skryjVysvetlivku() { $("#vysvetlivka").hidden = true; }
+function ukazVysvetlivku(tlacitko) {
+  const p = POJMY[tlacitko.dataset.pojem], v = $("#vysvetlivka");
+  const kus = sestavIndex().find((x) => x.seznam === "slovnicek" && x.text.startsWith(p.pojem));
+  v.innerHTML = `<strong>${esc(p.pojem)}</strong><p>${esc(p.vysvetleni)}</p>` + p.zdroje.map((z) => {
+    const url = bezpecnaUrl(z.url);
+    return `<small>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(z.nazev)}</a>` : esc(z.nazev)}${z.paragraf ? ", " + esc(z.paragraf) : ""}</small>`;
+  }).join("") + (kus ? `<small><a href="#seznam=slovnicek&kus=${kus.kus}">Otevřít ve slovníčku</a></small>` : "");
+  v.hidden = false;
+  const r = tlacitko.getBoundingClientRect(), w = v.offsetWidth, h = v.offsetHeight;
+  v.style.left = Math.max(12, Math.min(r.left, innerWidth - w - 12)) + "px";
+  v.style.top = (r.bottom + 6 + h < innerHeight ? r.bottom + 6 : Math.max(12, r.top - h - 6)) + "px";
+}
+document.addEventListener("click", (e) => {
+  const b = e.target.closest(".pojem");
+  if (b) ukazVysvetlivku(b);
+  else if (!e.target.closest("#vysvetlivka") || e.target.closest("a[href^='#']")) skryjVysvetlivku();
+});
+document.addEventListener("scroll", skryjVysvetlivku, true);
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && !$("#vysvetlivka").hidden) { e.stopImmediatePropagation(); skryjVysvetlivku(); }
+});
 
 function vyber(id, posunout) {
   if (id && !KROKY.has(id)) id = null;
