@@ -71,6 +71,22 @@ Všechny odkazy fungují. Všech pět zůstává `overeno`.
 | `dokonceni-stavby` | Bez věcné chyby. Chyběly plánované změny (§ 224 odst. 3, dokumentace pro provádění u RD) a dnešní vymezení odchylek. |
 | `dokumentace-skutecneho-provedeni` | Pasport stavební úřad nařídí, neudělá-li ho vlastník sám (§ 245 odst. 3), ne „může nařídit“. Jinak sedí. |
 
+## Třetí kolo: nové kroky o studni, žumpě a ČOV (28. 12. 2026)
+Devět kroků, které vznikly 22.–25. 12. 2026, porovnáno s e-Sbírkou (znění k 28. 12. 2026 i k 1. 1. 2027) dvěma kontrolory,
+kteří je nepsali. `povoleni-domovni-cov` zůstává `rozpracovano` (čeká na nevydaná nařízení vlády), ostatní `overeno`.
+
+| krok | nález a oprava |
+|---|---|
+| `povoleni-studny` | Pokuta 70 Kč/m³ (§ 116 odst. 4 VZ) i poplatek 5 000 Kč sedí, poplatek jen je-li i dům jednoduchou stavbou. Odstavce § 115 VZ měly číslování od 2027 bez data. Měření odběru se řídí povoleným množstvím, ne spotřebou (§ 10 odst. 1 písm. a)). Doplněno prodloužení (§ 12 odst. 4) a povolení průzkumného vrtu v záplavovém území (§ 14 odst. 1 písm. c)). |
+| `provedeni-studny` | Zákaz svépomoci od 2027 (§ 159 odst. 2 písm. b) SZ) i vrt nad 30 m (§ 3 písm. f) z. 61/1988) sedí. Doplněno, že zákaz platí i pro dříve povolené studny (čl. II bod 31). Opraven rok ceníku a datum změny ČSN 75 5115. |
+| `rozbor-vody-ze-studny` | Amonné ionty, dusitany a mangan jsou v kráceném rozboru jen při určité úpravě vody (příl. 5 vyhl. 252/2004). Limit radonu vyhláška nestanoví. Požadavek banky neměl zdroj, je v otevřených otázkách. |
+| `uzivani-studny` | Bez věcné chyby. Doplněno včasné prodloužení povolení (§ 12 odst. 4 VZ). |
+| `volba-zumpa-nebo-cov` | Technická revize a zahrnutí vypouštění do povolení záměru platí až od 1. 1. 2027, datum chybělo. Doplněn zdroj ke svépomoci. |
+| `povoleni-domovni-cov` | Lhůta je dnes v § 115 odst. 10 VZ, od 2027 v odst. 9. Doplněna četnost vzorků a klasifikace CE pro povrchové vody (NV 401/2015) a dokončení běžících řízení (čl. XLVIII bod 1). Nová otevřená otázka: ČOV povolená před 1. 1. 2027 bez povolení k vypouštění. |
+| `provedeni-domovni-cov` | Horní cena neodpovídala ceníku (230 000 → 195 000 Kč). Rozestavěná čistírna a svépomoc: čl. II bod 31. |
+| `provoz-domovni-cov` | Revize, osvobození od měření a pokuta za neprovedenou revizi platí až od 1. 1. 2027. Doplněn úřad pro oznámení dokončení a pokuta za neudržování (§ 119 VZ). |
+| `provedeni-zumpy` | Horní cena neodpovídala ceníku (160 000 → 130 000 Kč bez DPH). |
+
 # Podrobné zprávy kontrolorů
 
 ## Fáze pozemek

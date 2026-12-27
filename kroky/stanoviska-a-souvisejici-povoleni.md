@@ -86,7 +86,7 @@ stav: overeno
 - Přechod v roce 2027: krajské hygienické stanice do vzniku úřadů rozvoje území krajů postupují podle dosavadního § 77 (čl. XLI bod 3). MMR v metodickém sdělení z 30. 11. 2026 vykládá obdobný čl. II bod 35 tak, že v roce 2027 působí dosavadní dotčené orgány i v nových řízeních a integrace nastane až 1. 1. 2028. Podmínky KHS z povolení (u RD výjimečně, např. ochrana před hlukem) se ke kolaudaci v roce 2027 dokládají jako dosud; od 2028 jejich splnění posoudí stavební úřad sám (§ 82b).
 
 ## Vodoprávní úřad, památky, ostatní
-- **Vodní díla** (studna, domovní ČOV s vypouštěním, vsakování): povolení stavby a užívání se řeší podle vodního zákona 254/2001 Sb. a SZ; viz `voda-a-odpadni-vody` a `povoleni-nakladani-s-vodami`. Povolení k nakládání s vodami musí být vydáno před užíváním.
+- **Vodní díla** (studna, domovní ČOV s vypouštěním, vsakování): povolení stavby a užívání se řeší podle vodního zákona 254/2001 Sb. a SZ; viz `voda-a-odpadni-vody` a `povoleni-nakladani-s-vodami`. Povolení k nakládání s vodami se vyřizuje už před stavbou, bez něj není povolení vodního díla vykonatelné (§ 9 odst. 9 vodního zákona).
 - **Památková péče / ochrana přírody / ZPF / lesy:** jen když byly v povolení stanoveny podmínky – doloží se jejich splnění (odnětí ze ZPF, kácení a náhradní výsadba, vysázení zeleně apod.).
 - **Správce komunikace / sítí:** vyjádření k připojení a podmínkám (viz `vyjadreni-spravcu-siti`, `pripojky-vody-a-kanalizace`); doklady o napojení k žádosti o kolaudaci často chtějí jako ověření splnění podmínek povolení.
 

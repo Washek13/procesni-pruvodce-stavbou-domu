@@ -68,9 +68,9 @@ planovane_zmeny:
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: >
       Nerozhodne-li stavební úřad v zákonné lhůtě, je vydání povolení osvobozeno od poplatku
-      (položka 18, osvobození; čl. LVII bod 7, účinnost 1. 1. 2027). Podle čl. II bodu 45 platí
-      jen pro řízení zahájená po dni nabytí účinnosti novely; čl. II je v předsazené účinnosti,
-      takže podle metodického sdělení MMR z 30. 11. 2026 jde o řízení zahájená po 1. 12. 2026.
+      (položka 18, osvobození; čl. LVII bod 7, účinnost 1. 1. 2027). Platí
+      pro řízení zahájená po 1. 1. 2027 (čl. LVIII a LXXXV). MMR ho v metodickém sdělení z 30. 11. 2026
+      přiznává už řízením zahájeným po 1. 12. 2026 (čl. II bod 45).
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: >

@@ -75,7 +75,7 @@ planovane_zmeny:
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: >
       § 193 odst. 4: stavební úřad vychází z vyjádření a z DTM; sítě nezapsané v DTM se považují za neexistující, následky
-      nese vlastník sítě (tato věta druhá se použije až u řízení zahájených po 3 letech od nabytí účinnosti novely, čl. II bod 47).
+      nese vlastník sítě (tato věta druhá se použije až u řízení zahájených po 3 letech od účinnosti novely, tedy od roku 2030, čl. II bod 47; MMR počítá už od 1. 12. 2029).
       Bod 446 novely je podle čl. LXXXV písm. a) účinný už od 1. 12. 2026 (odstavec je v dnešním znění zákona).
     ucinnost: "2026-12-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
@@ -157,7 +157,6 @@ ve vyjádření; vždy ji zkontrolujte a hlídejte, aby vyjádření nebylo při
 - Zda už vyšlo nebo je v připomínkovém řízení nové nařízení vlády podle § 333 odst. 1 (nahrazující 131/2024 a 149/2024): vyhledáváním nenalezeno; sledovat eKLEP/MMR.
 - Někteří vlastníci data do DTM dosud nenahráli (kraj 12/2024); stav se mohl změnit.
 - Doba platnosti vyjádření – ze zákona neplyne; řídí se obsahem vyjádření.
-- Čl. II novely 215/2026 Sb. je podle čl. LXXXV písm. a) účinný už od 1. 12. 2026, jeho body ale počítají lhůty „ode dne nabytí
-  účinnosti tohoto zákona“. Zda tříletá lhůta pro § 193 odst. 4 větu druhou (čl. II bod 47) běží od 1. 12. 2026, nebo od 1. 1. 2027,
-  z textu jednoznačně neplyne. MMR počítá od 1. 12. 2026, „3 roky tedy uplynou 1. 12. 2029“
-  ([metodické sdělení z listopadu 2026](https://novystavebnizakon.gov.cz/media/bikddige/metodicke-sdeleni-k-ucinnosti-a-prechodnym-ustanovenim.pdf), s. 36); jde o metodiku, ne závazný výklad.
+- Od kdy platí domněnka, že sítě mimo DTM neexistují (čl. II bod 47, 3 roky od účinnosti zákona): počítáme od obecné účinnosti
+  1. 1. 2027, tedy pro řízení zahájená od roku 2030. MMR počítá od 1. 12. 2026, „3 roky tedy uplynou 1. 12. 2029“
+  ([metodické sdělení](https://novystavebnizakon.gov.cz/media/bikddige/metodicke-sdeleni-k-ucinnosti-a-prechodnym-ustanovenim.pdf), s. 36). Jde o metodiku, ne závazný výklad. Do konce roku 2029 si vyjádření správců obstarejte vždy.

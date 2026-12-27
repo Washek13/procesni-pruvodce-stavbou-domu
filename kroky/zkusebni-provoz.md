@@ -54,7 +54,7 @@ naklady:
     min: 1000
     max: 2000
     volitelne: true
-    poznamka: Jednoduché stavby 1 000 Kč, ostatní 2 000 Kč, vyhrazené 5 000 Kč; zařazení RD neověřeno.
+    poznamka: Jednoduché stavby 1 000 Kč, ostatní 2 000 Kč, vyhrazené 5 000 Kč. RD v rozsahu přílohy č. 2 odst. 1 písm. a) SZ a ČOV do 50 EO (písm. p)) jsou jednoduché stavby.
     zdroj: https://www.zakonyprolidi.cz/cs/2004-634
 stav: overeno
 ---
@@ -66,5 +66,5 @@ stav: overeno
 - Poplatek: položka 18 bod 8 – 1 000 Kč (jednoduchá stavba) / 2 000 Kč; prodloužení bod 9 – 2 000 Kč.
 - Prodloužení na žádost (u zkušebního provozu i z moci úřední stavebním úřadem), celkem max. 3 roky
   (§ 238 odst. 3).
-- Příslušný úřad: 2027 obecní stavební úřad (čl. II bod 55); od 1. 1. 2028 územní pracoviště úřadu
+- Příslušný úřad: 2027 obecní stavební úřad (čl. II bod 55), u ČOV jako vodního díla úřad obce s rozšířenou působností (§ 34a odst. 2 SZ ve znění do 31. 12. 2026, čl. II bod 35); od 1. 1. 2028 územní pracoviště úřadu
   rozvoje území kraje; povolení na žádost i autorizovaný inspektor.

@@ -133,7 +133,7 @@ Krok je **volitelný**. Přeskočte ho při napojení na veřejný vodovod a kan
 - **C. ČOV se vsakem přečištěné vody** - přímé vypouštění do podzemních vod je zakázáno; vypouštění přes půdní vrstvy lze povolit jen
   tehdy, když vypouštění do povrchových vod není technicky možné nebo žádoucí; povolení nelze vydat bez souhlasného vyjádření osoby
   s odbornou způsobilostí (hydrogeolog), která posoudí vliv na jakost podzemních vod; limit 15 m3/den z jedné nebo několika
-  souvisejících staveb pro bydlení (**§ 38 odst. 8** vodního zákona; v zadání uvedený odst. 7 je o bezodtokových jímkách).
+  souvisejících staveb pro bydlení (**§ 38 odst. 8** vodního zákona).
   Nařízení vlády č. 57/2016 Sb. stanoví emisní standardy (pro RD do 10 EO např. CHSKCr 150, BSK5 40, N-NH4+ 20, NL 30 mg/l – příloha č. 1
   tabulka 1 A), povinné náležitosti povolení včetně souřadnic S-JTSK místa vypouštění (§ 2), minimální četnost měření 2x ročně
   (§ 2 odst. 2) a při hrozbě mikrobiologické kontaminace i limity E. coli a enterokoků na základě vyjádření hydrogeologa (§ 3 odst. 3;

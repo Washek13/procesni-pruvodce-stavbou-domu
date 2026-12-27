@@ -43,7 +43,7 @@ planovane_zmeny:
   - popis: "Novela 215/2026 Sb., čl. I body 507–510 (účinné od 1. 12. 2026, čl. LXXXV písm. a): rozhodnutí může vydat i autorizovaný inspektor; z výroku vypadly náležitosti podle § 197 odst. 1 a 2; zrušeno doručování rozhodnutí dotčeným orgánům (§ 235 odst. 4 věta druhá); nový § 235 odst. 6 – odvolání nemá odkladný účinek. Již účinné."
     ucinnost: "2026-12-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
-  - popis: "Novela 215/2026 Sb., čl. LVII bod 7 a čl. LVIII: nerozhodne-li stavební úřad ve lhůtě podle SZ, je vydání kolaudačního rozhodnutí osvobozeno od poplatku – v řízeních zahájených po 1. 1. 2027."
+  - popis: "Novela 215/2026 Sb., čl. LVII bod 7 a čl. LVIII: nerozhodne-li stavební úřad ve lhůtě podle SZ, je vydání kolaudačního rozhodnutí osvobozeno od poplatku – v řízeních zahájených po 1. 1. 2027 (čl. LVIII a LXXXV). Lhůtou je u kolaudace 15 dnů podle § 234 a § 235. MMR osvobození přiznává už řízením zahájeným po 1. 12. 2026 (čl. II bod 45)."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: "Novela 215/2026 Sb., čl. II body 9, 10 a 35: obecní stavební úřady zanikají 31. 12. 2027, od 1. 1. 2028 rozhoduje územní pracoviště úřadu rozvoje území kraje (§ 34 SZ), které převezme i neskončená řízení."
@@ -90,6 +90,8 @@ stav: overeno
   (§ 30 odst. 4 odkazuje na úřad rozvoje území kraje, který vzniká až 1. 1. 2028).
 - Poplatek u autorizovaného inspektora: podle výkladu (bez metodiky) se správní poplatek neplatí, protože
   inspektor není správním úřadem podle § 1 zákona 634/2004 Sb. a pracuje za smluvní úplatu (§ 283 SZ).
-- Od kdy platí osvobození od poplatku: MMR v metodickém sdělení z 30. 11. 2026 vykládá „den nabytí
-  účinnosti“ v čl. II jako 1. 12. 2026 (bod 45: osvobození pro řízení zahájená po 1. 12. 2026), plánovaná
-  změna výše vychází z čl. LVIII (1. 1. 2027). Rozhodne praxe; metodiku jsme v primárním znění neověřovali.
+- Osvobození od poplatku u žádostí podaných v prosinci 2026: podle textu zákona platí pro řízení zahájená po 1. 1. 2027,
+  protože čl. LVII bod 7 ani čl. LVIII nejsou mezi ustanoveními s dřívější účinností (čl. LXXXV písm. a)). Metodika MMR
+  ho k čl. II bodu 45 přiznává už řízením zahájeným po 1. 12. 2026, čl. LVIII ale nerozebírá
+  ([metodické sdělení](https://novystavebnizakon.gov.cz/media/bikddige/metodicke-sdeleni-k-ucinnosti-a-prechodnym-ustanovenim.pdf), s. 34).
+  Pokud úřad u prosincové žádosti lhůtu nedodrží, požádejte o vrácení poplatku s odkazem na tuto metodiku.

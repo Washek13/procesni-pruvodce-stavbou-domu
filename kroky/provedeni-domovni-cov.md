@@ -27,6 +27,9 @@ zdroje:
   - nazev: Vyhláška č. 146/2024 Sb. – vzdálenosti od studny (používá se nejdéle do 31. 12. 2027)
     url: https://e-sbirka.gov.cz/sb/2024/146
     paragraf: "příloha č. 8 část 10"
+  - nazev: Zákon č. 215/2026 Sb. – dočasné použití zrušené vyhlášky č. 146/2024 Sb.
+    url: https://e-sbirka.gov.cz/sb/2026/215
+    paragraf: "čl. II bod 53; čl. LXXXIV bod 10"
   - nazev: Vyhláška č. 31/1995 Sb. – zaměření podzemních vedení před zakrytím
     url: https://e-sbirka.gov.cz/sb/1995/31
     paragraf: "§ 13 odst. 3"
@@ -46,17 +49,18 @@ naklady:
   - polozka: Domovní ČOV 4–6 EO včetně osazení, napojení a spuštění
     typ: stavba
     min: 80000
-    max: 230000
+    max: 195000
     volitelne: true
-    poznamka: Ceníky 2026 – 70 000 až 150 000 Kč bez DPH (dcompany.cz); celá akce včetně posudku, povolení a vsaku 200 000 až
-      280 000 Kč s DPH (trigy.cz).
+    poznamka: S DPH 12 %, bez vsaku, projektu a povolení. Dolní mez 70 000 Kč bez DPH (dcompany.cz, rozpětí 70 000 až
+      150 000 Kč), horní mez je součet položek z ceníku trigy.cz. Celá akce včetně posudku, projektu, povolení a vsaku stojí
+      200 000 až 280 000 Kč s DPH (trigy.cz).
     zdroj: https://dcompany.cz/sluzby/zakladani-a-spodni-stavba/domaci-cov-a-jimky/
   - polozka: Vsakovací objekt za ČOV
     typ: stavba
     min: 20000
     max: 45000
     volitelne: true
-    poznamka: Jen při vypouštění do půdy; 20 000 až 45 000 Kč bez DPH (dcompany.cz), 25 000 až 35 000 Kč za 3 m³ (trigy.cz).
+    poznamka: Jen při vypouštění do půdy; 20 000 až 45 000 Kč bez DPH (dcompany.cz), 25 000 až 35 000 Kč s DPH za 3 m³ (trigy.cz).
     zdroj: https://dcompany.cz/sluzby/zakladani-a-spodni-stavba/domaci-cov-a-jimky/
 stav: overeno
 ---
@@ -73,7 +77,10 @@ stav: overeno
 7. **Převzetí.** Vezměte si prohlášení o vlastnostech, návod k provozu, protokol o zkoušce a záznam o zaškolení obsluhy.
 
 ## Přechodně (do 31. 12. 2026)
-Do konce roku 2026 stavební zákon ČOV do 50 EO ze svépomoci nevylučoval.
+Do konce roku 2026 stavební zákon ČOV do 50 EO ze svépomoci nevylučuje (§ 159 odst. 2 písm. b) ve znění do 31. 12. 2026).
 
 ## Otevřené otázky
+- Čistírna rozestavěná svépomocí před 1. 1. 2027: zákaz svépomoci se použije od 1. 1. 2027 i na dříve povolené stavby,
+  protože nová pravidla pro provádění platí bez výjimky pro rozestavěné stavby (čl. II bod 31 zák. č. 215/2026 Sb.).
+  Jak v praxi doložit část hotovou do konce roku 2026, zákon neříká. Zeptejte se stavebního úřadu.
 - Postup zkoušky vodotěsnosti stanoví technické normy a návod výrobce, zákon ho neurčuje.

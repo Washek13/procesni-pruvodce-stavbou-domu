@@ -23,9 +23,9 @@ zdroje:
   - nazev: Zákon č. 254/2001 Sb., vodní zákon – povinnosti vlastníka vodního díla
     url: https://e-sbirka.gov.cz/sb/2001/254
     paragraf: "§ 59 odst. 1 písm. a), b) a d)"
-  - nazev: Zákon č. 254/2001 Sb. – zánik povolení k nakládání, měření odběru, převod na nového vlastníka
+  - nazev: Zákon č. 254/2001 Sb. – zánik a prodloužení povolení k nakládání, měření odběru, převod na nového vlastníka
     url: https://e-sbirka.gov.cz/sb/2001/254
-    paragraf: "§ 10 odst. 1 písm. a); § 11 odst. 1; § 55a odst. 8"
+    paragraf: "§ 10 odst. 1 písm. a); § 11 odst. 1; § 12 odst. 4; § 55a odst. 8"
   - nazev: Zákon č. 254/2001 Sb. a vyhláška č. 23/2007 Sb. – která vodní díla se evidují v katastru (studna mezi nimi není)
     url: https://e-sbirka.gov.cz/sb/2007/23
     paragraf: "§ 20 odst. 1 zák. 254/2001 Sb.; § 1 a 2 vyhl. 23/2007 Sb."
@@ -70,7 +70,7 @@ v katastru nebo v mapě eviduje (§ 230 odst. 3 písm. a) a b) SZ). Studna se **
 
 ## Povinnosti při užívání
 - Dodržovat podmínky povolení a udržovat studnu v řádném stavu (§ 59 odst. 1 písm. a) a b) VZ).
-- Hlídat konec platnosti povolení k odběru. Když povolení zanikne, rozhodne stavební úřad o dalším trvání
+- Hlídat konec platnosti povolení k odběru a o prodloužení požádat před jeho uplynutím (§ 12 odst. 4 VZ). Když povolení zanikne, rozhodne stavební úřad o dalším trvání
   nebo odstranění studny (§ 55a odst. 8 VZ).
 - Při prodeji domu oznámí nový vlastník převod vodoprávnímu úřadu do 2 měsíců (§ 11 odst. 1 VZ).
 - Rozbor vody pravidelně opakovat (krok rozbor-vody-ze-studny).

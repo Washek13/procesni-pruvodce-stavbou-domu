@@ -65,7 +65,7 @@ planovane_zmeny:
   - popis: "Novela 215/2026 Sb., čl. I body 495–500 (účinné od 1. 12. 2026 podle čl. LXXXV písm. a): kolaudační rozhodnutí vydává stavební úřad nebo autorizovaný inspektor; součásti žádosti lze předložit nejpozději k závěrečné kontrolní prohlídce (případně ke kolaudaci, pokud se od prohlídky upouští). Již účinné."
     ucinnost: "2026-12-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
-  - popis: "Novela 215/2026 Sb., čl. LVII bod 7: osvobození od poplatku za kolaudační rozhodnutí, pokud stavební úřad nerozhodne ve lhůtě podle SZ; podle čl. II bodu 45 a čl. LVIII jen v řízeních zahájených po nabytí účinnosti novely, podle metodického sdělení MMR z 30. 11. 2026 tedy po 1. 12. 2026. Lhůtou podle SZ je u kolaudace 15 dnů (§ 234, § 235)."
+  - popis: "Novela 215/2026 Sb., čl. LVII bod 7: osvobození od poplatku za kolaudační rozhodnutí, pokud stavební úřad nerozhodne ve lhůtě podle SZ; jen v řízeních zahájených po 1. 1. 2027 (čl. LVIII a LXXXV). MMR ho přiznává už řízením zahájeným po 1. 12. 2026 (čl. II bod 45), podrobně krok kolaudacni-rozhodnuti. Lhůtou podle SZ je u kolaudace 15 dnů (§ 234, § 235)."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: "Novela 215/2026 Sb., čl. LXXXIV bod 11 ruší vyhlášku č. 149/2024 Sb. k 1. 1. 2027; podle čl. II bodu 53 se podle zrušených prováděcích předpisů postupuje do účinnosti nařízení vlády podle § 333 odst. 1, nejpozději do 31. 12. 2027. Formuláře nově stanoví vyhláška Úřadu rozvoje území ČR (§ 333 odst. 2 k § 172 odst. 2)."
@@ -142,10 +142,9 @@ dotčených orgánů sám, nestanoví-li zvláštní zákon jinak (§ 1b odst. 2
   nestanoví). Nemá odkladný účinek (§ 235 odst. 6), dům lze užívat hned. Odvolací orgán
   rozhodnutí změní, nesmí ho zrušit a vrátit, a rozhodne ve lhůtě podle § 196 (§ 225 odst. 1
   a 2 přes § 200a). V roce 2027 rozhoduje krajský úřad, od 2028 úřad rozvoje území kraje.
-- **Přechod:** čl. II novely je v předsazené účinnosti od 1. 12. 2026. MMR vykládá „den nabytí
-  účinnosti“ v přechodných ustanoveních jako 1. 12. 2026. Kolaudační řízení zahájená předtím se
-  dokončí podle nového znění (čl. II bod 32). Osvobození od poplatku se na ně nevztahuje
-  (bod 45).
+- **Přechod:** kolaudační řízení, která 1. 1. 2027 ještě neskončila, se dokončí podle nového znění (čl. II bod 32).
+  Osvobození od poplatku se na ně podle textu zákona nevztahuje (čl. LVIII). MMR ho přiznává už řízením
+  zahájeným po 1. 12. 2026, viz Otevřené otázky v kroku kolaudacni-rozhodnuti.
 
 ## Sledovat
 - Formulář: v roce 2027 příloha č. 10 vyhl. č. 149/2024 Sb. (čl. II body 53 a 54, nejdéle do

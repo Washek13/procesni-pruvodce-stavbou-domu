@@ -163,13 +163,13 @@ a [provedeni-vsakovani](provedeni-vsakovani.md).
 - Za povolení k nakládání s vodami sazebník (příloha zák. č. 634/2004 Sb., znění k 1. 1. 2027)
   žádnou položku neobsahuje.
 - Od 1. 1. 2027 je osvobozeno povolení záměru, o němž stavební úřad nerozhodne ve lhůtě
-  (položka 18, Osvobození, čl. LVII bod 7 zák. 215/2026 Sb.).
+  (položka 18, Osvobození, čl. LVII bod 7 zák. 215/2026 Sb.), v řízeních zahájených po 1. 1. 2027 (čl. LVIII).
 
 ## Další pravidla
 - Od 1. 1. 2027 nelze vodní díla provádět svépomocí (§ 159 odst. 2 písm. b) SZ). Studnu
   a ČOV musí provést stavební podnikatel.
 - Lhůta vodoprávního úřadu: v jednoduchých věcech rozhodne bezodkladně, jinak do 60 dnů,
-  ve zvlášť složitých případech do 3 měsíců (§ 115 odst. 9 VZ).
+  ve zvlášť složitých případech do 3 měsíců (§ 115 odst. 9 VZ, do 31. 12. 2026 odst. 10).
 - Řízení o nakládání, které podle nové úpravy povolení nevyžaduje (vsak srážkové vody),
   vodoprávní úřad zastaví usnesením (čl. XLVIII bod 4 zák. 215/2026 Sb.).
 

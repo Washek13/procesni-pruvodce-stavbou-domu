@@ -132,10 +132,10 @@ pozor_na:
     krok: zavazna-stanoviska-dotcenych-organu
     dusledek: "zdržení řízení, nutnost doplňovat podklady"
     zdroj: "§ 177, § 178 SZ"
-  - text: "Studna a ČOV: povolení k nakládání s vodami pozbývá platnosti, pokud do 3 let nenabude právní moci povolení záměru. Pořadí je: nejdřív žádost u vodoprávního úřadu (nebo souběžně), pak povolení záměru. Podání je povinně na formuláři."
+  - text: "Studna a ČOV: povolení k nakládání s vodami pozbývá platnosti, pokud do 3 let nenabude právní moci povolení záměru. Pořadí je: nejdřív žádost u vodoprávního úřadu (nebo souběžně), pak povolení záměru. Podání je povinně na formuláři. Od 1. 1. 2027 to neplatí pro ČOV do 50 EO s výrobkem CE, tam vypouštění povoluje samo povolení záměru."
     krok: povoleni-nakladani-s-vodami
     dusledek: "propadlé povolení k nakládání s vodami, nutnost opakovat řízení"
-    zdroj: "§ 9 odst. 9, § 115b vodního zákona"
+    zdroj: "§ 9 odst. 9 a 10, § 115b vodního zákona"
   - text: "Žumpu nemůžeš zvolit jen proto, že je jednodušší: úřad ji povolí, až když není kanalizace a čistírna je technicky neproveditelná. U ČOV si předem ověř, že její podstatnou součástí je výrobek s CE. Bez něj potřebuješ samostatné povolení k vypouštění na nejvýše 10 let a pravidelné rozbory."
     krok: volba-zumpa-nebo-cov
     dusledek: "nepovolená stavba, další řízení, dražší provoz"
@@ -206,7 +206,7 @@ pozor_na:
     krok: zadost-o-kolaudaci
     dusledek: "zdržení kolaudace"
     zdroj: "§ 230–232 SZ"
-  - text: "Studna a ČOV do 50 EO jsou jednoduché stavby, které kolaudační rozhodnutí nevyžadují, ale dokončení musíš neprodleně oznámit stavebnímu úřadu. Voda z nové studny musí mít rozbor před pitím."
+  - text: "Studna a ČOV do 50 EO jsou jednoduché stavby, které kolaudační rozhodnutí nevyžadují, ale dokončení musíš neprodleně oznámit stavebnímu úřadu. Vodu z nové studny si před pitím nech rozebrat (povinné to u vlastního domu není)."
     krok: voda-a-odpadni-vody
     dusledek: "užívání vodního díla bez oznámení, pitná voda bez rozboru"
     zdroj: "§ 230 odst. 2 a 3 SZ"

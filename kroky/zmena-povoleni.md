@@ -56,8 +56,7 @@ planovane_zmeny:
       Sazebník: položka 18 bod 3 nově zpoplatňuje „vydání rozhodnutí o změně povolení“
       (2 000 Kč, dříve prodloužení platnosti). Navýšení o 5 000 Kč při výjimce z požadavků na
       výstavbu platí i pro povolení změny záměru před dokončením (poznámka 2). Čl. LVII body 3
-      a 4; použije se v řízeních zahájených po nabytí účinnosti novely (čl. LVIII), nejdříve
-      od 1. 1. 2027.
+      a 4; použije se v řízeních zahájených po 1. 1. 2027 (čl. LVIII).
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: >

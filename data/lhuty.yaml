@@ -225,12 +225,12 @@ lhuty:
     url: "https://e-sbirka.gov.cz/sb/2012/89"
 
   - co: "Přechodné použití dokumentace zpracované podle dosavadních předpisů k žádosti o povolení"
-    lhuta: "3 roky od účinnosti novely 215/2026 Sb. (přibližně do konce roku 2029)"
+    lhuta: "3 roky od účinnosti novely 215/2026 Sb. (do 31. 12. 2029)"
     kdo: "stavebník"
     krok: dokumentace-pro-povoleni-stavby
     paragraf: "čl. II bod 42 zákona 215/2026 Sb."
     url: "https://e-sbirka.gov.cz/sb/2026/215"
-    poznamka: "Počátek lhůty: čl. II nabyl účinnosti dříve než zbytek zákona, ale lhůta se počítá ode dne nabytí účinnosti zákona; krok to chápe jako 1. 1. 2027. Totéž ve krocích zadost-o-povoleni-stavby, smlouvy-o-pripojeni, vyjadreni-spravcu-siti."
+    poznamka: "Lhůta běží od obecné účinnosti zákona 1. 1. 2027 (výklad, stejné datum uvádí metodika MMR). Totéž ve krocích zadost-o-povoleni-stavby, smlouvy-o-pripojeni, vyjadreni-spravcu-siti."
 
   - co: "Evidence geologických prací u České geologické služby (organizace, ne stavebník)"
     lhuta: "nejméně 30 dnů před zahájením prací (a nejméně 15 dnů předem oznámení obci)"
@@ -421,7 +421,7 @@ lhuty:
     lhuta: "v jednoduchých věcech bezodkladně, jinak do 60 dnů; ve zvlášť složitých případech do 3 měsíců"
     kdo: "vodoprávní úřad"
     krok: povoleni-nakladani-s-vodami
-    paragraf: "§ 115 odst. 9 VZ"
+    paragraf: "§ 115 odst. 9 VZ (do 31. 12. 2026 odst. 10)"
     url: "https://e-sbirka.gov.cz/sb/2001/254"
     poznamka: "Délka lhůty je jiná než u povolení záměru (30 dnů); jde o samostatné řízení u vodoprávního úřadu. Od 1. 1. 2027 domovní ČOV do 50 EO s CE se vypouštění povoluje povolením záměru."
 
@@ -554,7 +554,7 @@ lhuty:
     krok: kolaudacni-rozhodnuti
     paragraf: "§ 235 odst. 1 a 4 SZ"
     url: "https://e-sbirka.gov.cz/sb/2021/283"
-    poznamka: "Prohlídka do 15 dnů od úplné žádosti (§ 234), celkem tedy zhruba do 30 dnů od úplné žádosti. Zda se od 1. 1. 2027 uplatní obecná lhůta § 196 (30 dnů), text výslovně neřeší; pro osvobození od poplatku je pravděpodobně rozhodná lhůta § 234/§ 235, metodika MMR/ÚRÚ nenalezena."
+    poznamka: "Prohlídka do 15 dnů od úplné žádosti (§ 234), celkem tedy zhruba do 30 dnů od úplné žádosti. Obecná lhůta 30 dnů (§ 196) se nepoužije, protože kolaudace má vlastní lhůty (§ 200a, od 1. 1. 2027). Podle nich se posuzuje i osvobození od poplatku při nedodržení lhůty, v řízeních zahájených po 1. 1. 2027 (čl. LVIII zákona 215/2026 Sb.; MMR už po 1. 12. 2026)."
 
   - co: "Užívání RD po vydání kolaudačního rozhodnutí – odvolání nemá odkladný účinek"
     lhuta: "užívat lze od oznámení rozhodnutí, není nutné čekat na právní moc"

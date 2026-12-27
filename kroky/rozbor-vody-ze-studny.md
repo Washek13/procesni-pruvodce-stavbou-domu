@@ -4,11 +4,11 @@ nazev: Rozbor vody ze studny (volitelné)
 faze: dokonceni
 popis: >
   Jen při vlastní studně. Laboratorní rozbor ukáže, zda je voda vhodná k pití a zda potřebuje úpravu.
-  U studny pro vlastní dům ho žádný zákon nepřikazuje. Je ale rozumnou podmínkou bezpečného
-  užívání a může ho požadovat povolení nebo banka.
+  U studny pro vlastní dům ho žádný zákon nepřikazuje. Bez něj ale nepoznáte, jestli je voda
+  bezpečná. Rozbor může požadovat také podmínka povolení.
 vstupy:
   - "Provedená studna (po čerpací zkoušce, propláchnutá)"
-  - "Případně podmínka povolení nebo banky, která určuje rozsah rozboru"
+  - "Případně podmínka povolení, která určuje rozsah rozboru"
 vystupy:
   - "Protokol o rozboru vody ze studny"
   - "Případně návrh úpravy vody (filtrace, dezinfekce)"
@@ -60,11 +60,14 @@ Rozbor vody z vlastní studny mezi ně nepatří. Doložíte ho tedy jen tehdy, 
 ## Jaký rozbor objednat
 Vhodným základem je **krácený rozbor** podle přílohy č. 5 vyhl. č. 252/2004 Sb. Obsahuje mimo jiné:
 - bakterie *Escherichia coli*, enterokoky, koliformní bakterie a počty kolonií,
-- dusičnany, dusitany a amonné ionty,
-- mangan, barvu, pach, chuť a konduktivitu.
+- dusičnany, železo, pH a zákal,
+- barvu, pach, chuť a konduktivitu.
+
+Amonné ionty, dusitany a mangan vyhláška v kráceném rozboru vyžaduje jen při určité úpravě vody (vysvětlivky 4 a 5
+přílohy č. 5). U studny si o ně řekněte, například Zdravotní ústav v Ostravě je do nabídky pro soukromé studny zařadil.
 
 Rozbor rozšiřte o látky podle místa a podloží (například arsen, radon, pesticidy). Poraďte se s hydrogeologem nebo laboratoří.
-Limity jsou v příloze č. 1 vyhlášky.
+Limity jsou v příloze č. 1 vyhlášky, jen pro radon a další radiologické ukazatele je stanoví jiný předpis (§ 3 odst. 1 vyhlášky).
 
 ## Postup
 1. S rozborem nové studny nespěchejte. Příručka SZÚ radí vodu několik týdnů čerpat (a zatím nepít), až se poměry
@@ -74,4 +77,5 @@ Limity jsou v příloze č. 1 vyhlášky.
 4. Rozbor opakujte pravidelně a vždy po povodni, opravě studny nebo při změně chuti, pachu či barvy vody.
 
 ## Otevřené otázky
+- Zda rozbor požaduje banka, záleží na podmínkách konkrétního úvěru. Zeptejte se jí předem.
 - Ceny z roku 2023 jsou časově omezená nabídka jednoho pracoviště. Aktuální ceník si vyžádejte u laboratoře.

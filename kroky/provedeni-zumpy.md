@@ -32,6 +32,9 @@ zdroje:
   - nazev: Zákon č. 283/2021 Sb., stavební zákon – provádění staveb, svépomoc
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 159 odst. 1 a 2"
+  - nazev: Zákon č. 215/2026 Sb. – dočasné použití zrušené vyhlášky č. 146/2024 Sb.
+    url: https://e-sbirka.gov.cz/sb/2026/215
+    paragraf: "čl. II bod 53; čl. LXXXIV bod 10"
   - nazev: ČSN 75 0905 Zkoušky vodotěsnosti vodárenských a kanalizačních nádrží (anotace, text je placený)
     url: https://www.tzb-info.cz/normy/csn-75-0905-2014-04
     paragraf: ""
@@ -55,9 +58,10 @@ naklady:
   - polozka: Žumpa 6–10 m³ na klíč
     typ: stavba
     min: 55000
-    max: 160000
+    max: 130000
     volitelne: true
     poznamka: Ceník 2026 bez DPH – plastová 55 000 až 95 000 Kč (obetonování 15 000 až 30 000 Kč navíc), betonová 80 000 až 130 000 Kč.
+      DPH připočtěte.
     zdroj: https://dcompany.cz/sluzby/zakladani-a-spodni-stavba/domaci-cov-a-jimky/
   - polozka: Vývoz žumpy za rok (čtyřčlenná domácnost)
     typ: jine

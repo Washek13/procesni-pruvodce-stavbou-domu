@@ -67,8 +67,8 @@ planovane_zmeny:
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: >
       Nerozhodne-li úřad ve lhůtě, je vydání povolení osvobozeno od poplatku (čl. LVII bod 7).
-      Platí pro řízení zahájená po dni nabytí účinnosti novely (čl. II bod 45, čl. LVIII), podle
-      metodického sdělení MMR z 30. 11. 2026 tedy po 1. 12. 2026.
+      Platí pro řízení zahájená po 1. 1. 2027 (čl. LVIII a LXXXV). MMR ho v metodickém sdělení
+      z 30. 11. 2026 přiznává už řízením zahájeným po 1. 12. 2026 (čl. II bod 45).
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: >
@@ -134,7 +134,7 @@ pozemku a další podmínky. Zkušební provoz může uložit nejvýše na 3 rok
   a prodloužení platnosti už sazebník neuvádí v žádné položce. Zpoplatnit lze jen úkony
   vymezené v položkách sazebníku (§ 2 odst. 1 zákona č. 634/2004 Sb.), takže **rozhodnutí
   o prodloužení platnosti povolení je od 1. 1. 2027 bez poplatku**. Změny položky 18 se
-  použijí v řízeních zahájených po nabytí účinnosti novely (čl. LVIII). V řízení zahájeném
+  použijí v řízeních zahájených po 1. 1. 2027 (čl. LVIII). V řízení zahájeném
   ještě v roce 2026 může úřad vybrat 2 000 Kč podle dosavadního bodu 3.
 - **Prodej pozemku:** práva z povolení přecházejí na nástupce, který to oznámí úřadu. Na
   žádost dostane nový štítek (§ 199).

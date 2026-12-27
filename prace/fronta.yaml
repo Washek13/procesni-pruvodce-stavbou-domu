@@ -767,10 +767,12 @@ ukoly:
   - rozbor-vody-ze-studny
   - uzivani-studny
   priorita: 65
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-27T19:49Z
   beh: vcelka-20261227T2306
   prevzato: 2026-12-27T23:06Z
+  hotovo: 2026-12-27T23:14Z
+  vysledek: 4 kroky zkontrolovány a opraveny, zůstávají overeno; tabulka v docs/kontrola-kvality.md, Třetí kolo.
 - id: u20261227-02
   typ: overeni
   nazev: 'Nezávislá kontrola nových kroků: žumpa a domovní ČOV'
@@ -788,10 +790,13 @@ ukoly:
   - provoz-domovni-cov
   - provedeni-zumpy
   priorita: 65
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-27T19:49Z
   beh: vcelka-20261227T2306
   prevzato: 2026-12-27T23:06Z
+  hotovo: 2026-12-27T23:14Z
+  vysledek: '5 kroků zkontrolováno a opraveno; opraveny i rozpory v souvisejících krocích. Zbývá: ceny v hydrogeologicky-pruzkum
+    (novější ceníky megastroj.cz, hlubinnevrty.cz) vzít při u20261227-05.'
 - id: u20261227-03
   typ: overeni
   nazev: 'Nezávislá kontrola nových kroků: vsakování'
@@ -826,10 +831,14 @@ ukoly:
   - dokumentace-pro-povoleni-stavby
   - vyjadreni-spravcu-siti
   priorita: 80
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-27T19:49Z
   beh: vcelka-20261227T2306
   prevzato: 2026-12-27T23:06Z
+  hotovo: 2026-12-27T23:14Z
+  vysledek: 'Všechny lhůty se počítají od obecné účinnosti 1. 1. 2027: bod 42 do 31. 12. 2029 (shodně MMR), bod
+    47 od roku 2030 (MMR po 1. 12. 2029), osvobození od poplatku po 1. 1. 2027 podle čl. LVIII (MMR po 1. 12. 2026).
+    Lhůta pro kolaudaci je § 234/§ 235.'
 - id: u20261227-05
   typ: sprava
   nazev: 'Zhustit Nejistoty: deníky kontrol Sbírky nahradit jedním stavem (1/2)'
