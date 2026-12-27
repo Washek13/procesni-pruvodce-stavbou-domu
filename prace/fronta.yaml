@@ -767,8 +767,10 @@ ukoly:
   - rozbor-vody-ze-studny
   - uzivani-studny
   priorita: 65
-  stav: ceka
+  stav: probiha
   zalozeno: 2026-12-27T19:49Z
+  beh: vcelka-20261227T2306
+  prevzato: 2026-12-27T23:06Z
 - id: u20261227-02
   typ: overeni
   nazev: 'Nezávislá kontrola nových kroků: žumpa a domovní ČOV'
@@ -786,8 +788,10 @@ ukoly:
   - provoz-domovni-cov
   - provedeni-zumpy
   priorita: 65
-  stav: ceka
+  stav: probiha
   zalozeno: 2026-12-27T19:49Z
+  beh: vcelka-20261227T2306
+  prevzato: 2026-12-27T23:06Z
 - id: u20261227-03
   typ: overeni
   nazev: 'Nezávislá kontrola nových kroků: vsakování'
@@ -822,8 +826,10 @@ ukoly:
   - dokumentace-pro-povoleni-stavby
   - vyjadreni-spravcu-siti
   priorita: 80
-  stav: ceka
+  stav: probiha
   zalozeno: 2026-12-27T19:49Z
+  beh: vcelka-20261227T2306
+  prevzato: 2026-12-27T23:06Z
 - id: u20261227-05
   typ: sprava
   nazev: 'Zhustit Nejistoty: deníky kontrol Sbírky nahradit jedním stavem (1/2)'
