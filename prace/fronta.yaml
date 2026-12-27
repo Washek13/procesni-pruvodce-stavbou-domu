@@ -1038,6 +1038,59 @@ ukoly:
     kroků, přepočet doby a nákladů, seznamy a export.'
   kroky: []
   priorita: 30
-  stav: ceka
+  stav: hotovo
   zalozeno: 2026-12-27T19:49Z
-  schvaleni: potreba
+  schvaleni: ano
+  hotovo: 2026-12-27T21:56Z
+  vysledek: Václav schválil 27. 12. 2026, rozděleno na u20261227-19, u20261227-20, u20261227-21.
+- id: u20261227-19
+  typ: sprava
+  nazev: 'Osobní plán 1/3: volba variant a filtr kroků'
+  popis: 'Část schváleného celku „osobní plán stavebníka“ (Václav 27. 12. 2026). Web: skripty/web_sablona.html +
+    skripty/generuj_web.py → docs/index.html. Přidej záložku „Můj plán“, kde stavebník projde rozhodnutí z data/varianty.yaml
+    (vice_moznosti: true = lze vybrat více) a zvolí možnosti. Do dat webu vlož strojově čitelná rozhodnutí (dnes
+    je tam jen Markdown). Kroky vybrané možnosti (pole kroky) se do plánu zařadí, kroky patřící jen nevybraným možnostem
+    se vyřadí; povinné kroky zůstávají vždy. Volitelné kroky bez varianty (např. dělení pozemku) nech zapnout jednotlivě.
+    Nerozhodnutá otázka nic neskrývá. Diagram a seznam kroků dostanou přepínač „celý průvodce / můj plán“. Volby
+    ukládej do localStorage pod klíčem ppsd-plan (předpona ppsd- zajistí export). Čistou logiku výběru drž v samostatné
+    funkci, použijí ji další dvě části. Ověř v Chromiu (Playwright, desktop i iPhone 13), co jde, pokryj testem
+    v tests/. Hotovo: popsané chování funguje a skripty/kontrola.sh projde.'
+  kroky: []
+  priorita: 30
+  stav: ceka
+  zalozeno: 2026-12-27T21:56Z
+  po:
+  - u20261221-17
+- id: u20261227-20
+  typ: sprava
+  nazev: 'Osobní plán 2/3: vlastní doba a náklady'
+  popis: 'Část schváleného celku „osobní plán stavebníka“ (Václav 27. 12. 2026). Web: skripty/web_sablona.html +
+    skripty/generuj_web.py → docs/index.html. Navazuje na u20261227-19. V záložce „Můj plán“ spočítej z vybraných
+    kroků celkovou dobu (optimisticky, obvykle, pesimisticky), kritickou cestu a rozpětí nákladů podle typu. Výpočet
+    musí odpovídat skripty/casova_osa.py (trvani, kriticka_cesta, souhrn_nakladu), včetně závislostí vedoucích přes
+    vyřazené kroky a volitelných položek; stejný výběr musí dát stejný výsledek, porovnej to testem. Umožni zadat
+    datum začátku a ukaž u kroků orientační termíny. U čísel napiš, že jde o orientační odhad. Ověř v Chromiu (Playwright,
+    desktop i iPhone 13), co jde, pokryj testem v tests/. Hotovo: popsané chování funguje a skripty/kontrola.sh
+    projde.'
+  kroky: []
+  priorita: 30
+  stav: ceka
+  zalozeno: 2026-12-27T21:56Z
+  po:
+  - u20261227-19
+- id: u20261227-21
+  typ: sprava
+  nazev: 'Osobní plán 3/3: seznamy, tisk a záloha'
+  popis: 'Část schváleného celku „osobní plán stavebníka“ (Václav 27. 12. 2026). Web: skripty/web_sablona.html +
+    skripty/generuj_web.py → docs/index.html. Navazuje na u20261227-20. Kontrolní seznam, registr dokumentů, lhůty
+    a „pozor na“ v režimu „můj plán“ ukazují jen položky vybraných kroků; už zaškrtnuté položky vyřazených kroků
+    se nesmějí smazat, jen skrýt. Ověř, že export a import přenesou volby i datum začátku (klíče ppsd-) a že starší
+    záloha bez nich jde načíst. Přidej tiskovou podobu plánu (@media print) a krátký popis funkce do README. Ověř
+    v Chromiu (Playwright, desktop i iPhone 13), co jde, pokryj testem v tests/. Hotovo: popsané chování funguje
+    a skripty/kontrola.sh projde.'
+  kroky: []
+  priorita: 30
+  stav: ceka
+  zalozeno: 2026-12-27T21:56Z
+  po:
+  - u20261227-20
