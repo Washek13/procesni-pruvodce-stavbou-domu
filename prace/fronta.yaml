@@ -589,6 +589,7 @@ ukoly:
   - u20261221-07
   - u20261221-08
   - u20261221-09
+  - u20261227-14
 - id: u20261221-11
   typ: doplneni
   nazev: 'Podkroky volitelné větve: studna'
@@ -750,3 +751,293 @@ ukoly:
   stav: ceka
   zalozeno: 2026-12-21T23:13Z
   od: '2027-01-18'
+- id: u20261227-01
+  typ: overeni
+  nazev: 'Nezávislá kontrola nových kroků: studna'
+  popis: 'Kroky vznikly 22.–25. 12. 2026 a nezávislou kontrolou ještě neprošly. Kontroluj jako někdo, kdo je nepsal:
+    každý citovaný paragraf, lhůtu, poplatek a bod novely 215/2026 Sb. porovnej s primárním textem (python skripty/stahni_predpis.py,
+    aktuální znění i znění k 1. 1. 2027). Hledej hlavně znění od 2027 vydávané za dnešní, špatná čísla bodů, tvrzení
+    bez zdroje a rozpory se souvisejícími kroky. Chyby rovnou oprav, výsledek zapiš do docs/kontrola-kvality.md
+    (nový oddíl „Třetí kolo“, tabulka krok | nález a oprava). Hotovo: každý krok má řádek v tabulce, skripty/kontrola.sh
+    projde. Souvislosti: povoleni-nakladani-s-vodami, hydrogeologicky-pruzkum. Zvlášť ověř: zákaz svépomoci u vodních
+    děl od 2027, vrt nad 30 m (z. 61/1988), pokutu 70 Kč/m³ (§ 116 odst. 4 vodního zákona) a výpočet správního poplatku.'
+  kroky:
+  - povoleni-studny
+  - provedeni-studny
+  - rozbor-vody-ze-studny
+  - uzivani-studny
+  priorita: 65
+  stav: ceka
+  zalozeno: 2026-12-27T19:49Z
+- id: u20261227-02
+  typ: overeni
+  nazev: 'Nezávislá kontrola nových kroků: žumpa a domovní ČOV'
+  popis: 'Kroky vznikly 22.–25. 12. 2026 a nezávislou kontrolou ještě neprošly. Kontroluj jako někdo, kdo je nepsal:
+    každý citovaný paragraf, lhůtu, poplatek a bod novely 215/2026 Sb. porovnej s primárním textem (python skripty/stahni_predpis.py,
+    aktuální znění i znění k 1. 1. 2027). Hledej hlavně znění od 2027 vydávané za dnešní, špatná čísla bodů, tvrzení
+    bez zdroje a rozpory se souvisejícími kroky. Chyby rovnou oprav, výsledek zapiš do docs/kontrola-kvality.md
+    (nový oddíl „Třetí kolo“, tabulka krok | nález a oprava). Hotovo: každý krok má řádek v tabulce, skripty/kontrola.sh
+    projde. Souvislosti: povoleni-nakladani-s-vodami, voda-a-odpadni-vody, zkusebni-provoz. povoleni-domovni-cov
+    zůstává rozpracovano kvůli nevydaným nařízením (úkol u20261220-02), to neřeš; ověř jen platný text.'
+  kroky:
+  - volba-zumpa-nebo-cov
+  - povoleni-domovni-cov
+  - provedeni-domovni-cov
+  - provoz-domovni-cov
+  - provedeni-zumpy
+  priorita: 65
+  stav: ceka
+  zalozeno: 2026-12-27T19:49Z
+- id: u20261227-03
+  typ: overeni
+  nazev: 'Nezávislá kontrola nových kroků: vsakování'
+  popis: 'Kroky vznikly 22.–25. 12. 2026 a nezávislou kontrolou ještě neprošly. Kontroluj jako někdo, kdo je nepsal:
+    každý citovaný paragraf, lhůtu, poplatek a bod novely 215/2026 Sb. porovnej s primárním textem (python skripty/stahni_predpis.py,
+    aktuální znění i znění k 1. 1. 2027). Hledej hlavně znění od 2027 vydávané za dnešní, špatná čísla bodů, tvrzení
+    bez zdroje a rozpory se souvisejícími kroky. Chyby rovnou oprav, výsledek zapiš do docs/kontrola-kvality.md
+    (nový oddíl „Třetí kolo“, tabulka krok | nález a oprava). Hotovo: každý krok má řádek v tabulce, skripty/kontrola.sh
+    projde. Technické údaje porovnej s TNV 75 9011 (mze.gov.cz) a pomůckou MMR 2019; ČSN 75 9010 je placená, její
+    text necituj. Souvislosti: dokumentace-pro-povoleni-stavby, povoleni-nakladani-s-vodami.'
+  kroky:
+  - pruzkum-vsakovani
+  - navrh-vsakovani
+  - provedeni-vsakovani
+  priorita: 60
+  stav: ceka
+  zalozeno: 2026-12-27T19:49Z
+- id: u20261227-04
+  typ: oprava
+  nazev: Sjednotit výklad „dne nabytí účinnosti“ v čl. II novely 215/2026
+  popis: 'Kroky si odporují. kolaudacni-rozhodnuti (planovane_zmeny a Nejistoty) uvádí osvobození od poplatku pro
+    řízení zahájená po 1. 1. 2027 (čl. LVIII), zadost-o-kolaudaci po 1. 12. 2026 (čl. II bod 45 podle MMR). dokumentace-pro-povoleni-stavby
+    počítá lhůtu bodu 42 od 1. 1. 2027 (do 31. 12. 2029), bod 47 od 1. 12. 2026. Přečti čl. II body 42, 45 a 47,
+    čl. LVII bod 7, čl. LVIII a čl. LXXXV (stahni_predpis.py 215/2026) a metodické sdělení MMR (https://novystavebnizakon.gov.cz/media/bikddige/metodicke-sdeleni-k-ucinnosti-a-prechodnym-ustanovenim.pdf,
+    WebFetch nebo pdftotext). U každého bodu napiš jedno datum, na čem stojí, a zda jde o text zákona, nebo výklad
+    MMR. Projdi i data/lhuty.yaml a data/pozor-na.yaml (grep ''1. 12. 2026''), mj. zda lhůta pro osvobození od poplatku
+    je § 234/§ 235, § 196, nebo § 200a. Hotovo: grep nenajde dvě různá data pro stejné pravidlo a věta „metodiku
+    jsme neověřovali“ v kolaudacni-rozhodnuti zmizí.'
+  kroky:
+  - kolaudacni-rozhodnuti
+  - zadost-o-kolaudaci
+  - dokumentace-pro-povoleni-stavby
+  - vyjadreni-spravcu-siti
+  priorita: 80
+  stav: ceka
+  zalozeno: 2026-12-27T19:49Z
+- id: u20261227-05
+  typ: sprava
+  nazev: 'Zhustit Nejistoty: deníky kontrol Sbírky nahradit jedním stavem (1/2)'
+  popis: 'V sekcích Nejistoty / Otevřené otázky se nahromadily záznamy z hodinových běhů (např. „Sbírka k 20. 12.
+    2026 3:05 UTC končí č. 283/2026“, „vcelka-20261219T…“). Pro stavebníka jsou nečitelné. U každé otázky nech jednu
+    položku: co není jisté, stav k poslednímu datu, co má stavebník udělat, zdroj. Vyřešené body přesuň jako fakt
+    do hlavního textu (pokud tam ještě nejsou) a z Nejistot smaž. Faktické závěry, odkazy a citace paragrafů neztrať.
+    Hotovo: grep -nE ''vcelka-2026|UTC|Sbírka[^.]*končí'' v těchto krocích nic nevrátí a skripty/kontrola.sh projde.
+    Udělej před úkoly u20261221-02 a -03 (přepis na rok 2027).'
+  kroky:
+  - dokumentace-pro-povoleni-stavby
+  - energeticke-hodnoceni-v-projektu
+  - hydrogeologicky-pruzkum
+  priorita: 55
+  stav: ceka
+  zalozeno: 2026-12-27T19:49Z
+- id: u20261227-06
+  typ: sprava
+  nazev: 'Zhustit Nejistoty: deníky kontrol Sbírky nahradit jedním stavem (2/2)'
+  popis: 'V sekcích Nejistoty / Otevřené otázky se nahromadily záznamy z jednotlivých běhů (čísla posledního předpisu
+    ve Sbírce, časy UTC, „vcelka-2026…“) a položky „Vyřešeno“. U každé otázky nech jednu položku: co není jisté,
+    stav k poslednímu datu, co má stavebník udělat, zdroj. Vyřešené body přesuň jako fakt do hlavního textu (pokud
+    tam ještě nejsou) a z Nejistot smaž. Faktické závěry, odkazy a citace paragrafů neztrať. Hotovo: grep -nE ''vcelka-2026|UTC|Sbírka[^.]*končí|Vyřešeno''
+    v těchto krocích nic nevrátí a skripty/kontrola.sh projde. Udělej před úkolem u20261221-06 (přepis na rok 2027).'
+  kroky:
+  - tepelne-cerpadlo
+  - fotovoltaika
+  - pripojka-plynu
+  - overeni-siti-a-pristupu
+  priorita: 55
+  stav: ceka
+  zalozeno: 2026-12-27T19:49Z
+- id: u20261227-07
+  typ: oprava
+  nazev: Doplnit povolování přípojek a staveništní odběr u PRE
+  popis: '1) smlouvy-o-pripojeni v Nejistotách tvrdí, že povolování samotných přípojek nebylo ověřeno. Ověřené to
+    už je v kroku pripojky-vody-a-kanalizace (drobná stavba do 100 m, zvláštní užívání komunikace podle § 25 odst.
+    6 písm. c) bodu 3 z. 13/1997 Sb.) a v pripojka-elektro a pripojka-plynu: převezmi závěr jednou větou s odkazem
+    na tyto kroky a nejistotu smaž. 2) Tamtéž je „dopad nezkoumán“ u části sedmé z. 223/2025 Sb. (zrušena až k 1.
+    1. 2028): přečti ji (stahni_predpis.py 223/2025) a napiš, zda se týká připojení RD. 3) zarizeni-staveniste:
+    podmínky krátkodobého (staveništního) připojení u PREdistribuce ověř na predistribuce.cz (z cloudu funguje přes
+    curl). Hotovo: tři nejistoty vyřešené nebo zúžené s odkazem, kontrola.sh projde.'
+  kroky:
+  - smlouvy-o-pripojeni
+  - zarizeni-staveniste
+  priorita: 50
+  stav: ceka
+  zalozeno: 2026-12-27T19:49Z
+- id: u20261227-08
+  typ: doplneni
+  nazev: Aktuální ceny stavby RD a honorář projektanta
+  popis: 'rozpocet-stavby stojí na ukazateli ceny z roku 2019 a komerčních webech, vyber-projektanta nemá honorář
+    vůbec (naklady: []). Najdi novější podklad: ČSÚ (průměrná hodnota stavby RD ve stavebních povoleních, indexy
+    cen stavebních prací), cenové ukazatele ve stavebnictví (stavebnistandardy.cz) a pro honorář veřejné zdroje
+    ČKA/ČKAIT nebo podíl z ceny stavby. Starší ukazatel případně přepočti indexem ČSÚ a výpočet uveď. Ověř, že se
+    honorář nepočítá dvakrát (dokumentace-pro-povoleni-stavby už náklady má). Hotovo: odhad má zdroj z roku 2025
+    nebo 2026, nebo je zapsáno, co se nenašlo; docs/casova-osa.md přegenerovaná, kontrola.sh projde.'
+  kroky:
+  - rozpocet-stavby
+  - vyber-projektanta
+  priorita: 45
+  stav: ceka
+  zalozeno: 2026-12-27T19:49Z
+- id: u20261227-09
+  typ: overeni
+  nazev: Smí autorizovaný technik zpracovat celou dokumentaci RD?
+  popis: 'vyber-projektanta nechává otevřené, zda autorizovaný technik pro pozemní stavby smí zpracovat celou dokumentaci
+    pro povolení RD (§ 19 písm. a) z. 360/1992 Sb.). Ověř v autorizačním řádu ČKAIT (ckait.cz, vymezení oborů) a
+    ve výkladech ČKAIT nebo MMR, a to i podle § 156 SZ ve znění od 1. 1. 2027. Hotovo: jednoznačná odpověď s odkazem
+    v textu kroku, nebo zúžená nejistota s popisem, co prameny říkají.'
+  kroky:
+  - vyber-projektanta
+  priorita: 40
+  stav: ceka
+  zalozeno: 2026-12-27T19:49Z
+- id: u20261227-10
+  typ: overeni
+  nazev: 'Odvod za zábor zemědělské půdy: ceny pro rok 2027'
+  popis: 'Krok upozorňuje, že oceňovací vyhláška 441/2013 Sb. se mění ke konci roku. Zjisti v metadatech e-Sbírky,
+    zda má znění účinné od 1. 1. 2027 a zda se mění příloha č. 4. Ověř také, zda výpočet v kroku ovlivňují vyhlášky
+    č. 286/2026 Sb. (BPEJ, mění 227/2018) a č. 287/2026 Sb. (průměrné ceny zemědělských pozemků, mění 298/2014).
+    Jejich text se v e-Sbírce může ještě digitalizovat; pak zapiš jen název a účinnost. Hotovo: krok uvádí znění
+    platné v roce 2027 s odkazem.'
+  kroky:
+  - proverka-rizik-pozemku
+  priorita: 40
+  stav: ceka
+  zalozeno: 2026-12-27T19:49Z
+- id: u20261227-11
+  typ: oprava
+  nazev: 'Kontrola odkazů: dočasná chyba cizího webu nemá shodit CI'
+  popis: 'Za týden spadla kontrola na main třikrát po sobě kvůli odkazu 404 (23.–24. 12.) a jednou kvůli HTTP 423
+    u aksmarda.cz (21. 12.), který jinak funguje. V skripty/kontrola_odkazu.py: 1) přidej 423 (a případně 408, 425)
+    do BLOKOVANE_KODY; 2) před hlášením CHYBA zkus 404/410 u webů mimo e-Sbírku ještě jednou po krátké pauze metodou
+    GET; 3) ve výpisu CHYBA uveď všechny kroky, kde odkaz je. Skutečně mrtvý odkaz musí dál kontrolu shodit. Doplň
+    offline testy do tests/ (423, opakovaný 404, 404 napoprvé a potom 200). Hotovo: testy i kontrola.sh projdou.'
+  kroky: []
+  priorita: 45
+  stav: ceka
+  zalozeno: 2026-12-27T19:49Z
+- id: u20261227-12
+  typ: sprava
+  nazev: 'README: web už běží na GitHub Pages'
+  popis: 'README popisuje GitHub Pages jako volitelné a nezapnuté (řádek 10 a oddíl „Zveřejnění přes GitHub Pages“),
+    web ale běží na https://washek13.github.io/procesni-pruvodce-stavbou-domu/ a repozitář je veřejný. Dej nahoru
+    přímý odkaz na web, návod na zapnutí zkrať na jednu větu o automatickém nasazení (pages.yml), smaž větu o soukromém
+    repozitáři a ověř, že strom souborů odpovídá skutečnosti (chybí např. prace/fronta.yaml, tests/, skripty/prohlizec/).
+    Hotovo: odkaz vrací 200 a README neobsahuje neplatný návod.'
+  kroky: []
+  priorita: 25
+  stav: ceka
+  zalozeno: 2026-12-27T19:49Z
+- id: u20261227-13
+  typ: sprava
+  nazev: Jeden společný modul pro načítání kroků
+  popis: 'Rozdělení YAML hlavičky a načtení kroků je zvlášť v dalsi_krok.py, generuj_diagram.py, navaznosti.py,
+    dopln_odhady.py a kontrola_odkazu.py. Stejná chyba (dělení podle „---“ uvnitř URL) se proto kdysi opravovala
+    všude. Vytvoř skripty/spolecne.py s funkcí na rozdělení souboru na hlavičku a text a na načtení všech kroků,
+    ostatní skripty na ni převeď bez změny výstupů. Přidej test s URL obsahující „---“. Hotovo: po přegenerování
+    je git diff vygenerovaných souborů prázdný a kontrola.sh projde.'
+  kroky: []
+  priorita: 20
+  stav: ceka
+  zalozeno: 2026-12-27T19:49Z
+- id: u20261227-14
+  typ: sprava
+  nazev: 'Přepis na stav po 1. 1. 2027: studna, žumpa, ČOV, vsakování'
+  popis: 'Od 1. 1. 2027 je účinná většina zák. 215/2026 Sb. Těchto 12 kroků vzniklo až po rozdělení přepisu, proto
+    v úkolech u20261221-01 až -09 chybí. Přepiš je tak, aby hlavní text (popis, vstupy, výstupy, zdroje, lhůty,
+    poplatky) popisoval stav platný od 1. 1. 2027 a znění do 31. 12. 2026 zůstalo jen jako krátká poznámka „Přechodně
+    (řízení zahájená do 2026)“. Nemaž výjimky, které platí déle (povolují obecní úřady do 31. 12. 2027, úřady rozvoje
+    území krajů od 1. 1. 2028). Ověř v metadatech e-Sbírky (datumZruseni), že odkazované předpisy k 1. 1. 2027 platí.
+    planovane_zmeny zkrať na to, co ještě účinnosti nenabylo. Drž se formulací z povoleni-nakladani-s-vodami (u20261221-04).
+    Hotovo: žádná věta nepopisuje stav do 2026 jako aktuální; kontrola.sh projde. Když se nestihnou všechny, hotové
+    pushni a úkol vrať se seznamem zbylých.'
+  kroky:
+  - volba-zumpa-nebo-cov
+  - povoleni-studny
+  - provedeni-studny
+  - rozbor-vody-ze-studny
+  - uzivani-studny
+  - povoleni-domovni-cov
+  - provedeni-domovni-cov
+  - provoz-domovni-cov
+  - provedeni-zumpy
+  - pruzkum-vsakovani
+  - navrh-vsakovani
+  - provedeni-vsakovani
+  priorita: 70
+  stav: ceka
+  zalozeno: 2026-12-27T19:49Z
+  od: '2027-01-01'
+  po:
+  - u20261221-04
+- id: u20261227-15
+  typ: hlidani
+  nazev: 'Transpozice EPBD: stav po polovině ledna 2027'
+  popis: 'Navazuje na u20261220-04 (stav k 23. 12. 2026: návrh MPO novely z. 406/2000 Sb. po připomínkách, vládě
+    nepředložen). Zkontroluj výsledky jednání vlády na vlada.gov.cz od 21. 12. 2026, programy Legislativní rady
+    vlády, psp.cz/sqw/tisky.sqw?idsb=657 (WebFetch) a nové předpisy ve Sbírce 2026 od č. 311 a 2027 od č. 1. Při
+    posunu uprav tři kroky (číslo tisku, účinnost, dopad na nový RD a plynový kotel). Jinak přepiš datum stavu na
+    jednom místě v energeticke-hodnoceni-v-projektu a úkol vrať s --od o měsíc dál. Nepřidávej další řádek deníku.'
+  kroky:
+  - energeticke-hodnoceni-v-projektu
+  - penb
+  - pripojka-plynu
+  priorita: 40
+  stav: ceka
+  zalozeno: 2026-12-27T19:49Z
+  od: '2027-01-18'
+- id: u20261227-16
+  typ: hlidani
+  nazev: 'Vyhlášky z konce prosince 2026: stavební úřady (298) a záruky původu (307)'
+  popis: 'Vyhláška č. 298/2026 Sb. mění vyhl. 226/2026 Sb. a tím vyhl. 130/2024 Sb. o obecních stavebních úřadech;
+    č. 307/2026 Sb. upravuje záruky původu energie. K 27. 12. 2026 byl jejich text v e-Sbírce ještě v digitalizaci
+    (stahni_predpis.py vrací jen upozornění). Přečti je a zjisti: 1) zda se mění, který úřad povoluje a kolauduje
+    RD, a od kdy; grep ''130/2024'' kroky/ data/; 2) zda se č. 307/2026 týká domácí FVE (předpoklad: ne). Hotovo:
+    odkazy v krocích uvádějí platné znění, nebo je v poznámce úkolu, že dopad není. Není-li text ani pak dostupný,
+    vrať s --od o dva týdny dál.'
+  kroky:
+  - zadost-o-povoleni-stavby
+  - zadost-o-kolaudaci
+  - povoleni-nakladani-s-vodami
+  - zaverecna-kontrolni-prohlidka
+  - fotovoltaika
+  priorita: 50
+  stav: ceka
+  zalozeno: 2026-12-27T19:49Z
+  od: '2027-01-18'
+- id: u20261227-17
+  typ: hlidani
+  nazev: 'Dotace a úvěry pro rok 2027: NZÚ, limity ČNB'
+  popis: 'Kroky mají stav k prosinci 2026. Ověř na novazelenausporam.cz (curl funguje) a sfzp.gov.cz (jen WebFetch)
+    změny závazných pokynů NZÚ pro rok 2027, podporu novostaveb a výzvu HOUSEnerg č. 2/2026 (termíny příjmu). Na
+    cnb.cz ověř platné limity LTV, DTI a DSTI a datum nejbližšího jednání o finanční stabilitě. Hotovo: kroky uvádějí
+    stav k lednu 2027 s odkazy; pokud se nic nezměnilo, aktualizuj jen datum.'
+  kroky:
+  - dotace-nzu
+  - financovani-koupe
+  - financovani-stavby
+  - zamer-a-pozadavky
+  priorita: 40
+  stav: ceka
+  zalozeno: 2026-12-27T19:49Z
+  od: '2027-01-18'
+- id: u20261227-18
+  typ: sprava
+  nazev: 'Web: osobní plán stavebníka'
+  popis: 'Stavebník na webu zvolí varianty z data/varianty.yaml (svépomoc, dřevostavba, studna, ČOV nebo žumpa,
+    plyn, FVE, tepelné čerpadlo…) a uvidí jen své kroky, s vlastní časovou osou, náklady a kontrolním seznamem.
+    Volby se uloží v prohlížeči a půjdou do exportu dat. Po schválení rozdělit asi na 3 úkoly: výběr variant a filtr
+    kroků, přepočet doby a nákladů, seznamy a export.'
+  kroky: []
+  priorita: 30
+  stav: ceka
+  zalozeno: 2026-12-27T19:49Z
+  schvaleni: potreba
