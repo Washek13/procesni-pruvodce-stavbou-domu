@@ -6,6 +6,11 @@ Použití:
   python skripty/stahni_predpis.py 283/2021 -p 160-170      # jen vybrané paragrafy
   python skripty/stahni_predpis.py 283/2021 -p 7a,10,160-162
   python skripty/stahni_predpis.py 131/2024 --datum 2026-12-18 -o /tmp/vyhl.txt
+  python skripty/stahni_predpis.py 298/2026 --pdf /tmp/298.pdf        # právně závazné PDF
+  python skripty/stahni_predpis.py 429/2024 --prilohy /tmp/prilohy    # přílohy, které jsou jen v PDF
+
+--pdf se hodí u čerstvě vyhlášených předpisů, jejichž text e-Sbírka ještě digitalizuje.
+Obojí pak přečteš přes pdftotext -layout.
 
 Volba -p bere paragraf, rozsah nebo jejich seznam oddělený čárkami. Číslo bez písmene
 zahrnuje i všechny paragrafy s písmenem (7 = § 7, 7a, 7b…; 7-9 končí až za posledním § 9x),
@@ -19,13 +24,21 @@ import argparse
 import datetime
 import html
 import json
+import pathlib
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
 
 API = "https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/{kod}/fragmenty?cisloStranky={stranka}"
+
+ZAKLAD = "https://e-sbirka.gov.cz"
+PDF_POZADAVEK = ZAKLAD + "/sbr-cache/stahni/pravne-zavazne-zneni-vcetne-uplnych/{id}?stahniOpravnouSadu=false"
+PDF_STAV = ZAKLAD + "/souborove-sluzby/verejne-pozadavky-dokumenty/pozadavky/{id}"
+PDF_SOUBOR = ZAKLAD + "/souborove-sluzby/soubory/{id}"
+PRILOHA = ZAKLAD + "/sbr-cache/souborove-dokumenty/{id}/ORIGINAL/STAHNI/{nazev}"
 
 PARAGRAF = r"([0-9]+)([a-z]{0,2})"
 VSECHNA_PISMENA = "{"  # v řazení až za „z“: horní mez bez písmene
@@ -64,6 +77,49 @@ def stahni(cislo: str, rok: str, datum: str) -> list[dict]:
         fragmenty += data["seznam"]
         stranka += 1
     return fragmenty
+
+
+def nacti_json(url: str) -> dict:
+    with urllib.request.urlopen(url, timeout=60) as r:
+        return json.load(r)
+
+
+def zavazne_pdf(cislo: str, rok: str, pokusu: int = 20) -> bytes:
+    """Vrátí právně závazné PDF vyhlášeného předpisu. E-Sbírka ho připravuje asynchronně:
+    nejdřív se založí požadavek, po jeho dokončení se soubor stáhne podle id."""
+    meta = nacti_json(f"{ZAKLAD}/sbr-cache/dokumenty-sbirky/" + urllib.parse.quote(f"/sb/{rok}/{cislo}", safe=""))
+    if "dokumentBaseId" not in meta:
+        sys.exit(f"Předpis {cislo}/{rok} v e-Sbírce není: {meta}")
+    pozadavek = nacti_json(PDF_POZADAVEK.format(id=meta["dokumentBaseId"]))
+    stav, soubor = pozadavek.get("stavPozadavku"), pozadavek.get("id")
+    for _ in range(pokusu):
+        if stav != "PROBIHA":
+            break
+        time.sleep(1)
+        odpoved = nacti_json(PDF_STAV.format(id=pozadavek["pozadavekId"]))
+        stav, soubor = odpoved.get("stav"), odpoved.get("id")
+    if stav != "OK" or not soubor:
+        sys.exit(f"E-Sbírka PDF nepřipravila (stav {stav}).")
+    with urllib.request.urlopen(PDF_SOUBOR.format(id=soubor), timeout=60) as r:
+        return r.read()
+
+
+def stahni_prilohy(fragmenty: list[dict], adresar: str) -> list[pathlib.Path]:
+    """Uloží souborové přílohy předpisu (formuláře, mapy…) jako <název>.pdf."""
+    cil = pathlib.Path(adresar)
+    cil.mkdir(parents=True, exist_ok=True)
+    ulozene = []
+    for f in fragmenty:
+        for s in f.get("souboroveDokumenty") or []:
+            nazev = re.sub(r"[^A-Za-z0-9_.-]", "_", s["nazev"])
+            url = PRILOHA.format(id=s["souborovyDokumentId"], nazev=urllib.parse.quote(s["nazev"], safe=""))
+            with urllib.request.urlopen(url, timeout=120) as r:
+                data = r.read()
+            soubor = cil / (nazev + (".pdf" if data.startswith(b"%PDF") else ".bin"))
+            soubor.write_bytes(data)
+            ulozene.append(soubor)
+            print(f"{f.get('zkracenaCitace', '?')}: {soubor}")
+    return ulozene
 
 
 def text(xhtml: str) -> str:
@@ -109,6 +165,8 @@ def main() -> None:
     ap.add_argument("--datum", default=datetime.date.today().isoformat(), help="ke dni (ISO), výchozí dnes")
     ap.add_argument("-p", "--paragrafy", help="paragrafy, rozsahy a jejich seznam, např. 152, 7a, 160-170 nebo 7a,10,160-162")
     ap.add_argument("-o", "--vystup", help="soubor pro výstup (jinak stdout)")
+    ap.add_argument("--pdf", metavar="SOUBOR", help="uložit právně závazné PDF vyhlášeného předpisu (text se nevypisuje)")
+    ap.add_argument("--prilohy", metavar="ADRESAR", help="uložit přílohy, které jsou jen jako soubor (text se nevypisuje)")
     a = ap.parse_args()
     m = re.fullmatch(r"\s*([0-9]+)/([0-9]{4})\s*", a.predpis)
     if not m:
@@ -119,6 +177,13 @@ def main() -> None:
             rozsahy(a.paragrafy)  # chybu ohlásit dřív, než se začne stahovat
         except ValueError as e:
             ap.error(str(e))
+    if a.pdf:
+        pathlib.Path(a.pdf).write_bytes(zavazne_pdf(cislo, rok))
+        print(f"Uloženo: {a.pdf}")
+    if a.prilohy and not stahni_prilohy(stahni(cislo, rok, a.datum), a.prilohy):
+        print("Předpis nemá žádné souborové přílohy.")
+    if a.pdf or a.prilohy:
+        return
     radky = []
     for f in stahni(cislo, rok, a.datum):
         t = text(f.get("xhtml", ""))

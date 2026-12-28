@@ -23,6 +23,10 @@ Dotčené kroky zamkni (`dalsi_krok.py --zamknout <id> --beh vcelka-prohlizec-..
 - Cookie lištu odmítni (tlačítko „Odmítnout“).
 - PDF nejdřív zkus stáhnout z cloudu `curl -A "Mozilla/5.0"` (gasnet.cz PDF jde, egd.cz a ppdistribuce.cz ne).
   Existenci souboru ověříš v prohlížeči `fetch(url)` z úvodní stránky téhož webu (status, typ, velikost).
+- **e-Sbírka nepotřebuje prohlížeč:** přílohy, které jsou jen v PDF (formuláře, mapy), i čerstvé předpisy „v digitalizaci“
+  stáhne z cloudu `stahni_predpis.py 429/2024 --prilohy <adresář>` a `stahni_predpis.py 298/2026 --pdf <soubor>`.
+- **egd.cz:** obsah oddílu „Co se bude dít po podání žádosti“ je v rozbalovacích odkazech (`getByRole("link", {name})`), bez
+  prokliknutí se nepřečte. Menu je v `body` celé, text ber až za hláškou „Rozumím“ / „děkujeme za pochopení“.
 - **PDF a DOCX čti přímo ve stránce**, bez stahování na disk: vlož do `browser_repl` obsah
   `skripty/prohlizec/cteni_dokumentu.js` a volej `await pdfText(tab, url)` (pole stránek) nebo
   `await docxText(tab, url)`. Tab musí být otevřený na stejném webu jako soubor (CORS). Ověřeno

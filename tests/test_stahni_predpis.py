@@ -164,3 +164,53 @@ def test_main_spatny_vstup(monkeypatch, capsys, argumenty, hlaska):
         spust(monkeypatch, *argumenty)
     assert e.value.code == 2
     assert hlaska in capsys.readouterr().err
+
+
+def api_pdf(monkeypatch, stavy):
+    """Falešná e-Sbírka: požadavek na PDF postupně hlásí stavy, soubor je dostupný podle id."""
+    stavy = list(stavy)
+    monkeypatch.setattr(sp.time, "sleep", lambda s: None)
+    volani = []
+
+    def urlopen(url, timeout=None):
+        volani.append(urllib.parse.unquote(url))
+        if "/souborove-sluzby/soubory/" in url:
+            return io.BytesIO(b"%PDF-1.7 " + url.rsplit("/", 1)[1].encode())
+        if "/pravne-zavazne-zneni-vcetne-uplnych/" in url:
+            data = {"pozadavekId": "poz", "id": "soubor", "stavPozadavku": stavy.pop(0)}
+        elif "/pozadavky/" in url:
+            data = {"stav": stavy.pop(0), "id": "soubor"}
+        else:
+            data = {"dokumentBaseId": 42}
+        return io.BytesIO(json.dumps(data).encode("utf-8"))
+
+    monkeypatch.setattr(urllib.request, "urlopen", urlopen)
+    return volani
+
+
+@pytest.mark.parametrize("stavy", [["OK"], ["PROBIHA", "PROBIHA", "OK"]])
+def test_main_pdf(monkeypatch, capsys, tmp_path, stavy):
+    volani = api_pdf(monkeypatch, stavy)
+    cil = tmp_path / "a.pdf"
+    spust(monkeypatch, "298/2026", "--pdf", str(cil))
+    assert cil.read_bytes() == b"%PDF-1.7 soubor"
+    assert volani[0].endswith("/sb/2026/298") and "/42?" in volani[1]
+    assert not any("fragmenty" in u for u in volani)
+
+
+@pytest.mark.parametrize("stavy", [["CHYBA"], ["PROBIHA"] * 4])
+def test_pdf_se_nepripravi(monkeypatch, stavy):
+    api_pdf(monkeypatch, stavy)
+    with pytest.raises(SystemExit, match="nepřipravila"):
+        sp.zavazne_pdf("298", "2026", pokusu=3)
+
+
+def test_prilohy(monkeypatch, tmp_path):
+    volani = []
+    monkeypatch.setattr(urllib.request, "urlopen",
+                        lambda url, timeout=None: volani.append(url) or io.BytesIO(b"%PDF-1.4"))
+    fragmenty = [{"souboroveDokumenty": []}, {},
+                 {"zkracenaCitace": "Příloha 7", "souboroveDokumenty": [{"souborovyDokumentId": 7, "nazev": "../u007"}]}]
+    ulozene = sp.stahni_prilohy(fragmenty, str(tmp_path / "p"))
+    assert [u.parent for u in ulozene] == [tmp_path / "p"] and ulozene[0].read_bytes() == b"%PDF-1.4"
+    assert volani == ["https://e-sbirka.gov.cz/sbr-cache/souborove-dokumenty/7/ORIGINAL/STAHNI/..%2Fu007"]
