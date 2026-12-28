@@ -84,6 +84,12 @@ zdroje:
   - nazev: "Poslanecká sněmovna – sněmovní tisk 14 (10. období): novela zákona 73/2012 Sb. k nařízením EU 2024/573 a 2024/590"
     url: https://www.psp.cz/sqw/historie.sqw?o=10&t=14
     paragraf: ""
+  - nazev: "Sněmovní tisk 14/4 – text novely postoupený Senátu (certifikace, přírodní chladiva, účinnost)"
+    url: https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=14&CT1=4
+    paragraf: "čl. I (§ 9a, § 10 odst. 1), čl. II, čl. VI"
+  - nazev: "Sněmovní tisk 14/5 – usnesení Senátu č. 33 z 25. 11. 2026 s pozměňovacími návrhy"
+    url: https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=14&CT1=5
+    paragraf: "příloha"
   - nazev: "Zákon č. 258/2000 Sb., o ochraně veřejného zdraví – povinnosti provozovatele zdroje hluku, chráněný venkovní prostor staveb"
     url: https://e-sbirka.gov.cz/sb/2000/258
     paragraf: "§ 30 odst. 1 a 3; § 77 odst. 4 a 5 (posouzení záměru RD a zdroje hluku KHS, znění do 31. 12. 2026)"
@@ -121,7 +127,7 @@ planovane_zmeny:
   - popis: "Od 1. 1. 2027 nelze drobné a jednoduché stavby využívající OZE provádět svépomocí (§ 159 odst. 2 písm. a), b) SZ ve znění 215/2026 Sb.). V platném znění do 31. 12. 2026 se výjimka z odst. 2 písm. a) týká jen bodů 11, 12, 25 a písm. f) přílohy č. 1, OZE (bod 26) mezi nimi není. Zda samostatnou stavbou OZE je i TČ jako součást technického zařízení RD, viz otevřené otázky."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2021/283
-  - popis: "Novela zákona 73/2012 Sb. k nařízení EU 2024/573 (sněmovní tisk 14): 3. čtení 14. 10. 2026, Senát vrátil 26. 11. 2026, Sněmovna zákon schválila 15. 12. 2026, prezidentovi doručen 17. 12. 2026. Prezident ho může vrátit do 15 dnů od postoupení (čl. 50 odst. 1 Ústavy), tj. do 1. 1. 2027. K 21. 12. 2026 (0:05 SEČ) není vyhlášena ve Sbírce (poslední vyhlášený předpis 283/2026 Sb. z 18. 12. 2026, čísla 284–290/2026 v e-Sbírce neexistují; e-Sbírka u zák. 73/2012 eviduje jako poslední novelu 218/2025 Sb.), číslo a účinnost nejsou známé; platný text e-Sbírky stále odkazuje na nařízení 517/2014. Nařízení 2024/573 přitom platí přímo už teď."
+  - popis: "Novela zákona č. 73/2012 Sb. k nařízení EU 2024/573 (sněmovní tisk 14): Sněmovna ji schválila 15. 12. 2026, prezident podepsal 21. 12. 2026. K 29. 12. 2026 není ve Sbírce (končí č. 317/2026 Sb.), číslo proto neznáme. Účinnost 15. dnem po vyhlášení (čl. VI), tedy v lednu 2027 nebo později. Povinnost certifikované osoby výslovně zahrne i alternativy F-plynů včetně přírodních chladiv, např. propanu (nové znění § 10 odst. 1), a technik musí mít obnovovací školení nebo přezkoušení (§ 9a). Podle textu postoupeného Senátu (tisk 14/4); změny navržené Senátem (tisk 14/5) se těchto ustanovení věcně netýkají."
     zdroj: https://www.psp.cz/sqw/historie.sqw?o=10&t=14
   - popis: "Nařízení (EU) 2024/573, čl. 11 a příloha IV: od 1. 1. 2027 zákaz uvádění na trh samostatných (monoblokových) TČ do 12 kW s F-plyny o GWP ≥ 150 (bod 8 b), samostatných TČ 12–50 kW s GWP ≥ 150 (bod 8 d) a dělených (split) TČ vzduch–voda do 12 kW s GWP ≥ 150 (bod 9 b); výjimka, kde to vyžadují bezpečnostní požadavky v místě provozu. Od 1. 1. 2032 samostatná TČ do 12 kW bez F-plynů vůbec (bod 8 c), od 1. 1. 2035 dělené systémy do 12 kW (bod 9 d). Zákaz se týká uvádění na trh, ne provozu již instalovaných zařízení; díly pro opravu a servis jsou povoleny (čl. 11 odst. 1)."
     ucinnost: "2027-01-01"
@@ -281,6 +287,8 @@ stav: rozpracovano
     ozon poškozující látky, nikoli o běžná F-chladiva TČ). **Kontrola těsnosti** podle čl. 5 odst. 1 nařízení 2024/573 je povinná u zařízení
     s náplní nejméně 5 t CO₂ ekv. F-plynů. Hermeticky uzavřené zařízení (typicky monoblok) se nekontroluje pod 10 t CO₂ ekv. a v obytné
     budově pod 3 kg náplně, je-li označeno jako hermeticky uzavřené. U přírodního chladiva (R290) se povinnost netýká.
+    **Přírodní chladivo:** podle podepsané, zatím nevyhlášené novely smí i tyto práce dělat jen certifikovaná osoba. Chtějte proto od firmy
+    platný certifikát i u čerpadla na propan (R290), s dokladem o obnovovacím školení nebo přezkoušení technika.
 
 ## Vazba na dotaci a PENB
 - **NZÚ:** podle závazných pokynů NZÚ RD (od 28. 5. 2026) se výstavba nových budov nepodporuje (výjimka jen pro nový dům na místě
@@ -308,9 +316,8 @@ stav: rozpracovano
   vyžaduje povolení podle příl. 1 bod 26 u novostavby. Metodický pokyn MMR „Umístění, povolení a užívání tepelných čerpadel“
   (červen 2023) je znám jen z citace v příručce MŽP (vrty nejsou stavbou podle SZ 183/2006); jeho text ani aktualizace pro SZ
   283/2021 a novelu 215/2026 Sb. dohledány nebyly (stav 20. 12. 2026).
-- Číslo a účinnost novely zákona 73/2012 Sb. (sněmovní tisk 14, k podpisu prezidentovi 17. 12. 2026) a co přesně mění pro instalaci a
-  evidenci TČ – k 21. 12. 2026 0:05 SEČ stále nevyhlášena (Sbírka končí 283/2026 Sb., čísla 284–290/2026 v e-Sbírce neexistují; historie
-  tisku na psp.cz k 21. 12. 2026 stále končí doručením prezidentovi 17. 12. 2026), lhůta prezidenta do 1. 1. 2027; po vyhlášení doplnit.
+- Číslo novely zákona č. 73/2012 Sb. (sněmovní tisk 14) a přesné datum účinnosti: podepsána 21. 12. 2026, k 29. 12. 2026 nevyhlášena.
+  Po vyhlášení doplnit a porovnat § 9a a § 10 s vyhlášeným textem (obsah známe jen z tisků 14/4 a 14/5).
 - Zda postup ostatních KHS odpovídá pokynům KHS Středočeského kraje (2022: KHS vydává k záměru RD závazné stanovisko a chce
   akustické vyhodnocení s typem a umístěním venkovní jednotky TČ, samotné izofony nestačí) a zda MZd vydalo k § 77 odst. 4
   jednotnou metodiku – nedohledáno (21. 12. 2026). Krok zavazna-stanoviska-dotcenych-organu je s tímto krokem sladěn.

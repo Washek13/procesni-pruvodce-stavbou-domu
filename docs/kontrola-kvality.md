@@ -71,7 +71,7 @@ Všechny odkazy fungují. Všech pět zůstává `overeno`.
 | `dokonceni-stavby` | Bez věcné chyby. Chyběly plánované změny (§ 224 odst. 3, dokumentace pro provádění u RD) a dnešní vymezení odchylek. |
 | `dokumentace-skutecneho-provedeni` | Pasport stavební úřad nařídí, neudělá-li ho vlastník sám (§ 245 odst. 3), ne „může nařídit“. Jinak sedí. |
 
-## Třetí kolo: nové kroky o studni, žumpě a ČOV (28. 12. 2026)
+## Třetí kolo: nové kroky o studni, žumpě, ČOV a vsakování (28. a 29. 12. 2026)
 Devět kroků, které vznikly 22.–25. 12. 2026, porovnáno s e-Sbírkou (znění k 28. 12. 2026 i k 1. 1. 2027) dvěma kontrolory,
 kteří je nepsali. `povoleni-domovni-cov` zůstává `rozpracovano` (čeká na nevydaná nařízení vlády), ostatní `overeno`.
 
@@ -86,6 +86,15 @@ kteří je nepsali. `povoleni-domovni-cov` zůstává `rozpracovano` (čeká na 
 | `provedeni-domovni-cov` | Horní cena neodpovídala ceníku (230 000 → 195 000 Kč). Rozestavěná čistírna a svépomoc: čl. II bod 31. |
 | `provoz-domovni-cov` | Revize, osvobození od měření a pokuta za neprovedenou revizi platí až od 1. 1. 2027. Doplněn úřad pro oznámení dokončení a pokuta za neudržování (§ 119 VZ). |
 | `provedeni-zumpy` | Horní cena neodpovídala ceníku (160 000 → 130 000 Kč bez DPH). |
+
+Vsakování doplněno 29. 12. 2026 (e-Sbírka ve znění k 29. 12. 2026 i k 1. 1. 2027, TNV 75 9011, pomůcka MMR 2019, ceníky). Všechny tři
+kroky zůstávají `overeno`, citované paragrafy a účinnost od 1. 12. 2026 (čl. XLVII body 3 a 4, čl. LXXXV písm. a)) sedí.
+
+| krok | nález a oprava |
+|---|---|
+| `pruzkum-vsakovani` | Paragrafy sedí. „Co nejdál od hranice pozemku“ nemělo zdroj, odstraněno. Doplněny další problematické podmínky podle MMR (blízkost sklepa, svah) a DPH u ceníků. |
+| `navrh-vsakovani` | 72 hodin je jen v pomůcce MMR, ne v TNV. Příjezd k rodinnému domu nepotřebuje humus ani filtr jako parkoviště (MMR, tab. 1). „Firmy“ byla jedna firma. Doplněno, že podzemní vsak má být výjimka (TNV čl. 5.1.3.4), a zelená infrastruktura od 2027 (§ 140 odst. 3 písm. d) SZ). |
+| `provedeni-vsakovani` | Zkouška vsaku byla až po zásypu, patří před něj; doplněna tolerance 10 % (TNV, příloha I). Čištění i po každém velkém dešti a provozní řád (MMR 7.2.5 a 7.2.6). Zákaz svépomoci neplatí „jen“ pro vodní díla. Ceny pocházejí od jedné firmy. |
 
 # Podrobné zprávy kontrolorů
 

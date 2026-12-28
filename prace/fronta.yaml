@@ -14,7 +14,7 @@ ukoly:
   kroky:
   - tepelne-cerpadlo
   priorita: 70
-  stav: probiha
+  stav: ceka
   zalozeno: 2026-12-20T19:47Z
   poznamky:
   - '2026-12-20T23:06Z: K 21. 12. 2026 0:05 SEČ stále nevyhlášeno: Sbírka končí 283/2026, 284–290 neexistují, psp.cz
@@ -22,9 +22,9 @@ ukoly:
     1. 2027.'
   - '2026-12-21T23:13Z: K 22. 12. 2026 0:05 SEČ nevyšlo: Sbírka končí č. 294/2026 (č. 284–294 prošla podle názvů,
     295–325 neexistují). Odloženo, ať neblokuje frontu; příště kontrolovat od č. 295.'
-  od: '2026-12-29'
-  beh: vcelka-20261228T2305
-  prevzato: 2026-12-28T23:09Z
+  - '2026-12-28T23:11Z: Prezident podepsal 21. 12. 2026, ve Sbírce k 29. 12. není (končí 317/2026). Obsah a účinnost
+    (15. den po vyhlášení) zapsány z tisků 14/4 a 14/5; zbývá číslo, datum a porovnání. Kontrolovat od č. 318.'
+  od: '2027-01-03'
 - id: u20261220-02
   typ: hlidani
   nazev: Vyhlášení novely NV 57/2016 a NV podle § 38/15 VZ (ČOV)
@@ -40,16 +40,16 @@ ukoly:
   - povoleni-nakladani-s-vodami
   - povoleni-domovni-cov
   priorita: 60
-  stav: probiha
+  stav: ceka
   zalozeno: 2026-12-20T19:47Z
   poznamky:
   - '2026-12-20T23:08Z: K 20. 12. 2026 23:05 UTC nic nevyšlo: Sbírka 2026 končí 283, 284–290/2026 a 1/2027 neexistují,
     NV 57/2016 bez novely. Stav zapsán v hydrogeologicky-pruzkum. Zkusit znovu.'
   - '2026-12-21T23:13Z: K 22. 12. 2026 0:05 SEČ nevyšlo: Sbírka končí č. 294/2026 (č. 284–294 prošla podle názvů,
     295–325 neexistují). Odloženo, ať neblokuje frontu; příště kontrolovat od č. 295.'
-  od: '2026-12-29'
-  beh: vcelka-20261228T2305
-  prevzato: 2026-12-28T23:09Z
+  - '2026-12-28T23:11Z: K 29. 12. 2026 nic nevyšlo: Sbírka končí 317/2026, NV 57/2016 bez novely. Kontrolovat od
+    č. 318 a Sbírku 2027.'
+  od: '2027-01-05'
 - id: u20261220-03
   typ: hlidani
   nazev: Nařízení vlády podle § 333/1 SZ (dokumentace, požadavky na výstavbu)
@@ -816,10 +816,13 @@ ukoly:
   - navrh-vsakovani
   - provedeni-vsakovani
   priorita: 60
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-27T19:49Z
   beh: vcelka-20261228T2305
   prevzato: 2026-12-28T23:06Z
+  hotovo: 2026-12-28T23:11Z
+  vysledek: '3 kroky zkontrolovány a opraveny, zůstávají overeno; tabulka ve Třetím kole. Zbývá: ceny jen od jedné
+    firmy.'
 - id: u20261227-04
   typ: oprava
   nazev: Sjednotit výklad „dne nabytí účinnosti“ v čl. II novely 215/2026

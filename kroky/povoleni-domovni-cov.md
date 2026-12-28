@@ -58,10 +58,10 @@ zdroje:
     url: https://e-sbirka.gov.cz/sb/2026/215
     paragraf: "čl. II body 9, 10 a 35; čl. XLVII body 5, 6 a 15; čl. XLVIII bod 1"
 planovane_zmeny:
-  - popis: "Novela nařízení vlády č. 57/2016 Sb. (schválená usnesením vlády č. 749 z 9. 11. 2026, k 28. 12. 2026 nevyhlášená, poslední předpis v e-Sbírce je č. 310/2026 Sb.; účinnost 15. dnem po vyhlášení). Podle poslední zveřejněné verze sníží limit N-NH4+ do 10 EO z 20 na 15 mg/l a zruší přílohu č. 2 s klasifikací výrobků CE. Podrobně v kroku hydrogeologicky-pruzkum."
+  - popis: "Novela nařízení vlády č. 57/2016 Sb. (schválená usnesením vlády č. 749 z 9. 11. 2026, k 29. 12. 2026 nevyhlášená, poslední předpis v e-Sbírce je č. 317/2026 Sb.; účinnost 15. dnem po vyhlášení). Podle poslední zveřejněné verze sníží limit N-NH4+ do 10 EO z 20 na 15 mg/l a zruší přílohu č. 2 s klasifikací výrobků CE. Podrobně v kroku hydrogeologicky-pruzkum."
     ucinnost: ""
     zdroj: https://odok.gov.cz/portal/veklep/material/KORNDJZGXARG/
-  - popis: "Nařízení vlády podle § 38 odst. 15 vodního zákona (výčet a klasifikace výrobků CE a jejich minimální účinnost) k 28. 12. 2026 nevyšlo."
+  - popis: "Nařízení vlády podle § 38 odst. 15 vodního zákona (výčet a klasifikace výrobků CE a jejich minimální účinnost) k 29. 12. 2026 nevyšlo."
     ucinnost: ""
     zdroj: https://e-sbirka.gov.cz/sb/2001/254
   - popis: "Od 1. 1. 2028 povoluje stavbu ČOV územní pracoviště úřadu rozvoje území kraje, v roce 2027 obecní stavební úřad obce s rozšířenou působností (čl. II body 9, 10 a 35 zák. 215/2026 Sb.)."

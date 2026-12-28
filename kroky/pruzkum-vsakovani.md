@@ -36,6 +36,9 @@ zdroje:
   - nazev: ČSN 75 9010 Vsakovací zařízení srážkových vod (anotace, text je placený)
     url: https://www.tzb-info.cz/normy/csn-75-9010-2012-02
     paragraf: ""
+  - nazev: destovka-na-klic.cz – poloha vsaku ve svahu, odstupy (komerční web)
+    url: https://destovka-na-klic.cz/blog/vsakovani-destove-vody-krok-za-krokem/
+    paragraf: ""
   - nazev: mariankova.cz – ceník hydrogeologických posudků (komerční ceník)
     url: https://www.mariankova.cz/hydrogeologicke-posudky/
     paragraf: ""
@@ -54,7 +57,7 @@ naklady:
     min: 5000
     max: 15000
     volitelne: true
-    poznamka: Ceníky načtené 25. 12. 2026 – geohamry.cz 5 000 až 9 000 Kč, mariankova.cz 10 000 až 12 000 Kč, destovka-na-klic.cz 8 000 až 15 000 Kč bez DPH.
+    poznamka: Ceníky načtené 25. 12. 2026 – geohamry.cz 5 000 až 9 000 Kč, mariankova.cz 10 000 až 12 000 Kč (ceník pro rok 2027, neplátce DPH), destovka-na-klic.cz 8 000 až 15 000 Kč (neplátce DPH).
     zdroj: https://www.mariankova.cz/hydrogeologicke-posudky/
 stav: overeno
 ---
@@ -68,7 +71,8 @@ stav: overeno
   bez posudku ale úřadu těžko doložíte, že vsak bude fungovat.
 
 ## Postup
-1. **Vyberte místo vsaku** s projektantem: co nejdál od domu, studní a hranice pozemku, ve svahu pod domem.
+1. **Vyberte místo vsaku** s projektantem: s odstupem od domu, sousedních staveb a studní, ve svahu vždy pod domem.
+   Konečné místo potvrdí posudek.
 2. **Objednejte hydrogeologa.** Práce se zásahem do pozemku smí řídit jen odpovědný řešitel s osvědčením (§ 3 odst. 1 zák.
    č. 62/1988 Sb.). Zpráva musí mít jeho podpis a kulaté razítko (§ 3 odst. 5).
 3. **Vsakovací zkouška** se dělá v místě a hloubce budoucího vsaku. Výsledkem je koeficient vsaku. Koeficient hydraulické vodivosti
@@ -84,13 +88,15 @@ Zkoušku spojte s [geologickým průzkumem](geologicky-a-radonovy-pruzkum.md), u
 - kam voda po vsáknutí odteče,
 - doporučený typ vsaku a podmínky pro jeho provedení.
 
-## Kdy vsak nebude fungovat
+## Kdy bývá se vsakem problém
 | Podmínky | Proč |
 |---|---|
-| Jíly | Voda se téměř nevsakuje. |
+| Jíly | Voda se téměř nevsakuje (pomůcka MMR: koeficient filtrace pod 1 × 10⁻⁷). |
 | Spraše | Hrozí zborcení zeminy, vsak do hloubky je nevhodný. |
 | Podzemní voda mělčeji než asi 2 m | Nezbude 1 m mezi dnem vsaku a hladinou. |
 | Skála mělko pod povrchem | Voda nemá kam odtékat. |
+| Dům nebo sklep blízko vsaku | Voda může podmáčet základy. |
+| Svah | Vsáknutá voda může způsobit sesuv. |
 | Studna nebo ochranné pásmo vodního zdroje v okolí | Hrozí znečištění, vzdálenost určí hydrogeolog. |
 
 Na jílu a spraši se řeší mělký povrchový vsak v trávníku, případně nádrž s řízeným odtokem.

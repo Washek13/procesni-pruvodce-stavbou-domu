@@ -43,10 +43,10 @@ zdroje:
     paragraf: "§ 1019 odst. 1"
   - nazev: TNV 75 9011 Hospodaření se srážkovými vodami (MZe, březen 2013) – volba řešení, přípustnost, návrh
     url: https://mze.gov.cz/public/portal/-q363041---QOCSTmOG/tnv-75-9011-hospodareni-se-srazkovymi
-    paragraf: "čl. 5.1, 6.2, 6.3"
+    paragraf: "čl. 5.1, 6.2, 6.3, příloha B"
   - nazev: MMR – Vsakování srážkových vod, metodická pomůcka (srpen 2019)
     url: https://miseklima.msk.cz/wp-content/uploads/2024/01/VSAKOVANI-SRAZKOVYCH-VOD.pdf
-    paragraf: "kap. 5.2 a 6"
+    paragraf: "kap. 5.2 (tab. 1) a 6"
   - nazev: destovka-na-klic.cz – orientační velikost a odstupy vsaku (komerční web)
     url: https://destovka-na-klic.cz/blog/vsakovani-destove-vody-krok-za-krokem/
     paragraf: ""
@@ -54,6 +54,9 @@ planovane_zmeny:
   - popis: "V pochybnostech, zda je vsak nebo nádrž vodním dílem, rozhoduje do 31. 12. 2026 vodoprávní úřad, od 1. 1. 2027 stavební úřad (§ 55 odst. 4 vodního zákona). Vodoprávní úřad místo závazného stanoviska vydává k záměru vyjádření (§ 104 odst. 4)."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+  - popis: "Stavební pozemek musí mít od 1. 1. 2027 vyřešené i základní ekosystémové funkce prostřednictvím ploch nebo prvků zelené infrastruktury (nové písm. d) v § 140 odst. 3 stavebního zákona)."
+    ucinnost: "2027-01-01"
+    zdroj: https://e-sbirka.gov.cz/sb/2021/283
 doba:
   min: 7
   obvykle: 14
@@ -83,21 +86,23 @@ nádrž s přepadem do vsaku.
 
 | | Povrchový vsak (průleh v trávníku) | Podzemní vsak (bloky, šachta) | Nádrž na využití vody |
 |---|---|---|---|
-| Kdy se hodí | dost místa, rovný terén | málo místa, propustná zemina | chcete vodu na zahradu nebo splachování |
+| Kdy se hodí | dost místa, rovný terén | málo místa na povrchu, čistá voda ze střechy | chcete vodu na zahradu nebo splachování |
 | Výhoda | půda vodu čistí, snadná údržba | nezabírá zahradu | šetří pitnou vodu |
 | Pozor na | svah nad 5 % | zanášení, nutný filtr | plná nádrž další déšť nezadrží, potřebuje přepad |
 
-Norma TNV 75 9011 dává přednost povrchovému vsaku (čl. 6.3.1.1).
+Norma TNV 75 9011 dává přednost povrchovému vsaku (čl. 6.3.1.1). Podzemní vsak bez zatravněné vrstvy má být výjimka, jen pro nejméně
+znečištěnou vodu, s předčištěním a raději jako rýha nebo bloky než šachta (čl. 5.1.3.4).
 
 ## Co musí návrh obsahovat
 - **Výpočet objemu** z plochy střech, návrhového deště a koeficientu vsaku. Dělá ho projektant podle ČSN 75 9010.
-  Pro první představu firmy počítají 1 m³ vsaku na 30–50 m² střechy.
+  Pro první představu: jedna stavební firma počítá 1 m³ vsaku na 30–50 m² střechy podle podloží.
 - **Prázdnění do 72 hodin** (pomůcka MMR), aby se vsak stihl uvolnit pro další déšť.
-- **Dno nejméně 1 m nad nejvyšší hladinou podzemní vody.**
+- **Dno nejméně 1 m nad nejvyšší hladinou podzemní vody** (TNV 75 9011, čl. 5.1.1.2).
 - **Bezpečnostní přeliv:** kam voda poteče, když se vsak naplní. Nesmí zaplavit souseda.
 - **Odstup od domu, sousedních staveb a studní.** Obecné číslo předpisy ani volně dostupné metodiky neuvádějí, plyne z posudku a hloubky
-  základů. Firmy doporučují nejméně 2 m od nepodsklepeného domu, od podsklepeného víc.
-- **Čištění před vsakem:** u střech stačí zachytit listí a písek. Voda z ploch s auty potřebuje trávník s humusem nebo filtr.
+  základů. Jedna stavební firma uvádí obvykle nejméně 2 m od nepodsklepeného domu, od podsklepeného víc.
+- **Čištění před vsakem:** u běžné střechy (do 200 m² přepočtené plochy) a příjezdu k rodinnému domu stačí zachytit listí, písek
+  a kal. Větší střechy, parkoviště a silnice potřebují předčištění, například trávník s humusem (pomůcka MMR, tab. 1).
 
 ## Potřebujete k tomu povolení?
 - **Povolení k nakládání s vodami ne.** Od 1. 12. 2026 to zákon říká výslovně pro vsakování i pro nádrž (§ 8 odst. 3 písm. i) a j)
@@ -123,4 +128,5 @@ Norma TNV 75 9011 dává přednost povrchovému vsaku (čl. 6.3.1.1).
 - Výklad ministerstva, zda je vsak nebo větší podzemní nádrž u domu vodním dílem, jsme nenašli. Zákon mezi vodní díla řadí
   i „vodní nádrže“ (§ 55 odst. 1 písm. a)). Velikost, od které už nejde o „jednoduché zařízení“, neuvádí. U velké nádrže se zeptejte
   předem.
-- Text ČSN 75 9010 je placený. Údaje o 1 m a 72 hodinách přebíráme z TNV 75 9011 a pomůcky MMR.
+- Text ČSN 75 9010 je placený. Údaj o 1 m přebíráme z TNV 75 9011 a pomůcky MMR, 72 hodin jen
+  z pomůcky MMR (odkazuje na normy).
