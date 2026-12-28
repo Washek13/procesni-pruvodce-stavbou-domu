@@ -59,6 +59,13 @@ def test_od_data_a_po_ukolech():
     assert any("pole od" in c for c in fr.zkontroluj({"ukoly": [ukol("x", od="zítra")]}))
 
 
+def test_od_plati_podle_ceskeho_data():
+    data = {"ukoly": [ukol("a", od="2027-01-01")]}
+    pulnoc = datetime(2026, 12, 31, 23, 5, tzinfo=timezone.utc)  # 1. 1. 2027 0:05 v Praze
+    assert len(fr.k_dispozici(data, 6, pulnoc)) == 1
+    assert fr.k_dispozici(data, 6, pulnoc - timedelta(minutes=10)) == []
+
+
 def test_vratit_s_odlozenim(tmp_path):
     s = tmp_path / "fronta.yaml"
     fr.main(["--soubor", str(s), "--pridat", "--typ", "hlidani", "--nazev", "N", "--popis", "P"])

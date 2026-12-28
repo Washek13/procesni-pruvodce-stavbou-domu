@@ -32,11 +32,13 @@ import argparse
 import json
 import sys
 from datetime import date, datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 import yaml
 
 KOREN = Path(__file__).resolve().parent.parent
+PRAHA = ZoneInfo("Europe/Prague")
 SOUBOR = KOREN / "prace" / "fronta.yaml"
 
 TYPY = ("doplneni", "overeni", "oprava", "sprava", "hlidani")
@@ -46,6 +48,11 @@ POVINNA = ("id", "typ", "nazev", "popis", "priorita", "stav", "zalozeno")
 
 def ted() -> datetime:
     return datetime.now(timezone.utc).replace(microsecond=0)
+
+
+def dnes(nyni: datetime) -> date:
+    """Datum v Česku: včelička běží v 0:05, kdy je v UTC ještě předchozí den."""
+    return nyni.astimezone(PRAHA).date()
 
 
 def iso(d: datetime) -> str:
@@ -128,7 +135,7 @@ def je_k_dispozici(u: dict, platnost_h: float, nyni: datetime | None = None,
     if u.get("schvaleni") == "potreba":
         return False
     od = parsuj_datum(u.get("od")) if u.get("od") else None
-    if od and nyni.date() < od:
+    if od and dnes(nyni) < od:
         return False
     if u.get("po") and hotove is not None and not set(u["po"]) <= hotove:
         return False
