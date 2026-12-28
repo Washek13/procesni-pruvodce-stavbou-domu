@@ -97,7 +97,8 @@ stav: overeno
   a vlastník stavby (§ 231).
 - **Do 31. 12. 2027:** obecní stavební úřad podle vyhlášky č. 130/2024 Sb. (čl. II bod 55 novely;
   obecní stavební úřady zanikají až 31. 12. 2027 – čl. II bod 10). Stejně tak řízení zahájená
-  v roce 2027 vede dosavadní úřad (čl. II bod 35).
+  v roce 2027 vede dosavadní úřad (čl. II bod 35). Od 31. 12. 2026 se mění obvody některých úřadů (vyhl. č. 226/2026 a 298/2026 Sb.),
+  podrobnosti viz [zadost-o-povoleni-stavby](zadost-o-povoleni-stavby.md).
 - **Od 1. 1. 2028:** územní pracoviště úřadu rozvoje území kraje (§ 34 SZ, čl. II bod 9).
 - **Alternativa:** autorizovaný inspektor (§ 230 odst. 1, § 276 odst. 1, § 284 odst. 1) – za smluvní úplatu.
 - U staveb povolených podle zákona č. 183/2006 Sb. (stavební povolení, společné povolení,

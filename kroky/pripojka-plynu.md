@@ -36,7 +36,10 @@ zdroje:
     paragraf: "Jak to probíhá; Výstavba – plynovodní přípojka A–F; Jak dlouho to trvá (načteno 19. 12. 2026)"
   - nazev: GasNet – Gas Distribution se mění na GasNet (fúze k 31. 12. 2026, distribuce plynu v celé ČR kromě Prahy)
     url: https://www.gasnet.cz/gasd
-    paragraf: "Základní informace (načteno 19. 12. 2026)"
+    paragraf: "Základní informace; Důležité termíny; Kde nově vyřídíte své požadavky; Otázky a odpovědi (načteno v prohlížeči 28. 12. 2026)"
+  - nazev: GasNet – Řád PDS, aktuální znění a archiv (Řád Gas Distribution 2026 je zařazen v archivu)
+    url: https://www.gasnet.cz/pro-obchodniky-a-odberatele/legislativa-a-ceniky/rad-pds
+    paragraf: "Aktuální znění; Archiv Řádu PDS (GasDistribution) (načteno v prohlížeči 28. 12. 2026)"
   - nazev: GasNet – Řád provozovatele distribuční soustavy účinný od 2. 4. 2026 (schválen rozhodnutím ERÚ ze 17. 3. 2026)
     url: https://www.gasnet.cz/-/media/GasNet/Files/Gasnet/obchodni-podminky-a-rady/rad-pds/rad-pds-aktualni/Rad-2026.pdf
     paragraf: "čl. 1 (odkaz na vyhl. 488/2021), čl. 3.1, příloha č. 2 odst. 2.1–2.6"
@@ -116,7 +119,10 @@ stav: rozpracovano
 ## Postup
 1. **Distributor podle lokality:** od 1. 1. 2027 distribuuje plyn v celé ČR kromě Prahy GasNet (k 31. 12. 2026 se s ním
    sloučila Gas Distribution, dřívější plynová část EG.D v jižních Čechách a části Vysočiny; portál Distribuce24 pro plyn
-   končí 30. 12. 2026). V Praze je distributorem Pražská plynárenská Distribuce (PPD).
+   končí 30. 12. 2026 v 17:00 a dokumenty z něj se do systémů GasNet nepřevádějí, proto si smlouvu o připojení stáhněte předem).
+   Uzavřené smlouvy o připojení platí dál a rozpracované žádosti převezme GasNet beze změny lhůt, znovu se nepodávají.
+   Nové žádosti se podávají na portálu Distribuce plynu online (dpo.gasnet.cz), který má **odstávku 7.–15. 1. 2027**.
+   V Praze je distributorem Pražská plynárenská Distribuce (PPD).
 2. Žádost o připojení odběrného plynového zařízení se podává před připojením nového zařízení, listinně nebo elektronicky
    (§ 4 odst. 1 vyhl. 488/2021 Sb.), náležitosti jsou v příloze č. 5 (§ 4 odst. 4). Vyhláška č. 62/2011 Sb. je od 1. 1. 2022
    zrušená (§ 16 vyhl. 488/2021). Neúplnou žádost distributor do 12 dnů vrátí k doplnění (§ 5 odst. 2). Domácnosti předloží
@@ -192,11 +198,12 @@ stav: rozpracovano
   návrhu smlouvy podle § 7 odst. 4 vyhlášky; 30denní lhůta ze starého textu tedy neplatí. Soubory na webu PPD nesou
   v názvu datum 1. 7. 2024 (změněny 1. 7. 2026). Technické požadavky na umístění HUP a skříně příloha č. 2 neobsahuje,
   určuje je smlouva o připojení (odst. 2.8) a TPG normy (placené, neověřeno).
-- Jak GasNet od 1. 1. 2027 sjednotí portál a postupy na území bývalé Gas Distribution, zatím web neuvádí podrobně
-  (jen že požadavky se od 1. 1. 2027 vyřizují přes portály a kontakty GasNet). Podle přehledu konzultací ERÚ (stav k 20. 12. 2026,
-  nejnovější položka 9. 12. 2026) proběhly v roce 2026 jen samostatné konzultace změn Řádu GasNet a Řádu Gas Distribution
-  (obě 3. 2. 2026); konzultace ke společnému Řádu GasNet po fúzi tam není. Který Řád bude od 1. 1. 2027 platit na území bývalé
-  Gas Distribution, není ověřeno (gasnet.cz z cloudu vrací 403).
+- **Vyřešeno 28. 12. 2026 (prohlížeč):** na území bývalé Gas Distribution se od 1. 1. 2027 postupuje podle Řádu GasNet
+  (účinný od 2. 4. 2026). GasNet na svém webu vede Řád Gas Distribution 2026 už jen v archivu, jako aktuální uvádí jediný Řád
+  a zaniklá společnost přešla se vším na GasNet. Výslovnou větu „platí i pro jižní Čechy“ web nemá, jde o závěr z tohoto
+  zařazení. Pro domácnost je rozdíl malý: oba Řády odkazují na vyhl. 488/2021 Sb., žádost se nově podává na portálu GasNet
+  nebo písemně společnosti GasNet Služby (příloha č. 2 odst. 2.3). Umístění plynoměru se dřív řídilo dokumentem
+  „Připojovací podmínky“ z webu gasd.cz (příloha č. 2 Řádu Gas Distribution odst. 2.2 písm. b)); nově platí podmínky ze smlouvy s GasNet.
 - Česká transpozice EPBD IV (ověřeno v prohlížeči 21. 12. 2026, eKLEP https://odok.gov.cz/portal/veklep/material/ALBSDXYE4JRJ/ a psp.cz):
   Návrh MPO (eKLEP, PID ALBSDXYE4JRJ, čj. MPO 108577/26/41300/01000, autorizován 21. 9. 2026) je k 21. 12. 2026 ve stavu „3 – připomínkové řízení ukončeno“ (poslední úprava 21. 10. 2026), vládě zatím předložen nebyl; Sněmovna k zákonu č. 406/2000 Sb. stále eviduje jen tisky 64 a 113 (psp.cz 21. 12. 2026). Podle textu návrhu: požadavky na novou budovu by se řídily právním stavem ke dni podání žádosti o povolení záměru (dnes právní moci povolení); ke kolaudaci by stavebník dokládal PENB podle skutečného provedení s hodnocením budovy s téměř nulovou spotřebou, emisní stopy za životní cyklus a u veřejných budov i budovy s nulovými emisemi; později by požadavek budovy s nulovými emisemi platil pro všechny nové budovy (nové znění § 7 odst. 1). Budova s nulovými emisemi = nulové emise uhlíku z fosilních paliv na místě a spotřeba primární energie pokrytá bezemisním zdrojem (nové § 2 písm. t), u)). Účinnost podle čl. IV návrhu: první den měsíce po vyhlášení, čl. I bod 22 od 1. 1. 2028 a body 23 a 24 od 1. 1. 2030; že jde o oba kroky změny § 7 odst. 1, odvozujeme z pořadí novelizačních bodů (číslování v DOCX nevidíme). Text se může po vypořádání připomínek a ve vládě změnit.
   Plynový kotel v novém RD by tak podle návrhu přestal vyhovovat u žádostí o povolení podaných od 1. 1. 2030;

@@ -1025,9 +1025,15 @@ ukoly:
   - zaverecna-kontrolni-prohlidka
   - fotovoltaika
   priorita: 50
-  stav: ceka
+  stav: hotovo
   zalozeno: 2026-12-27T19:49Z
   od: '2027-01-18'
+  hotovo: 2026-12-28T10:49Z
+  beh: vcelka-prohlizec-20261228
+  vysledek: 'Přečteno 28. 12. 2026 ze závazných PDF (stahni_predpis.py --pdf). 298/2026 jen posouvá účinnost vyhl.
+    226/2026 z 1. 1. 2027 na 31. 12. 2026: ruší se 8 obecních stavebních úřadů a mění obvody; doplněno do zadost-o-povoleni-stavby
+    a zadost-o-kolaudaci. 307/2026 (záruky původu, kredity) se týká jen výrobců, kteří o záruky žádají, a dobíjecích
+    stanic; dopad na domácí FVE není.'
 - id: u20261227-17
   typ: hlidani
   nazev: 'Dotace a úvěry pro rok 2027: NZÚ, limity ČNB'

@@ -95,6 +95,15 @@ zdroje:
   - nazev: "SFŽP – Závazné pokyny NZÚ Rodinné domy (zvýhodněný úvěr, 1. aktualizace platná od 24. 6. 2026): oblast C (zdroje energie včetně C.3 FVE) jen pro stávající domy kolaudované před 1. 1. 2023"
     url: https://novazelenausporam.cz/files/documents/storage/2026/06/25/1782380387_NZU26_RD_uver_1.aktualizace_2026-06-24.pdf
     paragraf: "čl. 3.2 písm. a)–c), kap. 3.2.3 (C.3: úvěr 25 000 Kč/kWp a 15 000 Kč/kWh Li baterie, max. 400 000 Kč, min. 3 kWp, 3fázově), kap. 11 (podporovaná nemovitost)"
+  - nazev: "EG.D – Zjednodušené připojení mikrozdroje do 10,8 kW (bez přetoků): podmínky, přílohy, lhůty"
+    url: https://www.egd.cz/zadost/pripojeni-mikrozdroje-elektriny-nn
+    paragraf: "oddíly 1–3 včetně rozbalených kroků po podání (načteno v prohlížeči 28. 12. 2026)"
+  - nazev: "EG.D – Nové připojení místa s výrobnou do 100 kW (jedna žádost pro nové odběrné místo i výrobnu)"
+    url: https://www.egd.cz/zadost/nove-pripojeni-mista-s-vyrobnou-do-100-kw
+    paragraf: "oddíly 1–3 (načteno v prohlížeči 28. 12. 2026)"
+  - nazev: "EG.D – Připojení výrobny do 100 kW do stávajícího odběrného místa (i mikrozdroj s přetoky)"
+    url: https://www.egd.cz/zadost/pripojeni-vyrobny-do-100-kw
+    paragraf: "oddíly 1–3 (načteno v prohlížeči 28. 12. 2026)"
 planovane_zmeny:
   - popis: "Od 1. 1. 2027 se stavby využívající OZE nesmí provádět svépomocí (§ 159 odst. 2 písm. a) a b) SZ ve znění zákona 215/2026 Sb.) a stavebník musí zajistit stavebního podnikatele a stavbyvedoucího. Do 31. 12. 2026 je svépomocí vyloučena jen stavební úprava pro OZE (příl. 1 odst. 1 písm. f)); FVE jako drobná stavba podle bodu 26 svépomocí se stavebním dozorem jít ještě může."
     ucinnost: "2027-01-01"
@@ -220,6 +229,20 @@ stav: rozpracovano
     **Certifikát střídače od 1. 1. 2027:** PRE uzná u výroben A1 a A2 (nad 800 W) už jen osvědčení o souladu od akreditované
     zkušebny nebo výjimku ERÚ. Protokoly odborných laboratoří přijímá jen do 31. 12. 2026. Platný certifikát si nechte
     potvrdit ve smlouvě s instalační firmou.
+10b. **Postup u EG.D** (jižní Morava, jižní Čechy a část Vysočiny; ověřeno na webu PDS 28. 12. 2026). U novostavby jsou dvě cesty:
+    - *Výrobna hned s novým odběrným místem:* jedna online žádost „Nové připojení místa s výrobnou do 100 kW“ (údaje o výrobně,
+      požadovaný rezervovaný výkon, jednopólové schéma, souhlas vlastníka na formuláři D34 nebo D40). Návrh smlouvy přijde
+      do 15 pracovních dnů, podepsat ho je třeba do 30 dnů. Po dokončení se žádá o umožnění trvalého provozu (UTP, online
+      nebo formulář D50), a to do 12 měsíců od termínu připojení ve smlouvě. EG.D pak vystaví konečné provozní oznámení
+      a vymění elektroměr.
+    - *Mikrozdroj až po připojení domu:* do 10,8 kW včetně nabízí EG.D dvě varianty. **Zjednodušené připojení** (bez
+      přetoků) se žádá **až po dokončené instalaci**. Přikládá se výkresová dokumentace a technická zpráva, zpráva
+      o výchozí revizi s impedancí proudové smyčky (limity jako v bodě 8), instalační dokument modulu A1 a protokol
+      o souladu střídače s přílohou 4 PPDS. Impedanci si nechte změřit **před** nákupem. Střídač smí mít nejvýše 11 kW
+      a EG.D neuznává omezení většího střídače nastavením (střídač 15 kW odmítne). Smlouvu připraví do 10 pracovních dnů, pak vymění
+      elektroměr; o UTP se nežádá. I při nulovém rezervovaném výkonu chce EG.D sjednaný subjekt zúčtování
+      (zpravidla dodavatel elektřiny) a fakturace přejde z roční na měsíční. **S přetoky** se podává běžná žádost o připojení výrobny do 100 kW.
+    Oznámení podle § 28 odst. 5 EZ jako samostatnou cestu tyto stránky EG.D neuvádějí.
 11. **Smlouvy s obchodníkem:** dodávky přebytků smí zákazník prodávat jen obchodníkovi nebo na organizovaný trh (§ 28 odst. 10 EZ);
     odpovědnost za odchylku zajišťuje obchodník. Sdílení elektřiny (aktivní zákazník, Elektroenergetické datové centrum) je možné podle
     § 28 odst. 8–9 EZ. Předpokladem je registrace přiřazení předávacích míst do skupiny sdílení u datového centra (EDC)
@@ -260,8 +283,8 @@ stav: rozpracovano
   Připojovací podmínky NN (od 1. 1. 2026, https://www.egd.cz/sites/default/files/2026-12/egd_pripojovaci_podminky_nn_01_01_2026_0_1226.pdf):
   měření výrobny musí být trvale přístupné zvenku z veřejného prostranství, úpravu místa pro měření platí výrobce,
   umístění určí smlouva o připojení (kap. 15.2) a k připojení mikrozdroje či výrobny chce EG.D celou zprávu o výchozí
-  revizi podle ČSN 33 1500 a NV 190/2022 Sb. (kap. 19.2). Postup žádosti EG.D o zjednodušené připojení mikrozdroje
-  (formulář na webu) neověřen.
+  revizi podle ČSN 33 1500 a NV 190/2022 Sb. (kap. 19.2). Postup žádosti u EG.D ověřen 28. 12. 2026, viz bod 10b.
+  Otevřená otázka: jak EG.D vyřizuje oznámení podle § 28 odst. 5 EZ (web ho nezmiňuje, ověřit na vyrobny@egd.cz).
 - **Vyřešeno (25. 12. 2026):** PRE a výkon 10–10,8 kW, viz bod 10a. Praxi PRE u těchto výkonů potvrdí jen dotaz na info@predistribuce.cz.
 - **Částečně vyřešeno:** baterie do 100 kW bez podnikání licenci nepotřebuje (webinář ERÚ 3. 6. 2026). Otevřená otázka: zda
   druhé, samostatně připojené úložiště v tomtéž odběrném místě (např. druhý hybridní střídač s vlastní baterií, později

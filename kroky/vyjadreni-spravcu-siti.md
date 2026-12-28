@@ -65,6 +65,15 @@ zdroje:
   - nazev: Jihočeský kraj – metodický souhrn 12/2024 (DTM a vyjádření vlastníků sítí)
     url: https://geoportal.kraj-jihocesky.gov.cz/portal/media/Soubory/metodiky/SU_metodicky_souhrn_12_2024.pdf
     paragraf: ""
+  - nazev: GasNet – Vyjádření k umístění stavby (důvody žádosti a k čemu které vyjádření platí)
+    url: https://www.gasnet.cz/dalsi-sluzby/pro-stavare-a-projektanty/stanovisko-k-existenci-site
+    paragraf: "Vyjádření k neplynárenské stavbě (načteno v prohlížeči 28. 12. 2026)"
+  - nazev: EG.D – Sdělení k existenci elektrických sítí
+    url: https://www.egd.cz/zadost/sdeleni-k-existenci-elektrickych-siti
+    paragraf: "oddíly 1–3 (načteno v prohlížeči 28. 12. 2026)"
+  - nazev: EG.D – Vyjádření k činnosti a stavbě v ochranném pásmu
+    url: https://www.egd.cz/zadost/vyjadreni-k-cinnosti-stavbe-v-ochrannem-pasmu
+    paragraf: "oddíly 1–3 (načteno v prohlížeči 28. 12. 2026)"
 planovane_zmeny:
   - popis: >
       § 181 odst. 1: lhůta pro vyjádření 30 dnů (dříve „30, ve zvlášť složitých případech 60“); u energetické infrastruktury
@@ -123,7 +132,14 @@ stav: overeno
    nesplnění povinnosti je přestupek (§ 302 odst. 5). Při mlčení doporučujeme si doručení žádosti a uplynutí lhůty doložit.
 5. **Souhrnná vyjádření přes portály:** několik správců (ČEZ, EG.D, PRE, GasNet, CETIN) nabízí vlastní webové portály;
    podle výkladu kraje/MMR má pro řízení váhu vyjádření vydané na žádost podle § 180 se vším, co zákon vyžaduje; „sdělení“
-   s dovětkem, že nelze použít pro povolení, je třeba odmítnout a trvat na vyjádření (konkrétní portály neověřeny).
+   s dovětkem, že nelze použít pro povolení, je třeba odmítnout a trvat na vyjádření.
+   - **GasNet** (dpo.gasnet.cz, zdarma): ve formuláři zvolte důvod **„Řízení o povolení stavby“**. Vyjádření vydaná
+     z důvodu „Sdělení o poloze…“ nebo „Předprojektová příprava stavby“ podle GasNet pro stavební úřad použít nelze. Souhlas s kolaudací pak
+     GasNet podmiňuje předchozím vytyčením sítí a protokolem o splnění podmínek. Portál má odstávku 7.–15. 1. 2027.
+   - **EG.D** (elektřina, egd.cz): nejdřív online „Sdělení k existenci sítí“ (stačí adresa nebo parcela a zákres do mapy). To
+     podle EG.D k povolení stavby potřebujete a dozvíte se z něj, zda je nutný další souhlas. Zasahuje-li stavba do ochranného pásma, následuje
+     samostatná žádost o vyjádření s okótovanou situací a projektovou dokumentací; vyžaduje číslo žádosti ze sdělení. EG.D uvádí u obou
+     ještě lhůtu 30, ve složitých případech 60 dnů, od 1. 1. 2027 ale platí § 181 ve znění novely (bod 4).
 6. **Vyjádření promítnout do projektu** (ochranná pásma, křížení, vzdálenosti, kapacitní podmínky) a předat projektantovi.
 
 ## Ochranná pásma (orientačně)
@@ -153,7 +169,7 @@ ve vyjádření; vždy ji zkontrolujte a hlídejte, aby vyjádření nebylo při
 - 1. 1. 2028: krajské a obecní stavební úřady nahradí úřady rozvoje území krajů (čl. II body 9–10) – adresát žádosti o povolení se změní.
 
 ## Nejistoty
-- Aktuální provoz portálů ČEZ/EG.D/PRE/GasNet/CETIN a jejich vztah k Portálu stavebníka nebyl ověřen na stránkách správců (nedostupné).
+- Portály GasNet a EG.D ověřeny 28. 12. 2026 v prohlížeči (bod 5), jejich napojení na Portál stavebníka weby nezmiňují. Portály ČEZ, PRE a CETIN ověřeny nebyly.
 - Zda už vyšlo nebo je v připomínkovém řízení nové nařízení vlády podle § 333 odst. 1 (nahrazující 131/2024 a 149/2024): vyhledáváním nenalezeno; sledovat eKLEP/MMR.
 - Někteří vlastníci data do DTM dosud nenahráli (kraj 12/2024); stav se mohl změnit.
 - Doba platnosti vyjádření – ze zákona neplyne; řídí se obsahem vyjádření.

@@ -47,7 +47,7 @@ zdroje:
     paragraf: "§ 115b odst. 1; § 116 odst. 1 písm. e)"
   - nazev: "Vyhláška č. 429/2024 Sb., o formulářích žádostí předkládaných vodoprávnímu úřadu – formulář žádosti o souhlas podle § 17 (od 1. 1. 2025, nahradila vyhl. 183/2018 Sb.)"
     url: https://e-sbirka.gov.cz/sb/2024/429
-    paragraf: "§ 8, příloha č. 7, § 15, § 16"
+    paragraf: "§ 8, příloha č. 7 (celý formulář včetně seznamu příloh, PDF přečteno 28. 12. 2026), § 15, § 16"
   - nazev: "MŽP – Metodika geologických průzkumných prací pro budování tepelných čerpadel (2020, zveřejněno 2022): vrty typu A a B, vyjádření osoby s odbornou způsobilostí jako geologická práce"
     url: https://mzp.gov.cz/system/files/2024-08/OOHPP-MetodikaTepelnaCerpadla210312prilGP20Final-20220602.pdf
     paragraf: "kap. 1, 3 a 3.1"
@@ -195,7 +195,13 @@ stav: rozpracovano
      správce povodí (pro potřeby domácností se u písm. g) nevyžaduje) (§ 17a odst. 2). Vodoprávní úřad může požadovat vyjádření odborně
      způsobilé osoby (§ 17 odst. 1 písm. g)), v ochranném pásmu lázní je povinné (§ 17 odst. 2). Může stanovit podmínky a dobu (odst. 3).
      Žádost se podává na formuláři (§ 115b odst. 1 VZ), který od 1. 1. 2025 stanoví příloha č. 7 vyhl. 429/2024 Sb. (§ 8);
-     dřívější vyhl. 183/2018 Sb. je zrušena (§ 16), v e-Sbírce se k 1. 1. 2027 nemění. Vrtání bez souhlasu je přestupek
+     dřívější vyhl. 183/2018 Sb. je zrušena (§ 16), v e-Sbírce se k 1. 1. 2027 nemění.
+     **K formuláři se přikládá:** situace širších vztahů (1 : 10 000 až 1 : 50 000), kopie katastrální mapy se zákresem vrtu,
+     dokumentace vrtu s odborným posouzením vlivu na odtokové poměry, mohou-li být dotčeny, vyjádření správce vodního toku, je-li
+     dotčen tok, a plná moc při zastoupení. Vyjádření hydrogeologa je povinnou přílohou **jen v ochranném pásmu podle
+     lázeňského zákona** (příloha č. 7, seznam příloh bod 6). Jinde ho formulář nechce, úřad si ho ale může vyžádat
+     a podklad o hydrogeologii je stejně potřeba k návrhu vrtu. U průzkumného vrtu (§ 17 odst. 1 písm. i)) se místo dokumentace přikládá projekt
+     geologických prací s rozsahem podle bodu 7. Vrtání bez souhlasu je přestupek
      (§ 116 odst. 1 písm. e) VZ).
    - **Vyjádření hydrogeologa:** podle Sdělení odboru geologie a legislativního odboru MŽP (Věstník MŽP, červenec 2020), na které
      odkazuje metodika MŽP (kap. 3.1), je vyjádření osoby s odbornou způsobilostí geologickou prací – zpracovává ho hydrogeolog
@@ -294,10 +300,9 @@ stav: rozpracovano
   vyhloubení vrtu typu A bez průzkumného režimu metodika jako geologickou práci nekvalifikuje. Metodika vychází z SZ 183/2006 a
   zrušené vyhl. 183/2018 (příl. č. 11), aktualizace pro SZ 283/2021 a vyhl. 429/2024 nedohledána. Sdělení MŽP z Věstníku 7/2020
   samotné nedohledáno. Báňský režim (vrty nad 30 m) je jednoznačný (§ 3 písm. f) zák. 61/1988).
-- Obsah formuláře žádosti o souhlas (příl. č. 7 vyhl. 429/2024 Sb.) je v e-Sbírce jen jako příloha (PDF), textově neprojitý –
-  zda výslovně vyžaduje vyjádření hydrogeologa u vrtů pro TČ, neověřeno. PDF (soubor sbcr2024c429z0429u007, id 1219067) veřejné
-  API e-Sbírky nevydá (20. 12. 2026), nutné otevřít v prohlížeči. Příručka MŽP 2023 ještě odkazuje na příl. 11 bod 6 a 9 zrušené
-  vyhl. 183/2018 Sb. (vyjádření osoby s odbornou způsobilostí jako příloha žádosti).
+- **Vyřešeno 28. 12. 2026:** formulář žádosti o souhlas (příl. č. 7 vyhl. 429/2024 Sb.) vyžaduje vyjádření osoby s odbornou
+  způsobilostí u vrtů pro TČ jen v ochranném pásmu podle lázeňského zákona, viz bod 3. Příručka MŽP 2023 ještě odkazuje
+  na přílohu č. 11 zrušené vyhl. 183/2018 Sb.
 - Zda je TČ instalované jako součást technického zařízení novostavby RD „stavbou využívající OZE“ podle § 159 odst. 2 SZ ve znění od
   1. 1. 2027 (výjimka se vztahuje jen na drobné a jednoduché stavby, RD se svépomocí stejně staví se stavbyvedoucím), a zda a jak
   vyžaduje povolení podle příl. 1 bod 26 u novostavby. Metodický pokyn MMR „Umístění, povolení a užívání tepelných čerpadel“

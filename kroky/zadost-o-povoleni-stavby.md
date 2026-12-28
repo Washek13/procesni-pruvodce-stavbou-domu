@@ -56,6 +56,12 @@ zdroje:
   - nazev: "MMR a MF – metodické doporučení k uplatnění slevy na správním poplatku (leden 2025)"
     url: https://mmr.gov.cz/getattachment/05c84c59-23f6-4ec1-88d3-5f67b16d28c0/metodicke_doporuceni-k-uplatneni-slev-na-spravnim-poplatku.pdf.aspx?lang=cs-CZ&ext=.pdf
     paragraf: "§ 9 zák. 634/2004 Sb."
+  - nazev: Vyhláška č. 226/2026 Sb. – změna obvodů obecních stavebních úřadů (mění vyhl. č. 130/2024 Sb.)
+    url: https://e-sbirka.gov.cz/sb/2026/226
+    paragraf: "čl. I body 1–21, čl. II bod 1, čl. III"
+  - nazev: Vyhláška č. 298/2026 Sb. – posun účinnosti vyhl. č. 226/2026 Sb. z 1. 1. 2027 na 31. 12. 2026
+    url: https://e-sbirka.gov.cz/sb/2026/298
+    paragraf: "čl. I (závazné PDF přečteno 28. 12. 2026)"
 planovane_zmeny:
   - popis: >
       Žádost s dokumentací pro povolení lze podat jen jako digitální úkon (§ 172 odst. 1);
@@ -157,6 +163,10 @@ rozhodnutí (§ 193 odst. 6).
   vyhrazené obecnímu stavebnímu úřadu obce s rozšířenou působností. Platí dosavadní § 34a SZ
   (čl. II bod 35). Správní obvody se dál řídí vyhláškou č. 130/2024 Sb. Novela ji ruší, ale
   podle ní se postupuje až do vzniku úřadů rozvoje území krajů (čl. II bod 55).
+  Pozor na změnu obvodů: vyhl. č. 226/2026 Sb. (účinnost posunula
+  vyhl. č. 298/2026 Sb. na 31. 12. 2026) ruší stavební úřady Průhonice, Řevnice, Drnholec, Třebechovice pod Orebem,
+  Velká Polom, Moravský Beroun, Jevíčko a Chlumec a mění obvody několika dalších. Příslušný úřad si proto ověřte
+  v aktuální příloze č. 2 vyhlášky č. 130/2024 Sb.; spisy běžících řízení předá starý úřad novému do 31. 1. 2027.
 - **Od 1. 1. 2028:** územní pracoviště úřadu rozvoje území kraje (§ 34 SZ ve znění od
   1. 1. 2028). Územní pracoviště sídlí v ORP a působí v jejím správním obvodu.
 
