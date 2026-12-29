@@ -43,6 +43,12 @@ zdroje:
   - nazev: EG.D – Připojovací podmínky NN (platnost od 1. 1. 2026), kap. 13 Krátkodobé odběry
     url: https://www.egd.cz/sites/default/files/2026-12/egd_pripojovaci_podminky_nn_01_01_2026_0_1226.pdf
     paragraf: "kap. 13 (PDF načteno v prohlížeči 21. 12. 2026)"
+  - nazev: PREdistribuce – Krátkodobé připojení (žádost, smlouva, podklady)
+    url: https://www.predistribuce.cz/cs/potrebuji-zaridit/zakaznici/pripojeni-k-distribucni-soustave/kratkodobe-pripojeni/
+    paragraf: "Připojení k síti na hladině NN (načteno 29. 12. 2026)"
+  - nazev: PREdistribuce – podniková norma MM 501, připojování krátkodobých odběrů (účinnost od 1. 1. 2025)
+    url: https://www.predistribuce.cz/cs/potrebuji-zaridit/spolupracujici-firmy/podnikove-normy/podnikove-normy/mereni/mm501/
+    paragraf: "část A, kap. 13 odst. 1–7 (načteno 29. 12. 2026)"
   - nazev: Zákon č. 13/1997 Sb., o pozemních komunikacích – zvláštní užívání
     url: https://e-sbirka.gov.cz/sb/1997/13
     paragraf: "§ 25 odst. 1, 2 a 6 písm. c)"
@@ -108,6 +114,15 @@ stav: overeno
      přístupném místě, dvířka na trnový klíč 6 × 6 mm (bez zámku), krytí aspoň IP44, elektroměr ve svislé poloze;
      připojovací vedení nejvýše 10 m od venkovního vedení a 3 m od kabelového, delší jen se souhlasem EG.D;
      neměřenou část plombuje EG.D a za bezpečný stav prozatímního zařízení odpovídá provozovatel (stavebník).
+     **PREdistribuce**: na formuláři žádosti o připojení NN (F2) zvolte „Krátkodobé připojení“
+     a se situačním plánkem (1 : 500 nebo 1 : 1000) ho podejte na Zákaznické centrum PRE. Smlouvu o krátkodobém připojení
+     PRE posílá do 30 dnů, standardně na jeden rok. Pak revizní technik vystaví formulář F3 (platí 3 měsíce) a v centru
+     uzavřete navazující smlouvy. „Krátkodobý odběr pro kulturní akci“ na webu PRE je jiná služba, pro stavbu ho nepoužívejte.
+     Technické podmínky (PN MM 501, kap. 13): elektroměr na veřejně přístupném místě nejdále 3 m od místa připojení,
+     přívodní kabel po celé délce v mechanicky odolné trubce; připojení z přípojkové skříně smí provést jen firma
+     s dlouhodobou smlouvou s PREdistribuce. Vzniknou-li PREdistribuci s připojením náklady,
+     platíte je v plné výši včetně uvedení místa do původního stavu. Trvá-li odběr déle než rok, zřizuje se odběrné místo za podmínek trvalého odběru; při přechodu
+     na trvalý odběr je potřeba nový formulář a nová smlouva.
 4. Zvláštní užívání komunikace (skládka, kontejner, výkop přípojky v silnici) povoluje silniční správní úřad
    rozhodnutím na písemnou žádost, na dobu určitou, s předchozím souhlasem vlastníka komunikace a případně
    Policie ČR (§ 25 odst. 1 a 2 zák. 13/1997 Sb.). Zvláštním užíváním je podle § 25 odst. 6 písm. c) umístění
@@ -127,4 +142,4 @@ stav: overeno
 
 ## Otevřené otázky
 - Sazbu místního poplatku za užívání veřejného prostranství stanoví obec vyhláškou; ověřte u své obce.
-- Podmínky krátkodobého připojení u PREdistribuce neověřeny (EG.D ověřeno 19. 12. 2026).
+- Cenu krátkodobého připojení u PREdistribuce jsme na jejích stránkách nenašli; vyžádejte si ji předem (stav k 30. 12. 2026).

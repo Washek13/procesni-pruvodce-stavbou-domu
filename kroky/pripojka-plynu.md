@@ -141,9 +141,13 @@ stav: rozpracovano
      souhlas tam, kde se nevydává jiný doklad o oprávnění užívat stavbu (odst. 1.2). Návrh smlouvy je závazný 60 dnů od doručení
      (odst. 2.7, odkaz na § 7 odst. 4 vyhl. 488/2021). Smlouva o připojení určuje mimo jiné
      místo připojení, materiál plynovodu a přípojky, tlakovou úroveň, kapacitu, umístění HUP, typ a umístění
-     měření a majetkoprávní vypořádání nově postaveného zařízení (odst. 2.8).
+     měření a majetkoprávní vypořádání nově postaveného zařízení (odst. 2.8). Technické požadavky na umístění HUP a skříně
+     v příloze č. 2 nejsou, určuje je smlouva a technické normy (TPG).
    - Podrobná pravidla stanoví Řád provozovatele distribuční soustavy (GasNet účinný od 2. 4. 2026, PPD od 1. 7. 2024,
-     příloha č. 2 Podmínky připojení), který odkazuje na vyhl. 488/2021 Sb.
+     příloha č. 2 Podmínky připojení), který odkazuje na vyhl. 488/2021 Sb. Na území bývalé Gas Distribution (jižní Čechy
+     a část Vysočiny) se od 1. 1. 2027 použije Řád GasNet; je to náš závěr z toho, že GasNet uvádí jako aktuální jediný Řád a Řád
+     Gas Distribution 2026 vede v archivu. Umístění plynoměru se tam dřív řídilo „Připojovacími podmínkami“ z webu gasd.cz,
+     nově platí podmínky ze smlouvy s GasNet. Písemnou žádost přijímá GasNet Služby (příloha č. 2 odst. 2.3 Řádu GasNet).
 3. Uzavřít smlouvu o připojení. Podíl na oprávněných nákladech distributora se u připojení odběrného plynového zařízení
    neplatí (§ 10 odst. 1 vyhl. 488/2021) a oprávněné náklady navíc nikdy nezahrnují zřízení přípojky (§ 10 odst. 7).
    Otázka DPH z podílu na nákladech připojení (která se řeší u elektřiny) tu proto nevzniká; DPH platíte z ceny
@@ -192,23 +196,10 @@ stav: rozpracovano
    vytápěním, musí počítat s tím, že dotace na kotel nedostane.
 
 ## Otevřené otázky
-- **Vyřešeno 21. 12. 2026 (prohlížeč):** Řád PPD a příloha č. 2 na ppdistribuce.cz jsou ve znění schváleném rozhodnutím
-  ERÚ z 19. 8. 2024 (OSS-09562/2024-ERU; Řád schválen ve znění předloženém 15. 7. 2024, k návrhu nepřišly připomínky).
-  Příloha č. 2 už odkazuje jen na vyhl. 488/2021 Sb. (§ 3, § 5, příloha č. 5) a v odst. 2.7 uvádí 60denní závaznost
-  návrhu smlouvy podle § 7 odst. 4 vyhlášky; 30denní lhůta ze starého textu tedy neplatí. Soubory na webu PPD nesou
-  v názvu datum 1. 7. 2024 (změněny 1. 7. 2026). Technické požadavky na umístění HUP a skříně příloha č. 2 neobsahuje,
-  určuje je smlouva o připojení (odst. 2.8) a TPG normy (placené, neověřeno).
-- **Vyřešeno 28. 12. 2026 (prohlížeč):** na území bývalé Gas Distribution se od 1. 1. 2027 postupuje podle Řádu GasNet
-  (účinný od 2. 4. 2026). GasNet na svém webu vede Řád Gas Distribution 2026 už jen v archivu, jako aktuální uvádí jediný Řád
-  a zaniklá společnost přešla se vším na GasNet. Výslovnou větu „platí i pro jižní Čechy“ web nemá, jde o závěr z tohoto
-  zařazení. Pro domácnost je rozdíl malý: oba Řády odkazují na vyhl. 488/2021 Sb., žádost se nově podává na portálu GasNet
-  nebo písemně společnosti GasNet Služby (příloha č. 2 odst. 2.3). Umístění plynoměru se dřív řídilo dokumentem
-  „Připojovací podmínky“ z webu gasd.cz (příloha č. 2 Řádu Gas Distribution odst. 2.2 písm. b)); nově platí podmínky ze smlouvy s GasNet.
-- Česká transpozice EPBD IV (ověřeno v prohlížeči 21. 12. 2026, eKLEP https://odok.gov.cz/portal/veklep/material/ALBSDXYE4JRJ/ a psp.cz):
-  Návrh MPO (eKLEP, PID ALBSDXYE4JRJ, čj. MPO 108577/26/41300/01000, autorizován 21. 9. 2026) je k 21. 12. 2026 ve stavu „3 – připomínkové řízení ukončeno“ (poslední úprava 21. 10. 2026), vládě zatím předložen nebyl; Sněmovna k zákonu č. 406/2000 Sb. stále eviduje jen tisky 64 a 113 (psp.cz 21. 12. 2026). Podle textu návrhu: požadavky na novou budovu by se řídily právním stavem ke dni podání žádosti o povolení záměru (dnes právní moci povolení); ke kolaudaci by stavebník dokládal PENB podle skutečného provedení s hodnocením budovy s téměř nulovou spotřebou, emisní stopy za životní cyklus a u veřejných budov i budovy s nulovými emisemi; později by požadavek budovy s nulovými emisemi platil pro všechny nové budovy (nové znění § 7 odst. 1). Budova s nulovými emisemi = nulové emise uhlíku z fosilních paliv na místě a spotřeba primární energie pokrytá bezemisním zdrojem (nové § 2 písm. t), u)). Účinnost podle čl. IV návrhu: první den měsíce po vyhlášení, čl. I bod 22 od 1. 1. 2028 a body 23 a 24 od 1. 1. 2030; že jde o oba kroky změny § 7 odst. 1, odvozujeme z pořadí novelizačních bodů (číslování v DOCX nevidíme). Text se může po vypořádání připomínek a ve vládě změnit.
-  Plynový kotel v novém RD by tak podle návrhu přestal vyhovovat u žádostí o povolení podaných od 1. 1. 2030;
-  dokud zákon není schválený, není to jisté.
-- Ověřeno 19. 12. 2026 přes e-Sbírku: zákon č. 458/2000 Sb., vyhláška č. 488/2021 Sb., NV č. 191/2022 Sb. a zákon č. 250/2021 Sb.
-  nemají vyhlášené zrušení a citovaná ustanovení energetického zákona se k 1. 1. 2027 ani k 1. 1. 2028 nemění. Sbírka zákonů
-  k 20. 12. 2026 (8:05 UTC) stále končí číslem 283/2026 (284/2026 = DOKUMENT_NENALEZEN), žádný nový předpis k EPBD nevyšel. Krok zůstává
-  rozpracovaný jen kvůli nejisté transpozici EPBD (Řád PPD ověřen 21. 12. 2026).
+- **Plynový kotel v novostavbě po převedení EPBD IV:** český zákon k 30. 12. 2026 nevyšel a návrh MPO
+  ([eKLEP](https://odok.gov.cz/portal/veklep/material/ALBSDXYE4JRJ/)) k 23. 12. 2026 neprojednala ani vláda. Podle návrhu by
+  plynový kotel v novém domě přestal vyhovovat u žádostí o povolení podaných od 1. 1. 2030; dokud zákon není schválen, není
+  to jisté. *Co s tím:* před volbou plynu ověřte stav v kroku
+  [energeticke-hodnoceni-v-projektu](energeticke-hodnoceni-v-projektu.md). Kvůli této otázce zůstává krok rozpracovaný.
+- **Technické normy k HUP a skříni:** pravidla TPG jsou placená a jejich text jsme neověřili. *Co s tím:* řiďte se smlouvou
+  o připojení a projektantem plynu.

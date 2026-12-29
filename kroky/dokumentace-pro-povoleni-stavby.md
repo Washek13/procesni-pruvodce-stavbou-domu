@@ -108,7 +108,7 @@ planovane_zmeny:
   - popis: "Novela č. 215/2026 Sb. (body 398, 399, 409, 412, 413, 419): dotčený orgán posuzuje DPP jen v rozsahu nezbytném pro vyjádření či závazné stanovisko. Nevydá-li ho ve lhůtě, považuje se za souhlasné a bez podmínek. Totéž platí pro vyjádření vlastníků veřejné infrastruktury. Stanovisko a vyjádření se dokládají, jen týká-li se záměr chráněných zájmů nebo dané infrastruktury. Žádost se odloží, jen chybí-li DPP úplně."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
-  - popis: "Novela č. 215/2026 Sb. (čl. LXXXIV body 9–11; čl. II bod 53; čl. I bod 630): ruší vyhlášky č. 131/2024, 146/2024 a 149/2024 Sb. Nahradí je nařízení vlády podle § 333 odst. 1; podle Plánu legislativních prací vlády na rok 2027 jde o dvě nařízení (o dokumentaci staveb a o požadavcích na výstavbu), která předkládá MMR. Do jeho účinnosti, nejdéle do 31. 12. 2027, se postupuje podle zrušených vyhlášek. K 19. 12. 2026 jsme návrh nařízení ve veřejných zdrojích (novystavebnizakon.gov.cz, mmr.gov.cz, cka.cz, WebSearch) nenašli; portál ODok automatický přístup blokuje. Podle ČKA proběhla 1.–2. 9. 2026 úvodní jednání pracovních skupin a MMR má připravit první návrhy textů. Dosavadní vyhlášky MMR vydané podle § 333 odst. 1 se do vydání vyhlášek Úřadu podle § 333 odst. 2, nejdéle do 31. 12. 2027, považují za vyhlášky Úřadu (čl. II bod 54). Podle MMR má vycházet z dosavadní vyhlášky MMR a z vybraných požadavků vyhlášek jiných resortů."
+  - popis: "Novela č. 215/2026 Sb. (čl. LXXXIV body 9–11; čl. II bod 53; čl. I bod 630): ruší vyhlášky č. 131/2024, 146/2024 a 149/2024 Sb. Nahradí je nařízení vlády podle § 333 odst. 1; podle Plánu legislativních prací vlády na rok 2027 jde o dvě nařízení (o dokumentaci staveb a o požadavcích na výstavbu), která předkládá MMR. Do jeho účinnosti, nejdéle do 31. 12. 2027, se postupuje podle zrušených vyhlášek. Návrh nařízení k 30. 12. 2026 zveřejněn není. Podle ČKA proběhla 1.–2. 9. 2026 úvodní jednání pracovních skupin a MMR má připravit první návrhy textů. Dosavadní vyhlášky MMR vydané podle § 333 odst. 1 se do vydání vyhlášek Úřadu podle § 333 odst. 2, nejdéle do 31. 12. 2027, považují za vyhlášky Úřadu (čl. II bod 54). Podle MMR má vycházet z dosavadní vyhlášky MMR a z vybraných požadavků vyhlášek jiných resortů."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: "Plán legislativních prací vlády na rok 2027 (usnesení vlády z 14. 12. 2026 č. 813): MMR předloží vládě návrh nařízení vlády o dokumentaci staveb v září 2027 a návrh nařízení vlády o požadavcích na výstavbu v červenci 2027; u obou plánuje nabytí účinnosti v lednu 2028. Nařízení o dokumentaci má stanovit obsah jednotlivých částí dokumentace podle druhu a významu stavby a také obsah a vedení stavebního deníku a jednoduchého záznamu o stavbě. Nařízení o požadavcích na výstavbu má podle plánu upravit i technická zařízení staveb, návaznost na určené české technické normy, obsah štítku a pravidla dobíjecí infrastruktury u budov. Do té doby (nejdéle do 31. 12. 2027) platí příloha č. 1 vyhl. 131/2024 Sb. a vyhl. 146/2024 Sb. Termíny jsou plánované, ne závazné."
@@ -201,7 +201,7 @@ stav: rozpracovano
 6. **Převzetí od projektanta:** zkontrolujte úplnost oproti smlouvě a soulad se studií. Ověřte také,
    že DPP odpovídá rozpočtu a požadavkům banky (financovani-stavby) a dotace (dotace-nzu).
 
-## Kterým předpisem se DPP řídí (stav k 19. 12. 2026)
+## Kterým předpisem se DPP řídí (stav k 30. 12. 2026)
 - **Do 31. 12. 2026:** zákon v dosavadním znění a vyhlášky č. 131/2024 a 146/2024 Sb.
 - **Od 1. 1. 2027 do účinnosti nového nařízení vlády (nejdéle do 31. 12. 2027):** zákon ve znění
   novely č. 215/2026 Sb. Obsah DPP se dál řídí přílohou č. 1 vyhl. 131/2024 Sb. a požadavky
@@ -209,7 +209,8 @@ stav: rozpracovano
   K tomu je nově potřeba odůvodnění odchylek a výjimek. Kdyby byla některá část starých vyhlášek
   v rozporu s novelizovaným zákonem, podle MMR se nepoužije (metodické sdělení, s. 38).
 - **Plánované nařízení vlády o dokumentaci staveb:** podle Plánu legislativních prací vlády na rok 2027 ho MMR předloží
-  vládě v září 2027 s účinností od ledna 2028.
+  vládě v září 2027 s účinností od ledna 2028. Půjde o samostatné nařízení vedle nařízení o požadavcích na výstavbu
+  (předložení v červenci 2027, účinnost také od ledna 2028). Zmínka ČKA o „vyhlášce o dokumentaci staveb“ je tím překonaná.
 - **Po vydání nařízení vlády:** dokumentaci zpracovanou podle dosavadních předpisů lze přikládat
   ještě 3 roky od účinnosti novely (čl. II bod 42). Rozpracovaný projekt tedy není nutné předělávat.
 
@@ -227,24 +228,12 @@ pro výběr zhotovitele, rozpočet a dotaci (viz provadeci-dokumentace).
   za úplnost žádosti.
 
 ## Nejistoty
-- **Forma předpisu o obsahu dokumentace (vyřešeno 19. 12. 2026):** zákon ve znění od 1. 1. 2027 zmocnění k obsahu
-  dokumentace (§ 158 odst. 5) mezi vyhláškami Úřadu v § 333 odst. 2 neuvádí a § 333 odst. 1 (nařízení vlády) cituje
-  „§ 158 odst. 6“. Plán legislativních prací vlády na rok 2027 (usnesení č. 813 ze 14. 12. 2026, MMR úkol č. 6) potvrzuje,
-  že obsah dokumentace upraví samostatné **nařízení vlády o dokumentaci staveb** (předložení vládě 09/2027, účinnost
-  plánována 01/2028), oddělené od nařízení vlády o požadavcích na výstavbu (předložení 07/2027, účinnost 01/2028).
-  Zmínka ČKA o „vyhlášce o dokumentaci staveb“ je tím překonaná. Dokud nařízení nevyjde, platí příloha č. 1
-  vyhl. 131/2024 Sb. (čl. II bod 53).
-- **Nové nařízení vlády:** návrh nařízení podle § 333 odst. 1 (dokumentace a požadavky na výstavbu; předkladatelem je podle
-  Plánu legislativních prací vlády na rok 2027 MMR, úkoly č. 5 a 6, s. 26–27) jsme k 18. 12. 2026 na novystavebnizakon.gov.cz ani v dalších veřejných zdrojích nenašli;
-  eKLEP/ODok (odok.gov.cz) blokuje automatický přístup – ověřit ručně. Znovu hledáno 19. 12. 2026 (vcelka-20261219T0705):
-  bez výsledku; podle ČKA jsou práce ve fázi pracovních skupin (září 2026). Znovu 19. 12. 2026 (vcelka-20261219T1505): Sbírka
-  končí č. 283/2026, návrh nezveřejněn; plán vlády počítá s účinností obou nařízení v lednu 2028, tedy právě v okamžiku, kdy
-  se zrušené vyhlášky přestanou používat (čl. II bod 53). Znovu 19. 12. 2026 (vcelka-20261219T1806): Sbírka k 18:05 UTC
-  stále končí č. 283/2026 (č. 284–288 nenalezena); text plánu vlády (PDF, 82 s.) znovu přečten, termíny 07.27 / 09.27 a
-  účinnost 01.28 souhlasí. **Otevřená otázka:** obsah nařízení není znám a při zpoždění
-  oproti plánu by od 1. 1. 2028 chyběl předpis o obsahu DPP. Ověřit před zahájením projektu v roce 2027.
-  **Stav k 22. 12. 2026:** Sbírka končí č. 294/2026 a nařízení v ní není; návrh ani jeho paragrafové znění
-  nejsou zveřejněny na novystavebnizakon.gov.cz, mmr.gov.cz ani na webu ČKA.
+- **Obsah dokumentace od roku 2028:** nařízení vlády o dokumentaci staveb ani nařízení o požadavcích na výstavbu
+  (§ 333 odst. 1) k 30. 12. 2026 nevyšla a jejich návrhy nejsou zveřejněny. Vláda plánuje účinnost obou na leden 2028
+  ([plán legislativních prací na rok 2027](https://vlada.gov.cz/assets/ppov/lrv/dokumenty/Plan-legislativnich-praci-vlady-na-rok-2027_2.pdf),
+  MMR, úkoly č. 5 a 6). Právě tehdy se přestanou používat zrušené vyhlášky (čl. II bod 53), takže při zpoždění by předpis
+  o obsahu DPP chyběl. *Co s tím:* v roce 2027 projektujte podle přílohy č. 1 vyhl. 131/2024 Sb. Než zadáte projekt nebo
+  podáte žádost kolem přelomu let 2027 a 2028, ověřte s projektantem, zda už nařízení vyšlo.
 - **Novela u Ústavního soudu:** skupina 49 senátorů navrhla 1. 12. 2026 zrušit celý zákon č. 215/2026 Sb.,
   případně jeho vybraná ustanovení (sp. zn. Pl. ÚS 31/26), a žádá přednostní projednání. K 22. 12. 2026
   soud věc vede mezi projednávanými, rozhodnutí nebylo nalezeno. Do rozhodnutí novela platí a nabývá
@@ -264,6 +253,3 @@ pro výběr zhotovitele, rozpočet a dotaci (viz provadeci-dokumentace).
     od 1. 12. 2026 a píše, že „3 roky tedy uplynou 1. 12. 2029“ (tamtéž, s. 36). Do konce roku 2029 na domněnku nespoléhejte.
 
   Metodika není závazný výklad.
-- **Sbírka k 20. 12. 2026 3:05 UTC:** stále končí č. 283/2026 (č. 284–286 a 290 nenalezena), nařízení vlády podle
-  § 333 odst. 1 nevyšlo. Vyhl. 131/2024 Sb. má v metadatech e-Sbírky datum zrušení 1. 1. 2027 (rušící předpis
-  215/2026 Sb.).

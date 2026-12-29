@@ -127,7 +127,7 @@ planovane_zmeny:
   - popis: "Od 1. 1. 2027 nelze drobné a jednoduché stavby využívající OZE provádět svépomocí (§ 159 odst. 2 písm. a), b) SZ ve znění 215/2026 Sb.). V platném znění do 31. 12. 2026 se výjimka z odst. 2 písm. a) týká jen bodů 11, 12, 25 a písm. f) přílohy č. 1, OZE (bod 26) mezi nimi není. Zda samostatnou stavbou OZE je i TČ jako součást technického zařízení RD, viz otevřené otázky."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2021/283
-  - popis: "Novela zákona č. 73/2012 Sb. k nařízení EU 2024/573 (sněmovní tisk 14): Sněmovna ji schválila 15. 12. 2026, prezident podepsal 21. 12. 2026. K 29. 12. 2026 není ve Sbírce (končí č. 317/2026 Sb.), číslo proto neznáme. Účinnost 15. dnem po vyhlášení (čl. VI), tedy v lednu 2027 nebo později. Povinnost certifikované osoby výslovně zahrne i alternativy F-plynů včetně přírodních chladiv, např. propanu (nové znění § 10 odst. 1), a technik musí mít obnovovací školení nebo přezkoušení (§ 9a). Podle textu postoupeného Senátu (tisk 14/4); změny navržené Senátem (tisk 14/5) se těchto ustanovení věcně netýkají."
+  - popis: "Novela zákona č. 73/2012 Sb. k nařízení EU 2024/573 (sněmovní tisk 14): Sněmovna ji schválila 15. 12. 2026, prezident podepsal 21. 12. 2026. K 30. 12. 2026 nebyla vyhlášena, číslo proto neznáme. Účinnost 15. dnem po vyhlášení (čl. VI), tedy v lednu 2027 nebo později. Povinnost certifikované osoby výslovně zahrne i alternativy F-plynů včetně přírodních chladiv, např. propanu (nové znění § 10 odst. 1), a technik musí mít obnovovací školení nebo přezkoušení (§ 9a). Podle textu postoupeného Senátu (tisk 14/4); změny navržené Senátem (tisk 14/5) se těchto ustanovení věcně netýkají."
     zdroj: https://www.psp.cz/sqw/historie.sqw?o=10&t=14
   - popis: "Nařízení (EU) 2024/573, čl. 11 a příloha IV: od 1. 1. 2027 zákaz uvádění na trh samostatných (monoblokových) TČ do 12 kW s F-plyny o GWP ≥ 150 (bod 8 b), samostatných TČ 12–50 kW s GWP ≥ 150 (bod 8 d) a dělených (split) TČ vzduch–voda do 12 kW s GWP ≥ 150 (bod 9 b); výjimka, kde to vyžadují bezpečnostní požadavky v místě provozu. Od 1. 1. 2032 samostatná TČ do 12 kW bez F-plynů vůbec (bod 8 c), od 1. 1. 2035 dělené systémy do 12 kW (bod 9 d). Zákaz se týká uvádění na trh, ne provozu již instalovaných zařízení; díly pro opravu a servis jsou povoleny (čl. 11 odst. 1)."
     ucinnost: "2027-01-01"
@@ -234,6 +234,7 @@ stav: rozpracovano
      povolení podle § 14 odst. 1 písm. c)) a teprve na základě výsledků vydá vodoprávní úřad souhlas podle písm. g) (metodika MŽP,
      kap. 3 a 3.1). Projekt lze nahradit evidenčním listem jen do ceny 50 000 Kč (u prací se zásahem do pozemku) (§ 4 odst. 11
      vyhl. 369/2004 Sb.), což vrty běžně přesáhnou.
+     Příručka MŽP z roku 2023 ještě odkazuje na přílohu č. 11 zrušené vyhl. 183/2018 Sb.; použijte formulář podle vyhl. 429/2024 Sb.
    - **Geologické práce:** vrty jsou zásah do pozemku; geologické práce smí projektovat a provádět jen oprávněná organizace s odpovědným
      řešitelem (§ 3 odst. 1 zák. 62/1988) podle schváleného projektu (§ 6 odst. 1). U strojních vrtů hlubších než 30 m nebo celkem nad 100 m
      se projekt zasílá krajskému úřadu 30 dnů před zahájením (§ 6 odst. 3), práce se eviduje u České geologické služby 30 dnů předem (§ 7 odst. 1),
@@ -293,7 +294,7 @@ stav: rozpracovano
 ## Vazba na dotaci a PENB
 - **NZÚ:** podle závazných pokynů NZÚ RD (od 28. 5. 2026) se výstavba nových budov nepodporuje (výjimka jen pro nový dům na místě
   odstraněné stavby) – u novostavby na zelené louce na TČ dotace nárok není (viz dotace-nzu). Ověřit aktuální výzvy (např. Light), ale podmínky obvykle
-  zahrnují existující budovu. **Ověřeno 20. 12. 2026:** NZÚ RD (zvýhodněný úvěr, 1. aktualizace pokynů od 24. 6. 2026, na
+  zahrnují existující budovu. NZÚ RD (zvýhodněný úvěr, 1. aktualizace pokynů od 24. 6. 2026, na
   novazelenausporam.cz stále poslední) podporuje zdroje energie (oblast C, TČ v podoblasti C.1: vzduch–voda až 350 000 Kč, země–voda /
   voda–voda až 400 000 Kč) jen ve stávajících nemovitostech kolaudovaných **před 1. 1. 2023** (čl. 3.2 písm. a)) a podoblast C.1 jen
   jako **výměnu** stávajícího hlavního zdroje tepla (čl. 3.2.1 písm. a)). Novostavba tedy nárok nemá ani po kolaudaci; NZÚ Light
@@ -302,23 +303,21 @@ stav: rozpracovano
   spotřebou energie (vyhl. 264/2020 Sb.); PENB se zpracovává podle skutečného provedení (krok penb) – dodat parametry TČ (COP/SCOP, výkon, tepl. spád).
 
 ## Otevřené otázky
-- Spadají vrty pro TČ RD pod projektování, evidenci a oznamování podle zák. 62/1988 v celém rozsahu? § 2 odst. 1 písm. e) mluví o
-  „průmyslovém využívání tepelné energie zemské kůry“, což na RD výslovně nesedí; v pochybnostech rozhoduje MŽP (§ 2 odst. 6).
-  Částečně vyřešeno (19. 12. 2026): podle metodiky MŽP 2020 je geologickou prací vyjádření hydrogeologa a průzkumný vrt; samotné
-  vyhloubení vrtu typu A bez průzkumného režimu metodika jako geologickou práci nekvalifikuje. Metodika vychází z SZ 183/2006 a
-  zrušené vyhl. 183/2018 (příl. č. 11), aktualizace pro SZ 283/2021 a vyhl. 429/2024 nedohledána. Sdělení MŽP z Věstníku 7/2020
-  samotné nedohledáno. Báňský režim (vrty nad 30 m) je jednoznačný (§ 3 písm. f) zák. 61/1988).
-- **Vyřešeno 28. 12. 2026:** formulář žádosti o souhlas (příl. č. 7 vyhl. 429/2024 Sb.) vyžaduje vyjádření osoby s odbornou
-  způsobilostí u vrtů pro TČ jen v ochranném pásmu podle lázeňského zákona, viz bod 3. Příručka MŽP 2023 ještě odkazuje
-  na přílohu č. 11 zrušené vyhl. 183/2018 Sb.
-- Zda je TČ instalované jako součást technického zařízení novostavby RD „stavbou využívající OZE“ podle § 159 odst. 2 SZ ve znění od
-  1. 1. 2027 (výjimka se vztahuje jen na drobné a jednoduché stavby, RD se svépomocí stejně staví se stavbyvedoucím), a zda a jak
-  vyžaduje povolení podle příl. 1 bod 26 u novostavby. Metodický pokyn MMR „Umístění, povolení a užívání tepelných čerpadel“
-  (červen 2023) je znám jen z citace v příručce MŽP (vrty nejsou stavbou podle SZ 183/2006); jeho text ani aktualizace pro SZ
-  283/2021 a novelu 215/2026 Sb. dohledány nebyly (stav 20. 12. 2026).
-- Číslo novely zákona č. 73/2012 Sb. (sněmovní tisk 14) a přesné datum účinnosti: podepsána 21. 12. 2026, k 29. 12. 2026 nevyhlášena.
-  Po vyhlášení doplnit a porovnat § 9a a § 10 s vyhlášeným textem (obsah známe jen z tisků 14/4 a 14/5).
-- Zda postup ostatních KHS odpovídá pokynům KHS Středočeského kraje (2022: KHS vydává k záměru RD závazné stanovisko a chce
-  akustické vyhodnocení s typem a umístěním venkovní jednotky TČ, samotné izofony nestačí) a zda MZd vydalo k § 77 odst. 4
-  jednotnou metodiku – nedohledáno (21. 12. 2026). Krok zavazna-stanoviska-dotcenych-organu je s tímto krokem sladěn.
+- **Vrty a zákon o geologických pracích:** není jisté, zda se na vrty pro TČ u rodinného domu vztahuje projektování, evidence
+  a oznamování podle zák. 62/1988 Sb. v plném rozsahu. § 2 odst. 1 písm. e) mluví o „průmyslovém využívání tepelné energie zemské
+  kůry“, což na RD výslovně nesedí. Podle metodiky MŽP 2020 je geologickou prací vyjádření hydrogeologa a průzkumný vrt; samotné
+  vyhloubení vrtu bez odběru vody (typ A) mezi ně neřadí. Metodika ale vychází ze zrušených předpisů (SZ 183/2006,
+  vyhl. 183/2018 Sb.) a novější verzi ani Sdělení MŽP z Věstníku 7/2020 jsme nenašli. *Co s tím:* nechte si od vrtné firmy
+  písemně potvrdit, která oznámení podá; v pochybnostech rozhoduje MŽP (§ 2 odst. 6). Báňský režim u vrtů nad 30 m je
+  jednoznačný (§ 3 písm. f) zák. 61/1988 Sb.).
+- **TČ v novostavbě a stavební zákon:** zákon výslovně neříká, zda je TČ jako součást technického zařízení domu „stavbou
+  využívající OZE“ podle § 159 odst. 2 SZ (zákaz svépomoci od 1. 1. 2027) a podle přílohy č. 1 bodu 26. Metodický pokyn MMR
+  „Umístění, povolení a užívání tepelných čerpadel“ (červen 2023) známe jen z citace v příručce MŽP a jeho verzi pro
+  SZ 283/2021 jsme k 20. 12. 2026 nenašli. *Co s tím:* TČ zahrňte do dokumentace domu a montáž zadejte firmě.
+- **Certifikace techniků:** novela zákona č. 73/2012 Sb. ([tisk 14](https://www.psp.cz/sqw/historie.sqw?o=10&t=14)) je od
+  21. 12. 2026 podepsaná, ale k 30. 12. 2026 nevyhlášená. Neznáme její číslo ani přesnou účinnost a obsah (§ 9a, § 10)
+  máme jen z tisků 14/4 a 14/5. *Co s tím:* certifikát chtějte už teď i u čerpadla na propan (viz bod 13).
+- **Posouzení hluku hygienou:** pokyny známe jen od KHS Středočeského kraje (2022). Zda ostatní stanice postupují stejně a zda
+  k § 77 odst. 4 existuje jednotná metodika, jsme k 21. 12. 2026 nezjistili. *Co s tím:* na požadované podklady se zeptejte
+  své KHS dřív, než projektant umístí venkovní jednotku.
 - Cena vrtů za metr 2026 nedohledána. Bosch neuvádí, zda ceny jsou s DPH.

@@ -90,9 +90,12 @@ zdroje:
     url: https://novazelenausporam.cz/technicka-odstavka-prijmu-zadosti-vyzadujicich-penb/
     paragraf: ""
 planovane_zmeny:
-  - popis: "EPBD IV (směrnice 2024/1275): nové budovy s nulovými emisemi (ZEB) – budovy vlastněné veřejnými subjekty od 1. 1. 2028, všechny nové budovy od 1. 1. 2030 (čl. 7 odst. 1); ZEB nezpůsobuje na místě žádné uhlíkové emise z fosilních paliv (čl. 11 odst. 1), tj. plynový kotel v domě by požadavek nesplnil; výpočet GWP za životní cyklus pro nové budovy nad 1 000 m² od 1. 1. 2028 a pro všechny nové budovy od 1. 1. 2030 (čl. 7 odst. 2); solární zařízení na všech nových obytných budovách do 31. 12. 2029, je-li to technicky vhodné a proveditelné (čl. 10 odst. 3 písm. d)); PENB na uzavřené stupnici A–G (čl. 19 odst. 2); od 1. 1. 2025 zákaz finančních pobídek na samostatné kotle na fosilní paliva (čl. 17 odst. 15). Lhůta transpozice uplynula 29. 5. 2026 (čl. 35 odst. 1); Komise 15. 7. 2026 zaslala výzvy všem 27 státům. Návrh novely zákona č. 406/2000 Sb. (standard budovy s nulovými emisemi pro novou výstavbu) předložilo MPO do mezirezortního připomínkového řízení do 20. 10. 2026; Plán legislativních prací vlády (usnesení č. 175/2026) počítal s předložením vládě v 03/2026 a účinností v 08/2026; termín nebyl dodržen. Plán legislativních prací vlády na rok 2027 (usnesení č. 813 ze 14. 12. 2026) úkol znovu neuvádí ani mu nedává nový termín (v resortu ministra hospodářství má jen 5 úkolů, žádný k energetice). K 19. 12. 2026 Poslanecká sněmovna nemá žádný vládní návrh novely zákona č. 406/2000 Sb. k EPBD (přehled navržených změn na psp.cz uvádí jen tisky 64 a 113, které budovy neřeší), účinnost tedy není známa. V textu zákona ve znění k 1. 1. 2027 (e-Sbírka) transpozice není. Návrh MPO (eKLEP, PID ALBSDXYE4JRJ, čj. MPO 108577/26/41300/01000, autorizován 21. 9. 2026) je k 21. 12. 2026 ve stavu „3 – připomínkové řízení ukončeno“ (poslední úprava 21. 10. 2026), vládě zatím předložen nebyl; Sněmovna k zákonu č. 406/2000 Sb. stále eviduje jen tisky 64 a 113 (psp.cz 21. 12. 2026). Podle textu návrhu: požadavky na novou budovu by se řídily právním stavem ke dni podání žádosti o povolení záměru (dnes právní moci povolení); ke kolaudaci by stavebník dokládal PENB podle skutečného provedení s hodnocením budovy s téměř nulovou spotřebou, emisní stopy za životní cyklus a u veřejných budov i budovy s nulovými emisemi; později by požadavek budovy s nulovými emisemi platil pro všechny nové budovy (nové znění § 7 odst. 1). Budova s nulovými emisemi = nulové emise uhlíku z fosilních paliv na místě a spotřeba primární energie pokrytá bezemisním zdrojem (nové § 2 písm. t), u)). Účinnost podle čl. IV návrhu: první den měsíce po vyhlášení, čl. I bod 22 od 1. 1. 2028 a body 23 a 24 od 1. 1. 2030; že jde o oba kroky změny § 7 odst. 1, odvozujeme z pořadí novelizačních bodů (číslování v DOCX nevidíme). Text se může po vypořádání připomínek a ve vládě změnit."
+  - popis: "EPBD IV (směrnice 2024/1275): nové budovy s nulovými emisemi (ZEB) – budovy vlastněné veřejnými subjekty od 1. 1. 2028, všechny nové budovy od 1. 1. 2030 (čl. 7 odst. 1); ZEB nezpůsobuje na místě žádné uhlíkové emise z fosilních paliv (čl. 11 odst. 1), tj. plynový kotel v domě by požadavek nesplnil; výpočet GWP za životní cyklus pro nové budovy nad 1 000 m² od 1. 1. 2028 a pro všechny nové budovy od 1. 1. 2030 (čl. 7 odst. 2); solární zařízení na všech nových obytných budovách do 31. 12. 2029, je-li to technicky vhodné a proveditelné (čl. 10 odst. 3 písm. d)); PENB na uzavřené stupnici A–G (čl. 19 odst. 2); od 1. 1. 2025 zákaz finančních pobídek na samostatné kotle na fosilní paliva (čl. 17 odst. 15). Lhůta transpozice uplynula 29. 5. 2026 (čl. 35 odst. 1); Komise 15. 7. 2026 zaslala výzvy všem 27 státům. Do českého práva směrnice k 30. 12. 2026 převedena není."
     ucinnost: "2030-01-01"
     zdroj: https://eur-lex.europa.eu/eli/dir/2024/1275/oj
+  - popis: "Návrh novely zákona č. 406/2000 Sb. (MPO, čj. MPO 108577/26/41300/01000, transpozice EPBD IV): připomínkové řízení skončilo, vládě návrh k 23. 12. 2026 předložen nebyl. Požadavky na novou budovu by se řídily právním stavem ke dni podání žádosti o povolení záměru (dnes ke dni právní moci povolení). Ke kolaudaci by stavebník dokládal PENB podle skutečného provedení s hodnocením budovy s téměř nulovou spotřebou, emisní stopy za životní cyklus a u veřejných budov i budovy s nulovými emisemi; později by požadavek budovy s nulovými emisemi platil pro všechny nové budovy (nové znění § 7 odst. 1). Budova s nulovými emisemi = nulové emise uhlíku z fosilních paliv na místě a spotřeba primární energie pokrytá bezemisním zdrojem (nové § 2 písm. t), u)). Účinnost podle čl. IV návrhu: první den měsíce po vyhlášení, čl. I bod 22 od 1. 1. 2028 a body 23 a 24 od 1. 1. 2030; že jde o oba kroky změny § 7 odst. 1, odvozujeme z pořadí novelizačních bodů. Text se může ještě změnit."
+    ucinnost: ""
+    zdroj: https://odok.gov.cz/portal/veklep/material/ALBSDXYE4JRJ/
   - popis: "Zákon č. 215/2026 Sb. mění v zákoně č. 406/2000 Sb. jen § 11 odst. 1 písm. j) (stanovisko k územnímu rozvojovému plánu: Úřad rozvoje území místo MMR); požadavky na RD se nemění. Vyhlášky 131/2024 a 146/2024 se k 1. 1. 2027 zrušují, ale do účinnosti nařízení vlády, nejpozději do 31. 12. 2027, se podle nich postupuje (215/2026, čl. II bod 53). Vyhláška č. 264/2020 Sb. zůstává."
     ucinnost: "2027-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
@@ -121,7 +124,9 @@ stav: rozpracovano
    primární energie z neobnovitelných zdrojů, celková dodaná energie a průměrný součinitel prostupu tepla hodnocené
    budovy nejsou vyšší než u **referenční budovy** (§ 6 odst. 1; referenční budova = výpočtově definovaná budova stejného
    tvaru, velikosti, orientace a užívání s referenčními hodnotami z přílohy č. 1 – § 2 písm. a), § 3 odst. 3).
-   Výpočet podle § 3–5 a přílohy č. 5.
+   Výpočet podle § 3–5 a přílohy č. 5. Poslední novelou vyhlášky je vyhl. č. 222/2024 Sb. (účinná od 1. 9. 2024, bez přechodných
+   ustanovení); od 1. 1. 2027 platí vyhláška beze změny a novela č. 215/2026 Sb. ji neruší. Hodnoty referenční budovy
+   (příloha č. 1) zde neuvádíme, pracuje s nimi energetický specialista.
 3. **Rozhodné datum požadavků:** stavebník plní požadavky podle právního stavu prováděcího předpisu (vyhl. 264/2020 Sb.)
    ke dni **nabytí právní moci rozhodnutí o povolení záměru** (§ 7 odst. 1 zák. 406/2000 Sb.). Pokud se požadavky zpřísní
    (transpozice EPBD IV), záleží na tom, kdy povolení nabude právní moci.
@@ -170,27 +175,18 @@ stav: rozpracovano
 - **Vyšší standard (pasivní / „ZEB-ready“)** – vyšší investice, možnost dotace, budoucí soulad s EPBD IV.
 
 ## Nejistoty
-- Transpozice EPBD IV (eKLEP ověřen v prohlížeči 21. 12. 2026): Návrh MPO (eKLEP, PID ALBSDXYE4JRJ, čj. MPO 108577/26/41300/01000, autorizován 21. 9. 2026) je k 21. 12. 2026 ve stavu „3 – připomínkové řízení ukončeno“ (poslední úprava 21. 10. 2026), vládě zatím předložen nebyl; Sněmovna k zákonu č. 406/2000 Sb. stále eviduje jen tisky 64 a 113 (psp.cz 21. 12. 2026). Podle textu návrhu: požadavky na novou budovu by se řídily právním stavem ke dni podání žádosti o povolení záměru (dnes právní moci povolení); ke kolaudaci by stavebník dokládal PENB podle skutečného provedení s hodnocením budovy s téměř nulovou spotřebou, emisní stopy za životní cyklus a u veřejných budov i budovy s nulovými emisemi; později by požadavek budovy s nulovými emisemi platil pro všechny nové budovy (nové znění § 7 odst. 1). Budova s nulovými emisemi = nulové emise uhlíku z fosilních paliv na místě a spotřeba primární energie pokrytá bezemisním zdrojem (nové § 2 písm. t), u)). Účinnost podle čl. IV návrhu: první den měsíce po vyhlášení, čl. I bod 22 od 1. 1. 2028 a body 23 a 24 od 1. 1. 2030; že jde o oba kroky změny § 7 odst. 1, odvozujeme z pořadí novelizačních bodů (číslování v DOCX nevidíme). Text se může po vypořádání připomínek a ve vládě změnit.
-  Datum schválení vládou, číslo sněmovního tisku a skutečná účinnost tedy známé nejsou. Nejisté je také, od kdy a v jaké podobě se požadavek ZEB promítne do
-  vyhlášky č. 264/2020 Sb. Pro stavebníka rozhoduje právní stav ke dni právní moci povolení záměru (§ 7 odst. 1).
-- Vyhláška č. 264/2020 Sb. byla novelizována vyhl. č. 222/2024 Sb. (účinnost 1. 9. 2024; přechodná ustanovení nemá).
-  Ke 2. 1. 2027 je její text v e-Sbírce shodný s dnešním a metadata e-Sbírky neuvádějí zrušení; novela č. 215/2026 Sb.
-  ji neruší. Hodnoty referenční budovy (příloha č. 1) zde neuvádíme – řeší energetický specialista.
-- Stav transpozice EPBD k 19. 12. 2026 20:05 UTC: Sbírka zákonů končí č. 283/2026 Sb. (č. 284–286/2026 v e-Sbírce nenalezena).
-  Poslanecká sněmovna má k zákonu č. 406/2000 Sb. jen tisky 64 (účetnictví, 2. čtení od 12. 1. 2027) a 113 (ekodesign,
-  vyhlášen jako 220/2026 Sb.), vládní návrh k EPBD ne (psp.cz, přehled navržených změn). Plán legislativních prací vlády
-  na rok 2027 (usnesení č. 813 ze 14. 12. 2026) novelu zákona č. 406/2000 Sb. neobsahuje: v resortu ministra hospodářství
-  uvádí jen 5 úkolů (ochrana spotřebitele, prověřování investic, pyrotechnika, palné zbraně, Akademie věd) a mezi úkoly
-  znovu uloženými kvůli nedodržené implementační lhůtě EPBD není. Úkol tak formálně zůstává z plánu na zbývající část
-  roku 2026 (MPO, položka 5) bez nového termínu. Otevřená otázka: zda a kdy vláda návrh schválí a jaké datum účinnosti
-  v něm bude; z dostupných dokumentů vlády nelze odhadnout ani rok.
-- **Stav k 23. 12. 2026: beze změny, EPBD do českého práva převedena není.** Vláda novelu neprojednala ani 21. 12. 2026,
-  Sněmovna má k zákonu č. 406/2000 Sb. stále jen tisky 64 a 113 a návrh v eKLEP zůstává ve stavu „připomínkové řízení ukončeno“.
-  Evropská komise 16. 12. 2026 poslala odůvodněná stanoviska (druhý stupeň řízení) deseti státům; Česko mezi nimi není.
-  Neznamená to, že je řízení s Českem ukončené, jeho stav jsme nezjistili.
-- Kontrola 20. 12. 2026 2:05 UTC: Sbírka stále končí č. 283/2026 Sb. (č. 284–286 a 290 nenalezena), psp.cz beze změny
-  (jen tisky 64 a 113). Vláda novelu zákona č. 406/2000 Sb. neprojednala na jednáních 19. 11., 23. 11., 30. 11. ani
-  14. 12. 2026 (výsledky jednání na vlada.gov.cz; výsledky z jednání 7. 12. 2026 se dohledat nepodařilo). Návrh není ani
-  na programu Legislativní rady vlády 10. 12. 2026 a 7. 1. 2027. Protože LRV projednává vládní návrhy zákonů před vládou,
-  vládní schválení před polovinou ledna 2027 je nepravděpodobné (odvozeno z programů, ne z úředního sdělení).
+- **Od kdy budou platit přísnější požadavky podle EPBD IV.** Lhůta pro převedení směrnice uplynula 29. 5. 2026, český zákon
+  ale k 30. 12. 2026 nevyšel a datum jeho účinnosti není známé.
+  - *Kde návrh je:* návrh MPO má za sebou připomínkové řízení
+    ([eKLEP](https://odok.gov.cz/portal/veklep/material/ALBSDXYE4JRJ/)), vláda ho k 23. 12. 2026 neprojednala a Sněmovna
+    ho nemá ([přehled tisků](https://www.psp.cz/sqw/tisky.sqw?idsb=657)). Není ani na programu Legislativní rady vlády
+    7. 1. 2027. Původní plán počítal s předložením vládě v březnu a účinností v srpnu 2026 (usnesení č. 175/2026);
+    plán na rok 2027 (usnesení č. 813/2026) úkol neuvádí, nový termín tedy vláda nestanovila.
+  - *Tlak Evropské komise:* 15. 7. 2026 poslala výzvy všem 27 státům a 16. 12. 2026 odůvodněná stanoviska (druhý stupeň
+    řízení) deseti z nich. Česko mezi těmi deseti není; v jakém stavu je řízení s ním, jsme nezjistili.
+  - *Co není jasné:* kdy zákon začne platit a jak se požadavek budovy s nulovými emisemi promítne do vyhl. č. 264/2020 Sb.
+    Obsah návrhu je v plánovaných změnách.
+  - *Co s tím:* dnes rozhoduje právní stav ke dni právní moci povolení (§ 7 odst. 1 zák. 406/2000 Sb.). Před podáním žádosti
+    si nechte od energetického specialisty potvrdit, zda se pravidla nezměnila. Kdo chce mít rezervu, volí vyšší standard
+    (viz Varianty).
 - Zda konkrétní stavební úřad bude projektový PENB k žádosti požadovat (zákonem výslovně nepožadován) – praktická otázka, ověřit u úřadu.

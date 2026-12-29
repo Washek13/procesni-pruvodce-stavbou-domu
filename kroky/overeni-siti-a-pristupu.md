@@ -104,7 +104,7 @@ stav: overeno
 
 ## Otevřená otázka
 - Nařízení vlády podle § 333 odst. 1 SZ, které má nahradit vyhlášku 146/2024 Sb.,
-  k 22. 12. 2026 nevyšlo (Sbírka končí č. 294/2026) a jeho návrh není zveřejněn. Plán
+  k 30. 12. 2026 nevyšlo a jeho návrh není zveřejněn. Plán
   legislativních prací vlády počítá s účinností od ledna 2028. Šířky podle § 9 odst. 1 vyhlášky
   se proto použijí i v roce 2027, nejdéle do 31. 12. 2027 (čl. II bod 53; MMR k tomu dodává, že se
   nepoužijí jen části vyhlášek, které by byly v rozporu s novelou). Jaké parametry převezme

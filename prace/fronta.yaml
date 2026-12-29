@@ -862,10 +862,13 @@ ukoly:
   - energeticke-hodnoceni-v-projektu
   - hydrogeologicky-pruzkum
   priorita: 55
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-27T19:49Z
   beh: vcelka-20261229T2305
   prevzato: 2026-12-29T23:06Z
+  hotovo: 2026-12-29T23:11Z
+  vysledek: 'Tři kroky: Nejistoty zhuštěny na jednu položku s datem a radou pro stavebníka; Sbírka ověřena k 30.
+    12. 2026 (č. 320).'
 - id: u20261227-06
   typ: sprava
   nazev: 'Zhustit Nejistoty: deníky kontrol Sbírky nahradit jedním stavem (2/2)'
@@ -880,10 +883,13 @@ ukoly:
   - pripojka-plynu
   - overeni-siti-a-pristupu
   priorita: 55
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-27T19:49Z
   beh: vcelka-20261229T2305
   prevzato: 2026-12-29T23:06Z
+  hotovo: 2026-12-29T23:11Z
+  vysledek: 'Čtyři kroky: deníky a položky Vyřešeno odstraněny, závěry přesunuty do hlavního textu. Všechny čtyři
+    zůstávají ve stavu, v jakém byly.'
 - id: u20261227-07
   typ: oprava
   nazev: Doplnit povolování přípojek a staveništní odběr u PRE
@@ -898,10 +904,13 @@ ukoly:
   - smlouvy-o-pripojeni
   - zarizeni-staveniste
   priorita: 50
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-27T19:49Z
   beh: vcelka-20261229T2305
   prevzato: 2026-12-29T23:06Z
+  hotovo: 2026-12-29T23:11Z
+  vysledek: 'Povolování přípojek převzato; část sedmá z. 223/2025 mění jen zákon o JES, RD se netýká; doplněn nejzazší
+    termín připojení 3 roky (§ 50/4 EZ) a krátkodobé připojení PRE. Zbývá: cena krátkodobého připojení PRE.'
 - id: u20261227-08
   typ: doplneni
   nazev: Aktuální ceny stavby RD a honorář projektanta

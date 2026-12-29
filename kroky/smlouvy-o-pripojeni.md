@@ -27,6 +27,12 @@ zdroje:
   - nazev: Zákon č. 458/2000 Sb., energetický zákon – právo zákazníka na připojení a podíl na nákladech (plyn)
     url: https://e-sbirka.gov.cz/sb/2000/458
     paragraf: "§ 62 odst. 1 písm. a), § 62 odst. 2 písm. a)"
+  - nazev: Zákon č. 458/2000 Sb. – smlouva o připojení, nejzazší termín připojení (znění od 1. 8. 2025)
+    url: https://e-sbirka.gov.cz/sb/2000/458
+    paragraf: "§ 50 odst. 4"
+  - nazev: Zákon č. 223/2025 Sb. – přechodné ustanovení ke smlouvám o připojení uzavřeným před 1. 8. 2025
+    url: https://e-sbirka.gov.cz/sb/2025/223
+    paragraf: "čl. I bod 46, čl. II bod 2, čl. XIII"
   - nazev: Vyhláška č. 16/2016 Sb., o podmínkách připojení k elektrizační soustavě
     url: https://e-sbirka.gov.cz/sb/2016/16
     paragraf: "§ 3, § 4, § 8 odst. 4, § 9 odst. 2–3, § 12, příloha č. 2"
@@ -90,6 +96,11 @@ stav: overeno
    dnů, podpis do 30 dnů, první část poplatku do 15 dnů; smlouva o připojení je zároveň daňovým dokladem. Celková doba
    u zcela nového připojení 5–19 měsíců, u znovupřipojení 1,5–3 měsíce. Praxe ČEZ a PRE viz krok pripojka-elektro.
 
+7. **Nejzazší termín připojení** na hladině NN je 3 roky od podání úplné žádosti, pokud se s distributorem nedohodnete jinak
+   (§ 50 odst. 4 EZ). Pozor na starší smlouvy, například převzaté s pozemkem: smlouvu uzavřenou před 1. 8. 2025, podle které
+   se ještě nepřipojovalo, měly strany do 15 měsíců (tedy zhruba do 1. 11. 2026) uvést do souladu s novým zněním, jinak
+   v nepřipojené části zanikla (čl. II bod 2 zák. 223/2025 Sb.). U takové smlouvy si nechte od distributora potvrdit, že platí.
+
 ### Plyn (volitelné)
 Žádost o připojení odběrného plynového zařízení u provozovatele distribuční soustavy (od 1. 1. 2027 GasNet v celé ČR
 kromě Prahy, kde je PPD; plynová Gas Distribution, dříve EG.D, se k 31. 12. 2026 sloučila s GasNet) s náležitostmi podle
@@ -119,6 +130,13 @@ Není-li plynofikace, řeší se jiný zdroj tepla.
   hydrogeologicky-pruzkum, dokončení v kroku voda-a-odpadni-vody.
 - Stavební úřad může rozhodnutím uložit připojení na kanalizaci tam, kde je to technicky možné (§ 3 odst. 8 zákona 274/2001 Sb.).
 
+## Potřebují samotné přípojky povolení?
+Přípojky elektřiny, plynu, vody a kanalizace do 100 m jsou při splnění zákonných podmínek drobnou stavbou bez povolení
+záměru, ale výkop pro ně v silnici, místní komunikaci nebo chodníku potřebuje povolení zvláštního užívání (§ 25 odst. 6
+písm. c) bod 3 zák. 13/1997 Sb.); podmínky a delší přípojky popisují kroky
+[pripojky-vody-a-kanalizace](pripojky-vody-a-kanalizace.md), [pripojka-elektro](pripojka-elektro.md)
+a [pripojka-plynu](pripojka-plynu.md).
+
 ## Jsou smlouvy o připojení přílohou žádosti o povolení stavby?
 Ne. Ve znění stavebního zákona od 1. 1. 2027 je součástí žádosti **vyjádření vlastníků veřejné dopravní nebo technické
 infrastruktury uvedených v DTM, týká-li se záměr této infrastruktury** (§ 184 odst. 2 písm. f)), nikoli smlouva o připojení.
@@ -130,6 +148,3 @@ nejpozději do 31. 12. 2027, se postupuje podle nich (čl. II bod 53); dokumenta
 ## Nejistoty
 - Postupy EG.D, GasNet a PPD ověřeny 19. 12. 2026 v prohlížeči. Konkrétní ceny plynové a vodovodní přípojky a poplatky
   provozovatelů vodovodů se liší; ověřit přímo u distributora a provozovatele vodovodu.
-- Novela energetického zákona (223/2025 Sb., část sedmá, zrušená čl. LXXXIV bodem 3 novely 215/2026 Sb. až k 1. 1. 2028) –
-  dopad na podmínky připojení běžného RD nezkoumán; vyhl. 16/2016 má stejné znění ke dni 18. 12. 2026 i 1. 1. 2027.
-- Stavební povolování samotných přípojek (zda jde o stavbu bez povolení/oznámení) nebylo v tomto kroku ověřeno.
