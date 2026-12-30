@@ -924,8 +924,10 @@ ukoly:
   - rozpocet-stavby
   - vyber-projektanta
   priorita: 45
-  stav: ceka
+  stav: probiha
   zalozeno: 2026-12-27T19:49Z
+  beh: vcelka-20261230T2306
+  prevzato: 2026-12-30T23:06Z
 - id: u20261227-09
   typ: overeni
   nazev: Smí autorizovaný technik zpracovat celou dokumentaci RD?
@@ -936,8 +938,10 @@ ukoly:
   kroky:
   - vyber-projektanta
   priorita: 40
-  stav: ceka
+  stav: probiha
   zalozeno: 2026-12-27T19:49Z
+  beh: vcelka-20261230T2306
+  prevzato: 2026-12-30T23:06Z
 - id: u20261227-10
   typ: overeni
   nazev: 'Odvod za zábor zemědělské půdy: ceny pro rok 2027'
@@ -961,8 +965,10 @@ ukoly:
     offline testy do tests/ (423, opakovaný 404, 404 napoprvé a potom 200). Hotovo: testy i kontrola.sh projdou.'
   kroky: []
   priorita: 45
-  stav: ceka
+  stav: probiha
   zalozeno: 2026-12-27T19:49Z
+  beh: vcelka-20261230T2306
+  prevzato: 2026-12-30T23:06Z
 - id: u20261227-12
   typ: sprava
   nazev: 'README: web už běží na GitHub Pages'
