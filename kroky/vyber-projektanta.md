@@ -37,7 +37,7 @@ zdroje:
     paragraf: "§ 193 odst. 1 písm. c)"
   - nazev: Zákon č. 360/1992 Sb., autorizační zákon – působnost autorizovaného architekta, inženýra a technika
     url: https://e-sbirka.gov.cz/sb/1992/360
-    paragraf: "§ 17 písm. c), f), m); § 18 odst. 1 písm. a), c), l), odst. 2; § 19 písm. a), h)"
+    paragraf: "§ 5 odst. 4; § 17 písm. c), f), m); § 18 odst. 1 písm. a), c), l), odst. 2; § 19 písm. a), c), h)"
   - nazev: Zákon č. 360/1992 Sb. – povinné pojištění odpovědnosti, doklad objednateli
     url: https://e-sbirka.gov.cz/sb/1992/360
     paragraf: "§ 16"
@@ -55,6 +55,21 @@ zdroje:
     paragraf: ""
   - nazev: ČKAIT – seznam autorizovaných osob
     url: https://www.ckait.cz
+    paragraf: ""
+  - nazev: ČKAIT – rozsah oborů a specializací (pozemní stavby zahrnují budovy pro bydlení)
+    url: https://www.ckait.cz/rozsah-oboru-a-specializaci
+    paragraf: ""
+  - nazev: MMR a ČKAIT – společné stanovisko k oprávnění autorizovaného technika (9. 7. 2008, ke starému stavebnímu zákonu)
+    url: https://www.ckait.cz/content/stanovisko-k-opravneni-autorizovaneho-technika
+    paragraf: ""
+  - nazev: ČKAIT, PROFESIS A 2.1 – působnost autorizovaného technika (k dřívějšímu znění § 19 autorizačního zákona)
+    url: https://profesis.ckait.cz/dokumenty-ckait/a-2/a-2-1/
+    paragraf: "kap. 2.3.2"
+  - nazev: Projekty Šoltys – kolik stojí projekt rodinného domu v roce 2026 (ceny jedné projekční kanceláře)
+    url: https://www.projektysoltys.cz/l/new/
+    paragraf: ""
+  - nazev: eStav.cz – fáze a celková cena projektové dokumentace RD (cca 10 % stavebních nákladů)
+    url: https://www.estav.cz/cz/6392.projektova-dokumentace-na-rodinny-dum-jak-dlouho-trva-jake-jsou-faze-a-celkova-cena
     paragraf: ""
   - nazev: Zákon č. 215/2026 Sb., novela stavebního zákona
     url: https://e-sbirka.gov.cz/sb/2026/215
@@ -74,7 +89,7 @@ doba:
   obvykle: 30
   max: 60
   poznamka: Oslovení a srovnání více projektantů, schůzky, podpis smlouvy o dílo. Záleží na vytížení projektantů.
-naklady: []
+naklady: []  # honorář je v krocích architektonicka-studie, dokumentace-pro-povoleni-stavby a provadeci-dokumentace
 stav: overeno
 ---
 
@@ -90,8 +105,13 @@ stav: overeno
      předpis, ÚP nebo RP označí za architektonicky či urbanisticky významnou; tam zpracuje DPP
      architekt a inženýr se podílí (§ 18 odst. 1 písm. a), b)). Inženýr pro pozemní stavby smí
      zpracovat i části statika, TZB, geotechnika a požární bezpečnost (§ 18 odst. 2),
-   - **autorizovaný technik:** projektovou dokumentaci, „jestliže celá přísluší jeho oboru“, jinak jen
-     její části (§ 19 písm. a)).
+   - **autorizovaný technik** (pozemní stavby): celou DPP rodinného domu sám nezpracuje, jen části,
+     které patří do jeho oboru (§ 19 písm. a)). Obor sice zahrnuje
+     [budovy pro bydlení](https://www.ckait.cz/rozsah-oboru-a-specializaci), podle
+     [společného stanoviska MMR a ČKAIT](https://www.ckait.cz/content/stanovisko-k-opravneni-autorizovaneho-technika)
+     ale technik nesmí zpracovat statické posouzení, požárně bezpečnostní řešení, techniku prostředí
+     staveb ani úsporu energie. Ty musí dodat další autorizované osoby (§ 162 odst. 3 stavebního
+     zákona). Zpracování dokumentace smí technik koordinovat (§ 19 písm. c)).
 
    Číslo autorizace a obor ověřte v seznamech ČKA a ČKAIT. Uvádějí se i v průvodním listu
    dokumentace (příloha č. 1 vyhl. 131/2024 Sb., bod A.1.2).
@@ -111,7 +131,19 @@ stav: overeno
    7. autorský dozor / dozor projektanta.
 
    Honorář je věcí dohody. Žádný právní předpis ho nestanoví a honorářové kalkulačky komor jsou jen
-   orientační. Konkrétní částky neuvádíme, závisí na rozsahu a ceně stavby.
+   orientační. Pro běžný rodinný dům uvádí [jedna projekční kancelář](https://www.projektysoltys.cz/l/new/) v březnu 2026:
+
+   | Fáze | Cena |
+   |---|---|
+   | Architektonická studie | 50 000 až 80 000 Kč |
+   | Dokumentace pro povolení stavby | 120 000 až 180 000 Kč |
+   | Dokumentace pro provádění stavby | 80 000 až 150 000 Kč |
+   | Celý projekt | 180 000 až 400 000 Kč, tedy 3 až 7 % ceny stavby |
+
+   Zda jsou ceny s DPH, zdroj neuvádí. [eStav.cz](https://www.estav.cz/cz/6392.projektova-dokumentace-na-rodinny-dum-jak-dlouho-trva-jake-jsou-faze-a-celkova-cena)
+   počítá podle honorářového řádu asi 10 % stavebních nákladů, ale včetně koordinace a autorského
+   dozoru. Do nákladů průvodce se honorář započítává až v krocích jednotlivých fází
+   (architektonicka-studie, dokumentace-pro-povoleni-stavby, provadeci-dokumentace), tady ne.
 4. **Smlouva** je smlouvou o dílo (§ 2586 OZ). Projekt je dílo s nehmotným výsledkem: zhotovitel
    postupuje s odbornou péčí a dílo je předané, když je dokončeno a objednatel ho může užít
    (§ 2631, § 2632 OZ). Do smlouvy patří:
@@ -141,9 +173,11 @@ stav: overeno
   projektantem a že licenci k dokumentaci získá i pro případ změny zhotovitele.
 
 ## Nejistoty
-- **Autorizovaný technik:** zda smí autorizovaný technik pro pozemní stavby zpracovat celou DPP
-  rodinného domu („celá přísluší jeho oboru“, § 19 písm. a)), zákon výslovně neřeší. Záleží na
-  vymezení oboru v autorizačním řádu ČKAIT, což jsme neověřili. Bezpečná volba je autorizovaný
-  architekt nebo autorizovaný inženýr.
-- **Honoráře:** výši honorářů za rok 2026 jsme nezjistili. Kalkulačka ČKA je dostupná jen členům
-  (401). Nejde o právní otázku.
+- **Autorizovaný technik:** výklad, že technik nezpracuje celou DPP rodinného domu, pochází z doby
+  starého stavebního zákona ([stanovisko z roku 2008](https://www.ckait.cz/content/stanovisko-k-opravneni-autorizovaneho-technika),
+  [PROFESIS](https://profesis.ckait.cz/dokumenty-ckait/a-2/a-2-1/)). Dnešní § 19 písm. a)
+  autorizačního zákona rodinné domy výslovně nezmiňuje a novela 215/2026 Sb. ho nemění. Novější výklad
+  jsme k 31. 12. 2026 nenašli. Co s tím: vyberte autorizovaného architekta nebo inženýra. Nabízí-li
+  projekt technik, chtějte ve smlouvě jména a autorizace osob, které zpracují zbylé části.
+- **Honoráře:** částky pocházejí od jedné kanceláře a z odborného webu, ne ze statistiky. Kalkulačka
+  ČKA je dostupná jen členům. Co s tím: vyžádejte si aspoň tři nabídky se stejným rozsahem.

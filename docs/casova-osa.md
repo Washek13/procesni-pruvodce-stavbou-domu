@@ -24,10 +24,10 @@ Scénáře počítají s tím, že kroky bez vzájemné závislosti běží soub
 |---|---:|---:|---:|---:|
 | Cena pozemku | 700 000 Kč | 10 000 000 Kč | 0 Kč | 0 Kč |
 | Stavba (zhotovitel) | 4 575 000 Kč | 7 110 000 Kč | 1 287 000 Kč | 3 225 000 Kč |
-| Služby (projekce, geodet, právník, revize…) | 199 500 Kč | 803 500 Kč | 530 750 Kč | 1 624 900 Kč |
+| Služby (projekce, geodet, právník, revize…) | 199 500 Kč | 803 500 Kč | 530 750 Kč | 1 611 200 Kč |
 | Správní a jiné poplatky | 23 850 Kč | 46 940 Kč | 12 600 Kč | 347 000 Kč |
 | Ostatní | 0 Kč | 194 500 Kč | 39 000 Kč | 168 000 Kč |
-| **Celkem** | **5 498 350 Kč** | **18 154 940 Kč** | **1 869 350 Kč** | **5 364 900 Kč** |
+| **Celkem** | **5 498 350 Kč** | **18 154 940 Kč** | **1 869 350 Kč** | **5 351 200 Kč** |
 
 Vedlejší náklady bez ceny pozemku a stavby (základ): **223 350 Kč až 1 044 940 Kč**.
 
@@ -157,7 +157,7 @@ gantt
 | [Dokumentace pro povolení stavby (DPP)](../kroky/dokumentace-pro-povoleni-stavby.md) | 2. Příprava a projekt | 30–75–150 |  | 100 000 Kč – 350 000 Kč | kritická cesta |
 | [Žádosti a smlouvy o připojení k sítím (elektřina, voda, kanalizace, plyn)](../kroky/smlouvy-o-pripojeni.md) | 2. Příprava a projekt | 14–45–120 |  | 0 Kč – 100 000 Kč |  |
 | [Dokumentace pro provádění stavby (DPS)](../kroky/provadeci-dokumentace.md) | 2. Příprava a projekt | 30–60–120 |  | 100 000 Kč – 300 000 Kč | volitelný |
-| [Rozpočet stavby](../kroky/rozpocet-stavby.md) | 2. Příprava a projekt | 7–21–45 |  | 0 Kč – 50 000 Kč | kritická cesta |
+| [Rozpočet stavby](../kroky/rozpocet-stavby.md) | 2. Příprava a projekt | 7–21–45 |  | 0 Kč – 36 300 Kč | kritická cesta |
 | [Výběr zhotovitele a způsobu realizace stavby](../kroky/vyber-zhotovitele.md) | 2. Příprava a projekt | 30–60–120 |  | – | kritická cesta |
 | [Financování stavby (hypotéka, stavební spoření, vlastní zdroje)](../kroky/financovani-stavby.md) | 2. Příprava a projekt | 21–45–90 |  | 0 Kč – 30 000 Kč | kritická cesta |
 | [Smlouva o dílo se zhotovitelem stavby](../kroky/smlouva-o-dilo.md) | 2. Příprava a projekt | 7–21–45 |  | 3 000 Kč – 20 000 Kč | kritická cesta |

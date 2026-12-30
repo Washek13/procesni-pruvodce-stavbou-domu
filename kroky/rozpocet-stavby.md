@@ -32,8 +32,14 @@ zdroje:
   - nazev: "KB – Hypotéka na stavbu domu (banka vyžaduje podrobný rozpočet s rezervou)"
     url: https://www.kb.cz/cs/clanky/hypoteky/hypoteka-na-stavbu-domu
     paragraf: ""
-  - nazev: "eStav.cz – Kolik peněz stojí postavit rodinný dům (cenový ukazatel na m3 obestavěného prostoru, údaj z roku 2019; sekundární zdroj)"
-    url: https://www.estav.cz/cz/1731.kolik-penez-stoji-postavit-rodinny-dum
+  - nazev: "ČKAIT, Zprávy a informace 2026/01 – cenové ukazatele RTS pro rok 2026 (JKSO 803.6 Domky rodinné jednobytové: 10 475 Kč/m3 obestavěného prostoru bez DPH)"
+    url: https://zpravy.ckait.cz/vydani/2026-01/jake-ceny-budou-ve-stavebnictvi-v-roce-2026/
+    paragraf: ""
+  - nazev: "ČKAIT, Zprávy a informace 2025/01 – jak pracovat s cenovými ukazateli (co ukazatel obsahuje, odchylka i přes 25 %)"
+    url: https://zpravy.ckait.cz/vydani/2025-01/jak-pracovat-s-cenovymi-ukazateli/
+    paragraf: ""
+  - nazev: "ČSÚ – Stavebnictví, březen 2026 (orientační hodnota povolovaných staveb se už nezveřejňuje)"
+    url: https://csu.gov.cz/rychle-informace/stavebnictvi-brezen-2026
     paragraf: ""
 planovane_zmeny:
   - popis: "Novela č. 215/2026 Sb.: od 1. 1. 2027 stavebník nemusí u rodinného domu zajistit dokumentaci pro provádění stavby (§ 160 odst. 2 písm. a) – RD se z výčtu vypouští); vyhláška 131/2024 Sb. je zrušena, do vydání nařízení vlády (nejdéle do 31. 12. 2027) se podle ní postupuje (čl. II bod 53). Položkový výkaz výměr tak přestává být zákonnou součástí dokumentace RD, pro soutěž nabídek a banku je ale nadále potřebný."
@@ -48,19 +54,25 @@ naklady:
   - polozka: Položkový rozpočet / rozpočtář
     typ: sluzba
     min: 0
-    max: 50000
+    max: 36300
     volitelne: true
-    poznamka: Odhad bez zdroje ceníku; často je součástí projektu nebo nabídky zhotovitele.
-    zdroj: https://www.estav.cz/cz/1731.kolik-penez-stoji-postavit-rodinny-dum
+    poznamka: Ceník rozpočtáře – novostavba RD, jen stavební část 8 000 až 18 000 Kč, včetně profesí 18 000 až 30 000 Kč
+      bez DPH (s DPH 21 % nejvýše 36 300 Kč). 0 Kč, když je rozpočet součástí projektu nebo nabídky zhotovitele.
+    zdroj: https://www.kalkulio.cz/sluzby/polozkovy-rozpocet-stavby
 stav: overeno
 ---
 
 ## Postup
 1. **Orientační odhad (už ve fázi studie).** Obestavěný prostor (m³) nebo podlahová plocha (m²) × jednotková cena.
    Hodí se pro první rozhodnutí o velikosti domu a výši hypotéky, ne pro smlouvu.
-   - Ceník podle eStav.cz: cca 6 155 Kč/m³ bez DPH za dům na klíč a cca 25 000 Kč/m² podlahové plochy pro základní standard, **ale údaje jsou
-     z roku 2019** a od té doby stavební ceny výrazně vzrostly. Oficiální aktuální ukazatel (ÚRS, ČSÚ) jsem neověřil; komerční weby k lednu 2026
-     uvádějí řádově desítky tisíc Kč/m² (cca 38–47 tis. Kč/m² na klíč, neoficiální odhad). Použijte aktuální nabídky firem nebo cenové ukazatele ÚRS/ČSÚ.
+   - **Cenový ukazatel pro rok 2026:** rodinný dům s jedním bytem (JKSO 803.6) stojí průměrně **10 475 Kč za m³ obestavěného
+     prostoru bez DPH**, o 6,5 % víc než v roce 2025 (9 840 Kč). Ukazatel vydává RTS a zveřejnila ho
+     [ČKAIT](https://zpravy.ckait.cz/vydani/2026-01/jake-ceny-budou-ve-stavebnictvi-v-roce-2026/). S DPH 12 % je to asi 11 730 Kč/m³.
+   - **Příklad:** dům s obestavěným prostorem 600 m³ vyjde na 600 × 10 475 = 6,3 mil. Kč bez DPH, s DPH 12 % asi 7,0 mil. Kč.
+   - **Co v ukazateli není:** DPH, vedlejší rozpočtové náklady a cokoli mimo samotný dům, tedy například přípojky nebo oplocení.
+     Skutečná cena se od prvního odhadu může lišit [o víc než 25 %](https://zpravy.ckait.cz/vydani/2025-01/jak-pracovat-s-cenovymi-ukazateli/).
+   - Obestavěný prostor si nechte spočítat od projektanta ze studie (norma ČSN 73 4055). Ceny za m² podlahové plochy, které
+     uvádějí firmy, se liší tím, co do plochy a ceny počítají. Porovnávejte je jen se stejným rozsahem.
    - Náklady nerostou lineárně s velikostí: technologie (kotel/tepelné čerpadlo, rozvody, koupelny, kuchyň) jsou ve velkém i malém domě podobné,
      malý dům je proto na m² dražší.
 2. **Položkový rozpočet.** Podle vyhlášky 131/2024 Sb. je **položkový výkaz výměr** součástí dokumentace pro provádění stavby RD (příloha č. 9,
@@ -88,7 +100,9 @@ stav: overeno
   (přípojky, základová deska, terén, vnitřní vybavení).
 
 ## Nejistoty
-- Aktuální (2026) cena za m³/m² není z oficiálního zdroje; uvedený ukazatel je z roku 2019, ostatní jen z komerčních webů.
+- **Cena za m³ je průměr, ne nabídka.** Ukazatel nerozlišuje standard, technologii ani kraj. Statistický údaj, se kterým by se dal
+  porovnat, chybí: ČSÚ v roce 2026 přestal zveřejňovat orientační hodnotu povolovaných staveb. Co s tím: odhad co nejdřív
+  nahraďte položkovým rozpočtem nebo nabídkami firem.
 - Procento rezervy (10–15 %) je odhad autora, nikoli předpis.
 - Zda a jak po zrušení vyhlášky 131/2024 Sb. (novela 215/2026 Sb.) bude nové nařízení vlády upravovat výkaz výměr, není známo: v dostupných zdrojích
   jsem návrh nového nařízení nenašel; do jeho vydání (nejdéle do 31. 12. 2027) se podle vyhlášky postupuje (čl. II bod 53 novely 215/2026 Sb.).
