@@ -12,8 +12,10 @@ odhalí i překlep v čísle předpisu.
 
 Výsledek každého odkazu:
   OK          – odpověď 2xx/3xx (u e-Sbírky předpis existuje),
-  CHYBA       – 404/410, neexistující doména, neplatná URL, neexistující předpis,
-  NEOVERENO   – server automatické klienty blokuje (401/403/405/429/5xx, timeout);
+  CHYBA       – 404/410 (i po opakovaném pokusu), neexistující doména, neplatná URL,
+                neexistující předpis,
+  NEOVERENO   – server automatické klienty blokuje nebo má dočasnou potíž
+                (401/403/405/408/423/425/429/5xx, timeout);
                 odkaz může fungovat v prohlížeči, chyba to není.
 
 Použití:
@@ -48,7 +50,8 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) kontrola-odkazu-pruvodce/1.0"
 RE_URL = re.compile(r"https?://(?:[^\s<>\"'`\(\)\[\]\{\}]|\([^\s<>\"'`\(\)]*\))+")
 RE_ESBIRKA = re.compile(r"^https?://(?:www\.)?e-sbirka\.gov\.cz/(?:eli/cz/)?sb/(\d{4})/(\d+)")
 ESBIRKA_API = "https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/{kod}"
-BLOKOVANE_KODY = {401, 403, 405, 406, 429, 451}
+BLOKOVANE_KODY = {401, 403, 405, 406, 408, 423, 425, 429, 451}
+PAUZA_PRED_OPAKOVANIM = 5  # sekund, než se 404/410 zkusí znovu
 
 
 # Odkazy, které zatím záměrně nefungují (např. web, který teprve bude zapnut).
@@ -126,7 +129,8 @@ def over_url(url: str) -> tuple[str, str]:
         return over_esbirku(m.group(1), m.group(2))
     kontext = ssl.create_default_context()
     posledni = ""
-    for metoda in ("HEAD", "GET"):
+    metody = ["HEAD", "GET"]
+    for metoda in metody:
         req = urllib.request.Request(zakoduj(url), method=metoda, headers={"User-Agent": UA, "Accept": "*/*"})
         try:
             with urllib.request.urlopen(req, timeout=25, context=kontext) as r:
@@ -136,6 +140,10 @@ def over_url(url: str) -> tuple[str, str]:
             if e.code in (404, 410):
                 if metoda == "HEAD":
                     continue  # některé servery HEAD neumí; zkusit GET
+                if len(metody) == 2:
+                    metody.append("GET")  # 404 může být přechodná; po pauze ještě jednou
+                    time.sleep(PAUZA_PRED_OPAKOVANIM)
+                    continue
                 return "CHYBA", posledni
             if metoda == "HEAD":
                 continue
