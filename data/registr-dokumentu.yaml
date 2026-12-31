@@ -25,7 +25,7 @@ dokumenty:
     poznamka: "U nepřesné mapy může být třeba vytyčení hranic pozemků geodetem"
     zdroj: "krok overeni-katastru"
   vysledek-overeni-up:
-    vydava: "Stavebník sám z územního plánu (geoportál, web obce, pořizovatel); nejjistější je písemná předběžná informace stavebního úřadu nebo od 1. 1. 2027 pořizovatele ÚP (§ 174)"
+    vydava: "Stavebník sám z územního plánu (geoportál, web obce, pořizovatel); nejjistější je písemná předběžná informace stavebního úřadu nebo pořizovatele ÚP (§ 174)"
     platnost: "Odvozený podklad bez vlastní platnosti; vychází z platného ÚP, jehož změny je nutné sledovat"
     zdroj: "krok overeni-uzemniho-planu"
   vysledek-overeni-siti:
@@ -46,11 +46,6 @@ dokumenty:
     vydava: "Banka a stavebník (smluvní strany); zástavní smlouva k pozemku samostatně"
     platnost: "Podle smlouvy; návrh smluvních podmínek úvěru na bydlení nesmí banka 14 dní změnit ani odvolat (§ 111 zák. 257/2016 Sb.)"
     zdroj: "kroky uverova-a-zastavni-smlouva, financovani-koupe"
-  povoleni-deleni:
-    vydava: "Do 31. 12. 2026 stavební úřad (nestavební záměr, § 216–217 SZ); od 1. 1. 2027 se nevydává"
-    platnost: "Do 31. 12. 2026 platilo na dobu neurčitou (§ 217 odst. 4); od 2027 zrušeno"
-    poznamka: "Od 1. 1. 2027 dělení nepovoluje nikdo; pozemek se dělí geometrickým plánem spolu s převodem nebo jinou změnou zapisovanou do katastru"
-    zdroj: "krok deleni-sceleni-pozemku"
   gp-deleni:
     vydava: "Zeměměřický inženýr (geodet) vyhotoví a ověří, katastrální úřad potvrdí (§ 85 vyhl. 357/2013 Sb.)"
     platnost: "neuvedeno"
@@ -133,18 +128,18 @@ dokumenty:
     zdroj: "kroky energeticke-hodnoceni-v-projektu, penb"
   vyjadreni-spravcu:
     vydava: "Vlastníci a správci technické a dopravní infrastruktury zapsaní v DTM (elektřina, plyn, voda, kanalizace, telekomunikace)"
-    platnost: "Zákon dobu platnosti neuvádí; platnost si správce stanoví ve vyjádření, hlídejte ji vůči podání žádosti. Lhůta pro vydání 30 dnů (do 31. 12. 2026 ve složitých případech 60), od 1. 1. 2027 30 dnů plus 15 u energetiky; nevydá-li se včas, považuje se za souhlasné bez podmínek"
+    platnost: "Zákon dobu platnosti neuvádí; platnost si správce stanoví ve vyjádření, hlídejte ji vůči podání žádosti. Lhůta pro vydání 30 dnů, u energetiky lze prodloužit o 15 dnů; nevydá-li se včas, považuje se za souhlasné bez podmínek"
     poznamka: "Vyjádření je bezplatné (§ 168 písm. b)); bod 3.1 a 3.2 dokladové části DPP"
     zdroj: "krok vyjadreni-spravcu-siti"
   dtm:
     vydava: "Digitální technická mapa kraje (správce DTM kraje); poskytnutí údajů projektantovi"
     platnost: "neuvedeno"
-    poznamka: "Sítě nezapsané v DTM se od 1. 1. 2027 považují za neexistující (§ 193 odst. 4)"
+    poznamka: "Domněnka, že sítě nezapsané v DTM neexistují (§ 193 odst. 4), platí až pro řízení zahájená od 1. 1. 2030 (čl. II bod 47 zákona 215/2026 Sb.)"
     zdroj: "krok vyjadreni-spravcu-siti"
   dpp:
     vydava: "Projektant (autorizovaná osoba) podle § 158 SZ a přílohy č. 1 vyhl. 131/2024 Sb.; vkládá se do EED přes Portál stavebníka"
     platnost: "Dokumentaci zpracovanou podle dosavadních předpisů lze k žádosti přikládat do 3 let od účinnosti novely 215/2026 Sb. (čl. II bod 42)"
-    poznamka: "Vyhláška 131/2024 se k 1. 1. 2027 ruší, přechodně se podle ní dál postupuje (nejdéle do 31. 12. 2027)"
+    poznamka: "Vyhláška 131/2024 je zrušená, do nového nařízení vlády (nejdéle do 31. 12. 2027) se podle ní dál postupuje"
     zdroj: "kroky dokumentace-pro-povoleni-stavby, zadost-o-povoleni-stavby"
   rozpocet-stavby:
     vydava: "Rozpočtář nebo projektant, případně zhotovitel (nabídkový rozpočet); stavebník ho schvaluje"
@@ -154,7 +149,7 @@ dokumenty:
   dps:
     vydava: "Projektant (vodítko příloha č. 9 vyhl. 131/2024 Sb.)"
     platnost: "—"
-    poznamka: "U RD povinná jen při zahájení stavby do 31. 12. 2026; od 1. 1. 2027 nepovinná (novela 215/2026 Sb.), v praxi ale doporučená"
+    poznamka: "U RD, který je jednoduchou stavbou, nepovinná (§ 160 odst. 2 písm. a) SZ), v praxi ale doporučená; povinná byla při zahájení stavby do 31. 12. 2026"
     zdroj: "krok provadeci-dokumentace"
   uverova-smlouva-stavba:
     vydava: "Banka a stavebník (smluvní strany)"
@@ -180,7 +175,7 @@ dokumenty:
     platnost: "Pokyny NZÚ RD platné od 28. 5. 2026; výstavba nových budov se nepodporuje (úzká výjimka jen pro nový dům na místě odstraněné stavby)"
     zdroj: "krok dotace-nzu"
   predbezna-informace:
-    vydava: "Stavební úřad, dotčený orgán, od 1. 1. 2027 i pořizovatel územního plánu (§ 174 SZ)"
+    vydava: "Stavební úřad, dotčený orgán, pořizovatel územního plánu (§ 174 SZ)"
     platnost: "neuvedeno"
     poznamka: "Poskytne se do 30 dnů"
     zdroj: "kroky predbezna-informace, overeni-uzemniho-planu"

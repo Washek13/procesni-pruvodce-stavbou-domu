@@ -27,34 +27,37 @@ zdroje:
   - nazev: Zákon č. 283/2021 Sb. – územní studie (podklad pro rozhodování) a regulační plán (podrobné podmínky, plánovací smlouva, architektonická soutěž)
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 67 odst. 2; § 68 odst. 1, 3; § 85; § 86"
-  - nazev: Zákon č. 283/2021 Sb. – odchylné požadavky na umisťování v ÚP/RP; zveřejňování ÚPD v přechodném období
+  - nazev: Zákon č. 283/2021 Sb. – odchylné požadavky na umisťování v RP/ÚP; zveřejňování ÚPD v přechodném období do 31. 12. 2030
     url: https://e-sbirka.gov.cz/sb/2021/283
-    paragraf: "§ 138 odst. 2; § 334b"
+    paragraf: "§ 138 odst. 2; § 334b odst. 1, 4, 5"
   - nazev: Zákon č. 283/2021 Sb. – umisťování staveb v souladu s ÚPD
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 143 odst. 1"
-  - nazev: Zákon č. 283/2021 Sb. – předběžná informace stavebního úřadu a dotčeného orgánu (od 1. 1. 2027 i konzultace, obec, kraj, pořizovatel)
+  - nazev: Zákon č. 283/2021 Sb. – neformální konzultace a předběžné informace stavebního úřadu, dotčeného orgánu, obce, kraje a pořizovatele
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 174"
   - nazev: Zákon č. 283/2021 Sb. – rodinný dům (definice), jednoduché stavby (příloha č. 2)
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 13 písm. c); příloha č. 2 odst. 1 písm. a)"
-  - nazev: Vyhláška č. 146/2024 Sb., o požadavcích na výstavbu (ve znění vyhl. č. 97/2026 Sb.) – parkování, pozemek RD, odstupy
+  - nazev: Vyhláška č. 146/2024 Sb., o požadavcích na výstavbu (ve znění vyhl. č. 97/2026 Sb.) – parkování, pozemek RD, odstupy, odchylky v RP a ÚP; zrušena, dočasně se podle ní postupuje
     url: https://e-sbirka.gov.cz/sb/2024/146
-    paragraf: "§ 7, § 10, § 11"
+    paragraf: "§ 7, § 10, § 11; § 95 odst. 3"
+  - nazev: Zákon č. 283/2021 Sb. – DPS není u RD povinná; vedení stavby pro bydlení stavbyvedoucím i při svépomoci
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 160 odst. 2 písm. a); § 159 odst. 2"
+  - nazev: Zákon č. 289/1995 Sb., lesní zákon – pozemky do 30 m od okraje lesa
+    url: https://e-sbirka.gov.cz/sb/1995/289
+    paragraf: "§ 14 odst. 2, 3"
+  - nazev: Zákon č. 215/2026 Sb. – pojmy v dosavadních územních plánech; postup podle zrušených vyhlášek
+    url: https://e-sbirka.gov.cz/sb/2026/215
+    paragraf: "čl. II body 24, 53; čl. LXXXIV bod 10"
   - nazev: Informační web územního plánování / Národní geoportál územního plánování (MMR)
     url: https://uzemniplanovani.gov.cz
     paragraf: ""
 planovane_zmeny:
-  - popis: "Novela č. 215/2026 Sb. (čl. I body 386–395): § 174 se mění na „Konzultace a předběžné informace“ – úřady poskytují neformální konzultace; předběžná informace stavebního úřadu bude výslovně i o souladu záměru s ÚPD; předběžnou informaci k požadavkům z nástrojů územního plánování dá i pořizovatel, obec a kraj (do 30 dnů); od předběžné informace se lze odchýlit jen ze zákonem daných důvodů."
-    ucinnost: "2027-01-01"
-    zdroj: https://e-sbirka.gov.cz/sb/2026/215
-  - popis: "Novela č. 215/2026 Sb. (čl. I bod 638): lhůta, do které musí pořizovatelé vložit ÚPD, územní studie a územní opatření do Národního geoportálu územního plánování, se prodlužuje z 31. 12. 2026 na 31. 12. 2030 (§ 334b odst. 5). Do té doby je zveřejňují jinak s dálkovým přístupem (web obce / pořizovatele)."
-    ucinnost: "2027-01-01"
-    zdroj: https://e-sbirka.gov.cz/sb/2026/215
-  - popis: "Novela č. 215/2026 Sb. (čl. II bod 24): pojmy zastavěné / nezastavěné území v dosavadních ÚP se čtou jako zastavitelné / nezastavitelné území a „pozemek rodinného domu“ jako „pozemek zázemí stavby“. Pořizovatelé to v ÚP upraví do 1 roku bez řízení. Vyhláška č. 146/2024 Sb. se ruší a do vydání nařízení vlády (nejdéle do 31. 12. 2027) se podle ní postupuje (čl. II bod 53)."
-    ucinnost: "2027-01-01"
-    zdroj: https://e-sbirka.gov.cz/sb/2026/215
+  - popis: "Nařízení vlády o požadavcích na výstavbu (§ 333 odst. 1 stavebního zákona) nahradí zrušenou vyhlášku č. 146/2024 Sb., podle které se do té doby, nejdéle do 31. 12. 2027, postupuje (čl. II bod 53 zákona č. 215/2026 Sb.). Vláda plánuje jeho účinnost v lednu 2028. Požadavky na parkování a odstupy se mohou změnit."
+    ucinnost: "2028-01-01"
+    zdroj: https://vlada.gov.cz/assets/ppov/lrv/dokumenty/Plan-legislativnich-praci-vlady-na-rok-2027_2.pdf
 doba:
   min: 7
   obvykle: 21
@@ -78,28 +81,38 @@ stav: overeno
    - **Územní studie** je podklad pro rozhodování v části, v níž je v souladu s ÚPD (§ 67 odst. 2).
      Vyžaduje-li ji ÚP pro lokalitu, zjistěte, zda je pořízená. Pořizovatel může uložit, aby ji
      zpracoval na své náklady ten, kdo chce změnu v území realizovat (§ 68 odst. 3).
-   - ÚP nebo RP může stanovit požadavky na umisťování staveb (např. odstupy) odchylně
-     od vyhlášky č. 146/2024 Sb. (§ 138 odst. 2). Čtěte proto textovou část ÚP.
+   - Regulační plán nebo ÚP může stanovit požadavky na umisťování staveb (např. odstupy) odchylně
+     od prováděcího předpisu, pokud to předpis umožňuje (§ 138 odst. 2). Vyhláška č. 146/2024 Sb. to
+     připouští u regulačního plánu a u ÚP s prvky regulačního plánu (§ 95 odst. 3). Čtěte proto
+     textovou část ÚP.
+   - **Pojmy v ÚP:** starší územní plány mluví o zastavěném a nezastavěném území a o pozemku rodinného
+     domu. Čtou se jako zastavitelné a nezastavitelné území a pozemek zázemí stavby. Pořizovatelé to
+     mají v plánech opravit do konce roku 2027 bez řízení (čl. II bod 24 zák. 215/2026 Sb.).
+   - **Kde ÚP najít:** do 31. 12. 2030 se ÚPD, územní studie a územní opatření zveřejňují jiným způsobem
+     s dálkovým přístupem, typicky na webu obce nebo pořizovatele. Do stejného data je pořizovatel vloží
+     do národního geoportálu územního plánování (§ 334b odst. 5).
 2. **Zkontrolovat další limity:** ochranná pásma sítí a komunikací, záplavové území, ochrana přírody,
    les do 30 m od okraje (§ 14 odst. 2 lesního zákona), památková ochrana, územní opatření (stavební uzávěra). Část limitů ukáží územně
    analytické podklady obce s rozšířenou působností.
 3. **Předběžná informace (§ 174, samostatný volitelný krok [predbezna-informace](predbezna-informace.md) ve fázi povolení).** Starý institut „územně plánovací informace“ (zák. 183/2006 Sb.)
-   současný zákon nezná. Nahrazuje ho předběžná informace stavebního úřadu (podmínky využití území,
-   nutnost povolení, hlediska posouzení, dotčené orgány) a dotčeného orgánu. Lhůta 30 dnů. Vyplatí se,
-   když je regulativ nejasný nebo pozemek v okrajové poloze. Od 1. 1. 2027 přibudou:
-   - neformální konzultace (§ 174 odst. 1),
-   - výslovně předběžná informace o souladu s ÚPD a o výkladu požadavků na výstavbu (§ 174 odst. 2),
-   - předběžná informace obce, kraje a pořizovatele (§ 174 odst. 4, 5).
-   Úřad se od předběžné informace smí odchýlit jen ze zákonných důvodů (§ 174 odst. 7).
+   současný zákon nezná. Nahrazují ho:
+   - neformální konzultace u stavebního úřadu, dotčených orgánů, pořizovatele, obce a kraje (§ 174 odst. 1),
+   - předběžná informace stavebního úřadu: podmínky využití území, soulad záměru s ÚPD, nutnost povolení,
+     hlediska posouzení, dotčené orgány, výklad požadavků na výstavbu a možnost výjimek (§ 174 odst. 2),
+   - předběžná informace dotčeného orgánu (§ 174 odst. 3), obce, kraje (odst. 4) a pořizovatele (odst. 5).
+
+   Lhůta je 30 dnů. Vyplatí se, když je regulativ nejasný nebo pozemek v okrajové poloze. Od předběžné
+   informace se lze odchýlit jen ze zákonných důvodů (§ 174 odst. 7).
 4. **Sepsat zadání:** počet osob a místností, užitná plocha, podlažnost (RD má nejvýše 2 nadzemní
-   a 1 podzemní podlaží a podkroví nebo ustoupené podlaží, jinak už nejde o jednoduchou stavbu),
+   a 1 podzemní podlaží a podkroví nebo ustoupené podlaží a nejvýše 3 samostatné byty – § 13 písm. c),
+   příloha č. 2 odst. 1 písm. a)),
    garáž, energetický standard (zákonné minimum je budova s téměř nulovou spotřebou energie, viz krok
    energeticke-hodnoceni-v-projektu), zdroj tepla, zásobování vodou a odkanalizování (varianty viz
    voda-a-odpadni-vody), rozpočtový strop včetně rezervy a termín nastěhování.
 5. **Rozhodnout o způsobu realizace** (viz Varianty). Ovlivní výběr projektanta i zhotovitele.
-   Rozhodněte i o rozsahu projektu. Od 1. 1. 2027 zákon u RD nevyžaduje dokumentaci pro provádění
-   stavby (§ 160 odst. 2 písm. a) ve znění novely 215/2026 Sb., viz provadeci-dokumentace).
-   Pro pevnou cenu a kontrolu kvality ji ale doporučujeme zahrnout do poptávky projektových prací.
+   Rozhodněte i o rozsahu projektu. Dokumentaci pro provádění stavby zákon u RD nevyžaduje
+   (§ 160 odst. 2 písm. a), viz provadeci-dokumentace). Pro pevnou cenu a kontrolu kvality ji ale
+   doporučujeme zahrnout do poptávky projektových prací.
 
 ## Varianty
 - **Individuální projekt** – projektant navrhuje dům přímo pro pozemek a zadání.
@@ -109,8 +122,8 @@ stav: overeno
 - **Svépomoc** – u stavby pro bydlení vždy se stavbyvedoucím (§ 159 odst. 2; viz krok vyber-zhotovitele).
 
 ## Nejistoty
-- Přesná adresa Národního geoportálu územního plánování: uvedena je stránka MMR o územním plánování.
-  Pořizovatelé mají ÚPD vložit do geoportálu do 31. 12. 2026 (§ 334b odst. 8 dosavadního znění).
-  Od 1. 1. 2027 se lhůta prodlužuje do 31. 12. 2030 (§ 334b odst. 5 ve znění novely). Do té doby
-  hledejte ÚP i na webu obce či pořizovatele. Nejde o právní nejistotu.
-- Text novely 215/2026 Sb. i znění zákona k 1. 1. 2027 jsme ověřili v e-Sbírce.
+- Přesná adresa národního geoportálu územního plánování: uvedena je stránka MMR o územním plánování.
+  Nejde o právní nejistotu; územní plán hledejte i na webu obce či pořizovatele.
+- Odchylné požadavky v ÚP: zákon je dovoluje v každém ÚP (§ 138 odst. 2), dočasně používaná vyhláška
+  č. 146/2024 Sb. jen v ÚP s prvky regulačního plánu (§ 95 odst. 3). Jak je upraví nové nařízení vlády,
+  není známo.

@@ -32,28 +32,28 @@ zdroje:
   - nazev: SÚJB - Doporučení Stanovení radonového indexu pozemku (2017)
     url: https://sujb.gov.cz/fileadmin/sujb/docs/radiacni-ochrana/PZIZ/doporuceni/171128_Doporuceni_RIP_final.pdf
     paragraf: ""
-  - nazev: Vyhláška č. 146/2024 Sb., o požadavcích na výstavbu - průzkum základových poměrů, hladina podzemní vody, radon
+  - nazev: Vyhláška č. 146/2024 Sb., o požadavcích na výstavbu - průzkum základových poměrů, hladina podzemní vody, radon; zrušena, dočasně se podle ní postupuje
     url: https://e-sbirka.gov.cz/sb/2024/146
     paragraf: "§ 17 odst. 1, § 18, § 22 odst. 2"
   - nazev: Zákon č. 283/2021 Sb. - dokladová část dokumentace obsahuje závěry provedených průzkumů
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 158 odst. 4"
-  - nazev: Vyhláška č. 131/2024 Sb., o dokumentaci staveb - výčet a závěry průzkumů, ochrana před radonem
+  - nazev: Vyhláška č. 131/2024 Sb., o dokumentaci staveb - výčet a závěry průzkumů, ochrana před radonem; zrušena, dočasně se podle ní postupuje
     url: https://e-sbirka.gov.cz/sb/2024/131
     paragraf: "příloha č. 1, část B.1 písm. d), část B.3.9"
+  - nazev: Zákon č. 215/2026 Sb. - postup podle zrušených vyhlášek do vydání nařízení vlády, nejdéle do 31. 12. 2027
+    url: https://e-sbirka.gov.cz/sb/2026/215
+    paragraf: "čl. II bod 53; čl. LXXXIV body 9, 10"
   - nazev: Zákon č. 62/1988 Sb., o geologických pracích - oprávnění, odpovědný řešitel, projekt, evidence, oznámení obci
     url: https://e-sbirka.gov.cz/sb/1988/62
-    paragraf: "§ 2 odst. 1 písm. d), § 3, § 6 odst. 3, § 7, § 9a odst. 3, § 12 odst. 4, § 13 odst. 3"
+    paragraf: "§ 2 odst. 1 písm. d), odst. 3, § 3, § 6 odst. 3, § 7, § 9a odst. 3, § 12 odst. 4, § 13 odst. 3"
   - nazev: ČSN EN 1997-1 (Eurokód 7) Navrhování geotechnických konstrukcí - obecná pravidla
     url: https://www.tzb-info.cz/normy
     paragraf: ""
   - nazev: ČSN 73 0601 Ochrana staveb proti radonu z podloží
     url: https://www.tzb-info.cz/normy
     paragraf: ""
-planovane_zmeny:
-  - popis: "Zákon č. 215/2026 Sb. (čl. XIII) mění zákon č. 62/1988 Sb.: v § 13 odst. 3 větě třetí (vojenské újezdy) se slova „územnímu rozhodnutí“ nahrazují „žádosti o povolení záměru“ a zrušuje se § 22a odst. 5 (vyjádření podle § 13 odst. 3 se nevydávalo u záměrů s JES). Pravidlo, že v územích se zvláštními podmínkami geologické stavby může stavební úřad povolit záměr jen na základě vyjádření krajského úřadu (§ 13 odst. 3 věta druhá), platí už dnes. Atomový zákon a vyhl. 422/2016 Sb. se věcně nemění. Vyhl. 146/2024 a 131/2024 se k 1. 1. 2027 zrušují, ale do vydání nařízení vlády (nejdéle do 31. 12. 2027) se podle nich postupuje (čl. II bod 53)."
-    ucinnost: "2027-01-01"
-    zdroj: https://e-sbirka.gov.cz/sb/2026/215
+planovane_zmeny: []
 doba:
   min: 7
   obvykle: 21
@@ -92,7 +92,8 @@ stav: overeno
    střední 20-70, vysoký > 70 kBq/m3 (vysoká propustnost 10 / 30 kBq/m3, nízká 30 / 100 kBq/m3).
 5. Protokol předejte projektantovi. Budova musí být navržena a provedena tak, aby bylo zamezeno zvyšování objemové aktivity radonu
    (§ 22 odst. 2 vyhl. 146/2024 Sb.); v dokumentaci se řeší v části B.3.9 (ochrana před pronikáním radonu z podloží, vyhl. 131/2024
-   Sb., příloha č. 1). Konkrétní opatření řeší ČSN 73 0601.
+   Sb., příloha č. 1). Obě vyhlášky jsou zrušené, ale do vydání nařízení vlády, nejdéle do 31. 12. 2027, se podle nich dál
+   postupuje (čl. II bod 53 zák. 215/2026 Sb.). Konkrétní opatření řeší ČSN 73 0601.
 6. Referenční úroveň pro radon v hotové budově s obytnými místnostmi je 300 Bq/m3 (§ 97 odst. 1 vyhl. 422/2016 Sb.); při jejím
    překročení musí vlastník posoudit účelnost opatření (§ 97 odst. 3; § 99 odst. 1 atomového zákona). Roční průměr 3 000 Bq/m3 už
    vyžaduje opatření (§ 97 odst. 2). Doporučuje se ověřit měřením po kolaudaci.
@@ -104,7 +105,9 @@ stav: overeno
    § 158 odst. 4 stavebního zákona). Pro běžný RD jde často o menší průzkum (několik vrtů nebo kopaných sond); rozsah určí
    geolog/projektant podle geotechnické kategorie (ČSN EN 1997).
 2. Je vhodné ho udělat vždy při: svažitém terénu, vysoké hladině podzemní vody, podezření na navážky, jílovité nebo organické zeminy,
-   blízkosti vodoteče, poddolování či sesuvném území (ověřte v mapách ČGS).
+   blízkosti vodoteče, poddolování či sesuvném území (ověřte v mapách ČGS). V území se zvláštními podmínkami geologické stavby,
+   které vymezilo MŽP (např. nepříznivé inženýrskogeologické poměry), lze záměr povolit jen na základě vyjádření krajského úřadu
+   (§ 13 odst. 3 zákona č. 62/1988 Sb.).
 3. Zpráva by měla dát: popis vrstev, třídy zemin, únosnost, hloubku hladiny podzemní vody (podlaha obytné místnosti musí být nejméně
    0,5 m nad hladinou podzemní vody a 0,15 m nad terénem, pokud není chráněna jinak - § 18 vyhl. 146/2024 Sb.), agresivitu
    prostředí, doporučení založení.

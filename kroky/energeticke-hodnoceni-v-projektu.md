@@ -41,12 +41,15 @@ zdroje:
   - nazev: Vyhláška č. 222/2024 Sb., kterou se mění vyhláška č. 264/2020 Sb. (účinnost 1. 9. 2024) – započtení vlastní výroby energie (FVE) a areálu
     url: https://e-sbirka.gov.cz/sb/2024/222
     paragraf: "čl. I body 4, 6, 13, 16, 58; čl. II"
-  - nazev: Vyhláška č. 131/2024 Sb. – B.3.7 Úspora energie a tepelná ochrana budovy (příloha č. 1)
+  - nazev: Vyhláška č. 131/2024 Sb. – B.3.7 Úspora energie a tepelná ochrana budovy (příloha č. 1); zrušena, dočasně se podle ní postupuje
     url: https://e-sbirka.gov.cz/sb/2024/131
     paragraf: "příloha č. 1, část B.3.7"
-  - nazev: Zákon č. 283/2021 Sb. – dokladová část dokumentace; povinnosti stavebníka
+  - nazev: Zákon č. 283/2021 Sb. – dokladová část dokumentace; povinnost stavebníka opatřit PENB
     url: https://e-sbirka.gov.cz/sb/2021/283
-    paragraf: "§ 158 odst. 4 (dokladová část a závěry průzkumů); § 160 odst. 2 (povinnosti stavebníka)"
+    paragraf: "§ 158 odst. 4 (dokladová část a závěry průzkumů); § 160 odst. 2 písm. a) (DPS u RD není povinná), písm. h) (PENB nejpozději k žádosti o kolaudaci)"
+  - nazev: Zákon č. 215/2026 Sb. – postup podle zrušených vyhlášek do vydání nařízení vlády, nejdéle do 31. 12. 2027
+    url: https://e-sbirka.gov.cz/sb/2026/215
+    paragraf: "čl. II bod 53; čl. LXXXIV bod 9"
   - nazev: Směrnice (EU) 2024/1275 o energetické náročnosti budov (EPBD IV)
     url: https://eur-lex.europa.eu/eli/dir/2024/1275/oj
     paragraf: "čl. 7 odst. 1 a 2 (ZEB, GWP), čl. 10 odst. 3 (solární zařízení), čl. 11 odst. 1 (definice ZEB), čl. 17 odst. 15 (pobídky na fosilní kotle), čl. 19 odst. 2 (stupnice A–G), čl. 35 odst. 1 (transpozice)"
@@ -90,15 +93,12 @@ zdroje:
     url: https://novazelenausporam.cz/technicka-odstavka-prijmu-zadosti-vyzadujicich-penb/
     paragraf: ""
 planovane_zmeny:
-  - popis: "EPBD IV (směrnice 2024/1275): nové budovy s nulovými emisemi (ZEB) – budovy vlastněné veřejnými subjekty od 1. 1. 2028, všechny nové budovy od 1. 1. 2030 (čl. 7 odst. 1); ZEB nezpůsobuje na místě žádné uhlíkové emise z fosilních paliv (čl. 11 odst. 1), tj. plynový kotel v domě by požadavek nesplnil; výpočet GWP za životní cyklus pro nové budovy nad 1 000 m² od 1. 1. 2028 a pro všechny nové budovy od 1. 1. 2030 (čl. 7 odst. 2); solární zařízení na všech nových obytných budovách do 31. 12. 2029, je-li to technicky vhodné a proveditelné (čl. 10 odst. 3 písm. d)); PENB na uzavřené stupnici A–G (čl. 19 odst. 2); od 1. 1. 2025 zákaz finančních pobídek na samostatné kotle na fosilní paliva (čl. 17 odst. 15). Lhůta transpozice uplynula 29. 5. 2026 (čl. 35 odst. 1); Komise 15. 7. 2026 zaslala výzvy všem 27 státům. Do českého práva směrnice k 30. 12. 2026 převedena není."
+  - popis: "EPBD IV (směrnice 2024/1275): nové budovy s nulovými emisemi (ZEB) – budovy vlastněné veřejnými subjekty od 1. 1. 2028, všechny nové budovy od 1. 1. 2030 (čl. 7 odst. 1); ZEB nezpůsobuje na místě žádné uhlíkové emise z fosilních paliv (čl. 11 odst. 1), tj. plynový kotel v domě by požadavek nesplnil; výpočet GWP za životní cyklus pro nové budovy nad 1 000 m² od 1. 1. 2028 a pro všechny nové budovy od 1. 1. 2030 (čl. 7 odst. 2); solární zařízení na všech nových obytných budovách do 31. 12. 2029, je-li to technicky vhodné a proveditelné (čl. 10 odst. 3 písm. d)); PENB na uzavřené stupnici A–G (čl. 19 odst. 2); od 1. 1. 2025 zákaz finančních pobídek na samostatné kotle na fosilní paliva (čl. 17 odst. 15). Lhůta transpozice uplynula 29. 5. 2026 (čl. 35 odst. 1); Komise 15. 7. 2026 zaslala výzvy všem 27 státům. Do českého práva směrnice k 1. 1. 2027 převedena není."
     ucinnost: "2030-01-01"
     zdroj: https://eur-lex.europa.eu/eli/dir/2024/1275/oj
   - popis: "Návrh novely zákona č. 406/2000 Sb. (MPO, čj. MPO 108577/26/41300/01000, transpozice EPBD IV): připomínkové řízení skončilo, vládě návrh k 23. 12. 2026 předložen nebyl. Požadavky na novou budovu by se řídily právním stavem ke dni podání žádosti o povolení záměru (dnes ke dni právní moci povolení). Ke kolaudaci by stavebník dokládal PENB podle skutečného provedení s hodnocením budovy s téměř nulovou spotřebou, emisní stopy za životní cyklus a u veřejných budov i budovy s nulovými emisemi; později by požadavek budovy s nulovými emisemi platil pro všechny nové budovy (nové znění § 7 odst. 1). Budova s nulovými emisemi = nulové emise uhlíku z fosilních paliv na místě a spotřeba primární energie pokrytá bezemisním zdrojem (nové § 2 písm. t), u)). Účinnost podle čl. IV návrhu: první den měsíce po vyhlášení, čl. I bod 22 od 1. 1. 2028 a body 23 a 24 od 1. 1. 2030; že jde o oba kroky změny § 7 odst. 1, odvozujeme z pořadí novelizačních bodů. Text se může ještě změnit."
     ucinnost: ""
     zdroj: https://odok.gov.cz/portal/veklep/material/ALBSDXYE4JRJ/
-  - popis: "Zákon č. 215/2026 Sb. mění v zákoně č. 406/2000 Sb. jen § 11 odst. 1 písm. j) (stanovisko k územnímu rozvojovému plánu: Úřad rozvoje území místo MMR); požadavky na RD se nemění. Vyhlášky 131/2024 a 146/2024 se k 1. 1. 2027 zrušují, ale do účinnosti nařízení vlády, nejpozději do 31. 12. 2027, se podle nich postupuje (215/2026, čl. II bod 53). Vyhláška č. 264/2020 Sb. zůstává."
-    ucinnost: "2027-01-01"
-    zdroj: https://e-sbirka.gov.cz/sb/2026/215
 doba:
   min: 7
   obvykle: 14
@@ -125,7 +125,7 @@ stav: rozpracovano
    budovy nejsou vyšší než u **referenční budovy** (§ 6 odst. 1; referenční budova = výpočtově definovaná budova stejného
    tvaru, velikosti, orientace a užívání s referenčními hodnotami z přílohy č. 1 – § 2 písm. a), § 3 odst. 3).
    Výpočet podle § 3–5 a přílohy č. 5. Poslední novelou vyhlášky je vyhl. č. 222/2024 Sb. (účinná od 1. 9. 2024, bez přechodných
-   ustanovení); od 1. 1. 2027 platí vyhláška beze změny a novela č. 215/2026 Sb. ji neruší. Hodnoty referenční budovy
+   ustanovení). Hodnoty referenční budovy
    (příloha č. 1) zde neuvádíme, pracuje s nimi energetický specialista.
 3. **Rozhodné datum požadavků:** stavebník plní požadavky podle právního stavu prováděcího předpisu (vyhl. 264/2020 Sb.)
    ke dni **nabytí právní moci rozhodnutí o povolení záměru** (§ 7 odst. 1 zák. 406/2000 Sb.). Pokud se požadavky zpřísní
@@ -142,19 +142,21 @@ stav: rozpracovano
    na OZE financovaných z veřejných programů podpory (např. NZÚ) zajistit instalaci osobou podle § 10d (živnost
    vodoinstalatérství, topenářství, montáž chladicích zařízení a TČ, elektro) a doložit to daňovými doklady (§ 7 odst. 4
    písm. b)). Rodinných domů se netýká jen povinnost regulačních přístrojů dodávky tepla a pravidel vytápění (§ 7 odst. 6).
-   Text § 7 a § 7a je ve znění k 19. 12. 2026 i k 2. 1. 2027 shodný (e-Sbírka).
 6. **Projektový PENB a tepelná technika do dokumentace pro povolení.** Vyhl. č. 131/2024 Sb. (příloha č. 1) požaduje
    v souhrnné technické zprávě část B.3.7 „Úspora energie a tepelná ochrana budovy – zohlednění plnění požadavků na energetickou
    náročnost, úsporu energie a tepelnou ochranu budov“. Výslovně PENB jako povinnou část dokumentace pro povolení nevyžaduje
    ani vyhláška (v příloze č. 1 ani v dokladové části se průkaz nejmenuje), ani zákon č. 406/2000 Sb.: § 7a odst. 1 písm. a)
-   ukládá průkaz „opatřit při výstavbě“ a § 7 odst. 1 ho váže na dokumentaci pro provádění (na vyžádání) a na kolaudaci;
-   totéž platí ve znění od 1. 1. 2027. Projektový PENB je přesto praktický doklad pro část B.3.7 a v praxi se přikládá
-   do dokladové části (§ 158 odst. 4 stavebního zákona; příloha č. 1, dokladová část bod „Ostatní stanoviska, vyjádření, posudky“). Od 1. 1. 2027 se vyhláška zrušuje, ale do vydání nařízení
-   vlády (nejdéle do 31. 12. 2027) platí dál (215/2026, čl. II bod 53).
+   ukládá průkaz „opatřit při výstavbě“ a § 7 odst. 1 ho váže na dokumentaci pro provádění (na vyžádání) a na kolaudaci.
+   Stejně tak stavební zákon žádá PENB „při výstavbě, nejpozději k žádosti o vydání kolaudačního rozhodnutí“
+   (§ 160 odst. 2 písm. h)). Projektový PENB je přesto praktický doklad pro část B.3.7 a v praxi se přikládá
+   do dokladové části (§ 158 odst. 4 stavebního zákona; příloha č. 1, dokladová část bod „Ostatní stanoviska, vyjádření,
+   posudky“). Vyhláška č. 131/2024 Sb. je zrušená, do vydání nařízení vlády (nejdéle do 31. 12. 2027) se podle ní ale dál
+   postupuje (čl. II bod 53 zák. 215/2026 Sb.).
 7. **Aktualizace PENB:** na vyžádání stavebního úřadu nebo kontrolního orgánu se v průběhu stavby dokládá PENB zpracovaný podle
    dokumentace pro provádění stavby; k žádosti o kolaudační rozhodnutí PENB podle skutečného provedení (§ 7 odst. 1 věty 2 a 3
-   zák. 406/2000 Sb.; krok penb). PENB je také součástí dokladů ke kolaudaci (§ 7a odst. 4 písm. b)). Pozor: od 1. 1. 2027 RD nevyžaduje dokumentaci pro provádění stavby (§ 160 odst. 2 písm. a) stavebního zákona
-   ve znění od 1. 1. 2027); jak se pak splní „PENB podle dokumentace pro provádění“ na vyžádání úřadu, je k ověření u úřadu.
+   zák. 406/2000 Sb.; krok penb). PENB je také součástí dokladů ke kolaudaci (§ 7a odst. 4 písm. b)).
+   Pozor: dokumentace pro provádění stavby není u RD povinná (§ 160 odst. 2 písm. a) stavebního zákona). Jak se bez ní
+   splní „PENB podle dokumentace pro provádění“ na vyžádání úřadu, je k ověření u úřadu.
 8. **Zpracovatel a platnost:** PENB smí zpracovat jen energetický specialista s oprávněním MPO nebo osoba z jiného
    členského státu (§ 7a odst. 4 písm. a), § 10 odst. 1 písm. b) zák. 406/2000 Sb.). Průkaz platí 10 let nebo do větší změny
    či změny způsobu vytápění (§ 7a odst. 4); obsahuje protokol, grafické znázornění s klasifikačními třídami A–G,
@@ -176,7 +178,7 @@ stav: rozpracovano
 
 ## Nejistoty
 - **Od kdy budou platit přísnější požadavky podle EPBD IV.** Lhůta pro převedení směrnice uplynula 29. 5. 2026, český zákon
-  ale k 30. 12. 2026 nevyšel a datum jeho účinnosti není známé.
+  ale k 1. 1. 2027 nevyšel a datum jeho účinnosti není známé.
   - *Kde návrh je:* návrh MPO má za sebou připomínkové řízení
     ([eKLEP](https://odok.gov.cz/portal/veklep/material/ALBSDXYE4JRJ/)), vláda ho k 23. 12. 2026 neprojednala a Sněmovna
     ho nemá ([přehled tisků](https://www.psp.cz/sqw/tisky.sqw?idsb=657)). Není ani na programu Legislativní rady vlády

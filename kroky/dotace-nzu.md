@@ -4,7 +4,7 @@ nazev: Dotace Nová zelená úsporám (volitelné)
 faze: priprava
 popis: >
   Ověření, zda lze na stavbu rodinného domu využít státní podporu (NZÚ RD26+, NZÚ Light, Dešťovka) nebo jiné programy.
-  Podle závazných pokynů NZÚ RD (platných od 28. 5. 2026, aktualizace od 24. 6. 2026) se výstavba nových budov nepodporuje (úzká výjimka platí jen pro nový dům
+  Podle závazných pokynů NZÚ RD (verze 1.1 platná od 24. 6. 2026) se výstavba nových budov nepodporuje (úzká výjimka platí jen pro nový dům
   na místě odstraněné stavby), takže u novostavby na zelené louce jde hlavně o ověření, že nárok není, a o nalezení
   podpor, které novostavbu nevylučují (např. státní podpora stavebního spoření, odpočet úroků z daně – viz financovani-stavby).
 vstupy:
@@ -32,6 +32,12 @@ zdroje:
   - nazev: "MŽP – Výzva HOUSEnerg č. 1/2026 (NZÚ Light): příjem žádostí 25. 6. 2026 – 31. 10. 2029"
     url: https://novazelenausporam.cz/files/documents/storage/2026/05/29/1780047505_ModFond-výzva_housenerg_1-2026_NZÚLight.pdf
     paragraf: "Termíny výzvy, čl. 5"
+  - nazev: "MŽP – Výzva HOUSEnerg č. 2/2026 (NZÚ, zvýhodněný úvěr pro rodinné a bytové domy): příjem žádostí 25. 6. 2026 – 31. 10. 2029"
+    url: https://novazelenausporam.cz/dokument/5117
+    paragraf: "Termíny výzvy, čl. 2, 4 a 5"
+  - nazev: "Nová zelená úsporám – Systém AIS SFŽP ČR je opět dostupný (aktualita z 29. 12. 2026)"
+    url: https://novazelenausporam.cz/system-ais-sfzp-cr-je-opet-dostupny/
+    paragraf: ""
   - nazev: "SFPI – program Vlastní bydlení (archiv): úvěr pro mladé rodiny otevřený 15. 1. 2021 – duben 2022"
     url: https://sfpi.cz/programy/vlastni-bydleni
     paragraf: ""
@@ -55,7 +61,7 @@ doba:
   obvykle: 3
   max: 14
   volitelne: true
-  poznamka: Jen ověření podmínek; od 28. 5. 2026 se nové budovy téměř nepodporují.
+  poznamka: Jen ověření podmínek; nové budovy se téměř nepodporují.
 naklady: []
 stav: overeno
 ---
@@ -69,12 +75,12 @@ stav: overeno
 2. **Zelená louka = nárok není.** Podporovaná nemovitost musí být existující budova splňující definici podle kap. 11 pokynů již před zahájením
    realizace (čl. 2.2 písm. b)). Dřívější podpora novostaveb (oblast B) v RD26+ neexistuje; pokyny ji zmiňují jen v souvislosti s vyloučením
    dvojího financování.
-3. **Forma podpory od 2026.** Podpora z RD26+ je kompenzace úroků u zvýhodněného úvěru od spolupracujících bank a stavebních spořitelen
+3. **Forma podpory.** Podpora z RD26+ je kompenzace úroků u zvýhodněného úvěru od spolupracujících bank a stavebních spořitelen
    (čl. 2.3 písm. a)); minimální úvěr 100 000 Kč (písm. i)), maximálně 2 000 000 Kč celkem za všechny žádosti (písm. j)), kompenzace
    do 10/15/25 let podle výše a zajištění úvěru (písm. k)). Banka posuzuje úvěruschopnost samostatně (písm. f)–g)). Termíny příjmu žádostí
-   určuje samostatná výzva (kap. 6.1); pro úvěry je to výzva HOUSEnerg č. 2/2026, jejíž text jsem nezískal. Souběžná výzva
-   HOUSEnerg č. 1/2026 (NZÚ Light) přijímá žádosti od 25. 6. 2026 do 31. 10. 2029, nejpozději do vyčerpání alokace, s realizací
-   do 31. 12. 2031. Banky mohou bezúročné úvěry poskytovat od 16. 9. 2026 (aktualita na novazelenausporam.cz). Program tedy běží, ale pro renovace.
+   určuje samostatná výzva (kap. 6.1); pro úvěry je to výzva HOUSEnerg č. 2/2026, pro NZÚ Light výzva č. 1/2026. Obě přijímají
+   žádosti do 31. 10. 2029, nejpozději do vyčerpání alokace, s realizací do 31. 12. 2031. Výzva č. 2/2026 podporuje opatření
+   jen ve stávajících domech (čl. 2). Program tedy běží, ale pro renovace.
 4. **Kdy žádat (u způsobilých projektů).** Žádost lze podat před zahájením realizace i v jejím průběhu (kap. 6.6 pokynů); smlouva
    o úvěru s bankou musí být uzavřena do 12 měsíců od Rozhodnutí ministra (čl. 2.3 písm. n)). Pro novostavbu na zelené louce to není relevantní.
 5. **NZÚ Light** (Modernizační fond, program HOUSEnerg; přímá dotace pro nízkopříjmové domácnosti) novostavby nepodporuje: podporovány jsou
@@ -83,9 +89,8 @@ stav: overeno
 6. **Dešťovka.** Pokyny RD26+ zmiňují program Dešťovka jen jako dřívější (podpora D.2 nelze poskytnout, pokud už byla na nemovitost vyplacena
    Dešťovka). Hospodaření s dešťovou vodou je nyní podoblast D.2 NZÚ (čl. 3.3.2), která je v RD26+ dostupná jen pro podporované nemovitosti (tedy existující budovy) jako zvýhodněný úvěr. Pro novostavbu
    na zelené louce tedy nárok není; vodu z deště zahrňte do rozpočtu sami (viz voda-a-odpadni-vody).
-7. **Aktuální provoz (12/2026).** Podle novazelenausporam.cz (aktualita z 12. 12. 2026) je systém AIS SFŽP po podezření na kybernetický útok
-   dočasně nedostupný. Už předtím byl od 7. do 14. 12. 2026 přerušen příjem žádostí vyžadujících PENB kvůli přechodu z MPO systému ENEX
-   na Databázi energetické náročnosti (DEN) spuštěnou 15. 12. 2026 (aktualita z 27. 11. 2026). Pro novostavbu bez významu.
+7. **Podání žádosti (jen u způsobilých projektů).** Systém AIS SFŽP je po výpadku z prosince 2026 opět v provozu; přihlášení přes
+   bankovní identitu (Bank iD) někdy nefunguje, SFŽP doporučuje jiný způsob ověření totožnosti (aktualita z 29. 12. 2026).
 8. **Co využít místo dotace.** Pro novostavbu zbývá státní podpora stavebního spoření a odpočet úroků z hypotéky z daně z příjmů
    (oboje v kroku financovani-stavby). Zeptejte se na obci a kraji, zda neběží program na novostavby (např. na dešťovou vodu, zeleň, tepelná čerpadla).
 9. **Státní úvěr pro mladé na výstavbu RD dnes není.** Poslední takový úvěr SFPI (program Vlastní bydlení podle NV č. 1/2021 Sb.:
@@ -100,7 +105,5 @@ stav: overeno
 - **Nový dům po odstranění původního domu:** komplexní opatření, kritéria B/A, větrání s rekuperací, plocha max. 350 m² (čl. 2.2 písm. d)).
 
 ## Nejistoty
-- Změny NZÚ pro rok 2027 nejsou k 18. 12. 2026 na webu programu ani SFŽP zveřejněny; podporu novostaveb (dřívější oblast B) program
-  NZÚ 2026+ neobsahuje. Před podáním žádosti ověřte aktuální verzi závazných pokynů na novazelenausporam.cz/dokumenty.
-- Text výzvy HOUSEnerg č. 2/2026 (zvýhodněný úvěr RD a BD) jsem nezískal; termíny příjmu pro úvěry ověřte ve výzvě na webu programu.
+- Změny podmínek pro rok 2027 web programu k 1. 1. 2027 neuvádí, platí pokyny ve verzi 1.1 z 24. 6. 2026. Před podáním žádosti ověřte aktuální verzi závazných pokynů na novazelenausporam.cz/dokumenty.
 - Krajské a obecní dotace na novostavbu: nezjišťováno (liší se podle místa) – ověřit na kraji a obci.

@@ -27,33 +27,42 @@ zdroje:
   - nazev: Zákon č. 458/2000 Sb., energetický zákon – právo zákazníka na připojení a podíl na nákladech (plyn)
     url: https://e-sbirka.gov.cz/sb/2000/458
     paragraf: "§ 62 odst. 1 písm. a), § 62 odst. 2 písm. a)"
-  - nazev: Zákon č. 458/2000 Sb. – smlouva o připojení, nejzazší termín připojení (znění od 1. 8. 2025)
+  - nazev: Zákon č. 458/2000 Sb. – smlouva o připojení, nejzazší termín připojení
     url: https://e-sbirka.gov.cz/sb/2000/458
     paragraf: "§ 50 odst. 4"
   - nazev: Zákon č. 223/2025 Sb. – přechodné ustanovení ke smlouvám o připojení uzavřeným před 1. 8. 2025
     url: https://e-sbirka.gov.cz/sb/2025/223
-    paragraf: "čl. I bod 46, čl. II bod 2, čl. XIII"
+    paragraf: "čl. II bod 2, čl. XIII"
   - nazev: Vyhláška č. 16/2016 Sb., o podmínkách připojení k elektrizační soustavě
     url: https://e-sbirka.gov.cz/sb/2016/16
     paragraf: "§ 3, § 4, § 8 odst. 4, § 9 odst. 2–3, § 12, příloha č. 2"
-  - nazev: Vyhláška č. 488/2021 Sb., o podmínkách připojení k plynárenské soustavě (od 1. 1. 2022, zrušila vyhl. 62/2011 Sb.)
+  - nazev: Vyhláška č. 488/2021 Sb., o podmínkách připojení k plynárenské soustavě
     url: https://e-sbirka.gov.cz/sb/2021/488
-    paragraf: "§ 3 odst. 1, § 4 odst. 1 a 4, § 5 odst. 2, § 7 odst. 1 písm. b), odst. 4 a 5, § 10 odst. 1 a 7, § 16, příloha č. 5"
+    paragraf: "§ 3 odst. 1, § 4 odst. 1 a 4, § 5 odst. 2, § 7 odst. 1 písm. b), odst. 4 a 5, § 10 odst. 1 a 7, příloha č. 5"
   - nazev: EG.D – Nové připojení elektřiny (nízké napětí), postup a doby připojení
     url: https://www.egd.cz/nove-pripojeni-elektriny-nizke-napeti
     paragraf: "Jak dlouho připojení trvá; Krok za krokem 1–7 (načteno 19. 12. 2026)"
   - nazev: GasNet – Připojení nového odběratele (domácnost)
     url: https://www.gasnet.cz/pripojeni-k-plynu/nove-pripojeni/pripojeni-noveho-odberatele
     paragraf: "Jak to probíhá; Jak dlouho to trvá (načteno 19. 12. 2026)"
+  - nazev: GasNet – Gas Distribution se mění na GasNet (distribuce plynu v celé ČR kromě Prahy)
+    url: https://www.gasnet.cz/gasd
+    paragraf: "Základní informace; Důležité termíny (načteno v prohlížeči 28. 12. 2026)"
+  - nazev: Zákon č. 13/1997 Sb., o pozemních komunikacích – výkop pro přípojku v silnici nebo místní komunikaci (zvláštní užívání)
+    url: https://e-sbirka.gov.cz/sb/1997/13
+    paragraf: "§ 25 odst. 6 písm. c) bod 3"
+  - nazev: Vyhláška č. 131/2024 Sb. – dokladová část dokumentace pro povolení stavby (zrušena k 1. 1. 2027, používá se přechodně)
+    url: https://e-sbirka.gov.cz/sb/2024/131
+    paragraf: "příloha č. 1, dokladová část, bod 3"
   - nazev: Zákon č. 274/2001 Sb., o vodovodech a kanalizacích – přípojky, připojení a smlouvy
     url: https://e-sbirka.gov.cz/sb/2001/274
     paragraf: "§ 3 odst. 1, 2, 6 a 8, § 8 odst. 5–6, 16, 17, § 36 odst. 1"
-  - nazev: Zákon č. 283/2021 Sb., stavební zákon (ve znění od 1. 1. 2027) – obsah žádosti o povolení záměru
+  - nazev: Zákon č. 283/2021 Sb., stavební zákon – obsah žádosti o povolení záměru
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 184 odst. 2 písm. f)"
-  - nazev: Zákon č. 215/2026 Sb. – novela stavebního zákona, přechodná ustanovení
+  - nazev: Zákon č. 215/2026 Sb. – přechodné používání zrušených vyhlášek a dokumentace podle dřívějších předpisů
     url: https://e-sbirka.gov.cz/sb/2026/215
-    paragraf: "čl. II bod 53 a 42, čl. LXXXIV"
+    paragraf: "čl. II body 42 a 53, čl. LXXXIV body 9 a 11"
 doba:
   min: 14
   obvykle: 45
@@ -82,7 +91,7 @@ stav: overeno
    žádosti** (NN) předloží návrh smlouvy o připojení (§ 8 odst. 4). Rezervace příkonu trvá od předložení návrhu;
    **zaniká, nepřijmete-li návrh do 30 dnů** (NN) / 60 dnů (VN a výše) od jeho předložení (§ 9 odst. 2–3).
 3. **Podíl na oprávněných nákladech:** paušál = měrný podíl z přílohy č. 2 × rezervovaný příkon (§ 12 odst. 1).
-   Pro NN **800 Kč/A (třífázové) a 320 Kč/A (jednofázové) připojení** (příloha č. 2, platí i ve znění od 1. 1. 2027);
+   Pro NN **800 Kč/A (třífázové) a 320 Kč/A (jednofázové) připojení** (příloha č. 2);
    např. jistič 3×25 A = 25 × 800 = 20 000 Kč. Samostatné cenové rozhodnutí ERÚ pro tento podíl se nepoužívá, sazby
    stanoví vyhláška. **Záloha 50 %** je splatná do 15 dnů od uzavření smlouvy (§ 12 odst. 6); u NN je nevratná část podílu 0 %
    (§ 12 odst. 8), tj. při zániku rezervace se uhrazená část nepropadá. Nadstandardní provedení hradíte plně (§ 13 odst. 1).
@@ -98,13 +107,13 @@ stav: overeno
 
 7. **Nejzazší termín připojení** na hladině NN je 3 roky od podání úplné žádosti, pokud se s distributorem nedohodnete jinak
    (§ 50 odst. 4 EZ). Pozor na starší smlouvy, například převzaté s pozemkem: smlouvu uzavřenou před 1. 8. 2025, podle které
-   se ještě nepřipojovalo, měly strany do 15 měsíců (tedy zhruba do 1. 11. 2026) uvést do souladu s novým zněním, jinak
+   se ještě nepřipojovalo, měly strany do 15 měsíců (tedy zhruba do 1. 11. 2026) uvést s touto úpravou do souladu, jinak
    v nepřipojené části zanikla (čl. II bod 2 zák. 223/2025 Sb.). U takové smlouvy si nechte od distributora potvrdit, že platí.
 
 ### Plyn (volitelné)
-Žádost o připojení odběrného plynového zařízení u provozovatele distribuční soustavy (od 1. 1. 2027 GasNet v celé ČR
-kromě Prahy, kde je PPD; plynová Gas Distribution, dříve EG.D, se k 31. 12. 2026 sloučila s GasNet) s náležitostmi podle
-přílohy č. 5 vyhl. 488/2021 Sb. (§ 4 odst. 4; dřívější vyhl. 62/2011 Sb. je od 1. 1. 2022 zrušená, § 16). Zákazník má právo
+Žádost o připojení odběrného plynového zařízení u provozovatele distribuční soustavy (GasNet v celé ČR kromě
+Prahy, kde je PPD; do GasNet se sloučila i Gas Distribution, dřívější plynová část EG.D) s náležitostmi podle
+přílohy č. 5 vyhl. 488/2021 Sb. (§ 4 odst. 4). Zákazník má právo
 na připojení při souhlasu vlastníka nemovitosti (§ 62 odst. 1 písm. a) EZ). Neúplnou žádost distributor vrátí k doplnění
 do 12 dnů (§ 5 odst. 2). Návrh smlouvy předloží **do 30 dnů** od úplné žádosti (domácnost/maloodběratel; střední a velký
 odběr 60 dnů, § 7 odst. 1). Návrh je **závazný 60 dnů** od doručení a po tu dobu je kapacita vyhrazena (§ 7 odst. 4 a 5).
@@ -138,12 +147,12 @@ písm. c) bod 3 zák. 13/1997 Sb.); podmínky a delší přípojky popisují kro
 a [pripojka-plynu](pripojka-plynu.md).
 
 ## Jsou smlouvy o připojení přílohou žádosti o povolení stavby?
-Ne. Ve znění stavebního zákona od 1. 1. 2027 je součástí žádosti **vyjádření vlastníků veřejné dopravní nebo technické
+Ne. Součástí žádosti je **vyjádření vlastníků veřejné dopravní nebo technické
 infrastruktury uvedených v DTM, týká-li se záměr této infrastruktury** (§ 184 odst. 2 písm. f)), nikoli smlouva o připojení.
 Dokladová část dokumentace dle přílohy č. 1 vyhl. 131/2024 Sb. (bod 3.1, 3.2) také požaduje jen vyjádření. Vyhl. 131/2024
-a 149/2024 jsou zrušeny k 1. 1. 2027 (čl. LXXXIV novely 215/2026 Sb.), ale do účinnosti nového nařízení vlády,
-nejpozději do 31. 12. 2027, se postupuje podle nich (čl. II bod 53); dokumentaci podle dosavadních předpisů lze přikládat
-3 roky (čl. II bod 42). Smlouvu o připojení tedy uzavírejte podle časového plánu stavby, ne kvůli podání žádosti.
+a 149/2024 jsou k 1. 1. 2027 zrušené (215/2026 Sb., čl. LXXXIV), ale do účinnosti nového nařízení vlády,
+nejpozději do 31. 12. 2027, se podle nich dál postupuje (čl. II bod 53); dokumentaci zpracovanou podle dřívějších předpisů lze
+k žádosti přikládat do 31. 12. 2029 (čl. II bod 42). Smlouvu o připojení tedy uzavírejte podle časového plánu stavby, ne kvůli podání žádosti.
 
 ## Nejistoty
 - Postupy EG.D, GasNet a PPD ověřeny 19. 12. 2026 v prohlížeči. Konkrétní ceny plynové a vodovodní přípojky a poplatky

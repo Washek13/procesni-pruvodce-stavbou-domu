@@ -30,7 +30,7 @@ zdroje:
     paragraf: "§ 560, § 561 odst. 2"
   - nazev: Zákon č. 39/2020 Sb., o realitním zprostředkování – úschova, zákaz zavazovat spotřebitele, zálohy
     url: https://e-sbirka.gov.cz/sb/2020/39
-    paragraf: "§ 4, § 14, § 19 odst. 3"
+    paragraf: "§ 2 písm. c), § 4, § 14, § 19 odst. 3"
 doba:
   min: 1
   obvykle: 5
@@ -81,8 +81,8 @@ stav: overeno
   vrací dvojnásobek (§ 1809).
   Kdy a za jakých podmínek se záloha vrací, sepište.
 - Ochrana podle zákona 39/2020 Sb. se týká „zájemce“, tj. toho, kdo s realitní kanceláří uzavřel
-  smlouvu o realitním zprostředkování (§ 2 písm. c); typicky prodávající, kupující jen tehdy, pokud si
-  kancelář sám najal). Zájemce-spotřebitele nelze ve smlouvě o realitním zprostředkování zavázat
+  smlouvu o realitním zprostředkování (§ 2 písm. c)); typicky je to prodávající, kupující jen tehdy, pokud si
+  kancelář sám najal. Zájemce-spotřebitele nelze ve smlouvě o realitním zprostředkování zavázat
   k uzavření realitní smlouvy ani smlouvy o uzavření budoucí realitní smlouvy (§ 14) a záloha na
   provizi ujednaná se zájemcem-spotřebitelem nesmí činit více než dvě třetiny provize (§ 19 odst. 3).
   Na rezervační smlouvu kupujícího s kanceláří, která zastupuje prodávajícího, se tato ustanovení
@@ -90,7 +90,8 @@ stav: overeno
   advokáta, nebo soudního exekutora (§ 4 odst. 1), případně vlastní úschovu na písemnou žádost
   zájemce na samostatné listině a za dalších podmínek § 4 odst. 2 (mj. samostatný účet úschovy).
 - Sjednejte odkládací nebo rozvazovací podmínky: zastavitelnost podle ÚP, schválení úvěru,
-  výmaz zástavních práv, případně povolení dělení pozemku.
+  výmaz zástavních práv, u části parcely vyhotovení a potvrzení geometrického plánu (dělení pozemku
+  se nepovoluje, viz [deleni-sceleni-pozemku](deleni-sceleni-pozemku.md)).
 
 ## Otevřená otázka
 - Zda smlouva o smlouvě budoucí na převod nemovitosti sama vyžaduje formu podle § 560 OZ,

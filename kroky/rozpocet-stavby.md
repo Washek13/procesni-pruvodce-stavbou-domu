@@ -20,15 +20,18 @@ zavisi_na:
   - dokumentace-pro-povoleni-stavby
   - provadeci-dokumentace
 zdroje:
-  - nazev: "Vyhláška č. 131/2024 Sb., o dokumentaci staveb – položkový výkaz výměr je součástí dokumentace pro provádění stavby RD (příloha č. 9, § 7 odst. 2); zrušena novelou 215/2026 Sb. (čl. LXXXIV bod 9), do nového nařízení vlády se podle ní postupuje"
+  - nazev: "Vyhláška č. 131/2024 Sb., o dokumentaci staveb – položkový výkaz výměr je součástí dokumentace pro provádění stavby RD (příloha č. 9, § 7 odst. 2); zrušena k 1. 1. 2027, do nového nařízení vlády se podle ní postupuje"
     url: https://e-sbirka.gov.cz/sb/2024/131
     paragraf: "§ 7 odst. 2, příloha č. 9"
   - nazev: "Zákon č. 235/2004 Sb., o dani z přidané hodnoty – sazby daně (21 % / 12 %), stavba pro sociální bydlení (RD do 350 m2), snížená sazba na stavební práce"
     url: https://e-sbirka.gov.cz/sb/2004/235
     paragraf: "§ 47 odst. 1, § 48a odst. 1 písm. b) a odst. 6, § 49 odst. 1"
-  - nazev: "Zákon č. 283/2021 Sb., stavební zákon – od 1. 1. 2027 nemusí být pro RD zpracována dokumentace pro provádění stavby"
+  - nazev: "Zákon č. 283/2021 Sb., stavební zákon – u rodinného domu, který je jednoduchou stavbou, není dokumentace pro provádění stavby povinná"
     url: https://e-sbirka.gov.cz/sb/2021/283
-    paragraf: "§ 160 odst. 2 písm. a) (znění od 1. 1. 2027)"
+    paragraf: "§ 160 odst. 2 písm. a); příloha č. 2 odst. 1 písm. a)"
+  - nazev: "Zákon č. 215/2026 Sb. – zrušení vyhlášky 131/2024 Sb. a její přechodné používání do nového nařízení vlády"
+    url: https://e-sbirka.gov.cz/sb/2026/215
+    paragraf: "čl. II bod 53; čl. LXXXIV bod 9"
   - nazev: "KB – Hypotéka na stavbu domu (banka vyžaduje podrobný rozpočet s rezervou)"
     url: https://www.kb.cz/cs/clanky/hypoteky/hypoteka-na-stavbu-domu
     paragraf: ""
@@ -42,8 +45,8 @@ zdroje:
     url: https://csu.gov.cz/rychle-informace/stavebnictvi-brezen-2026
     paragraf: ""
 planovane_zmeny:
-  - popis: "Novela č. 215/2026 Sb.: od 1. 1. 2027 stavebník nemusí u rodinného domu zajistit dokumentaci pro provádění stavby (§ 160 odst. 2 písm. a) – RD se z výčtu vypouští); vyhláška 131/2024 Sb. je zrušena, do vydání nařízení vlády (nejdéle do 31. 12. 2027) se podle ní postupuje (čl. II bod 53). Položkový výkaz výměr tak přestává být zákonnou součástí dokumentace RD, pro soutěž nabídek a banku je ale nadále potřebný."
-    ucinnost: "2027-01-01"
+  - popis: "Nařízení vlády podle § 333 odst. 1 stavebního zákona nahradí zrušenou vyhlášku 131/2024 Sb. o dokumentaci staveb. K 1. 1. 2027 nevyšlo; do jeho účinnosti, nejdéle do 31. 12. 2027, se postupuje podle vyhlášky (215/2026 Sb., čl. II bod 53)."
+    ucinnost: ""
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
 doba:
   min: 7
@@ -76,15 +79,16 @@ stav: overeno
    - Náklady nerostou lineárně s velikostí: technologie (kotel/tepelné čerpadlo, rozvody, koupelny, kuchyň) jsou ve velkém i malém domě podobné,
      malý dům je proto na m² dražší.
 2. **Položkový rozpočet.** Podle vyhlášky 131/2024 Sb. je **položkový výkaz výměr** součástí dokumentace pro provádění stavby RD (příloha č. 9,
-   použití podle § 7 odst. 2), nikoli dokumentace pro povolení stavby. Od 1. 1. 2027 stavební zákon u RD dokumentaci pro provádění stavby po stavebníkovi
-   nevyžaduje (§ 160 odst. 2 písm. a) ve znění novely 215/2026 Sb.), takže výkaz výměr si pro soutěž zhotovitelů nechte zpracovat projektantem
-   nebo rozpočtářem smluvně. Rozpočet se člení na objekty (dům, přípojky, studna/ČOV, zpevněné plochy, oplocení) a obory (HSV, PSV, technologie).
+   použití podle § 7 odst. 2), nikoli dokumentace pro povolení stavby. Dokumentaci pro provádění stavby ale stavební zákon u rodinného domu, který je
+   jednoduchou stavbou (nejvýše dvě nadzemní a jedno podzemní podlaží a podkroví nebo ustoupené podlaží), po stavebníkovi nevyžaduje
+   (§ 160 odst. 2 písm. a), příloha č. 2 odst. 1 písm. a)); u většího domu povinná je. Výkaz výměr si proto pro soutěž zhotovitelů a pro banku
+   nechte zpracovat projektantem nebo rozpočtářem smluvně. Rozpočet se člení na objekty (dům, přípojky, studna/ČOV, zpevněné plochy, oplocení) a obory (HSV, PSV, technologie).
    Je přesnější, je základem pro soutěž nabídek a pro banku. Po vypracování prováděcí dokumentace jej upřesněte.
-3. **DPH.** Zákon o DPH má od 2024 dvě sazby: základní 21 % a snížená 12 % (§ 47 odst. 1 zákona 235/2004 Sb.). Snížená sazba se uplatní na stavební
+3. **DPH.** Zákon o DPH má dvě sazby: základní 21 % a snížená 12 % (§ 47 odst. 1 zákona 235/2004 Sb.). Snížená sazba se uplatní na stavební
    a montážní práce spojené s výstavbou **stavby pro sociální bydlení** (§ 49 odst. 1); tou je i **rodinný dům, jehož podlahová plocha nepřesahuje
-   350 m²** (§ 48a odst. 1 písm. b); metoda výpočtu plochy je dána vyhláškou MF podle § 48a odst. 6). Větší dům se stejnou stavbou 21 %. Pozor: sníženou
+   350 m²** (§ 48a odst. 1 písm. b); plocha se počítá podle vyhlášky MF č. 163/2025 Sb., § 48a odst. 6). Větší dům se stejnou stavbou 21 %. Pozor: sníženou
    sazbu mají jen **stavební a montážní práce**; materiál, který stavebník nakoupí sám, nebo služby mimo stavební práce (projekt, kuchyň, zahrada)
-   mohou mít 21 % – rozdělte položky v rozpočtu a ověřte u zhotovitele/daňového poradce. V platném znění k 18. 12. 2026 i k 1. 1. 2027 se text § 48a a 49 neliší.
+   mohou mít 21 % – rozdělte položky v rozpočtu a ověřte u zhotovitele/daňového poradce.
 4. **Co do rozpočtu nezapomenout:** DPH, projekt a autorský dozor, technický dozor investora, geodet, poplatky a přípojky, hrubé terénní úpravy,
    kuchyň a vestavěný nábytek, stavební elektřina a voda, pojištění stavby, úroky z úvěru v době stavby, stěhování.
 5. **Rezerva.** Počítejte s rezervou na neočekávané výdaje a změny během stavby. Banky chtějí rozpočet „s rezervou“ (KB), konkrétní
@@ -104,6 +108,5 @@ stav: overeno
   porovnat, chybí: ČSÚ v roce 2026 přestal zveřejňovat orientační hodnotu povolovaných staveb. Co s tím: odhad co nejdřív
   nahraďte položkovým rozpočtem nebo nabídkami firem.
 - Procento rezervy (10–15 %) je odhad autora, nikoli předpis.
-- Zda a jak po zrušení vyhlášky 131/2024 Sb. (novela 215/2026 Sb.) bude nové nařízení vlády upravovat výkaz výměr, není známo: v dostupných zdrojích
-  jsem návrh nového nařízení nenašel; do jeho vydání (nejdéle do 31. 12. 2027) se podle vyhlášky postupuje (čl. II bod 53 novely 215/2026 Sb.).
+- Zda a jak bude výkaz výměr upravovat nařízení vlády, které nahradí vyhlášku 131/2024 Sb., není známo; jeho návrh jsme k 1. 1. 2027 nenašli.
 - Rozdělení stavebních prací a dodávek materiálu pro účely sazby DPH v konkrétním případě posuďte s daňovým poradcem.

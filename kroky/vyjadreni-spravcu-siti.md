@@ -23,13 +23,13 @@ zdroje:
   - nazev: Zákon č. 283/2021 Sb. – povinnosti vlastníka technické infrastruktury (bezplatné sdělení údajů o napojení a pásmech)
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 168"
-  - nazev: Zákon č. 283/2021 Sb. – žádost o vyjádření a lhůta (do 31. 12. 2026 30/60 dnů; od 1. 1. 2027 30 dnů + 15 dnů u energetiky, mlčení = souhlas)
+  - nazev: Zákon č. 283/2021 Sb. – žádost o vyjádření a lhůta (30 dnů, u energetiky lze prodloužit o 15 dnů; mlčení = souhlas bez podmínek)
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 180, § 181"
   - nazev: Zákon č. 283/2021 Sb. – vyjádření jako součást žádosti o povolení záměru
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 184 odst. 2 písm. f)"
-  - nazev: Zákon č. 283/2021 Sb. – stavební úřad vychází z vyjádření a z DTM (od 1. 12. 2026)
+  - nazev: Zákon č. 283/2021 Sb. – stavební úřad vychází z vyjádření a z DTM
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 193 odst. 4"
   - nazev: Zákon č. 283/2021 Sb. – v přechodném období se § 180 odst. 2 a § 181 odst. 2 a 3 (portál stavebníka) nepoužijí
@@ -38,9 +38,9 @@ zdroje:
   - nazev: Zákon č. 283/2021 Sb. – přestupek vlastníka, který nesplní povinnost
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 302 odst. 5"
-  - nazev: Zákon č. 215/2026 Sb. – novela stavebního zákona (změny § 180, 181, 184, 193; přechodná ustanovení)
+  - nazev: Zákon č. 215/2026 Sb. – přechodná ustanovení (běh lhůt u dříve podaných žádostí, starší dokumentace, sítě mimo DTM, zrušené vyhlášky)
     url: https://e-sbirka.gov.cz/sb/2026/215
-    paragraf: "čl. I body 406–409, 412–417, 446; čl. II body 40, 42, 47, 53"
+    paragraf: "čl. II body 40, 42, 47, 53; čl. LXXXIV body 9 a 11"
   - nazev: Zákon č. 200/1994 Sb., o zeměměřictví – digitální technická mapa kraje
     url: https://e-sbirka.gov.cz/sb/1994/200
     paragraf: "§ 4a, § 4b"
@@ -76,29 +76,27 @@ zdroje:
     paragraf: "oddíly 1–3 (načteno v prohlížeči 28. 12. 2026)"
 planovane_zmeny:
   - popis: >
-      § 181 odst. 1: lhůta pro vyjádření 30 dnů (dříve „30, ve zvlášť složitých případech 60“); u energetické infrastruktury
-      ji vlastník může před uplynutím prodloužit o 15 dnů. Nový § 181 odst. 5: nevydá-li vyjádření ve lhůtě, považuje se za
-      souhlasné a bez podmínek. § 180 odst. 3: dokumentace jen v rozsahu nezbytném pro vydání vyjádření. § 184 odst. 2 písm. f):
-      vyjádření jen týká-li se záměr dané infrastruktury.
-    ucinnost: "2027-01-01"
+      Nařízení vlády podle § 333 odst. 1 stavebního zákona nahradí zrušené vyhlášky 131/2024 a 149/2024 (dokladová část, formulář
+      žádosti o vyjádření). K 1. 1. 2027 nevyšlo; do jeho účinnosti, nejpozději do 31. 12. 2027, se postupuje podle vyhlášek
+      (215/2026 Sb., čl. II bod 53).
+    ucinnost: ""
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: >
-      § 193 odst. 4: stavební úřad vychází z vyjádření a z DTM; sítě nezapsané v DTM se považují za neexistující, následky
-      nese vlastník sítě (tato věta druhá se použije až u řízení zahájených po 3 letech od účinnosti novely, tedy od roku 2030, čl. II bod 47; MMR počítá už od 1. 12. 2029).
-      Bod 446 novely je podle čl. LXXXV písm. a) účinný už od 1. 12. 2026 (odstavec je v dnešním znění zákona).
-    ucinnost: "2026-12-01"
+      Krajské a obecní stavební úřady zaniknou 31. 12. 2027 a nahradí je úřady rozvoje území krajů a jejich územní pracoviště;
+      změní se adresát žádosti o povolení záměru (215/2026 Sb., čl. II body 9 a 10).
+    ucinnost: "2028-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
   - popis: >
-      Vyhlášky 131/2024 a 149/2024 (dokladová část, formulář žádosti o vyjádření) se zrušují; do účinnosti nového nařízení vlády,
-      nejpozději do 31. 12. 2027, se podle nich postupuje (čl. II bod 53). Nové nařízení vlády nebylo nalezeno.
-    ucinnost: "2027-01-01"
+      V řízeních zahájených od roku 2030 se bude mít za to, že sítě neuvedené v DTM neexistují, a následky ponese vlastník sítě
+      (§ 193 odst. 4 věta druhá stavebního zákona; 215/2026 Sb., čl. II bod 47: po uplynutí 3 let od účinnosti zákona).
+    ucinnost: "2030-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
 doba:
   min: 14
   obvykle: 30
   max: 60
-  poznamka: Správci sítí odpovídají v řádu týdnů, lhůty se liší podle správce; ověřte v ceníku konkrétního
-    správce.
+  zakonna_lhuta: "30 dnů od doručení úplné žádosti, u energetické infrastruktury lze prodloužit o 15 dnů (§ 181 odst. 1 SZ)"
+  poznamka: Horní mez počítá s doplňováním neúplné žádosti; kratší dobu mají správci, kteří odpovídají automaticky přes portál.
 naklady:
   - polozka: Vyjádření správců sítí (zpravidla bez poplatku, případně administrativní poplatek)
     typ: poplatek
@@ -118,18 +116,18 @@ stav: overeno
 2. **Typicky oslovovaní vyjadřovatelé:** distributor elektřiny (ČEZ Distribuce, EG.D, PREdistribuce), plynárenská distribuce
    (GasNet), CETIN (telekomunikace), provozovatel vodovodu a kanalizace, případně obec (místní komunikace, veřejné osvětlení)
    a správce komunikace u připojení na silnici.
-3. **Podat žádost** na formuláři podle přílohy č. 2 vyhlášky č. 149/2024 Sb. (§ 3; přechodně i po 1. 1. 2027, viz výše;
-   podání přes Portál stavebníka upravuje § 180 odst. 2, ten se ale v přechodném období nepoužije – dnes do 31. 12. 2027,
-   od 1. 1. 2027 do 31. 12. 2030, § 334b odst. 1 a 2). Žádost obsahuje identifikační údaje žadatele a záměru (§ 180 odst. 1) a **dokumentaci pro povolení záměru**:
-   do 31. 12. 2026 „vždy“, od 1. 1. 2027 jen „v rozsahu nezbytném pro vydání vyjádření“ (§ 180 odst. 3). Pravidla o doručení
+3. **Podat žádost** na formuláři podle přílohy č. 2 vyhlášky č. 149/2024 Sb. (§ 3; vyhláška je zrušená, do nového nařízení vlády se podle ní dál postupuje;
+   podání přes Portál stavebníka upravuje § 180 odst. 2, ten se ale v přechodném období do 31. 12. 2030 nepoužije, § 334b odst. 1 a 2). Žádost obsahuje identifikační údaje žadatele a záměru (§ 180 odst. 1) a **dokumentaci pro povolení záměru
+   v rozsahu nezbytném pro vydání vyjádření** (§ 180 odst. 3). Pravidla o doručení
    žádosti okamžikem odeslání přes Portál stavebníka a o doručení vyjádření vložením do evidence stavebních postupů
    (§ 181 odst. 2 a 3) se v přechodném období rovněž nepoužijí (§ 334b odst. 2); doručuje se jinak (datová schránka,
    pošta, portál správce).
-4. **Lhůta:** do 31. 12. 2026 vydá vlastník vyjádření do 30 dnů, ve zvlášť složitých případech do 60 dnů od doručení úplné
-   žádosti. **Od 1. 1. 2027 do 30 dnů; u energetické infrastruktury ji může před uplynutím prodloužit o 15 dnů; nevydá-li
-   vyjádření včas, považuje se za souhlasné a bez podmínek** (§ 181 odst. 1 a 5 ve znění 215/2026 Sb.; lhůty podle § 181 odst. 5
-   začínají běžet nejdříve od 1. 1. 2027, čl. II bod 40; již prodloužené lhůty platí dál). Vyjádření je bezplatné (§ 168 písm. b)),
-   nesplnění povinnosti je přestupek (§ 302 odst. 5). Při mlčení doporučujeme si doručení žádosti a uplynutí lhůty doložit.
+4. **Lhůta:** vlastník vydá vyjádření **do 30 dnů** od doručení úplné žádosti; u energetické infrastruktury ji může před uplynutím
+   prodloužit **o 15 dnů**, je-li to nezbytné pro stanovení podmínek (§ 181 odst. 1). **Nevydá-li vyjádření včas, považuje se za
+   souhlasné a bez podmínek** (§ 181 odst. 5). Vyjádření je bezplatné (§ 168 písm. b)), nesplnění povinnosti je přestupek
+   (§ 302 odst. 5). Při mlčení doporučujeme si doručení žádosti a uplynutí lhůty doložit.
+   *Přechodně (žádosti podané do 31. 12. 2026):* lhůta, po které mlčení znamená souhlas, běží nejdříve od 1. 1. 2027; prodloužil-li
+   si vlastník lhůtu ještě podle dřívějších pravidel (až 60 dnů), prodloužení platí (215/2026 Sb., čl. II bod 40).
 5. **Souhrnná vyjádření přes portály:** několik správců (ČEZ, EG.D, PRE, GasNet, CETIN) nabízí vlastní webové portály;
    podle výkladu kraje/MMR má pro řízení váhu vyjádření vydané na žádost podle § 180 se vším, co zákon vyžaduje; „sdělení“
    s dovětkem, že nelze použít pro povolení, je třeba odmítnout a trvat na vyjádření.
@@ -138,39 +136,40 @@ stav: overeno
      GasNet podmiňuje předchozím vytyčením sítí a protokolem o splnění podmínek. Portál má odstávku 7.–15. 1. 2027.
    - **EG.D** (elektřina, egd.cz): nejdřív online „Sdělení k existenci sítí“ (stačí adresa nebo parcela a zákres do mapy). To
      podle EG.D k povolení stavby potřebujete a dozvíte se z něj, zda je nutný další souhlas. Zasahuje-li stavba do ochranného pásma, následuje
-     samostatná žádost o vyjádření s okótovanou situací a projektovou dokumentací; vyžaduje číslo žádosti ze sdělení. EG.D uvádí u obou
-     ještě lhůtu 30, ve složitých případech 60 dnů, od 1. 1. 2027 ale platí § 181 ve znění novely (bod 4).
+     samostatná žádost o vyjádření s okótovanou situací a projektovou dokumentací; vyžaduje číslo žádosti ze sdělení. EG.D na webu (28. 12. 2026)
+     uváděla u obou ještě dřívější lhůtu 30, ve složitých případech 60 dnů; platí ale lhůta podle bodu 4.
 6. **Vyjádření promítnout do projektu** (ochranná pásma, křížení, vzdálenosti, kapacitní podmínky) a předat projektantovi.
 
 ## Ochranná pásma (orientačně)
 - Elektřina (§ 46 EZ): podzemní vedení do 110 kV 1 m od krajního kabelu (odst. 5); nadzemní vedení 1–35 kV s izolovanými vodiči
-  2 m, bez izolace 7 m (odst. 3). Plyn (§ 68 odst. 2 EZ): plynovody a přípojky do 4 bar 1 m v zastavěném území obce (2 m mimo;
-  od 1. 1. 2027 „zastavitelném“, čl. XLIII bod 39 zák. 215/2026 Sb.),
-  4–40 bar 2 m. Voda a kanalizace (§ 23 odst. 3): do DN 500 1,5 m, nad DN 500 2,5 m od vnějšího líce potrubí.
-- Stavby, zemní práce a trvalé porosty v pásmu jen se souhlasem vlastníka (§ 46 odst. 8 EZ, § 68 odst. 4 EZ, § 23 odst. 4).
+  2 m, bez izolace 7 m (odst. 3). Plyn (§ 68 odst. 2 EZ): plynovody a přípojky do 4 bar 1 m v zastavitelném území obce, mimo ně 2 m;
+  4–40 bar 2 m. Voda a kanalizace (§ 23 odst. 3): do průměru 500 mm 1,5 m, nad 500 mm 2,5 m od vnějšího líce potrubí;
+  u potrubí nad 200 mm uloženého hlouběji než 2,5 m o 1 m víc.
+- Stavby a zemní práce v pásmu jen se souhlasem vlastníka nebo provozovatele sítě (§ 46 odst. 8 a 11 EZ, § 68 odst. 4 EZ, § 23 odst. 4).
+  Trvalé porosty: nad podzemním elektrickým vedením jsou zakázané (§ 46 odst. 10 EZ), do 2 m od plynovodu a přípojky jen se souhlasem, koření-li
+  hlouběji než 20 cm nad potrubí (§ 68 odst. 6 EZ), u vodovodu a kanalizace jen se souhlasem (§ 23 odst. 4).
 
 ## Je vyjádření přílohou žádosti o povolení stavby?
 **Ano.** Žádost o povolení záměru obsahuje vyjádření vlastníků veřejné dopravní nebo technické infrastruktury uvedených v DTM,
-týká-li se záměr této infrastruktury (§ 184 odst. 2 písm. f) ve znění od 1. 1. 2027; do konce roku 2026 bez dodatku
-„týká-li se záměr…“). Dokladová část dokumentace (příloha č. 1 vyhl. 131/2024 Sb.) uvádí **bod 3.1** – vyjádření
+týká-li se záměr této infrastruktury (§ 184 odst. 2 písm. f)). Dokladová část dokumentace (příloha č. 1 vyhl. 131/2024 Sb.) uvádí **bod 3.1** – vyjádření
 k možnosti a způsobu napojení (lze vyznačit na situačním výkrese), **bod 3.2** – vyjádření k podmínkám zřízení stavby a prací
 v ochranných a bezpečnostních pásmech, bod 1 – stanoviska dotčených orgánů, bod 5 – ostatní vyjádření. **Smlouvy o připojení**
-mezi doklady nejsou (viz krok smlouvy-o-pripojeni). Vyhláška 131/2024 se zrušuje k 1. 1. 2027, ale přechodně platí (čl. II bod 53)
-a dokumentaci podle dosavadních předpisů lze přikládat 3 roky (čl. II bod 42). Podklad pro nové nařízení vlády nebyl nalezen.
+mezi doklady nejsou (viz krok smlouvy-o-pripojeni). Vyhláška 131/2024 je k 1. 1. 2027 zrušená, do nového nařízení vlády, nejdéle do 31. 12. 2027, se
+podle ní ale dál postupuje (215/2026 Sb., čl. II bod 53). Dokumentaci zpracovanou podle dřívějších předpisů lze k žádosti přikládat
+do 31. 12. 2029 (čl. II bod 42).
 
 ## Platnost vyjádření
 Zákon (§ 180, § 181) dobu platnosti vyjádření vlastníka infrastruktury neuvádí. Praktickou platnost si správci uvádějí sami
 ve vyjádření; vždy ji zkontrolujte a hlídejte, aby vyjádření nebylo při podání žádosti prošlé.
 
-## Co se mění od 2027 / 2028
-- 1. 1. 2027: lhůta 30 dnů + 15 u energetiky, fikce souhlasu, užší rozsah dokumentace k žádosti, „týká-li se záměr“ (viz plánované změny).
-- Povinnost stavebníka a editorů průběžně zapisovat nově dokončené sítě do DTM (§ 4b odst. 8–9 zákona 200/1994 Sb.; podklad = zaměření
-  dokončené stavby; novela 215/2026 – nová věta, používá se pro stavby dokončené od účinnosti).
-- 1. 1. 2028: krajské a obecní stavební úřady nahradí úřady rozvoje území krajů (čl. II body 9–10) – adresát žádosti o povolení se změní.
+## Zápis nových sítí do DTM
+Dokončenou síť zapisuje do DTM její vlastník (za něj případně správce nebo provozovatel), a to bezodkladně; podkladem je zaměření
+dokončené stavby (§ 4b odst. 7 a 8 zákona 200/1994 Sb.). Stavebník předává správci DTM údaje o vybraných stavebních a technických objektech
+na povrchu, pod ním nebo nad ním (§ 4b odst. 4 písm. b) a odst. 9).
 
 ## Nejistoty
 - Portály GasNet a EG.D ověřeny 28. 12. 2026 v prohlížeči (bod 5), jejich napojení na Portál stavebníka weby nezmiňují. Portály ČEZ, PRE a CETIN ověřeny nebyly.
-- Zda už vyšlo nebo je v připomínkovém řízení nové nařízení vlády podle § 333 odst. 1 (nahrazující 131/2024 a 149/2024): vyhledáváním nenalezeno; sledovat eKLEP/MMR.
+- Nové nařízení vlády podle § 333 odst. 1 (nahradí vyhlášky 131/2024 a 149/2024) k 1. 1. 2027 nevyšlo a jeho návrh jsme nenašli; před podáním žádosti ověřte, zda neplatí nový formulář.
 - Někteří vlastníci data do DTM dosud nenahráli (kraj 12/2024); stav se mohl změnit.
 - Doba platnosti vyjádření – ze zákona neplyne; řídí se obsahem vyjádření.
 - Od kdy platí domněnka, že sítě mimo DTM neexistují (čl. II bod 47, 3 roky od účinnosti zákona): počítáme od obecné účinnosti

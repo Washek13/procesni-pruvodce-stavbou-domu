@@ -37,9 +37,9 @@ doba:
   min: 20
   obvykle: 30
   max: 60
-  zakonna_lhuta: Katastrální úřad rozhoduje o vkladu do 20 dnů od podání návrhu (§ 17 katastrálního zákona
-    256/2013 Sb.; v praxi se lhůty u složitějších případů prodlužují); vlastnictví vzniká s účinky ke
-    dni podání návrhu
+  zakonna_lhuta: Katastrální úřad vklad povolí nejdříve po uplynutí 20 dnů od odeslání informace o tom, že
+    práva jsou dotčena změnou (§ 18 odst. 1 katastrálního zákona 256/2013 Sb.); pevnou lhůtu pro rozhodnutí
+    zákon nestanoví. Právní účinky nastávají k okamžiku, kdy návrh došel katastrálnímu úřadu (§ 10)
   poznamka: Doba vkladového řízení v praxi 20–30 dnů, poté vyrovnání z úschovy, převzetí pozemku a přiznání
     k dani z nemovitých věcí (do 31. 1. následujícího roku).
   zdroj: https://e-sbirka.gov.cz/sb/2013/256
@@ -66,8 +66,8 @@ stav: overeno
    stanoveném formuláři s označením účastníků, nemovitostí a práv (§ 14 odst. 1 zákona 256/2013 Sb.).
    Přílohou je vkladová listina (kupní smlouva), případně plná moc s úředně ověřeným podpisem, a další
    listiny, které vyžaduje jiný předpis (§ 15). Bez vkladové listiny se k návrhu nepřihlíží (§ 15 odst. 2).
-2. Zaplatit správní poplatek 2 000 Kč za návrh na vklad (položka 120 písm. a) sazebníku zákona 634/2004 Sb.,
-   znění k 2026-12-18 i 2027-01-01 shodné). Návrh na vklad zástavního práva banky je samostatný návrh se
+2. Zaplatit správní poplatek 2 000 Kč za návrh na vklad (položka 120 písm. a) sazebníku zákona 634/2004 Sb.).
+   Návrh na vklad zástavního práva banky je samostatný návrh se
    samostatným poplatkem.
 3. Katastr nejpozději následující pracovní den vyznačí plombu (§ 9 odst. 1) a informuje vlastníka
    a další oprávněné o dotčení právních poměrů (§ 16 odst. 1). Právní účinky vkladu nastanou k okamžiku,

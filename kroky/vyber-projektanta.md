@@ -5,7 +5,7 @@ faze: priprava
 popis: >
   Dokumentaci pro povolení stavby rodinného domu musí zpracovat projektant, tedy osoba
   s autorizací podle zákona č. 360/1992 Sb. Výjimka pro neautorizované zpracovatele
-  jednoduchých staveb se na RD nevztahuje ani po novele 2027. Stavebník vybere autorizovaného
+  jednoduchých staveb se na RD nevztahuje. Stavebník vybere autorizovaného
   architekta nebo inženýra, který bude hlavním projektantem a zajistí i další profese.
   Uzavře s ním smlouvu o dílo s nehmotným výsledkem.
 vstupy:
@@ -16,7 +16,7 @@ vystupy:
   - Smlouva s hlavním projektantem (rozsah fází, cena, termíny, licence, pojištění, inženýrská činnost, plná moc)
   - Seznam profesí a subdodavatelů projektu (statika, TZB, PBŘ, energetik, geodet, geolog)
   - Doklad o pojištění odpovědnosti projektanta
-  - Rozhodnutí, zda objednat i dokumentaci pro provádění stavby (od 2027 u RD nepovinná)
+  - Rozhodnutí, zda objednat i dokumentaci pro provádění stavby (u RD nepovinná)
 zavisi_na:
   - zamer-a-zadani
 zdroje:
@@ -32,7 +32,7 @@ zdroje:
   - nazev: Zákon č. 283/2021 Sb. – projektant, hlavní projektant, povinnosti stavebníka a projektanta
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 14 písm. b), c); § 160 odst. 1; § 162"
-  - nazev: Zákon č. 283/2021 Sb. – stavební úřad neposuzuje technické požadavky, za které odpovídá projektant (od 1. 1. 2027)
+  - nazev: Zákon č. 283/2021 Sb. – stavební úřad neposuzuje technické požadavky, za které odpovídá projektant
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 193 odst. 1 písm. c)"
   - nazev: Zákon č. 360/1992 Sb., autorizační zákon – působnost autorizovaného architekta, inženýra a technika
@@ -71,19 +71,13 @@ zdroje:
   - nazev: eStav.cz – fáze a celková cena projektové dokumentace RD (cca 10 % stavebních nákladů)
     url: https://www.estav.cz/cz/6392.projektova-dokumentace-na-rodinny-dum-jak-dlouho-trva-jake-jsou-faze-a-celkova-cena
     paragraf: ""
-  - nazev: Zákon č. 215/2026 Sb., novela stavebního zákona
-    url: https://e-sbirka.gov.cz/sb/2026/215
-    paragraf: "čl. I body 351, 352, 355, 366, 370, 442; čl. XX"
-planovane_zmeny:
-  - popis: "Novela č. 215/2026 Sb. (čl. I bod 351): dokumentaci jednoduchých staveb (s výjimkou staveb pro bydlení a rodinnou rekreaci a vodních děl) a pasport stavby může zpracovat i osoba se SŠ stavebního směru pro pozemní stavby a 5 lety praxe (dosud 3 roky). Pro RD se nic nemění, DPP smí zpracovat jen projektant."
-    ucinnost: "2027-01-01"
-    zdroj: https://e-sbirka.gov.cz/sb/2026/215
-  - popis: "Novela č. 215/2026 Sb. (bod 442): stavební úřad neposuzuje technické požadavky na stavby, za které v DPP odpovídá projektant (§ 193 odst. 1 písm. c)). Kvalita projektanta, jeho pojištění a smluvní odpovědnost proto získávají na váze."
-    ucinnost: "2027-01-01"
-    zdroj: https://e-sbirka.gov.cz/sb/2026/215
-  - popis: "Novela č. 215/2026 Sb. (body 355, 366): DPS přestává být u RD povinná. Ve smlouvě s projektantem je proto třeba výslovně rozhodnout, zda se DPS (a výkaz výměr) objednává."
-    ucinnost: "2027-01-01"
-    zdroj: https://e-sbirka.gov.cz/sb/2026/215
+  - nazev: Zákon č. 283/2021 Sb. – dokumentace pro provádění stavby není u RD povinná
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 157 odst. 1 písm. d); § 160 odst. 2 písm. a)"
+  - nazev: Vyhláška č. 131/2024 Sb. – údaje o projektantech v průvodním listu; zrušena, dočasně se podle ní postupuje (čl. II bod 53 zák. 215/2026 Sb.)
+    url: https://e-sbirka.gov.cz/sb/2024/131
+    paragraf: "příloha č. 1, část A.1.2"
+planovane_zmeny: []
 doba:
   min: 14
   obvykle: 30
@@ -97,8 +91,8 @@ stav: overeno
 1. **Ověřit autorizaci.** Projektová dokumentace musí být zpracována projektantem (§ 155 písm. a),
    § 156 odst. 1). Projektantem se rozumí fyzická osoba oprávněná podle autorizačního zákona
    (§ 14 písm. b)). Dokumentace pro povolení RD je projektová dokumentace (§ 157 odst. 1 písm. a)).
-   Výjimka podle § 156 odst. 2 pro osoby se vzděláním a praxí se na stavby pro bydlení výslovně
-   nevztahuje. Kdo smí DPP zpracovat:
+   Výjimka podle § 156 odst. 2 pro osoby se stavebním vzděláním (vysokoškolským, nebo středním
+   s maturitou a 5 lety praxe v projektování) se na stavby pro bydlení výslovně nevztahuje. Kdo smí DPP zpracovat:
    - **autorizovaný architekt** (obor architektura): DPP s výjimkou inženýrských staveb a v DPS jen
      architektonicko-stavební řešení (§ 17 písm. c) zák. 360/1992 Sb.),
    - **autorizovaný inženýr** (pozemní stavby): DPP i DPS. Výjimkou je pozemní stavba, kterou zvláštní
@@ -148,7 +142,7 @@ stav: overeno
    postupuje s odbornou péčí a dílo je předané, když je dokončeno a objednatel ho může užít
    (§ 2631, § 2632 OZ). Do smlouvy patří:
    - **rozsah a výstupy:** výstupy každé fáze, výslovně i to, zda se objednává DPS a výkaz výměr
-     (od 2027 u RD nepovinné),
+     (u RD nejsou povinné, bez výslovného ujednání je tedy nedostanete),
    - **termíny a cena:** harmonogram, cena po fázích, počet konzultací a variant,
    - **podklady:** kdo zajišťuje geodeta, geologa a vyjádření správců sítí,
    - **zastupování:** zda projektant zastupuje stavebníka v řízení na základě plné moci (§ 17
@@ -162,9 +156,9 @@ stav: overeno
    od převzetí stavby (§ 2629 odst. 1 OZ). Kdo dodal stavební dokumentaci, ručí za vady stavby
    společně a nerozdílně se zhotovitelem, ledaže prokáže, že vadu nezpůsobila chyba v dokumentaci
    (§ 2630 odst. 1 písm. b)). Projektant je povinen zpracovat projektovou dokumentaci v souladu
-   s právními předpisy (§ 162 odst. 2 písm. b) stavebního zákona); od 1. 1. 2027 zákon výslovně
-   stanoví, že za tento soulad odpovídá (§ 162 odst. 4 věta první ve znění novely 215/2026 Sb.,
-   čl. I bod 370).
+   s právními předpisy (§ 162 odst. 2 písm. b) stavebního zákona) a za tento soulad odpovídá (§ 162
+   odst. 4). Stavební úřad technické požadavky na stavbu, za které odpovídá projektant, neposuzuje
+   (§ 193 odst. 1 písm. c)). O to víc záleží na kvalitě projektanta, jeho pojištění a smlouvě.
 
 ## Varianty
 - **Typový projekt:** smlouva s prodejcem projektu (licence) a smlouva s místním autorizovaným
@@ -176,7 +170,7 @@ stav: overeno
 - **Autorizovaný technik:** výklad, že technik nezpracuje celou DPP rodinného domu, pochází z doby
   starého stavebního zákona ([stanovisko z roku 2008](https://www.ckait.cz/content/stanovisko-k-opravneni-autorizovaneho-technika),
   [PROFESIS](https://profesis.ckait.cz/dokumenty-ckait/a-2/a-2-1/)). Dnešní § 19 písm. a)
-  autorizačního zákona rodinné domy výslovně nezmiňuje a novela 215/2026 Sb. ho nemění. Novější výklad
+  autorizačního zákona rodinné domy výslovně nezmiňuje. Novější výklad
   jsme k 31. 12. 2026 nenašli. Co s tím: vyberte autorizovaného architekta nebo inženýra. Nabízí-li
   projekt technik, chtějte ve smlouvě jména a autorizace osob, které zpracují zbylé části.
 - **Honoráře:** částky pocházejí od jedné kanceláře a z odborného webu, ne ze statistiky. Kalkulačka

@@ -42,13 +42,9 @@ dokumenty:
   uverova-smlouva-pozemek:
     nazev: Úvěrová smlouva na koupi pozemku
     vzory: [zajištěné financování]
-  povoleni-deleni:
-    nazev: Povolení dělení nebo scelení pozemků
-    vzory: [povolení dělení pozemku]
-    koncovy: true
   gp-deleni:
     nazev: Geometrický plán pro rozdělení pozemku
-    vzory: [geometrický plán a povolení dělení, geometrický plán pro rozdělení]
+    vzory: [geometrický plán pro rozdělení]
   rezervacni-smlouva:
     nazev: Rezervační smlouva
     vzory: [rezervační smlouva nebo smlouva o smlouvě budoucí]

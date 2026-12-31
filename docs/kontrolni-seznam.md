@@ -26,11 +26,10 @@ Kroky jsou seřazené po fázích a v nich v pořadí, v jakém na sebe navazuj�
   - [ ] Získat: **Volba varianty vody a odpadních vod** – Stavebník s projektantem (případně s hydrogeologem)
 - [ ] **[Ověření územního plánu a regulací](../kroky/overeni-uzemniho-planu.md)** – obvykle 7 dnů
   - Mít připraveno: Užší výběr pozemků
-  - [ ] Získat: **Výsledek ověření územního plánu** – Stavebník sám z územního plánu (geoportál, web obce, pořizovatel); nejjistější je písemná předběžná informace stavebního úřadu nebo od 1. 1. 2027 pořizovatele ÚP (§ 174)
-  - [ ] Získat: **Předběžná informace stavebního úřadu** – Stavební úřad, dotčený orgán, od 1. 1. 2027 i pořizovatel územního plánu (§ 174 SZ)
+  - [ ] Získat: **Výsledek ověření územního plánu** – Stavebník sám z územního plánu (geoportál, web obce, pořizovatel); nejjistější je písemná předběžná informace stavebního úřadu nebo pořizovatele ÚP (§ 174)
+  - [ ] Získat: **Předběžná informace stavebního úřadu** – Stavební úřad, dotčený orgán, pořizovatel územního plánu (§ 174 SZ)
 - [ ] **[Dělení nebo scelení pozemků (volitelné)](../kroky/deleni-sceleni-pozemku.md)** – *volitelné*, obvykle 2 měs.
   - [ ] Získat: **Geometrický plán pro rozdělení pozemku** – Zeměměřický inženýr (geodet) vyhotoví a ověří, katastrální úřad potvrdí (§ 85 vyhl. 357/2013 Sb.)
-  - [ ] Získat: **Povolení dělení nebo scelení pozemků** – Do 31. 12. 2026 stavební úřad (nestavební záměr, § 216–217 SZ); od 1. 1. 2027 se nevydává
   - [ ] Získat: **Kupní smlouva** – Prodávající a kupující (smluvní strany), zpravidla s advokátem nebo notářem
   - [ ] Získat: **Geometrický plán pro vyznačení budovy** – Autorizovaný zeměměřický inženýr vyhotoví, katastrální úřad potvrdí
 - [ ] **[Orientační prověrka rizik a omezení pozemku](../kroky/proverka-rizik-pozemku.md)** – obvykle 7 dnů
@@ -60,7 +59,7 @@ Kroky jsou seřazené po fázích a v nich v pořadí, v jakém na sebe navazuj�
 - [ ] **[Stavební záměr a zadání pro projektanta](../kroky/zamer-a-zadani.md)** – obvykle 21 dnů
   - Mít připraveno: Pozemek ve vlastnictví stavebníka; Výpis z listu vlastnictví; Výsledek ověření sítí a přístupu
   - [ ] Získat: **Zadání stavby (stavební program)** – Stavebník sám (stavební program)
-  - [ ] Získat: **Výsledek ověření územního plánu** – Stavebník sám z územního plánu (geoportál, web obce, pořizovatel); nejjistější je písemná předběžná informace stavebního úřadu nebo od 1. 1. 2027 pořizovatele ÚP (§ 174)
+  - [ ] Získat: **Výsledek ověření územního plánu** – Stavebník sám z územního plánu (geoportál, web obce, pořizovatel); nejjistější je písemná předběžná informace stavebního úřadu nebo pořizovatele ÚP (§ 174)
   - [ ] Získat: **Rozhodnutí o způsobu realizace** – Stavebník sám (generální dodavatel, dům na klíč, nebo svépomoc s dílčími dodavateli)
 - [ ] **[Výběr projektanta a smlouva o projektových službách](../kroky/vyber-projektanta.md)** – obvykle 30 dnů
   - Mít připraveno: Zadání stavby (stavební program)
@@ -137,7 +136,7 @@ Kroky jsou seřazené po fázích a v nich v pořadí, v jakém na sebe navazuj�
   - [ ] Získat: **Povolení k odběru podzemní vody** – Vodoprávní úřad obce s rozšířenou působností
   - [ ] Získat: **Rozhodnutí o povolení záměru** – Stavební úřad (od 1. 1. 2028 územní pracoviště úřadu rozvoje území kraje)
 - [ ] **[Předběžná informace stavebního úřadu a dotčených orgánů (volitelné)](../kroky/predbezna-informace.md)** – *volitelné*, obvykle 20 dnů
-  - [ ] Získat: **Předběžná informace stavebního úřadu** – Stavební úřad, dotčený orgán, od 1. 1. 2027 i pořizovatel územního plánu (§ 174 SZ)
+  - [ ] Získat: **Předběžná informace stavebního úřadu** – Stavební úřad, dotčený orgán, pořizovatel územního plánu (§ 174 SZ)
 - [ ] **[Souhlasy sousedů a dalších účastníků pro zrychlené řízení (volitelné)](../kroky/souhlasy-ucastniku-rizeni.md)** – *volitelné*, obvykle 21 dnů
   - Mít připraveno: Dokumentace pro povolení stavby
   - [ ] Získat: **Souhlasy účastníků řízení** – Účastníci řízení (vlastníci sousedních pozemků a staveb, obec, případně vlastník pozemku) – podepisují je sami
@@ -151,7 +150,7 @@ Kroky jsou seřazené po fázích a v nich v pořadí, v jakém na sebe navazuj�
 - [ ] **[Řízení o povolení stavby (vyrozumění, námitky, posouzení)](../kroky/povolovaci-rizeni.md)** – obvykle 30 dnů
   - Mít připraveno: Žádost o povolení záměru
   - [ ] Získat: **Podklady pro rozhodnutí** – Stavební úřad (vyrozumění o zahájení řízení, vypořádání námitek); námitky podávají účastníci
-  - [ ] Získat: **Výsledek ověření územního plánu** – Stavebník sám z územního plánu (geoportál, web obce, pořizovatel); nejjistější je písemná předběžná informace stavebního úřadu nebo od 1. 1. 2027 pořizovatele ÚP (§ 174)
+  - [ ] Získat: **Výsledek ověření územního plánu** – Stavebník sám z územního plánu (geoportál, web obce, pořizovatel); nejjistější je písemná předběžná informace stavebního úřadu nebo pořizovatele ÚP (§ 174)
 - [ ] **[Rozhodnutí o povolení stavby a nabytí právní moci](../kroky/povoleni-zameru.md)** – obvykle 20 dnů
   - Mít připraveno: Podklady pro rozhodnutí; Souhlasy účastníků řízení
   - [ ] Získat: **Rozhodnutí o povolení záměru** – Stavební úřad (od 1. 1. 2028 územní pracoviště úřadu rozvoje území kraje)

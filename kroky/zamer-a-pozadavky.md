@@ -30,7 +30,7 @@ zdroje:
     paragraf: "§ 4 odst. 5, příloha položka C"
   - nazev: Zákon č. 334/1992 Sb., o ochraně ZPF – odvod za odnětí půdy (sazebník v příloze)
     url: https://e-sbirka.gov.cz/sb/1992/334
-    paragraf: "§ 11 odst. 1, příloha část D body 1–4"
+    paragraf: "§ 11 odst. 1, § 11a odst. 1 písm. s), příloha část D body 1–4"
   - nazev: Vyhláška č. 441/2013 Sb., oceňovací vyhláška – základní ceny zemědělských pozemků podle BPEJ
     url: https://e-sbirka.gov.cz/sb/2013/441
     paragraf: "příloha č. 4"
@@ -57,7 +57,8 @@ stav: overeno
   advokáta a banky je třeba poptat. Daň z nabytí nemovitých věcí se neplatí (viz
   [kupni-smlouva](kupni-smlouva.md)).
 - Odvod za odnětí ze ZPF (u pozemku vedeného jako orná půda, zahrada, TTP) platí stavebník
-  (§ 11 odst. 1 zákona 334/1992 Sb.). U RD fyzické osoby pro vlastní bydlení je to základní cena
+  (§ 11 odst. 1 zákona 334/1992 Sb.); u stavby pro bydlení ve stavební proluce se nestanoví
+  (§ 11a odst. 1 písm. s)). U RD fyzické osoby pro vlastní bydlení je to základní cena
   půdy podle BPEJ (1,15–19,79 Kč/m², příloha č. 4 vyhlášky 441/2013 Sb.) × koeficient třídy
   ochrany (4–11) × odnímaná plocha, tj. pro 250 m² zhruba 1 150 až 54 000 Kč (příklad
   výpočtu v [proverka-rizik-pozemku](proverka-rizik-pozemku.md)).
@@ -65,9 +66,9 @@ stav: overeno
   [financovani-koupe](financovani-koupe.md)). Při limitu LTV 80 % (do 36 let 90 %) musí
   být zbytek, tedy alespoň 10–20 % hodnoty zástavy, z vlastních zdrojů.
 - Limity ČNB jsou závazné: poskytovatel nesmí úvěr zajištěný obytnou nemovitostí poskytnout
-  nad stanovenou hranici (s výjimkou 5 % objemu čtvrtletně), zákon č. 6/1993 Sb. § 45a odst. 1,
+  nad stanovenou hranici (s výjimkou nejvýše 5 % objemu čtvrtletně), zákon č. 6/1993 Sb. § 45a odst. 1,
   hranici stanoví ČNB opatřením obecné povahy podle § 45b (č. I/2021, naposledy změněno
-  29. 11. 2023; ČNB na svém webu k 12/2026 uvádí LTV 80 %, do 36 let 90 %).
+  29. 11. 2023; stav k 1. 1. 2027: LTV 80 %, do 36 let 90 %).
   Pro žadatele do 36 let je hranice LTV o 10 procentních bodů vyšší (§ 45b odst. 1).
 - Požadavky rozdělte na nutné (např. zastavitelná plocha pro bydlení, přístup z veřejné
   komunikace) a přání (výhled, orientace zahrady k jihu).

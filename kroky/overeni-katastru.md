@@ -21,13 +21,19 @@ zdroje:
     paragraf: ""
   - nazev: "Zákon č. 256/2013 Sb., katastrální zákon – právo nahlížet, plomba, poznámky, poznámka spornosti"
     url: https://e-sbirka.gov.cz/sb/2013/256
-    paragraf: "§ 9 odst. 1, § 22–24, § 52 odst. 1"
+    paragraf: "§ 9, § 10, § 22–24, § 33 písm. c), § 49, § 52 odst. 1"
   - nazev: "Vyhláška č. 357/2013 Sb., o katastru nemovitostí – členění listu vlastnictví (části A, B, B1, C, D, E, F)"
     url: https://e-sbirka.gov.cz/sb/2013/357
     paragraf: "§ 23 odst. 2"
   - nazev: "Zákon č. 89/2012 Sb., občanský zákoník – právní vady"
     url: https://e-sbirka.gov.cz/sb/2012/89
     paragraf: "§ 1920, § 1917, § 1921"
+  - nazev: "Zákon č. 89/2012 Sb. – vytýkání vad u koupě"
+    url: https://e-sbirka.gov.cz/sb/2012/89
+    paragraf: "§ 2112, § 2129 odst. 2"
+  - nazev: "Zákon č. 634/2004 Sb., o správních poplatcích – výpis z katastru"
+    url: https://e-sbirka.gov.cz/sb/2004/634
+    paragraf: "příloha, položka 119 písm. a)"
   - nazev: "Insolvenční rejstřík (nástroj)"
     url: https://isir.justice.cz/
     paragraf: ""
@@ -46,9 +52,10 @@ naklady:
     typ: poplatek
     min: 0
     max: 300
-    poznamka: Nahlížení je zdarma; ověřený výpis cca 100 Kč za LV přes dálkový přístup, na Czech POINT
-      cca 100 Kč za první stranu + 50 Kč za další. Zdroje se u částek rozcházejí, ověřte aktuální sazebník
-      ČÚZK.
+    poznamka: Nahlížení je zdarma; výpis vydaný katastrálním úřadem stojí 100 Kč za každých i započatých
+      20 měrných jednotek (položka 119 písm. a) sazebníku zákona 634/2004 Sb.). Ceny přes dálkový přístup
+      a na Czech POINT (cca 100 Kč za první stranu a 50 Kč za další) se ve zdrojích rozcházejí, ověřte je
+      v ceníku.
     zdroj: https://www.cuzk.gov.cz/Aplikace-DP-do-KN/Aplikace-DP-do-KN/Uctovani-vystupu-z-KN-poskytovanych-DP-A-WSDP.aspx
   - polozka: Právní prověrka listu vlastnictví advokátem (samostatně mimo balíček kupní smlouvy)
     typ: sluzba

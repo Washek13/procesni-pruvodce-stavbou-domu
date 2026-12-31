@@ -31,7 +31,7 @@ lhuty:
     krok: overeni-uzemniho-planu
     paragraf: "§ 174 SZ"
     url: "https://e-sbirka.gov.cz/sb/2021/283"
-    poznamka: "Od 1. 1. 2027 nové znění § 174 (konzultace a předběžné informace, novela 215/2026 Sb.); délka lhůty v textu kroku beze změny."
+    poznamka: "Stejná lhůta platí i pro předběžnou informaci obce a pořizovatele územního plánu (§ 174 odst. 4 a 5)."
 
   - co: "Vytknutí právní vady pozemku (práva z vadného plnění)"
     lhuta: "bez zbytečného odkladu, nejpozději do 6 měsíců od převzetí"
@@ -115,7 +115,7 @@ lhuty:
     krok: proverka-rizik-pozemku
     paragraf: "§ 10 odst. 7 zákona 334/1992 Sb."
     url: "https://e-sbirka.gov.cz/sb/1992/334"
-    poznamka: "Od 1. 1. 2027 souhlas vydává stavební úřad v rozhodnutí o povolení záměru (§ 9 odst. 9, § 17c)."
+    poznamka: "V roce 2027 vydává souhlas obecní úřad obce s rozšířenou působností (§ 15 písm. k)); od 1. 1. 2028 stavební úřad v rozhodnutí o povolení záměru (§ 9 odst. 9, § 17c; čl. XVII bod 3 zákona 215/2026 Sb.)."
 
   # ===== priprava =====
   - co: "Předběžná informace o záměru (informace o podmínkách území a dotčených orgánech)"
@@ -124,15 +124,15 @@ lhuty:
     krok: zamer-a-zadani
     paragraf: "§ 174 SZ"
     url: "https://e-sbirka.gov.cz/sb/2021/283"
-    poznamka: "Totéž v krocích architektonicka-studie a overeni-uzemniho-planu; od 1. 1. 2027 nové znění § 174 (novela 215/2026 Sb.), délka lhůty v textu beze změny."
+    poznamka: "Totéž v krocích architektonicka-studie a overeni-uzemniho-planu."
 
   - co: "Vyjádření vlastníka technické a dopravní infrastruktury (správce sítí)"
-    lhuta: "do 31. 12. 2026: 30 dnů, ve zvlášť složitých případech 60 dnů od doručení úplné žádosti; od 1. 1. 2027: 30 dnů, u energetické infrastruktury prodloužitelné o 15 dnů; nevydá-li vyjádření včas, považuje se za souhlasné a bez podmínek"
+    lhuta: "30 dnů od doručení úplné žádosti, u energetické infrastruktury prodloužitelné o 15 dnů; nevydá-li vyjádření včas, považuje se za souhlasné a bez podmínek"
     kdo: "vlastník / správce infrastruktury"
     krok: vyjadreni-spravcu-siti
     paragraf: "§ 181 odst. 1 a 5 SZ"
     url: "https://e-sbirka.gov.cz/sb/2021/283"
-    poznamka: "Znění podle novely 215/2026 Sb. (od 1. 1. 2027; lhůty podle § 181 odst. 5 začínají běžet nejdříve od 1. 1. 2027, již prodloužené lhůty platí dál). Při mlčení doložit doručení žádosti a uplynutí lhůty."
+    poznamka: "Přechodně u žádostí podaných do 31. 12. 2026: lhůta pro souhlas mlčením běží nejdříve od 1. 1. 2027, již prodloužené lhůty platí dál (čl. II bod 40 zákona 215/2026 Sb.). Při mlčení doložit doručení žádosti a uplynutí lhůty."
 
   - co: "Platnost vyjádření správce sítě"
     lhuta: "zákonem neurčena; řídí se obsahem vyjádření"
@@ -493,12 +493,12 @@ lhuty:
     poznamka: "Totéž v kroku oznameni-zahajeni-stavby (stejnopis vyvěsit u vstupu na staveniště)."
 
   - co: "Dokumentace pro provádění stavby RD"
-    lhuta: "do 31. 12. 2026 povinná; od 1. 1. 2027 ji stavební zákon u RD nevyžaduje"
+    lhuta: "u RD, který je jednoduchou stavbou, ji zákon nevyžaduje; u většího domu před zahájením stavby"
     kdo: "stavebník"
     krok: oznameni-zahajeni-stavby
-    paragraf: "§ 160 odst. 2 písm. a) SZ (znění do 31. 12. 2026)"
+    paragraf: "§ 160 odst. 2 písm. a) a příloha č. 2 odst. 1 písm. a) SZ"
     url: "https://e-sbirka.gov.cz/sb/2021/283"
-    poznamka: "Zhotovitelé ji prakticky obvykle potřebují i po 1. 1. 2027."
+    poznamka: "Zhotovitelé ji prakticky obvykle potřebují. U staveb zahájených do 31. 12. 2026 byla povinná."
 
   - co: "Pozvání dalších osob ke kontrolní prohlídce stavby"
     lhuta: "písemná výzva doručená nejméně 5 dnů předem"

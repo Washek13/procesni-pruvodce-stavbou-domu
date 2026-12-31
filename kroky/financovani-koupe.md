@@ -51,19 +51,14 @@ zdroje:
     paragraf: "§ 2 odst. 2, § 83, § 86, § 111, § 113, § 117–117a, § 118"
 planovane_zmeny:
   - popis: >
-      Zákon č. 159/2026 Sb. (smlouvy o finančních službách uzavírané na dálku) doplňuje do § 94
-      zákona 257/2016 Sb. nový odst. 6: na předsmluvní informace ke spotřebitelskému úvěru se
-      nepoužijí § 1843–1845 občanského zákoníku. Věcně se pro úvěr na bydlení nic nemění.
-    ucinnost: "2027-01-01"
-    zdroj: https://e-sbirka.gov.cz/sb/2026/159
-  - popis: >
       Zákon č. 217/2026 Sb. (transpozice nové směrnice o spotřebitelském úvěru) mění zákon 257/2016 Sb.
       Pro úvěry na bydlení mimo jiné: nová pravidla posouzení úvěruschopnosti (zákaz citlivých údajů
       a dat ze sociálních sítí, souhrnné posouzení spoludlužníků, práva při automatizovaném
       posouzení – § 86 odst. 3–6); domněnka úvěruschopnosti po 18 měsících řádného splácení
       (§ 87 odst. 2); neoznámí-li banka novou sazbu 3 měsíce před koncem fixace, platí do účinnosti
       změny repo sazba ČNB a lze bez náhrady předčasně splatit (§ 102 odst. 3, § 117 odst. 3 písm. d)).
-      Úvěry sjednané před 1. 2. 2027 se řídí dosavadním zněním, kromě § 102 odst. 3 (čl. II bod 1 a 3).
+      Úvěry sjednané před 1. 2. 2027 se řídí dosavadním zněním, kromě § 102 odst. 3; ten se nepoužije,
+      jen když fixace skončí do 3 měsíců od účinnosti (čl. II body 1 a 3).
     ucinnost: "2027-02-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/217
 doba:
@@ -85,11 +80,11 @@ naklady:
 stav: overeno
 ---
 
-## Limity ČNB (stav k prosinci 2026)
+## Limity ČNB (stav k 1. 1. 2027)
 - Právní základ: zákon č. 6/1993 Sb., o ČNB, § 45a–45b. Poskytovatel nesmí poskytnout
   spotřebitelský úvěr zajištěný obytnou nemovitostí nad horní hranici úvěrových ukazatelů
-  stanovenou ČNB opatřením obecné povahy; výjimka je do 5 % objemu těchto úvěrů poskytnutých
-  v daném čtvrtletí (§ 45a odst. 1). Porušení nezpůsobuje neplatnost smlouvy (§ 45a odst. 4).
+  stanovenou ČNB opatřením obecné povahy; výjimku mají úvěry do výše 5 % objemu,
+  který poskytovatel poskytl v předcházejícím čtvrtletí (§ 45a odst. 1). Porušení nezpůsobuje neplatnost smlouvy (§ 45a odst. 4).
   Ukazatele: LTV, DSTI, DTI (§ 45a odst. 5); způsob výpočtu stanoví vyhláška ČNB (§ 45a odst. 6).
 - Pro žadatele mladší 36 let (u koupě obytné nemovitosti k vlastnímu bydlení) musí být
   hranice vyšší: LTV o 10 p. b., DSTI o 5 p. b., DTI o jednoroční násobek čistých příjmů
@@ -112,7 +107,7 @@ stav: overeno
   podle tiskové zprávy z 25. 11. 2026 beze změny). Pro první vlastní bydlení se netýká.
 - Proticyklická kapitálová rezerva (požadavek na banky, ne na žadatele) zůstala 25. 11. 2026
   na 1,5 % (tisková zpráva 25. 11. 2026).
-- Nová opatření obecná povahy nabývají účinnosti za 4 měsíce od zveřejnění, zvýšení nebo
+- Nová opatření obecné povahy nabývají účinnosti za 4 měsíce od zveřejnění, zvýšení nebo
   zrušení hranice dnem následujícím po zveřejnění (§ 45b odst. 3). Před podpisem proto limity
   znovu ověřte u banky a na stránce ČNB.
 
@@ -126,7 +121,7 @@ stav: overeno
   (doba na rozmyšlenou, § 111); kratších „7 dnů“ se zákon netýká. Právo odstoupit do 14 dnů
   podle § 118 se vztahuje jen na úvěry jiné než na bydlení, u hypotéky tedy neplatí.
 - Předčasné splacení: kdykoli zcela či zčásti (§ 117 odst. 1). Náhradu nákladů věřitel
-  nesmí požadovat mj. u období bez fixace, do 25 % jistiny v měsíci před výročím, po 24
+  nesmí požadovat mj. u období bez fixace, do 25 % celkové výše úvěru v měsíci před výročím smlouvy, po 24
   měsících při prodeji zástavy (§ 117 odst. 3). U úvěru na bydlení je náhrada omezena
   na účelně vynaložené náklady (administrativa max. 1 000 Kč + úrokový rozdíl, § 117a).
 - Banky půjčují na samotný pozemek často za horších podmínek než na stavbu. Pokud se má
@@ -134,12 +129,11 @@ stav: overeno
 - Banka bude chtít odhad (ocenění) pozemku a zástavní právo k němu, viz krok
   [uverova-a-zastavni-smlouva](uverova-a-zastavni-smlouva.md).
 
-## Změny zákona o spotřebitelském úvěru v roce 2027
-- Od 1. 1. 2027 (zákon č. 159/2026 Sb.) jen technická změna § 94 odst. 6; pro hypotéku bez dopadu.
-- Od 1. 2. 2027 (zákon č. 217/2026 Sb.) se mění řada ustanovení, viz plánované změny. Pro
-  smlouvy uzavřené do 31. 1. 2027 platí dosavadní znění (čl. II bod 1); doba na rozmyšlenou
-  (§ 111), omezení náhrady při předčasném splacení (§ 117a) a výjimka z práva odstoupit (§ 118)
-  u úvěru na bydlení zůstávají.
+## Úvěr sjednaný do 31. 1. 2027 a po něm
+Od 1. 2. 2027 mění zákon č. 217/2026 Sb. řadu ustanovení zákona o spotřebitelském úvěru (viz plánované změny).
+Úvěr sjednaný do 31. 1. 2027 se řídí dosavadním zněním (čl. II bod 1), s výjimkou pravidla o oznámení nové sazby
+(§ 102 odst. 3, čl. II bod 3). Doba na rozmyšlenou (§ 111), omezení náhrady při předčasném splacení (§ 117a)
+a výjimka z práva odstoupit (§ 118) u úvěru na bydlení zůstávají.
 
 ## Otevřená otázka
 - Limity ČNB se mohou změnit; nejbližší jednání bankovní rady o finanční stabilitě bude v roce

@@ -372,12 +372,15 @@ ukoly:
   - rezervacni-smlouva
   - zamer-a-pozadavky
   priorita: 70
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-21T08:13Z
   schvaleni: ano
   od: '2027-01-01'
   beh: vcelka-20261231T2305
   prevzato: 2026-12-31T23:05Z
+  hotovo: 2026-12-31T23:14Z
+  vysledek: Kroky popisují stav od 1. 1. 2027, starý stav jen jako krátká přechodná poznámka; opraveny nalezené
+    věcné chyby. Sbírka 2026 končí 320, nová nařízení vlády nevyšla. Související položky v data/ už upraveny.
 - id: u20261221-02
   typ: sprava
   nazev: 'Přepis na stav po 1. 1. 2027: příprava – dokumentace'
@@ -400,12 +403,15 @@ ukoly:
   - zamereni-pozemku
   - geologicky-a-radonovy-pruzkum
   priorita: 70
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-21T08:13Z
   schvaleni: ano
   od: '2027-01-01'
   beh: vcelka-20261231T2305
   prevzato: 2026-12-31T23:05Z
+  hotovo: 2026-12-31T23:14Z
+  vysledek: Kroky popisují stav od 1. 1. 2027, starý stav jen jako krátká přechodná poznámka; opraveny nalezené
+    věcné chyby. Sbírka 2026 končí 320, nová nařízení vlády nevyšla. Související položky v data/ už upraveny.
 - id: u20261221-03
   typ: sprava
   nazev: 'Přepis na stav po 1. 1. 2027: příprava – průzkumy, sítě, smlouvy'
@@ -428,12 +434,15 @@ ukoly:
   - financovani-stavby
   - dotace-nzu
   priorita: 70
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-21T08:13Z
   schvaleni: ano
   od: '2027-01-01'
   beh: vcelka-20261231T2305
   prevzato: 2026-12-31T23:05Z
+  hotovo: 2026-12-31T23:14Z
+  vysledek: Kroky popisují stav od 1. 1. 2027, starý stav jen jako krátká přechodná poznámka; opraveny nalezené
+    věcné chyby. Sbírka 2026 končí 320, nová nařízení vlády nevyšla. Související položky v data/ už upraveny.
 - id: u20261221-04
   typ: sprava
   nazev: 'Přepis na stav po 1. 1. 2027: povolení – stanoviska a vody'

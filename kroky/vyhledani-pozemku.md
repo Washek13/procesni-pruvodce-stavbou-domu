@@ -23,16 +23,13 @@ zdroje:
   - nazev: Národní geoportál územního plánování
     url: https://uzemniplanovani.gov.cz/
     paragraf: ""
-  - nazev: Zákon č. 283/2021 Sb., stavební zákon (znění od 1. 1. 2027) – zastavitelné území a zastavitelná plocha; omezení staveb v nezastavitelném území
+  - nazev: Zákon č. 283/2021 Sb., stavební zákon – zastavitelné území a zastavitelná plocha; stavby pro bydlení v obci bez územního plánu; omezení staveb v nezastavitelném území
     url: https://e-sbirka.gov.cz/sb/2021/283
-    paragraf: "§ 12 písm. h)–k), § 122"
+    paragraf: "§ 12 písm. h)–k), § 122, § 139 odst. 2"
   - nazev: Zákon č. 89/2012 Sb., občanský zákoník – výhrada zpětné koupě, předkupní právo
     url: https://e-sbirka.gov.cz/sb/2012/89
     paragraf: "§ 2135–2140"
-planovane_zmeny:
-  - popis: "Od 1. 1. 2027 se místo „zastavěného území“ a „nezastavěného území“ používají pojmy zastavitelné území a nezastavitelné území (§ 12 písm. h) a k) SZ). Starší ÚP se čtou podle nových pojmů (čl. II bod 24 zákona 215/2026 Sb.)."
-    ucinnost: "2027-01-01"
-    zdroj: https://e-sbirka.gov.cz/sb/2026/215
+planovane_zmeny: []
 doba:
   min: 14
   obvykle: 120
@@ -48,8 +45,9 @@ stav: overeno
 - Prohlédněte pozemek osobně, za deště i v suchu: podmáčení, svah, příjezd, hluk, okolí.
 - Inzerát „stavební pozemek“ nic nezaručuje. Rozhoduje územní plán: rodinný dům lze
   postavit jen v zastavitelném území (v zastavitelné ploše územního plánu, v obci bez ÚP
-  ve vymezeném zastavitelném území, § 12 písm. h) a i), § 139 odst. 2 SZ ve znění od 2027),
-  v nezastavitelném území ne (§ 122 SZ). Viz
+  ve vymezeném zastavitelném území, § 12 písm. h) a i), § 139 odst. 2 SZ),
+  v nezastavitelném území ne (§ 122 SZ). Starší územní plány ještě mohou místo toho mluvit
+  o „zastavěném“ a „nezastavěném“ území. Viz
   [overeni-uzemniho-planu](overeni-uzemniho-planu.md).
 - V Nahlížení do katastru zkontrolujte vlastníka, výměru, druh pozemku (orná půda
   znamená budoucí vynětí ze ZPF), věcná břemena, zástavní práva a poznámky

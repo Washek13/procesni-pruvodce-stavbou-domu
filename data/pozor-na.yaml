@@ -46,12 +46,12 @@ pozor_na:
     krok: kupni-smlouva
     dusledek: "zaplacená cena bez vlastnického práva, zástava přechází na tebe"
     zdroj: "§ 1105 OZ"
-  - text: "Dělení pozemku: od 2027 ho stavební úřad předem neprověří. Pokud nový pozemek nesplní § 139–140 SZ (přístup, umístění domu, voda), zjistí se to až v řízení o povolení domu. Před podpisem zvaž předběžnou informaci. Vlastní pozemek bez převodu nebo změny druhu či využití katastr od 2027 nerozdělí."
+  - text: "Dělení pozemku stavební úřad předem neprověří. Pokud nový pozemek nesplní § 139–140 SZ (přístup, umístění domu, voda), zjistí se to až v řízení o povolení domu. Před podpisem zvaž předběžnou informaci. Vlastní pozemek bez převodu nebo změny druhu či využití katastr nerozdělí."
     krok: deleni-sceleni-pozemku
     dusledek: "koupený pozemek, na kterém nelze dům povolit"
     zdroj: "§ 139, § 140, § 174 SZ; § 2 písm. a) zák. 256/2013 Sb., sdělení ČÚZK-078663/2026"
   # ---- priprava
-  - text: "Ověř autorizaci projektanta v seznamech ČKA nebo ČKAIT. Dokumentaci pro povolení rodinného domu smí zpracovat jen autorizovaná osoba. Od 2027 stavební úřad technické požadavky nekontroluje, odpovídá za ně projektant – vyžaduj jeho prohlášení o souladu a doklad o pojištění."
+  - text: "Ověř autorizaci projektanta v seznamech ČKA nebo ČKAIT. Dokumentaci pro povolení rodinného domu smí zpracovat jen autorizovaná osoba. Stavební úřad technické požadavky nekontroluje, odpovídá za ně projektant – vyžaduj jeho prohlášení o souladu a doklad o pojištění."
     krok: vyber-projektanta
     dusledek: "nepoužitelný projekt, chybný projekt bez pojistného krytí"
     zdroj: "§ 155, § 156 SZ; § 193 odst. 1 písm. c) SZ"
@@ -71,7 +71,7 @@ pozor_na:
     krok: provedeni-studny
     dusledek: "nepovolená činnost, spor se sousedy o ztrátu vody bez důkazů"
     zdroj: "§ 159 odst. 2 písm. b) SZ; § 3 písm. f), § 5 odst. 2 zák. 61/1988 Sb."
-  - text: "Vyjádření správců sítí si žádej včas a doložením úplných podkladů; sdělení s dovětkem „nelze použít pro povolení“ není vyjádření. Od 2027 platí fikce souhlasu po 30 dnech, doklad o doručení žádosti si uschovej."
+  - text: "Vyjádření správců sítí si žádej včas a doložením úplných podkladů; sdělení s dovětkem „nelze použít pro povolení“ není vyjádření. Platí fikce souhlasu po 30 dnech, doklad o doručení žádosti si uschovej."
     krok: vyjadreni-spravcu-siti
     dusledek: "odložení žádosti o povolení, nutnost opakovat vyjádření"
     zdroj: "§ 180, § 181 SZ"
@@ -95,7 +95,7 @@ pozor_na:
     krok: rozpocet-stavby
     dusledek: "doplatek DPH a vyšší cena stavby"
     zdroj: "§ 48a, § 49 zák. 235/2004 Sb."
-  - text: "Od 2027 nemusíš mít pro rodinný dům dokumentaci pro provádění stavby. Bez ní ale nesrovnáš nabídky zhotovitelů, nesjednáš pevnou cenu a nezkontroluješ provedení. Objednej ji nebo aspoň výkaz výměr."
+  - text: "Pro rodinný dům, který je jednoduchou stavbou, nemusíš mít dokumentaci pro provádění stavby. Bez ní ale nesrovnáš nabídky zhotovitelů, nesjednáš pevnou cenu a nezkontroluješ provedení. Objednej ji nebo aspoň výkaz výměr."
     krok: provadeci-dokumentace
     dusledek: "nesrovnatelné nabídky, vícepráce, vady provedení"
     zdroj: "§ 160 odst. 2 písm. a) SZ"

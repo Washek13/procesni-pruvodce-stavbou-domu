@@ -34,23 +34,17 @@ zdroje:
     paragraf: "§ 2610, § 2611, § 2612"
   - nazev: "Zákon č. 89/2012 Sb. – ochrana spotřebitele (zneužívající ujednání, smlouvy mimo obchodní prostory / na dálku, odstoupení)"
     url: https://e-sbirka.gov.cz/sb/2012/89
-    paragraf: "§ 1810–1813, § 1818, § 1829, § 1837, § 1840 písm. e)"
+    paragraf: "§ 1810–1813, § 1818, § 1820 odst. 1 písm. i), § 1829, § 1830a, § 1837, § 1840 písm. e)"
   - nazev: "Zákon č. 283/2021 Sb. – povinnosti zhotovitele, oznámení zhotovitele stavebnímu úřadu, svépomoc se stavbyvedoucím"
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 159 odst. 1 a 2; § 160 odst. 2 písm. c); § 163"
   - nazev: "Zákon č. 235/2004 Sb., o DPH – sazby daně (21 % a 12 %), snížená sazba 12 % u stavebních prací při výstavbě RD do 350 m2, dokončení stavby"
     url: https://e-sbirka.gov.cz/sb/2004/235
     paragraf: "§ 47 odst. 1; § 48 odst. 3, 6; § 48a odst. 1 písm. b), odst. 6; § 49 odst. 1"
-  - nazev: "Vyhláška č. 163/2025 Sb., o způsobu výpočtu podlahové plochy pro účely daně z přidané hodnoty (účinná od 1. 7. 2025)"
+  - nazev: "Vyhláška č. 163/2025 Sb., o způsobu výpočtu podlahové plochy pro účely daně z přidané hodnoty"
     url: https://e-sbirka.gov.cz/sb/2025/163
     paragraf: "§ 1 až 4"
-planovane_zmeny:
-  - popis: "Od 1. 1. 2027 přibude § 1830a občanského zákoníku: u smlouvy uzavřené distančním způsobem prostřednictvím on-line rozhraní, u níž má spotřebitel právo odstoupit, musí podnikatel nabídnout odstoupení tlačítkem „Odstoupit od smlouvy“ a potvrdit přijetí (§ 1830a odst. 1–5). Pro smlouvu o výstavbě nového domu se nepoužije (§ 1840 písm. e), v textu k 1. 1. 2027 beze změny). Ověřeno v textu k 1. 1. 2027."
-    ucinnost: "2027-01-01"
-    zdroj: https://e-sbirka.gov.cz/sb/2012/89
-  - popis: "Znění § 159 odst. 2 zákona 283/2021 k 1. 1. 2027 upravuje výjimky ze svépomoci (např. stavby využívající obnovitelné zdroje energie). Povinnost stavebníka zajistit u svépomocné stavby pro bydlení odborné vedení stavbyvedoucím zůstává (§ 159 odst. 2 věta poslední). Povinnosti zhotovitele (§ 163) i oznamovací povinnost (§ 160 odst. 2 písm. c) se nemění. Ověřeno porovnáním znění dnes a k 1. 1. 2027."
-    ucinnost: "2027-01-01"
-    zdroj: https://e-sbirka.gov.cz/sb/2021/283
+planovane_zmeny: []
 doba:
   min: 7
   obvykle: 21
@@ -107,7 +101,7 @@ stav: overeno
 - **Dům na klíč / typový dům:** smlouva často zahrnuje i projekt (část díla s nehmotným výsledkem,
   § 2631 a násl.) – rozdělit cenu a termíny na projekt a stavbu, ošetřit odstoupení po projektové fázi
   a práva k dokumentaci; pozor na vysoké zálohy na výrobu prefabrikátů (zajistit bankovní zárukou).
-- **Svépomoc:** samostatné smlouvy o dílo s dílčími dodavateli + smlouva se stavbyvedoucím;
+- **Svépomoc** (vždy se stavbyvedoucím, § 159 odst. 2 stavebního zákona): samostatné smlouvy o dílo s dílčími dodavateli + smlouva se stavbyvedoucím;
   přesně definovat rozhraní prací a odpovědnost za navazující konstrukce.
 
 ## Spotřebitelská práva stavebníka
@@ -115,18 +109,19 @@ stav: overeno
   nerovnováhu v neprospěch spotřebitele jsou zneužívající (§ 1813).
 - **Právo odstoupit do 14 dnů podle § 1829 se na smlouvu o dílo na výstavbu nového domu nevztahuje.** Pododdíl o smlouvách uzavíraných distančním způsobem
   a mimo obchodní prostory (§ 1820–1840, v něm i § 1829 a § 1837) se podle **§ 1840 písm. e)** nepoužije na smlouvu, jejímž předmětem je výstavba nové budovy
-  a podstatná přestavba budovy. Platí to i když smlouvu podepíšete doma nebo na stavbě.).
+  a podstatná přestavba budovy. Platí to i když smlouvu podepíšete doma nebo na stavbě.
 - Ustanovení § 1829, § 1837 písm. a), d) (služby poskytnuté v plném rozsahu; zboží vyrobené podle požadavků spotřebitele) a § 1818 se tedy uplatní jen na
   **menší zakázky**, které nejsou výstavbou nové budovy ani podstatnou přestavbou (např. dílčí stavební práce na hotovém domě, samostatná dodávka oken nebo kuchyně
   s montáží) uzavřené mimo obchodní prostory nebo na dálku. U nich lze odstoupit do 14 dnů (§ 1829 odst. 1) bez uvedení důvodu a postihu (§ 1818); právo zaniká u služeb
   v plném rozsahu poskytnutých (§ 1837 písm. a), u plnění za úplatu jen při předchozím výslovném souhlasu a poučení) a u zboží vyrobeného podle vašich požadavků (§ 1837 písm. d)).
-  Od 1. 1. 2027 přibude u smluv uzavřených on-line povinnost tlačítka pro odstoupení (§ 1830a, v textu k 1. 1. 2027).
+  U smluv uzavřených v on-line rozhraní musí podnikatel nabídnout i odstoupení tlačítkem „Odstoupit od smlouvy“ a jeho přijetí
+  bez zbytečného odkladu potvrdit (§ 1830a odst. 1, 2 a 5).
 - Ustanovení § 1858 (zvláštní podpis ujednání o odstoupení a zákazu záloh) patří k úpravě dočasného užívání ubytovacího zařízení a rekreačních služeb (§ 1852 a násl.),
   ne ke smlouvě o dílo, proto se neuvádí.
 - Při jednání v kanceláři zhotovitele ani u výstavby nového domu toto zákonné právo nevzniká; odstoupení pak jen dle smlouvy nebo zákona (např. § 2612, § 2622 odst. 3, § 2627).
 
 ## DPH
-- Sazby daně jsou 21 % (základní) a 12 % (snížená) (§ 47 odst. 1); stejné znění platí i od 1. 1. 2027 (porovnáno s verzí k tomuto dni).
+- Sazby daně jsou 21 % (základní) a 12 % (snížená) (§ 47 odst. 1).
 - Snížená sazba 12 % se uplatní na stavební a montážní práce spojené s výstavbou stavby pro sociální bydlení (§ 49 odst. 1), kterou je rodinný dům s podlahovou plochou
   nejvýše 350 m2 (§ 48a odst. 1 písm. b)); rodinným domem je stavba zapsaná v registru územní identifikace se způsobem využití rodinný dům, nebo u nezapsané stavby
   taková, u níž lze důvodně předpokládat takový zápis (§ 48 odst. 3).

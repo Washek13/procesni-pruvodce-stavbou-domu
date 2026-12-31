@@ -18,15 +18,15 @@ vystupy:
 zavisi_na:
   - overeni-katastru
 zdroje:
-  - nazev: Zákon č. 283/2021 Sb., stavební zákon (znění od 1. 1. 2027) – stavební pozemek dopravně napojený na veřejně přístupnou komunikaci nebo s přístupem přes věcné právo; parkování, odpadní a srážkové vody
+  - nazev: Zákon č. 283/2021 Sb., stavební zákon – stavební pozemek dopravně napojený na veřejně přístupnou komunikaci nebo s přístupem přes věcné právo; parkování, odpadní a srážkové vody, zelená infrastruktura
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 140 odst. 2 a 3"
-  - nazev: Vyhláška č. 146/2024 Sb., o požadavcích na výstavbu (ve znění vyhlášky 97/2026 Sb.) – šířka veřejného prostranství s komunikací k pozemku RD; technická infrastruktura pod terénem
+  - nazev: Vyhláška č. 146/2024 Sb., o požadavcích na výstavbu (zrušena k 1. 1. 2027, přechodně se používá nejdéle do 31. 12. 2027) – šířka veřejného prostranství s komunikací k pozemku RD; technická infrastruktura pod terénem
     url: https://e-sbirka.gov.cz/sb/2024/146
     paragraf: "§ 9 odst. 1, § 12"
-  - nazev: Zákon č. 215/2026 Sb. – zrušení vyhlášky 146/2024 Sb. a přechodné použití zrušených prováděcích předpisů
+  - nazev: Zákon č. 215/2026 Sb. – zrušení vyhlášky 146/2024 Sb., její přechodné použití, požadavky na výstavbu v dříve zahájených řízeních
     url: https://e-sbirka.gov.cz/sb/2026/215
-    paragraf: "čl. II body 31 a 53, čl. LXXXIV bod 10"
+    paragraf: "čl. II body 24, 31 a 53, čl. LXXXIV bod 10"
   - nazev: Zákon č. 13/1997 Sb., o pozemních komunikacích – připojení sousední nemovitosti (sjezd)
     url: https://e-sbirka.gov.cz/sb/1997/13
     paragraf: "§ 10"
@@ -40,11 +40,8 @@ zdroje:
     url: https://novystavebnizakon.gov.cz/media/bikddige/metodicke-sdeleni-k-ucinnosti-a-prechodnym-ustanovenim.pdf
     paragraf: "s. 23 (bod 31), s. 38 (bod 53)"
 planovane_zmeny:
-  - popis: "§ 140 odst. 2 SZ: k napojení na kapacitně vyhovující veřejně přístupnou komunikaci přibývá alternativa „nebo k němu byl zajištěn přístup prostřednictvím věcného práva“; slovo „vždy“ se vypouští. Nový § 140 odst. 3 písm. d) chce na pozemku řešit i zelenou infrastrukturu (ekosystémové funkce)."
-    ucinnost: "2027-01-01"
-    zdroj: https://e-sbirka.gov.cz/sb/2026/215
-  - popis: "Novela 215/2026 Sb. ruší vyhlášku 146/2024 Sb. (čl. LXXXIV bod 10). Podrobné požadavky na výstavbu (§ 152 odst. 1) má nově stanovit nařízení vlády (§ 333 odst. 1). Do jeho účinnosti, nejpozději do 31. 12. 2027, se postupuje podle zrušené vyhlášky (čl. II bod 53). V řízeních zahájených před 1. 1. 2027 stačí splnit dosavadní požadavky, je-li to pro stavebníka příznivější (čl. II bod 31)."
-    ucinnost: "2027-01-01"
+  - popis: "Podrobné požadavky na výstavbu (§ 152 odst. 1 SZ) má stanovit nařízení vlády podle § 333 odst. 1, které dosud nevyšlo. Do jeho účinnosti, nejdéle do 31. 12. 2027, se postupuje podle zrušené vyhlášky 146/2024 Sb. (čl. II bod 53 zákona 215/2026 Sb.)."
+    ucinnost: "2028-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
 doba:
   min: 7
@@ -76,12 +73,13 @@ stav: overeno
 
 ## Postup
 - **Přístup**: stavební pozemek musí být dopravně napojen na kapacitně vyhovující veřejně
-  přístupnou pozemní komunikaci (§ 140 odst. 2 SZ). Od 1. 1. 2027 stačí i přístup
-  zajištěný věcným právem, typicky služebností cesty zapsanou v katastru. Polní cesta
+  přístupnou pozemní komunikaci, nebo k němu musí být zajištěn přístup věcným právem
+  (§ 140 odst. 2 SZ), typicky služebností cesty zapsanou v katastru. Polní cesta
   v soukromém vlastnictví bez služebnosti je velké riziko.
 - **Šířka ulice**: nově vymezované veřejné prostranství, jehož součástí je komunikace
   k pozemku rodinného domu, musí být široké nejméně 8 m, při jednosměrném provozu
-  6,5 m (§ 9 odst. 1 vyhlášky 146/2024 Sb.). Požadavek se týká nově vymezovaných
+  6,5 m (§ 9 odst. 1 vyhlášky 146/2024 Sb.; vyhláška je zrušená, ale do vydání nařízení
+  vlády, nejdéle do 31. 12. 2027, se podle ní postupuje). Požadavek se týká nově vymezovaných
   prostranství (nové ulice v lokalitě), ne stávajících cest.
 - **Sjezd**: souvisí-li připojení pozemku na silnici nebo místní komunikaci se záměrem
   podle stavebního zákona, rozhodne o něm stavební úřad v povolení záměru. K žádosti se
@@ -96,19 +94,22 @@ stav: overeno
   274/2001 Sb.). Přípojka je samostatná stavba (§ 3). Pokud síť chybí, prověřte studnu,
   žumpu nebo ČOV (viz [voda-a-odpadni-vody](voda-a-odpadni-vody.md)
   a [proverka-rizik-pozemku](proverka-rizik-pozemku.md)). Na pozemku musí být vyřešeno
-  zneškodňování odpadních vod a hospodaření se srážkovými vodami (§ 140 odst. 3 SZ).
-- **Sítě pod terénem**: v zastavitelné ploše a zastavěném území se sítě umisťují pod terén
-  (§ 12 vyhlášky 146/2024 Sb.).
+  zneškodňování odpadních vod, hospodaření se srážkovými vodami, parkování a zelená
+  infrastruktura (§ 140 odst. 3 SZ).
+- **Sítě pod terénem**: v zastavitelné ploše a zastavitelném území se sítě umisťují pod terén
+  (§ 12 odst. 1 vyhlášky 146/2024 Sb., která ještě píše „zastavěné území“; čl. II bod 24
+  zákona 215/2026 Sb.).
 - Pokud musí sítě nebo komunikaci prodloužit obec či správce, zjistěte plán a kdo to platí
   (často plánovací smlouva s obcí).
 
+## Přechodně (řízení zahájená do 31. 12. 2026)
+V těchto řízeních stačí splnit dřívější požadavky na výstavbu, je-li to pro stavebníka příznivější
+(čl. II bod 31 zákona 215/2026 Sb.).
+
 ## Otevřená otázka
-- Nařízení vlády podle § 333 odst. 1 SZ, které má nahradit vyhlášku 146/2024 Sb.,
-  k 30. 12. 2026 nevyšlo a jeho návrh není zveřejněn. Plán
-  legislativních prací vlády počítá s účinností od ledna 2028. Šířky podle § 9 odst. 1 vyhlášky
-  se proto použijí i v roce 2027, nejdéle do 31. 12. 2027 (čl. II bod 53; MMR k tomu dodává, že se
-  nepoužijí jen části vyhlášek, které by byly v rozporu s novelou). Jaké parametry převezme
-  nařízení, zatím není známo. Požadavek na napojení nebo na přístup zajištěný věcným právem
-  plyne přímo ze zákona (§ 140 odst. 2) a na vyhlášce nezávisí.
+- Nařízení vlády podle § 333 odst. 1 SZ, které má nahradit vyhlášku 146/2024 Sb., k 1. 1. 2027 nevyšlo
+  a jeho návrh není zveřejněn; plán legislativních prací vlády počítá s účinností od ledna 2028. Jaké šířky
+  převezme, není známo. Podle MMR se nepoužijí části vyhlášky, které by byly v rozporu s novelou. Požadavek
+  na napojení nebo přístup zajištěný věcným právem plyne přímo ze zákona (§ 140 odst. 2) a na vyhlášce nezávisí.
 - Minimální šířka soukromé přístupové cesty (služebnosti) k jednomu RD předpis přímo
   nestanoví. Údaj 3,5 m z praxe vychází z požárních předpisů a není ověřen.

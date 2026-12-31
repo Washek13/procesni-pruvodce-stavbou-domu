@@ -36,35 +36,26 @@ zdroje:
     paragraf: "§ 143 odst. 1, 2"
   - nazev: Zákon č. 283/2021 Sb. – požadavky na výstavbu, přiměřenost, odchylky v ÚP/RP, výjimky
     url: https://e-sbirka.gov.cz/sb/2021/283
-    paragraf: "§ 137 odst. 2–4; § 138"
+    paragraf: "§ 137 odst. 2–8; § 138"
   - nazev: Zákon č. 283/2021 Sb. – údaje z digitální technické mapy pro projektanta
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 156 odst. 3"
-  - nazev: Zákon č. 283/2021 Sb. – neformální konzultace a předběžné informace (znění od 1. 1. 2027)
+  - nazev: Zákon č. 283/2021 Sb. – neformální konzultace a předběžné informace
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 174"
-  - nazev: Vyhláška č. 146/2024 Sb., o požadavcích na výstavbu (ve znění vyhl. č. 97/2026 Sb.) – parkování, pozemek RD, odstupy, technická infrastruktura
+  - nazev: Vyhláška č. 146/2024 Sb., o požadavcích na výstavbu (ve znění vyhl. č. 97/2026 Sb.) – parkování, pozemek RD, odstupy, technická infrastruktura, výjimky a odchylky; zrušena, dočasně se podle ní postupuje
     url: https://e-sbirka.gov.cz/sb/2024/146
-    paragraf: "§ 7, § 10, § 11, § 12"
+    paragraf: "§ 7, § 10, § 11, § 12, § 95"
   - nazev: ČKA – Standard služeb architekta (fáze návrh stavby / studie)
     url: https://www.cka.cz/++api++/svet-architektury/publikace/publikace-cka/standard-sluzeb-architekta-pozemni-stavby/@@download/file
     paragraf: ""
-  - nazev: Zákon č. 215/2026 Sb., novela stavebního zákona
+  - nazev: Zákon č. 215/2026 Sb. – postup podle zrušených vyhlášek do vydání nařízení vlády, nejdéle do 31. 12. 2027
     url: https://e-sbirka.gov.cz/sb/2026/215
-    paragraf: "čl. I body 352, 386–395; čl. II body 31, 53"
+    paragraf: "čl. II bod 53; čl. LXXXIV bod 10"
 planovane_zmeny:
-  - popis: "Novela č. 215/2026 Sb. (čl. I body 386–395): úřady, obce, kraje a pořizovatelé poskytují neformální konzultace (§ 174 odst. 1). Předběžná informace stavebního úřadu bude i o souladu záměru s ÚPD, o výkladu požadavků na výstavbu (§ 137) a o výjimkách (§ 138). Odchýlit se od ní lze jen ze zákonných důvodů (§ 174 odst. 7). Hodí se použít právě nad studií."
-    ucinnost: "2027-01-01"
-    zdroj: https://e-sbirka.gov.cz/sb/2026/215
-  - popis: "Novela č. 215/2026 Sb. (bod 352): údaje z digitální technické mapy kraje se projektantovi poskytují bez omezení na neveřejnou část (§ 156 odst. 3; do 31. 12. 2026 zákon mluví jen o údajích z neveřejné části)."
-    ucinnost: "2027-01-01"
-    zdroj: https://e-sbirka.gov.cz/sb/2026/215
-  - popis: "Novela č. 215/2026 Sb. (§ 137 a § 138): požadavky na výstavbu se použijí s ohledem na technickou, funkční a ekonomickou proveditelnost (§ 137 odst. 2), v proluce se některé neuplatní, brání-li tomu závažné důvody nebo zjevně nepřiměřené náklady (§ 137 odst. 4 písm. g)). Výjimku půjde povolit i tam, kde ji prováděcí předpis výslovně nepřipouští (§ 138 odst. 1), a odchylné požadavky může stanovit každý územní plán (§ 138 odst. 2)."
-    ucinnost: "2027-01-01"
-    zdroj: https://e-sbirka.gov.cz/sb/2026/215
-  - popis: "Vyhláška č. 146/2024 Sb. se novelou č. 215/2026 Sb. ruší a nahradí ji nařízení vlády. Do jeho účinnosti, nejdéle do 31. 12. 2027, se podle vyhlášky postupuje (čl. II bod 53). Studie zpracovaná v roce 2027 by měla počítat s možnou změnou požadavků (odstupy, parkování) do doby podání žádosti."
-    ucinnost: "2027-01-01"
-    zdroj: https://e-sbirka.gov.cz/sb/2026/215
+  - popis: "Nařízení vlády o požadavcích na výstavbu (§ 333 odst. 1 stavebního zákona) nahradí zrušenou vyhlášku č. 146/2024 Sb., podle které se do té doby, nejdéle do 31. 12. 2027, postupuje (čl. II bod 53 zákona č. 215/2026 Sb.). Vláda plánuje jeho účinnost v lednu 2028. Studie zpracovaná v roce 2027 by měla počítat s možnou změnou požadavků (odstupy, parkování) do doby podání žádosti."
+    ucinnost: "2028-01-01"
+    zdroj: https://vlada.gov.cz/assets/ppov/lrv/dokumenty/Plan-legislativnich-praci-vlady-na-rok-2027_2.pdf
 doba:
   min: 21
   obvykle: 45
@@ -84,8 +75,8 @@ stav: overeno
 
 ## Je studie povinná?
 Není. Stavební zákon jmenuje jako projektovou dokumentaci jen dokumentaci pro povolení, provádění
-a odstranění stavby, rámcové povolení a změnu využití území (§ 157; od 1. 1. 2027 se u rodinného domu
-dokumentace pro provádění a odstranění stavby už nevyžaduje, s výjimkou odstranění staveb s azbestem). Studie stavby mezi nimi
+a odstranění stavby, rámcové povolení a změnu využití území (§ 157 odst. 1; dokumentace pro provádění
+a odstranění stavby se rodinného domu netýká, s výjimkou odstranění stavby s azbestem). Studie stavby mezi nimi
 není a obsah jí nestanoví ani vyhláška č. 131/2024 Sb. Nezaměňujte ji s **územní studií**
 (§ 67–68). Územní studii pořizuje pořizovatel, ne stavebník, a slouží jako podklad pro
 rozhodování v území. Pokud ji ÚP pro danou lokalitu vyžaduje, musí s ní být váš návrh v souladu.
@@ -100,14 +91,22 @@ Pořizovatel může uložit tomu, kdo hodlá změnu v území realizovat, aby ji
   stanovit stavební čáry, umístění a velikost stavby, výšku, tvar, odstupy a vzhled (§ 85). Studie
   ho musí respektovat. RP může jako podmínku rozhodování požadovat plánovací smlouvu nebo
   architektonickou soutěž (§ 86 odst. 3, 4).
-- **Odchylné požadavky:** RP nebo ÚP s prvky regulačního plánu může stanovit požadavky na vymezování
-  pozemků a umisťování staveb odchylně od vyhlášky, pokud to vyhláška umožňuje (§ 138 odst. 2).
-  Od 1. 1. 2027 to může každý ÚP. Proto čtěte i textovou
-  část ÚP, ne jen vyhlášku.
+- **Odchylné požadavky:** RP nebo ÚP může stanovit požadavky na vymezování pozemků a umisťování staveb
+  odchylně od těch ustanovení prováděcího předpisu, která to umožňují (§ 138 odst. 2). Vyhláška
+  č. 146/2024 Sb. to připouští v RP a v ÚP s prvky regulačního plánu (§ 95 odst. 3). Proto čtěte
+  i textovou část ÚP, ne jen vyhlášku.
+- **Přiměřenost a výjimky:** požadavky na výstavbu se používají s ohledem na technickou, funkční
+  a ekonomickou proveditelnost (§ 137 odst. 2). U stavby v proluce se některé (např. parkování, odstupy)
+  neuplatní, vylučují-li to závažné územně technické či stavebně technické důvody nebo by to bylo zjevně
+  ekonomicky nepřiměřené (§ 137 odst. 4 písm. g)). O výjimku lze žádat, neohrozí-li bezpečnost, zdraví,
+  životní prostředí ani sousední pozemky a stavby a je-li dosaženo účelu požadavků (§ 138 odst. 1).
+  Odchylku i výjimku musí projektant odůvodnit v dokumentaci pro povolení (§ 158 odst. 1).
 
 ## Postup
 1. **Podklady:** projektant převezme zaměření pozemku, výřez z digitální technické mapy kraje
-   (§ 156 odst. 3), regulativy ÚP a zadání. Zkontroluje podle vyhl. č. 146/2024 Sb.:
+   (§ 156 odst. 3; údaje se mu poskytují v rozsahu nezbytném pro projektování), regulativy ÚP a zadání.
+   Zkontroluje podle vyhl. č. 146/2024 Sb. (zrušená, ale do vydání nařízení vlády, nejdéle do 31. 12. 2027,
+   se podle ní postupuje):
    - odstupy, min. 2 m od hranice pozemku (neplatí k veřejnému prostranství a v případech podle § 11 odst. 3);
      ve stěně přímo na hranici nesmějí být otvory (§ 11 odst. 4),
    - parkování (§ 7),
@@ -124,10 +123,10 @@ Pořizovatel může uložit tomu, kdo hodlá změnu v území realizovat, aby ji
 4. **Kontrola rozpočtu:** hrubý odhad nákladů (např. podle obestavěného prostoru) porovnejte
    s rozpočtovým stropem. Odchylku je levné řešit teď, po dokumentaci pro povolení drahé.
 5. **Ověření u úřadů (doporučeno):** u nejasného regulativu nebo požadované výjimky požádejte
-   s náčrtem studie o předběžnou informaci (§ 174, krok predbezna-informace). Lhůta je 30 dnů.
-   Od 1. 1. 2027 lze žádat i o informaci o souladu s ÚPD a o výkladu požadavků na výstavbu.
-   Úřad se od ní pak může odchýlit jen z důvodů v § 174 odst. 7. Od téhož dne jsou k dispozici i neformální
-   konzultace (§ 174 odst. 1) a předběžná informace obce a pořizovatele (§ 174 odst. 4, 5).
+   s náčrtem studie o předběžnou informaci stavebního úřadu (§ 174 odst. 2, krok predbezna-informace).
+   Lhůta je 30 dnů. Týká se i souladu s ÚPD, výkladu požadavků na výstavbu a možnosti výjimek. Odchýlit
+   se od ní lze jen z důvodů v § 174 odst. 7. K dispozici jsou i neformální konzultace (§ 174 odst. 1)
+   a předběžná informace obce, kraje a pořizovatele (§ 174 odst. 4, 5).
 6. **Odsouhlasení studie** písemně (zápis / podpis) uzavře fázi a je podkladem pro fakturaci.
 
 ## Varianty
@@ -140,5 +139,5 @@ Pořizovatel může uložit tomu, kdo hodlá změnu v území realizovat, aby ji
 - Obsah studie stavby zákon nestanoví. Vychází ze standardů komor (ČKA) a ze smluvní praxe.
   Nejde o právní nejistotu.
 - Vázanost podle § 174 odst. 7 se týká předběžné informace, ne neformální konzultace.
-- Požadavky na výstavbu se během roku 2027 mohou změnit novým nařízením vlády. Návrh jsme
-  k 18. 12. 2026 nenašli (viz dokumentace-pro-povoleni-stavby).
+- Požadavky na výstavbu změní nové nařízení vlády. K 1. 1. 2027 nevyšlo a jeho návrh jsme k 30. 12. 2026
+  nenašli (viz dokumentace-pro-povoleni-stavby).

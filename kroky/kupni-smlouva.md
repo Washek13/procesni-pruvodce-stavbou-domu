@@ -11,7 +11,7 @@ vstupy:
   - Výsledky prověrek (územní plán, katastr, sítě a přístup, rizika)
   - Zajištěné financování: vlastní zdroje, nebo úvěrová a zástavní smlouva (uverova-a-zastavni-smlouva)
   - Případně rezervační smlouva nebo smlouva o smlouvě budoucí (rezervacni-smlouva), z níž plynou sjednané podmínky
-  - Případně geometrický plán pro rozdělení pozemku (deleni-sceleni-pozemku); povolení dělení od 1. 1. 2027 nevydává stavební úřad
+  - Případně geometrický plán pro rozdělení pozemku (deleni-sceleni-pozemku)
 vystupy:
   - Podepsaná kupní smlouva s ověřenými podpisy
   - Smlouva o úschově a složená kupní cena
@@ -180,8 +180,8 @@ stav: overeno
   Vidimace (ověření kopie) na úřadu 30 Kč za stránku (položka 4 písm. a)), u notáře 30 Kč za stránku
   (položka H bod 1).
 - **Rozdělení pozemku:** kupuje-li se část parcely, musí být s kupní smlouvou spojen geometrický plán,
-  který se považuje za součást listiny (§ 7 odst. 3 zák. 256/2013 Sb.). Od 1. 1. 2027 se k tomu
-  nepředkládá povolení dělení stavebním úřadem; bez převodu nebo jiné změny katastr rozdělení nezapíše, viz [deleni-sceleni-pozemku](deleni-sceleni-pozemku.md).
+  který se považuje za součást listiny (§ 7 odst. 3 zák. 256/2013 Sb.). Povolení dělení
+  se nepředkládá, stavební úřad ho nevydává; bez převodu nebo jiné změny katastr rozdělení nezapíše, viz [deleni-sceleni-pozemku](deleni-sceleni-pozemku.md).
 
 ## Otevřená otázka
 - Konkrétní odměnu advokáta za sepsání smlouvy a úschovu a poplatek banky za bankovní úschovu je třeba

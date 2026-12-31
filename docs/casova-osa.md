@@ -25,9 +25,9 @@ Scénáře počítají s tím, že kroky bez vzájemné závislosti běží soub
 | Cena pozemku | 700 000 Kč | 10 000 000 Kč | 0 Kč | 0 Kč |
 | Stavba (zhotovitel) | 4 575 000 Kč | 7 110 000 Kč | 1 287 000 Kč | 3 225 000 Kč |
 | Služby (projekce, geodet, právník, revize…) | 199 500 Kč | 803 500 Kč | 530 750 Kč | 1 611 200 Kč |
-| Správní a jiné poplatky | 23 850 Kč | 46 940 Kč | 12 600 Kč | 347 000 Kč |
+| Správní a jiné poplatky | 23 850 Kč | 46 940 Kč | 12 600 Kč | 346 000 Kč |
 | Ostatní | 0 Kč | 194 500 Kč | 39 000 Kč | 168 000 Kč |
-| **Celkem** | **5 498 350 Kč** | **18 154 940 Kč** | **1 869 350 Kč** | **5 351 200 Kč** |
+| **Celkem** | **5 498 350 Kč** | **18 154 940 Kč** | **1 869 350 Kč** | **5 350 200 Kč** |
 
 Vedlejší náklady bez ceny pozemku a stavby (základ): **223 350 Kč až 1 044 940 Kč**.
 
@@ -134,14 +134,14 @@ gantt
 | [Předschválení financování koupě](../kroky/financovani-koupe.md) | 1. Pozemek | 7–21–45 |  | 0 Kč – 0 Kč | volitelný |
 | [Vyhledání a předvýběr pozemku](../kroky/vyhledani-pozemku.md) | 1. Pozemek | 14–120–365 |  | – | kritická cesta |
 | [Prověření katastru a právních vad pozemku](../kroky/overeni-katastru.md) | 1. Pozemek | 1–3–14 |  | 0 Kč – 5 300 Kč | kritická cesta |
-| [Ověření územního plánu a regulací](../kroky/overeni-uzemniho-planu.md) | 1. Pozemek | 1–7–45 | Předběžná informace stavebního úřadu do 30 dnů (§ 174 stavebního zákona č. 283/2021 Sb.); od 2028 ji bude vydávat státní stavební správa (novela 215/2026 Sb.) | 0 Kč – 1 000 Kč |  |
+| [Ověření územního plánu a regulací](../kroky/overeni-uzemniho-planu.md) | 1. Pozemek | 1–7–45 | Předběžná informace stavebního úřadu do 30 dnů od požádání (§ 174 odst. 2 stavebního zákona č. 283/2021 Sb.) | 0 Kč – 1 000 Kč |  |
 | [Ověření přístupu a dostupnosti sítí](../kroky/overeni-siti-a-pristupu.md) | 1. Pozemek | 7–21–60 |  | 2 000 Kč – 15 000 Kč | kritická cesta |
 | [Rezervační smlouva nebo smlouva o smlouvě budoucí (volitelné)](../kroky/rezervacni-smlouva.md) | 1. Pozemek | 1–5–14 |  | 13 000 Kč – 110 000 Kč | volitelný |
 | [Úvěrová a zástavní smlouva (při financování úvěrem)](../kroky/uverova-a-zastavni-smlouva.md) | 1. Pozemek | 14–30–60 |  | 2 000 Kč – 13 900 Kč | volitelný |
 | [Orientační prověrka rizik a omezení pozemku](../kroky/proverka-rizik-pozemku.md) | 1. Pozemek | 2–7–21 |  | 0 Kč – 308 000 Kč |  |
-| [Dělení nebo scelení pozemků (volitelné)](../kroky/deleni-sceleni-pozemku.md) | 1. Pozemek | 30–75–150 |  | 4 000 Kč – 22 000 Kč | volitelný |
+| [Dělení nebo scelení pozemků (volitelné)](../kroky/deleni-sceleni-pozemku.md) | 1. Pozemek | 30–75–150 |  | 4 000 Kč – 21 000 Kč | volitelný |
 | [Kupní smlouva a úschova kupní ceny](../kroky/kupni-smlouva.md) | 1. Pozemek | 7–21–60 |  | 710 100 Kč – 10 032 000 Kč | kritická cesta |
-| [Vklad do katastru – nabytí vlastnictví pozemku](../kroky/koupe-pozemku.md) | 1. Pozemek | 20–30–60 | Katastrální úřad rozhoduje o vkladu do 20 dnů od podání návrhu (§ 17 katastrálního zákona 256/2013 Sb.; v praxi se lhůty u složitějších případů prodlužují); vlastnictví vzniká s účinky ke dni podání návrhu | 2 000 Kč – 6 000 Kč | kritická cesta |
+| [Vklad do katastru – nabytí vlastnictví pozemku](../kroky/koupe-pozemku.md) | 1. Pozemek | 20–30–60 | Katastrální úřad vklad povolí nejdříve po uplynutí 20 dnů od odeslání informace o tom, že práva jsou dotčena změnou (§ 18 odst. 1 katastrálního zákona 256/2013 Sb.); pevnou lhůtu pro rozhodnutí zákon nestanoví. Právní účinky nastávají k okamžiku, kdy návrh došel katastrálnímu úřadu (§ 10) | 2 000 Kč – 6 000 Kč | kritická cesta |
 | [Inženýrskogeologický průzkum a radonový index pozemku](../kroky/geologicky-a-radonovy-pruzkum.md) | 2. Příprava a projekt | 7–21–45 |  | 8 000 Kč – 38 000 Kč |  |
 | [Stavební záměr a zadání pro projektanta](../kroky/zamer-a-zadani.md) | 2. Příprava a projekt | 7–21–60 |  | – | kritická cesta |
 | [Zaměření pozemku (polohopis, výškopis, hranice)](../kroky/zamereni-pozemku.md) | 2. Příprava a projekt | 7–21–45 |  | 9 000 Kč – 45 000 Kč |  |
@@ -152,7 +152,7 @@ gantt
 | [Návrh vsaku a nádrže na dešťovou vodu (volitelné)](../kroky/navrh-vsakovani.md) | 2. Příprava a projekt | 7–14–30 |  | 0 Kč – 10 000 Kč | volitelný |
 | [Průzkum vsakování dešťové vody (volitelné)](../kroky/pruzkum-vsakovani.md) | 2. Příprava a projekt | 14–30–60 |  | 5 000 Kč – 15 000 Kč | volitelný |
 | [Volba žumpy nebo domovní ČOV (volitelné)](../kroky/volba-zumpa-nebo-cov.md) | 2. Příprava a projekt | 3–14–30 |  | 0 Kč – 5 000 Kč | volitelný |
-| [Vyjádření vlastníků a správců technické infrastruktury](../kroky/vyjadreni-spravcu-siti.md) | 2. Příprava a projekt | 14–30–60 |  | 0 Kč – 5 000 Kč | kritická cesta |
+| [Vyjádření vlastníků a správců technické infrastruktury](../kroky/vyjadreni-spravcu-siti.md) | 2. Příprava a projekt | 14–30–60 | 30 dnů od doručení úplné žádosti, u energetické infrastruktury lze prodloužit o 15 dnů (§ 181 odst. 1 SZ) | 0 Kč – 5 000 Kč | kritická cesta |
 | [Dotace Nová zelená úsporám (volitelné)](../kroky/dotace-nzu.md) | 2. Příprava a projekt | 1–3–14 |  | – | volitelný |
 | [Dokumentace pro povolení stavby (DPP)](../kroky/dokumentace-pro-povoleni-stavby.md) | 2. Příprava a projekt | 30–75–150 |  | 100 000 Kč – 350 000 Kč | kritická cesta |
 | [Žádosti a smlouvy o připojení k sítím (elektřina, voda, kanalizace, plyn)](../kroky/smlouvy-o-pripojeni.md) | 2. Příprava a projekt | 14–45–120 |  | 0 Kč – 100 000 Kč |  |

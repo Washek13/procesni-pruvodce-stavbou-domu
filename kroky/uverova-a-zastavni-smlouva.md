@@ -23,7 +23,7 @@ zavisi_na:
 zdroje:
   - nazev: Zákon č. 257/2016 Sb., o spotřebitelském úvěru
     url: https://e-sbirka.gov.cz/sb/2016/257
-    paragraf: "§ 2 odst. 2, § 94–100, § 111, § 113, § 117–117a"
+    paragraf: "§ 2 odst. 2, § 94–100, § 111, § 113, § 117–117a, § 118"
   - nazev: Zákon č. 89/2012 Sb. – zástavní právo (zřízení smlouvou, vznik zápisem do katastru)
     url: https://e-sbirka.gov.cz/sb/2012/89
     paragraf: "§ 1309, § 1312, § 1316, § 1105"
@@ -38,18 +38,13 @@ zdroje:
     paragraf: "příloha, položka 120"
 planovane_zmeny:
   - popis: >
-      Zákon č. 159/2026 Sb. doplňuje do § 94 zákona 257/2016 Sb. odst. 6 (na předsmluvní informace
-      se nepoužijí § 1843–1845 občanského zákoníku o finančních službách na dálku). Pro hypotéku
-      věcně bez dopadu.
-    ucinnost: "2027-01-01"
-    zdroj: https://e-sbirka.gov.cz/sb/2026/159
-  - popis: >
       Zákon č. 217/2026 Sb. mění zákon 257/2016 Sb. U úvěru na bydlení mimo jiné: § 111 nově výslovně
       vylučuje odstoupení podle občanského zákoníku u smluv uzavřených na dálku či mimo obchodní
       prostory; nová práva při automatizovaném posouzení úvěruschopnosti (§ 86 odst. 5–6); pokud banka
       nesdělí novou sazbu 3 měsíce před koncem fixace, platí do účinnosti změny repo sazba ČNB
       (§ 102 odst. 3) a lze bez náhrady předčasně splatit (§ 117 odst. 3 písm. d) bod 2). Smlouvy
-      uzavřené před 1. 2. 2027 se řídí dosavadním zněním, § 102 odst. 3 se použije i na ně (čl. II).
+      uzavřené před 1. 2. 2027 se řídí dosavadním zněním, § 102 odst. 3 se použije i na ně,
+      pokud fixace nekončí do 3 měsíců od účinnosti (čl. II body 1 a 3).
     ucinnost: "2027-02-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/217
 doba:
@@ -107,12 +102,10 @@ stav: overeno
 - Lhůty bank na čerpání bývají navázané na podání návrhu na vklad. Sladit s kupní smlouvou
   a úschovou (krok [kupni-smlouva](kupni-smlouva.md)).
 
-## Změny od roku 2027
-- Od 1. 1. 2027 jen technická změna § 94 (zákon č. 159/2026 Sb.).
-- Od 1. 2. 2027 novela zákonem č. 217/2026 Sb. (viz plánované změny). Doba na rozmyšlenou 14 dní
-  (§ 111), forma zajištění jen zástavním právem (§ 113 odst. 2) a nemožnost odstoupit podle § 118
-  u úvěru na bydlení zůstávají beze změny. Smlouva uzavřená do 31. 1. 2027 se řídí dosavadním
-  zněním (čl. II bod 1 zák. 217/2026 Sb.).
+## Smlouva uzavřená do 31. 1. 2027 a po něm
+Od 1. 2. 2027 platí novela zákonem č. 217/2026 Sb. (viz plánované změny). Doba na rozmyšlenou 14 dní (§ 111),
+zajištění jen zástavním právem (§ 113 odst. 2) a nemožnost odstoupit podle § 118 u úvěru na bydlení zůstávají.
+Smlouva uzavřená do 31. 1. 2027 se řídí dosavadním zněním (čl. II bod 1 zák. 217/2026 Sb.).
 
 ## Otevřená otázka
 - Interní podmínky čerpání (např. kdy banka uvolní peníze do úschovy) jsou věcí smlouvy
