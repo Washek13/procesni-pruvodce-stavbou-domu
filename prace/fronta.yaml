@@ -372,10 +372,12 @@ ukoly:
   - rezervacni-smlouva
   - zamer-a-pozadavky
   priorita: 70
-  stav: ceka
+  stav: probiha
   zalozeno: 2026-12-21T08:13Z
   schvaleni: ano
   od: '2027-01-01'
+  beh: vcelka-20261231T2305
+  prevzato: 2026-12-31T23:05Z
 - id: u20261221-02
   typ: sprava
   nazev: 'Přepis na stav po 1. 1. 2027: příprava – dokumentace'
@@ -398,10 +400,12 @@ ukoly:
   - zamereni-pozemku
   - geologicky-a-radonovy-pruzkum
   priorita: 70
-  stav: ceka
+  stav: probiha
   zalozeno: 2026-12-21T08:13Z
   schvaleni: ano
   od: '2027-01-01'
+  beh: vcelka-20261231T2305
+  prevzato: 2026-12-31T23:05Z
 - id: u20261221-03
   typ: sprava
   nazev: 'Přepis na stav po 1. 1. 2027: příprava – průzkumy, sítě, smlouvy'
@@ -424,10 +428,12 @@ ukoly:
   - financovani-stavby
   - dotace-nzu
   priorita: 70
-  stav: ceka
+  stav: probiha
   zalozeno: 2026-12-21T08:13Z
   schvaleni: ano
   od: '2027-01-01'
+  beh: vcelka-20261231T2305
+  prevzato: 2026-12-31T23:05Z
 - id: u20261221-04
   typ: sprava
   nazev: 'Přepis na stav po 1. 1. 2027: povolení – stanoviska a vody'
