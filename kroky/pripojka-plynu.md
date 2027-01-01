@@ -21,17 +21,17 @@ zavisi_na:
 zdroje:
   - nazev: Zákon č. 458/2000 Sb. – hlavní uzávěr plynu, odběrné plynové zařízení, plynovodní přípojka (definice)
     url: https://e-sbirka.gov.cz/sb/2000/458
-    paragraf: "§ 2 odst. 2 písm. b) body 2, 5 a 11 (znění k 19. 12. 2026, 1. 1. 2027 i 1. 1. 2028 shodné)"
+    paragraf: "§ 2 odst. 2 písm. b) body 2, 5 a 11"
   - nazev: Zákon č. 458/2000 Sb. – plynovodní přípojka (zřizuje a hradí ten, v jehož prospěch vzniká; provoz a údržba)
     url: https://e-sbirka.gov.cz/sb/2000/458
-    paragraf: "§ 66 (znění k 19. 12. 2026, 1. 1. 2027 i 1. 1. 2028 shodné)"
+    paragraf: "§ 66"
   - nazev: Zákon č. 458/2000 Sb. – smlouva o připojení
     url: https://e-sbirka.gov.cz/sb/2000/458
     paragraf: "§ 72 odst. 3"
   - nazev: Vyhláška č. 488/2021 Sb., o podmínkách připojení k plynárenské soustavě (od 1. 1. 2022; zrušila vyhl. 62/2011 Sb. – § 16) – žádost, lhůty, technické podmínky, podíl na nákladech
     url: https://e-sbirka.gov.cz/sb/2021/488
-    paragraf: "§ 4 odst. 1 a 4, § 5 odst. 2, § 6 odst. 2, § 7 odst. 1 písm. b), odst. 4 a 5, § 10 odst. 1 a 7, příloha č. 5 (znění k 19. 12. 2026 i 1. 1. 2027 shodné)"
-  - nazev: GasNet – Připojení nového odběratele (domácnost, přípojka neexistuje), postup a lhůty v praxi; od 1. 1. 2027 GasNet převzal i území Gas Distribution (dříve EG.D plyn)
+    paragraf: "§ 4 odst. 1 a 4, § 5 odst. 2, § 6 odst. 2, § 7 odst. 1 písm. b), odst. 4 a 5, § 10 odst. 1 a 7, příloha č. 5"
+  - nazev: GasNet – Připojení nového odběratele (domácnost, přípojka neexistuje), postup a lhůty v praxi
     url: https://www.gasnet.cz/pripojeni-k-plynu/nove-pripojeni/pripojeni-noveho-odberatele
     paragraf: "Jak to probíhá; Výstavba – plynovodní přípojka A–F; Jak dlouho to trvá (načteno 19. 12. 2026)"
   - nazev: GasNet – Gas Distribution se mění na GasNet (fúze k 31. 12. 2026, distribuce plynu v celé ČR kromě Prahy)
@@ -78,13 +78,19 @@ zdroje:
     paragraf: "§ 7, § 8"
   - nazev: Zákon č. 283/2021 Sb. – plynovodní přípojka do 4 bar a 100 m jako drobná stavba
     url: https://e-sbirka.gov.cz/sb/2021/283
-    paragraf: "příloha č. 1 odst. 1 písm. a) bod 31; příloha č. 2 odst. 1 písm. g) (znění k 19. 12. 2026 i 1. 1. 2027 shodné)"
+    paragraf: "příloha č. 1 odst. 1 písm. a) bod 31; příloha č. 2 odst. 1 písm. g)"
   - nazev: Zákon č. 458/2000 Sb. – ERÚ schvaluje Řád provozovatele distribuční soustavy v plynárenství; povinnosti PDS (připojit každého, kdo splňuje podmínky; Řád PDS předložit ERÚ a zveřejnit)
     url: https://e-sbirka.gov.cz/sb/2000/458
     paragraf: "§ 17 odst. 7 písm. g); § 59 odst. 8 písm. d), w)"
   - nazev: ERÚ – Cenový výměr č. 10/2026, kterým se stanovují regulované ceny související s dodávkou plynu (ERV 12/2026, účinnost 1. 1. 2027)
     url: https://eru.gov.cz/energeticky-regulacni-vestnik-122026
     paragraf: "bod (1.2), (13), (28)"
+  - nazev: ERÚ – Cenový výměr č. 13/2026, kterým se mění výměry č. 12/2025 a 10/2026 (ERV 15/2026 z 29. 12. 2026) – ceny po fúzi Gas Distribution s GasNet
+    url: https://eru.gov.cz/energeticky-regulacni-vestnik-152026
+    paragraf: "čl. II (body (1.7) a (1.8)), čl. III, odůvodnění k čl. I a II"
+  - nazev: TZB-info – GasNet přebírá od ledna distribuci plynu v jižních Čechách a části Vysočiny (28. 11. 2026)
+    url: https://energetika.tzb-info.cz/30720-gasnet-prebira-od-ledna-distribuci-plynu-v-jiznich-cechach-a-casti-vysociny
+    paragraf: "fúze k 31. 12. 2026, přechod práv a povinností, odstávka 7.–15. 1. 2027"
   - nazev: Směrnice (EU) 2024/1275 (EPBD IV) – budovy s nulovými emisemi, zákaz pobídek na fosilní kotle
     url: https://eur-lex.europa.eu/eli/dir/2024/1275/oj
     paragraf: "čl. 7 odst. 1, čl. 11 odst. 1, čl. 17 odst. 15, čl. 35 odst. 1"
@@ -117,12 +123,12 @@ stav: rozpracovano
 ---
 
 ## Postup
-1. **Distributor podle lokality:** od 1. 1. 2027 distribuuje plyn v celé ČR kromě Prahy GasNet (k 31. 12. 2026 se s ním
-   sloučila Gas Distribution, dřívější plynová část EG.D v jižních Čechách a části Vysočiny; portál Distribuce24 pro plyn
-   končí 30. 12. 2026 v 17:00 a dokumenty z něj se do systémů GasNet nepřevádějí, proto si smlouvu o připojení stáhněte předem).
-   Uzavřené smlouvy o připojení platí dál a rozpracované žádosti převezme GasNet beze změny lhůt, znovu se nepodávají.
-   Nové žádosti se podávají na portálu Distribuce plynu online (dpo.gasnet.cz), který má **odstávku 7.–15. 1. 2027**.
-   V Praze je distributorem Pražská plynárenská Distribuce (PPD).
+1. **Distributor podle lokality:** v celé ČR kromě Prahy GasNet, v Praze Pražská plynárenská Distribuce (PPD). V jižních Čechách
+   a části Vysočiny distribuovala do konce roku 2026 plyn Gas Distribution (dřívější plynová část EG.D); podle GasNet se s ním
+   k 31. 12. 2026 sloučila a její práva a povinnosti přešly na GasNet. Uzavřené smlouvy o připojení platí dál a rozpracované
+   žádosti GasNet převzal beze změny lhůt, znovu se nepodávají. Portál Distribuce24 skončil a dokumenty z něj se nepřevedly;
+   chybí-li vám smlouva nebo technické podmínky, vyžádejte si je u GasNet. Nové žádosti se podávají na portálu Distribuce
+   plynu online (dpo.gasnet.cz), který má **odstávku 7.–15. 1. 2027**.
 2. Žádost o připojení odběrného plynového zařízení se podává před připojením nového zařízení, listinně nebo elektronicky
    (§ 4 odst. 1 vyhl. 488/2021 Sb.), náležitosti jsou v příloze č. 5 (§ 4 odst. 4). Vyhláška č. 62/2011 Sb. je od 1. 1. 2022
    zrušená (§ 16 vyhl. 488/2021). Neúplnou žádost distributor do 12 dnů vrátí k doplnění (§ 5 odst. 2). Domácnosti předloží
@@ -145,15 +151,14 @@ stav: rozpracovano
      v příloze č. 2 nejsou, určuje je smlouva a technické normy (TPG).
    - Podrobná pravidla stanoví Řád provozovatele distribuční soustavy (GasNet účinný od 2. 4. 2026, PPD od 1. 7. 2024,
      příloha č. 2 Podmínky připojení), který odkazuje na vyhl. 488/2021 Sb. Na území bývalé Gas Distribution (jižní Čechy
-     a část Vysočiny) se od 1. 1. 2027 použije Řád GasNet; je to náš závěr z toho, že GasNet uvádí jako aktuální jediný Řád a Řád
+     a část Vysočiny) se používá Řád GasNet; je to náš závěr z toho, že GasNet uvádí jako aktuální jediný Řád a Řád
      Gas Distribution 2026 vede v archivu. Umístění plynoměru se tam dřív řídilo „Připojovacími podmínkami“ z webu gasd.cz,
      nově platí podmínky ze smlouvy s GasNet. Písemnou žádost přijímá GasNet Služby (příloha č. 2 odst. 2.3 Řádu GasNet).
 3. Uzavřít smlouvu o připojení. Podíl na oprávněných nákladech distributora se u připojení odběrného plynového zařízení
    neplatí (§ 10 odst. 1 vyhl. 488/2021) a oprávněné náklady navíc nikdy nezahrnují zřízení přípojky (§ 10 odst. 7).
    Otázka DPH z podílu na nákladech připojení (která se řeší u elektřiny) tu proto nevzniká; DPH platíte z ceny
    za stavbu přípojky a odběrného zařízení podle faktury zhotovitele. Distributor je povinen připojit každého, kdo
-   splňuje podmínky (§ 59 odst. 8 písm. d) energetického zákona). Vyhláška č. 488/2021 Sb. se k 1. 1. 2027 nemění
-   (znění v e-Sbírce k 19. 12. 2026 a k 1. 1. 2027 je shodné).
+   splňuje podmínky (§ 59 odst. 8 písm. d) energetického zákona).
 4. **Výstavba přípojky u GasNet (přípojka neexistuje):** podle smlouvy si necháte zpracovat projekt přípojky (technický
    partner GasNet nebo jiný oprávněný projektant), předložíte ho se Žádostí o vydání stanoviska k dokumentaci technikovi
    GasNet, se souhlasným stanoviskem požádáte o povolení stavby přípojky (viz bod 5 o drobné stavbě), stavbu provede
@@ -165,8 +170,7 @@ stav: rozpracovano
    písemnou žádost za úplatu provozovat (§ 66 odst. 4). Montáž smí provádět jen firma s oprávněním podle
    zák. 250/2021 Sb. (§ 7, § 8). Přípojka do 4 bar a 100 m se souhlasem distributora je drobná stavba
    (příloha č. 1 odst. 1 písm. a) bod 31 stavebního zákona). Delší přípojka nebo přípojka bez souhlasu distributora
-   je jednoduchá stavba (příloha č. 2 odst. 1 písm. g)). Obě přílohy zůstávají po novele 215/2026 Sb. od 1. 1. 2027
-   v tomto bodě beze změny. Výkop pro drobnou přípojku v silnici, místní komunikaci nebo chodníku potřebuje povolení
+   je jednoduchá stavba (příloha č. 2 odst. 1 písm. g)). Výkop pro drobnou přípojku v silnici, místní komunikaci nebo chodníku potřebuje povolení
    zvláštního užívání, viz [pripojky-vody-a-kanalizace](pripojky-vody-a-kanalizace.md).
 6. Přípojka končí hlavním uzávěrem plynu, za ním začíná odběrné plynové zařízení (§ 2 odst. 2 písm. b) bod 2
    energetického zákona). HUP a měření bývají ve skříni na hranici pozemku, přesné umístění určí distributor.
@@ -187,7 +191,8 @@ stav: rozpracovano
    (připojovací podmínky, technické požadavky na HUP a měření) stanoví Řád provozovatele distribuční soustavy, který
    schvaluje ERÚ a distributor zveřejňuje (§ 17 odst. 7 písm. g), § 59 odst. 8 písm. w) energetického zákona). Regulované
    ceny distribuce plynu pro rok 2027 stanoví cenový výměr ERÚ č. 10/2026 (účinnost 1. 1. 2027; ceny jsou bez DPH, bod (1.2));
-   cenu za připojení domácnosti výměr nestanoví, protože podíl na nákladech se neplatí.
+   cenu za připojení domácnosti výměr nestanoví, protože podíl na nákladech se neplatí. Na území bývalé Gas Distribution účtuje
+   GasNet do konce roku 2027 ceny stanovené pro Gas Distribution, ne své vlastní (bod (1.7) doplněný výměrem č. 13/2026).
 10. **Plyn v novostavbě a EPBD IV:** od 1. 1. 2030 musí být všechny nové budovy budovami s nulovými emisemi (čl. 7 odst. 1
    směrnice 2024/1275), které „nezpůsobují na místě žádné uhlíkové emise z fosilních paliv“ (čl. 11 odst. 1) – plynový kotel
    v domě by tento standard nesplnil. Od 1. 1. 2025 se nesmějí poskytovat finanční pobídky na samostatné kotle na fosilní paliva
@@ -196,10 +201,14 @@ stav: rozpracovano
    vytápěním, musí počítat s tím, že dotace na kotel nedostane.
 
 ## Otevřené otázky
-- **Plynový kotel v novostavbě po převedení EPBD IV:** český zákon k 30. 12. 2026 nevyšel a návrh MPO
+- **Plynový kotel v novostavbě po převedení EPBD IV:** český zákon k 2. 1. 2027 nevyšel a návrh MPO
   ([eKLEP](https://odok.gov.cz/portal/veklep/material/ALBSDXYE4JRJ/)) k 23. 12. 2026 neprojednala ani vláda. Podle návrhu by
   plynový kotel v novém domě přestal vyhovovat u žádostí o povolení podaných od 1. 1. 2030; dokud zákon není schválen, není
   to jisté. *Co s tím:* před volbou plynu ověřte stav v kroku
   [energeticke-hodnoceni-v-projektu](energeticke-hodnoceni-v-projektu.md). Kvůli této otázce zůstává krok rozpracovaný.
+- **Zápis fúze GasNet a Gas Distribution:** že fúze k 31. 12. 2026 skutečně nastala, jsme v obchodním rejstříku neověřili. Registr
+  ARES vedl Gas Distribution ještě 2. 1. 2027 jako aktivní (údaje z 19. 12. 2026) a ERÚ ji ve výměru z 23. 12. 2026 označuje za
+  připravovanou. Účinnost k tomuto dni uvádí GasNet. *Co s tím:* ve smlouvě o připojení zkontrolujte, že protistranou je
+  GasNet, s.r.o. (IČO 27295567).
 - **Technické normy k HUP a skříni:** pravidla TPG jsou placená a jejich text jsme neověřili. *Co s tím:* řiďte se smlouvou
   o připojení a projektantem plynu.

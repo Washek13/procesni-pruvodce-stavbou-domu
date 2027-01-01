@@ -67,7 +67,7 @@ pozor_na:
     krok: povoleni-studny
     dusledek: "zamítnutí povolení, nelegální studna, pokuta 70 Kč za m³ (nejvýše 500 000 Kč)"
     zdroj: "§ 8 odst. 1, § 9, § 116 odst. 4 vodního zákona; příloha č. 8 vyhl. 146/2024 Sb."
-  - text: "Studnu od 1. 1. 2027 nesmíš stavět svépomocí. Na vrt delší než 30 m musí mít firma oprávnění báňského úřadu, nech si ho ukázat před podpisem smlouvy. Před vrtáním zapiš hladinu v sousedních studnách a nech si ji od sousedů podepsat."
+  - text: "Studnu nesmíš stavět svépomocí. Na vrt delší než 30 m musí mít firma oprávnění báňského úřadu, nech si ho ukázat před podpisem smlouvy. Před vrtáním zapiš hladinu v sousedních studnách a nech si ji od sousedů podepsat."
     krok: provedeni-studny
     dusledek: "nepovolená činnost, spor se sousedy o ztrátu vody bez důkazů"
     zdroj: "§ 159 odst. 2 písm. b) SZ; § 3 písm. f), § 5 odst. 2 zák. 61/1988 Sb."
@@ -115,8 +115,12 @@ pozor_na:
     krok: smlouvy-o-pripojeni
     dusledek: "dům je hotový, ale bez elektřiny; propadlá rezervace příkonu"
     zdroj: "§ 9 vyhl. 16/2016 Sb."
+  - text: "Elektrickou přípojku nízkého napětí delší než 50 m platíš sám, podle našeho výkladu i v zastavitelném území. Zjisti vzdálenost sítě už před koupí pozemku a rozdělení nákladů si nech potvrdit v návrhu smlouvy o připojení."
+    krok: pripojka-elektro
+    dusledek: "nečekaný náklad na přípojku"
+    zdroj: "§ 45 odst. 2 a 3 zák. 458/2000 Sb."
   # ---- povoleni
-  - text: "Poplatek za povolení rodinného domu je 5 000 Kč (s výjimkou z požadavků na výstavbu +5 000 Kč). Nezaplatíš-li ani na výzvu do 15 dnů, úřad řízení zastaví. Po dobu od výzvy do zaplacení neběží lhůta pro rozhodnutí."
+  - text: "Poplatek za povolení rodinného domu je 5 000 Kč (s výjimkou z požadavků na výstavbu +5 000 Kč). Nezaplatíš-li ani na výzvu do 15 dnů, úřad řízení zastaví. Po dobu od výzvy do zaplacení neběží lhůta pro rozhodnutí. Nerozhodne-li úřad v zákonné lhůtě, je vydání povolení od poplatku osvobozeno."
     krok: zadost-o-povoleni-stavby
     dusledek: "zastavení řízení, zdržení rozhodnutí"
     zdroj: "položka 18 zák. 634/2004 Sb.; § 5"
@@ -128,11 +132,11 @@ pozor_na:
     krok: souhlasy-ucastniku-rizeni
     dusledek: "běžné řízení místo zrychleného, odvolání"
     zdroj: "§ 212, § 182 odst. 1 písm. d) SZ"
-  - text: "Závazná stanoviska dotčených orgánů mají lhůtu 30 dnů a od 2027 ji nelze prodloužit. Vady vytkne orgán do 10 dnů a po odstranění lhůta běží znovu. Výjimkou z fikce souhlasu jsou stanoviska EIA, kde mlčení souhlas neznamená."
+  - text: "Závazná stanoviska dotčených orgánů mají lhůtu 30 dnů, kterou nelze prodloužit. Vady vytkne orgán do 10 dnů a po odstranění lhůta běží znovu. Mlčení neznamená souhlas u stanoviska EIA a u jednotného environmentálního stanoviska (JES) vydaného místo něj nebo místo vybraných úkonů ochrany přírody. U JES počítej s 60 až 90 dny."
     krok: zavazna-stanoviska-dotcenych-organu
     dusledek: "zdržení řízení, nutnost doplňovat podklady"
     zdroj: "§ 177, § 178 SZ"
-  - text: "Studna a ČOV: povolení k nakládání s vodami pozbývá platnosti, pokud do 3 let nenabude právní moci povolení záměru. Pořadí je: nejdřív žádost u vodoprávního úřadu (nebo souběžně), pak povolení záměru. Podání je povinně na formuláři. Od 1. 1. 2027 to neplatí pro ČOV do 50 EO s výrobkem CE, tam vypouštění povoluje samo povolení záměru."
+  - text: "Studna a ČOV: povolení k nakládání s vodami pozbývá platnosti, pokud do 3 let nenabude právní moci povolení záměru. Pořadí je: nejdřív žádost u vodoprávního úřadu (nebo souběžně), pak povolení záměru. Podání je povinně na formuláři. Neplatí to pro ČOV do 50 EO s výrobkem CE, tam vypouštění povoluje samo povolení záměru."
     krok: povoleni-nakladani-s-vodami
     dusledek: "propadlé povolení k nakládání s vodami, nutnost opakovat řízení"
     zdroj: "§ 9 odst. 9 a 10, § 115b vodního zákona"

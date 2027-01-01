@@ -23,7 +23,7 @@ zavisi_na:
 zdroje:
   - nazev: Zákon č. 458/2000 Sb., energetický zákon – elektrická přípojka (kdo zřizuje, vlastnictví, kde končí)
     url: https://e-sbirka.gov.cz/sb/2000/458
-    paragraf: "§ 45 odst. 2, 4, 6 a 8"
+    paragraf: "§ 45 odst. 2, 3, 4, 6 a 8"
   - nazev: Zákon č. 458/2000 Sb. – smlouva o připojení, smlouva o zajištění služby distribuční soustavy
     url: https://e-sbirka.gov.cz/sb/2000/458
     paragraf: "§ 50 odst. 4 a 7"
@@ -33,7 +33,7 @@ zdroje:
   - nazev: Nařízení vlády č. 190/2022 Sb., o vyhrazených elektrických technických zařízeních – výchozí revize, předání zprávy
     url: https://e-sbirka.gov.cz/sb/2022/190
     paragraf: "§ 6 odst. 2 písm. d) a odst. 3"
-  - nazev: ČEZ Distribuce – Připojovací podmínky NN (umístění elektroměrového rozvaděče)
+  - nazev: ČEZ Distribuce – Připojovací podmínky NN (platnost od 1. 9. 2025; umístění elektroměrového rozvaděče)
     url: https://www.cezdistribuce.cz/file/edee/distribuce/ppnn/2026/pripojovaci_podminky_nn.pdf
     paragraf: "kap. 3.1"
   - nazev: ČEZ Distribuce – Informace pro stavebníky (žádost přes Distribuční portál, revize, poplatky)
@@ -54,10 +54,7 @@ zdroje:
   - nazev: Zákon č. 283/2021 Sb. – elektrická přípojka NN zřizovaná distributorem jako drobná stavba
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "příloha č. 1 odst. 1 písm. a) bod 30; příloha č. 2 odst. 1 písm. g)"
-planovane_zmeny:
-  - popis: "Novela 215/2026 Sb., čl. XLIII body 34 a 36: v § 45 odst. 2 energetického zákona se „zastavěné území“ nahrazuje „zastavitelným územím“; distributor zřizuje přípojku NN v zastavitelném území i mimo ně do 50 m včetně, žadatel mimo zastavitelné území nad 50 m."
-    ucinnost: "2027-01-01"
-    zdroj: https://e-sbirka.gov.cz/sb/2026/215
+planovane_zmeny: []
 doba:
   min: 30
   obvykle: 120
@@ -68,17 +65,17 @@ doba:
 naklady:
   - polozka: Podíl na oprávněných nákladech distributora (hlavní jistič 3×25 A až 3×32 A)
     typ: poplatek
-    min: 15750
-    max: 24640
-    poznamka: Hodnoty ČEZ Distribuce k 8/2025 vč. DPH (3×25 A cca 15 750 Kč, 3×32 A cca 24 640 Kč); vyhl.
-      16/2016 Sb. uvádí 800 Kč/A bez DPH. Jiní distributoři a vyšší jističe jsou dražší.
-    zdroj: https://www.usetreno.cz/clanky/elektricka-pripojka/
+    min: 20000
+    max: 25600
+    poznamka: Jednotná sazba vyhlášky 16/2016 Sb. pro všechny distributory, 800 Kč/A u třífázového připojení (příloha č. 2),
+      tedy 3×25 A 20 000 Kč a 3×32 A 25 600 Kč. Vyhláška o DPH mlčí, viz Otevřené otázky.
+    zdroj: https://e-sbirka.gov.cz/sb/2016/16
   - polozka: Elektroměrový rozvaděč/pilíř, přívod do domu, zemní práce
     typ: stavba
     min: 15000
     max: 60000
-    poznamka: Odhad; závisí na délce přívodu a zemních pracích. U přípojky nad 50 m mimo zastavěné území
-      hradí přípojku žadatel (§ 45 energetického zákona), tedy výrazně více.
+    poznamka: Odhad; závisí na délce přívodu a zemních pracích. Přípojku NN delší než 50 m
+      hradí žadatel (§ 45 odst. 2 a 3 energetického zákona), tedy výrazně více.
     zdroj: https://www.usetreno.cz/clanky/elektricka-pripojka/
   - polozka: Výchozí revize elektroinstalace
     typ: sluzba
@@ -107,10 +104,10 @@ stav: overeno
 3. Do 15 dnů od uzavření smlouvy zaplatit zálohu 50 % podílu na oprávněných nákladech (§ 12 odst. 6).
    Podíl je paušální částka: měrný podíl × rezervovaný příkon (§ 12 odst. 1). Pro NN je 800 Kč/A u třífázového
    a 320 Kč/A u jednofázového připojení (příloha č. 2), pro 3×25 A tedy 20 000 Kč.
-4. Přípojku NN zřizuje na své náklady distributor v zastavěném území a mimo ně do 50 m; mimo zastavěné území nad
-   50 m ji zřizuje žadatel (§ 45 odst. 2 energetického zákona). Od 1. 1. 2027 rozhoduje „zastavitelné“ místo „zastavěného“
-   území: distributor v zastavitelném území i mimo ně do 50 m včetně, žadatel mimo zastavitelné území nad 50 m
-   (§ 45 odst. 2 ve znění čl. XLIII bodů 34 a 36 zák. 215/2026 Sb.). Vlastníkem je ten, kdo ji uhradil (§ 45 odst. 4);
+4. **Kdo platí přípojku NN, rozhoduje její délka:** do 50 m včetně ji na své náklady zřizuje distributor, a to v zastavitelném
+   území i mimo ně (§ 45 odst. 2 písm. a) a b) energetického zákona). Delší přípojku zřizuje na své náklady žadatel: mimo
+   zastavitelné území podle odst. 2 písm. c), v zastavitelném území podle odst. 3 („ostatní elektrické přípojky“, náš výklad,
+   viz Otevřené otázky). Vlastníkem je ten, kdo ji uhradil (§ 45 odst. 4);
    vlastník může písemně požádat distributora, aby ji za úplatu provozoval (§ 45 odst. 6). Přípojka končí hlavní
    domovní pojistkovou skříní (venkovní vedení) nebo kabelovou skříní (kabel), které jsou její součástí a umisťují
    se na objektu, na hranici nebo v blízkosti hranice nemovitosti (§ 45 odst. 8).
@@ -141,11 +138,12 @@ v kroku [pripojky-vody-a-kanalizace](pripojky-vody-a-kanalizace.md).
 Staveništní odběr viz krok zarizeni-staveniste (krátkodobé připojení, § 15 vyhl. 16/2016 Sb.).
 
 ## Otevřené otázky
-- Pozemek „na zelené louce“ v zastavitelné ploše nemusí být v zastavěném území, což do 31. 12. 2026 mění, kdo platí
-  přípojku nad 50 m (§ 45 odst. 2). Od 1. 1. 2027 nové znění § 45 odst. 2 písm. a) pokrývá v zastavitelném území jen
-  přípojku do 50 m a písm. c) jen území mimo zastavitelné; kdo zřizuje přípojku nad 50 m v zastavitelném území, text
-  výslovně neřeší. Ověřit výklad u distributora.
-- Zda se podíl na oprávněných nákladech fakturuje s DPH, žádný z přečtených primárních zdrojů neuvádí.
-- Postup EG.D ověřen na egd.cz 19. 12. 2026, požadavky EG.D na umístění rozvaděče z PDF Připojovacích podmínek NN
-  (od 1. 1. 2026) přečteny v prohlížeči 21. 12. 2026. ČEZ a PRE ověřeny z jejich dokumentů (18. 12. 2026), zákon
-  a vyhláška v e-Sbírce.
+- **Přípojka nad 50 m v zastavitelném území:** § 45 odst. 2 tento případ nevyjmenovává, takže podle textu spadá pod „ostatní“
+  přípojky v odst. 3, které platí žadatel. Do 31. 12. 2026 platil v zastavěném území přípojku každé délky distributor.
+  Výklad distributorů ani ERÚ jsme nenašli a k dříve uzavřeným smlouvám o připojení zákon přechodné pravidlo nemá.
+  *Co s tím:* je-li síť od hranice pozemku dál než 50 m, nechte si rozdělení nákladů potvrdit už v návrhu smlouvy o připojení.
+- Zda se podíl na oprávněných nákladech fakturuje s DPH, žádný z přečtených primárních zdrojů neuvádí. Cena v návrhu smlouvy tak
+  může být oproti výpočtu z vyhlášky vyšší o daň.
+- Postupy a připojovací podmínky distributorů jsou ověřené k prosinci 2026. Zda EG.D vydal pro rok 2027 nové Připojovací podmínky NN,
+  se k 2. 1. 2027 ověřit nepodařilo (web je pro automatické čtení zablokovaný). *Co s tím:* platné znění si stáhněte před
+  objednáním rozvaděče.

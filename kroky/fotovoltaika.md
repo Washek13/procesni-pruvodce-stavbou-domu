@@ -6,9 +6,9 @@ volitelne: true
 popis: >
   Střešní fotovoltaická elektrárna (typicky 5–10 kWp, často s bateriovým úložištěm) na novostavbě RD. Do 100 kW jde
   o drobnou stavbu bez povolení, ale u novostavby ji nejpraktičtěji zahrnout rovnou do dokumentace domu. Samostatně
-  se řeší připojení k distribuční soustavě (žádost / oznámení PDS, revize, uvedení do provozu), od 1. 1. 2027 ji
-  musí provést stavební podnikatel (ne svépomocí). Vyhláška 114/2023 Sb. o požární bezpečnosti FVE do 50 kW
-  se k 1. 1. 2027 ruší; u FVE do 100 kW bez povolení záměru pak energetický zákon odkazuje na ČSN P 73 0847. Výrobu do 100 kW pro vlastní spotřebu nepodmiňuje licence ERÚ.
+  se řeší připojení k distribuční soustavě (žádost / oznámení PDS, revize, uvedení do provozu). Elektrárnu
+  musí provést stavební podnikatel, svépomocí to nejde. Požární bezpečnost FVE do 100 kW bez povolení záměru se řídí
+  normou ČSN P 73 0847, na kterou odkazuje energetický zákon. Výrobu do 100 kW pro vlastní spotřebu nepodmiňuje licence ERÚ.
 vstupy:
   - Dokumentace pro povolení stavby (s FVE a bateriovým úložištěm, je-li součástí projektu)
   - Smlouva o dílo (nebo samostatná smlouva s instalační firmou, která je stavebním podnikatelem a má oprávnění pro elektro)
@@ -23,42 +23,39 @@ zavisi_na:
   - provedeni-stavby
   - smlouvy-o-pripojeni
 zdroje:
-  - nazev: "Zákon č. 283/2021 Sb., stavební zákon (ve znění od 1. 1. 2027) – drobná stavba: stavby pro výrobu energie z OZE a ukládání energie do 100 kW"
+  - nazev: "Zákon č. 283/2021 Sb., stavební zákon – drobná stavba: stavby pro výrobu energie z OZE a ukládání energie do 100 kW"
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "příloha č. 1 odst. 1 písm. a) bod 26"
   - nazev: "Zákon č. 283/2021 Sb. – stavební úpravy pro instalaci OZE do 100 kW bez povolení; jednoduchá stavba do 250 kW"
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "příloha č. 1 odst. 1 písm. f); příloha č. 2 odst. 1 písm. k)"
-  - nazev: "Zákon č. 283/2021 Sb. – svépomoc: do 31. 12. 2026 vyloučeny jen stavební úpravy pro OZE (příl. 1 odst. 1 písm. f)), od 1. 1. 2027 všechny stavby využívající OZE"
+  - nazev: "Zákon č. 283/2021 Sb. – svépomoc je u staveb využívajících OZE vyloučena"
     url: https://e-sbirka.gov.cz/sb/2021/283
-    paragraf: "§ 159 odst. 1 a 2 (znění k 19. 12. 2026 i od 1. 1. 2027)"
-  - nazev: "Zákon č. 283/2021 Sb. – FVE na stávající stavbě, domněnka souladu s charakterem území (od 1. 1. 2027)"
+    paragraf: "§ 159 odst. 1 a 2"
+  - nazev: "Zákon č. 283/2021 Sb. – FVE na stávající stavbě, domněnka souladu s charakterem území"
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 144a odst. 2 a 3"
   - nazev: "Zákon č. 458/2000 Sb., energetický zákon – licence (výjimka do 100 kW pro vlastní spotřebu, nutná licence při další výrobně v odběrném místě)"
     url: https://e-sbirka.gov.cz/sb/2000/458
-    paragraf: "§ 3 odst. 3 písm. a)–e) a odst. 4 písm. e); § 2 odst. 2 písm. a) bod 29 (definice zařízení pro ukládání elektřiny – vázáno na jedno odběrné místo)"
+    paragraf: "§ 3 odst. 3 písm. a)–e) a odst. 4 písm. e); § 2 odst. 2 písm. a) bod 30 (definice zařízení pro ukládání elektřiny – vázáno na jedno odběrné místo)"
   - nazev: "ERÚ – Licence na ukládání elektřiny (webinář 3. 6. 2026): u zařízení do 100 kW, které neslouží k podnikání, se licence nevyžaduje; vyžaduje se při jiném zařízení pro ukládání ve stejném odběrném místě"
     url: https://eru.gov.cz/sites/default/files/obsah/prilohy/webinar-eru-licence-na-ukladani-elektriny.pdf
     paragraf: "snímky „Licence na ukládání elektřiny“ a „Výjimky, kdy se licence nevyžaduje“"
   - nazev: "ERÚ – Prohlášení k výrobnám elektřiny do 100 kW (názor ERÚ: pravidelné přetoky s výnosem v řádu stovek Kč měsíčně nejsou podnikáním)"
     url: https://eru.gov.cz/sites/default/files/obsah/prilohy/prohlaseni-k-energetickemu-zarizeni-do-100-kw-vcetne.docx
     paragraf: "text prohlášení, závorka u třetí podmínky (načteno 19. 12. 2026)"
-  - nazev: "Zákon č. 215/2026 Sb. – čl. XLIII (změny energetického zákona od 1. 1. 2027), čl. LXXXV (účinnost)"
-    url: https://e-sbirka.gov.cz/sb/2026/215
-    paragraf: "čl. XLIII body 1–59 (přečteny všechny), čl. LXXXV"
   - nazev: "Zákon č. 458/2000 Sb. – práva a povinnosti zákazníka s výrobnou / úložištěm (do 100 kW na smlouvu o připojení, do 10,8 kW oznámením, odborná způsobilost, dodávky obchodníkovi, sdílení)"
     url: https://e-sbirka.gov.cz/sb/2000/458
     paragraf: "§ 28 odst. 5, 7, 8 a 10"
-  - nazev: "Zákon č. 458/2000 Sb. – povinnost výrobce splnit požadavky na bezpečnou instalaci (do 31. 12. 2026 OZE do 100 kW bez povolení záměru; od 1. 1. 2027 jen FVE do 100 kW, podle ČSN P 73 0847)"
+  - nazev: "Zákon č. 458/2000 Sb. – povinnost výrobce splnit požadavky na bezpečnou instalaci FVE do 100 kW bez povolení záměru podle ČSN P 73 0847"
     url: https://e-sbirka.gov.cz/sb/2000/458
-    paragraf: "§ 23 odst. 3 písm. r), poznámka pod čarou č. 75; § 98a odst. 1 písm. j) (do 31. 12. 2026)"
-  - nazev: "Vyhláška č. 114/2023 Sb., o požadavcích na bezpečnou instalaci výrobny elektřiny z OZE do 50 kW (účinná do 31. 12. 2026, zrušena zákonem 215/2026 Sb.)"
+    paragraf: "§ 23 odst. 3 písm. r), poznámka pod čarou č. 75"
+  - nazev: "Vyhláška č. 114/2023 Sb., o požadavcích na bezpečnou instalaci výrobny elektřiny z OZE do 50 kW (zrušena k 1. 1. 2027)"
     url: https://e-sbirka.gov.cz/sb/2023/114
     paragraf: "§ 2–4"
-  - nazev: "Zákon č. 215/2026 Sb. (novela stavebního zákona) – změna energetického zákona (ČSN P 73 0847, zrušení zmocnění) a zrušení vyhlášky 114/2023 Sb. k 1. 1. 2027"
+  - nazev: "Zákon č. 215/2026 Sb. – zrušení vyhlášky 114/2023 Sb. a přechodné používání zrušených prováděcích předpisů"
     url: https://e-sbirka.gov.cz/sb/2026/215
-    paragraf: "čl. XLIII body 23 a 58; čl. LXXXIV bod 16"
+    paragraf: "čl. XLIII body 23 a 58; čl. LXXXIV bod 16; čl. II bod 53"
   - nazev: "Vyhláška č. 16/2016 Sb., o podmínkách připojení k elektrizační soustavě – žádost o připojení výrobny, lhůty, zjednodušené připojení mikrozdroje"
     url: https://e-sbirka.gov.cz/sb/2016/16
     paragraf: "§ 2 písm. d), § 4, § 5, § 8 odst. 2 a 4–7, § 9 odst. 2–3, § 12, § 16, příloha č. 1, 2 a 4"
@@ -80,7 +77,7 @@ zdroje:
   - nazev: "PREdistribuce – Pravidla provozování distribuční soustavy, příloha 4 (schválil ERÚ 2. 7. 2025): mikrozdroj do 10 kW, připojení na základě oznámení"
     url: https://www.predistribuce.cz/Files/legislativa/ppds-priloha-4/
     paragraf: "kap. 1, 4.2, 4.4 a 4.6 (načteno 25. 12. 2026)"
-  - nazev: "PREdistribuce – Změny procesu připojení výrobních modulů: od 1. 1. 2027 jen osvědčení akreditované zkušebny nebo výjimka ERÚ"
+  - nazev: "PREdistribuce – Změny procesu připojení výrobních modulů: uznává se jen osvědčení akreditované zkušebny nebo výjimka ERÚ"
     url: https://www.predistribuce.cz/Files/vyrobci/zmeny-procesu-pripojeni-vm-predi/
     paragraf: "písm. a) body 2–4 (načteno 25. 12. 2026)"
   - nazev: "Zákon č. 235/2004 Sb., o dani z přidané hodnoty – stavba pro sociální bydlení (RD do 350 m2), snížená sazba 12 % u výstavby a u prací na stavbě pro bydlení, základ daně u zabudovaných zařízení"
@@ -104,13 +101,7 @@ zdroje:
   - nazev: "EG.D – Připojení výrobny do 100 kW do stávajícího odběrného místa (i mikrozdroj s přetoky)"
     url: https://www.egd.cz/zadost/pripojeni-vyrobny-do-100-kw
     paragraf: "oddíly 1–3 (načteno v prohlížeči 28. 12. 2026)"
-planovane_zmeny:
-  - popis: "Od 1. 1. 2027 se stavby využívající OZE nesmí provádět svépomocí (§ 159 odst. 2 písm. a) a b) SZ ve znění zákona 215/2026 Sb.) a stavebník musí zajistit stavebního podnikatele a stavbyvedoucího. Do 31. 12. 2026 je svépomocí vyloučena jen stavební úprava pro OZE (příl. 1 odst. 1 písm. f)); FVE jako drobná stavba podle bodu 26 svépomocí se stavebním dozorem jít ještě může."
-    ucinnost: "2027-01-01"
-    zdroj: https://e-sbirka.gov.cz/sb/2021/283
-  - popis: "Od 1. 1. 2027 se ruší vyhláška 114/2023 Sb. (čl. LXXXIV bod 16 zákona 215/2026 Sb.) i zmocnění k ní (§ 98a odst. 1 písm. j) EZ, čl. XLIII bod 58). Výrobce FVE do 100 kW připojené k distribuční soustavě bez povolení záměru pak musí splnit požadavky na bezpečnou instalaci podle ČSN P 73 0847 (§ 23 odst. 3 písm. r) EZ, čl. XLIII bod 23); povinnost se už netýká jiných OZE než FVE. Ostatní změny energetického zákona od 1. 1. 2027 (čl. XLIII body 1–59) se FVE u rodinného domu nedotýkají; novela č. 87/2025 Sb. je v citovaném znění už zapracovaná."
-    ucinnost: "2027-01-01"
-    zdroj: https://e-sbirka.gov.cz/sb/2026/215
+planovane_zmeny: []
 doba:
   min: 14
   obvykle: 45
@@ -144,7 +135,6 @@ naklady:
       (§ 12 odst. 1, příloha č. 2). Žádá-li se zároveň o příkon a výkon, hradí se jen vyšší z obou podílů (§ 12 odst. 3);
       v již připojeném odběrném místě jen rozdíl nad stávající podíl (§ 12 odst. 4). Výrobna s rezervovaným výkonem
       nepřesahujícím hlavní jistič tedy obvykle nic navíc nestojí. Záloha 50 % do 15 dnů od uzavření smlouvy (§ 12 odst. 6).
-      Vyhláška beze změn k 1. 1. 2027 (e-Sbírka, bez data zrušení).
     zdroj: https://e-sbirka.gov.cz/sb/2016/16
 stav: rozpracovano
 ---
@@ -163,12 +153,12 @@ stav: rozpracovano
    výnosy dosahují průměrně stovek korun (prohlášení ERÚ k výrobnám do 100 kW). Baterie do 100 kW, která neslouží
    k podnikání, licenci také nepotřebuje (webinář ERÚ 3. 6. 2026); licence se ale vždy vyžaduje, je-li ve stejném odběrném
    místě připojeno jiné zařízení pro ukládání elektřiny (§ 3 odst. 3 písm. d)). Zákon definuje zařízení pro ukládání
-   vazbou na předávací místa jednoho odběrného místa (§ 2 odst. 2 písm. a) bod 29), takže bateriové moduly jednoho
+   vazbou na předávací místa jednoho odběrného místa (§ 2 odst. 2 písm. a) bod 30), takže bateriové moduly jednoho
    systému jsou podle textu jedním zařízením. Dvě výrobny (např. dva samostatně připojené systémy FVE) v jednom odběrném
    místě proto raději neplánovat.
-3. **Svépomocí ne od 1. 1. 2027** (§ 159 odst. 2 SZ ve znění od 1. 1. 2027). Do 31. 12. 2026 platí výluka jen pro stavební
-   úpravy pro OZE (příl. 1 odst. 1 písm. f)); drobnou stavbu FVE (bod 26) lze zatím provést svépomocí se stavebním dozorem. Elektrickou část navíc smí instalovat jen osoba s odbornou
-   způsobilostí (§ 28 odst. 7 písm. b) EZ) a výchozí revizi vyhrazeného zařízení provádí revizní technik.
+3. **Svépomocí ne.** Ze svépomoci jsou vyloučeny všechny stavby využívající OZE, drobné i jednoduché (§ 159 odst. 2 písm. a) a b) SZ);
+   FVE musí provést stavební podnikatel, který zajistí vedení stavbyvedoucím (odst. 1). Totéž platí pro její pozdější
+   odstranění (odst. 3). Elektrickou část navíc smí instalovat jen osoba s odbornou způsobilostí (§ 28 odst. 7 písm. b) EZ) a výchozí revizi vyhrazeného zařízení provádí revizní technik.
 
 ## Postup
 ### A. V přípravě (před stavbou)
@@ -190,13 +180,15 @@ stav: rozpracovano
 ### B. Při stavbě
 5. Prostupy a trasy kabelů (DC kabely, ochranné pospojování, hromosvod), podklady pod střídač a rozvaděč, nosná konstrukce
    panelů – koordinovat s hrubou stavbou střechy a krokem provedeni-stavby.
-6. **Požární bezpečnost.** Do 31. 12. 2026 platí vyhláška č. 114/2023 Sb. (výrobny do 50 kW): panely a nosná konstrukce
-   třídy reakce na oheň A1/A2, vypínací prvek a odpojení od instalace i sítě (§ 3), u budov vypnutí podle ČSN 73 0848,
-   stejnosměrné napětí – u FVE do 10 kW na RD se bezpečné DC napětí nevyžaduje (§ 3 odst. 3), UV odolné kabely, střídač a rozvaděč na
-   nehořlavé podložce přesahující půdorys o 500 mm, požárně utěsněné prostupy (§ 4). Od 1. 1. 2027 je vyhláška zrušena
-   (čl. LXXXIV bod 16 zákona 215/2026 Sb.; e-Sbírka uvádí datum zrušení 1. 1. 2027) a EZ u FVE do 100 kW bez povolení
-   záměru odkazuje na ČSN P 73 0847 Požární bezpečnost staveb – Fotovoltaické (PV) systémy (§ 23 odst. 3 písm. r),
-   pozn. č. 75). Pro FVE dokončenou a připojenou od roku 2027 je tedy podkladem norma; vyplatí se ji uvést ve smlouvě s instalační firmou.
+6. **Požární bezpečnost.** U FVE do 100 kW bez povolení záměru musí výrobce splnit požadavky na bezpečnou instalaci podle
+   ČSN P 73 0847 Požární bezpečnost staveb – Fotovoltaické (PV) systémy (§ 23 odst. 3 písm. r) EZ, pozn. č. 75). Zda
+   to dopadá i na zákazníka bez licence, zákon výslovně neříká; ten ale musí používat zařízení, která splňují požadavky bezpečnosti
+   podle předpisů a technických norem (§ 28 odst. 7 písm. a) EZ). U FVE, která je součástí domu, určí požadavky požárně bezpečnostní řešení
+   projektu. Provedení podle normy proto chtějte ve smlouvě s instalační firmou vždy.
+   **Zrušená vyhláška č. 114/2023 Sb.** (výrobny do 50 kW) se může ještě přechodně používat, viz otevřené otázky. Bezpečné je splnit i ji:
+   panely a nosná konstrukce třídy reakce na oheň A1/A2 (§ 2), vypínací prvek a odpojení od instalace i sítě, u budov vypnutí podle
+   ČSN 73 0848 (§ 3 odst. 1 a 2), bezpečné DC napětí kromě FVE do 10 kW na rodinném domě (§ 3 odst. 3), UV odolné kabely, střídač
+   a rozvaděč na nehořlavé konstrukci nebo na nehořlavé podložce přesahující půdorys o 500 mm, požárně utěsněné prostupy (§ 4).
 7. Instalace panelů, střídače (hybridního), baterie, vypínače, ochran; revize elektro.
 
 ### C. Dokončení a uvedení do provozu
@@ -228,8 +220,8 @@ stav: rozpracovano
     zákazníkovi právo do 10,8 kW a pravidla distributora ho zúžit nemohou (náš výklad). U výkonu 10–10,8 kW proto
     v žádosti nebo oznámení odkažte na § 28 odst. 5 EZ. Samostatný formulář oznámení jsme na webu PRE nenašli, žádost
     o připojení na hladině NN nabízí jen „standardní“ a „zjednodušené“ připojení.
-    **Certifikát střídače od 1. 1. 2027:** PRE uzná u výroben A1 a A2 (nad 800 W) už jen osvědčení o souladu od akreditované
-    zkušebny nebo výjimku ERÚ. Protokoly odborných laboratoří přijímá jen do 31. 12. 2026. Platný certifikát si nechte
+    **Certifikát střídače:** PRE uznává u výroben A1 a A2 (nad 800 W) už jen osvědčení o souladu od akreditované
+    zkušebny nebo výjimku ERÚ, protokoly odborných laboratoří už ne. Platný certifikát si nechte
     potvrdit ve smlouvě s instalační firmou.
 10b. **Postup u EG.D** (jižní Morava, jižní Čechy a část Vysočiny; ověřeno na webu PDS 28. 12. 2026). U novostavby jsou dvě cesty:
     - *Výrobna hned s novým odběrným místem:* jedna online žádost „Nové připojení místa s výrobnou do 100 kW“ (údaje o výrobně,
@@ -255,13 +247,13 @@ stav: rozpracovano
     § 28 odst. 8–9 EZ. Předpokladem je registrace přiřazení předávacích míst do skupiny sdílení u datového centra (EDC)
     včetně způsobu alokace a průběhové měření v předávacích místech (§ 27e odst. 2, § 27f odst. 2 EZ); skupina sdílení
     mimo společnou domovní skříň má nejvýše 11 předávacích míst (§ 27f odst. 3). Bez distribuční soustavy lze sdílet
-    jen se zákazníky za společnou hlavní domovní pojistkovou / kabelovou skříní (§ 28 odst. 9). Znění k 1. 1. 2027 beze změny.
+    jen se zákazníky za společnou hlavní domovní pojistkovou / kabelovou skříní (§ 28 odst. 9).
 12. **Licence ERÚ:** nevyžaduje se pro výrobnu do 100 kW včetně určenou pro odběr v předávacím místě nebo bezúplatné sdílení
     (§ 3 odst. 4 písm. e)); vyžaduje se, pokud je v odběrném místě druhá výrobna nebo pokud pobíráte provozní podporu podle zákona
     o podporovaných zdrojích (§ 3 odst. 3 písm. b), e)). Pozor: druhá výrobna / druhé úložiště později v odběrném místě
     se řídí § 28 odst. 5 věta první.
 13. **Dotace na FVE u novostavby nejsou.** Nová zelená úsporám (RD, zvýhodněný úvěr, pokyny v 1. aktualizaci od 24. 6. 2026,
-    na novazelenausporam.cz k 20. 12. 2026 stále poslední) podporuje FVE (podoblast C.3) jen ve stávajících podporovaných
+    na novazelenausporam.cz k 2. 1. 2027 stále poslední) podporuje FVE (podoblast C.3) jen ve stávajících podporovaných
     nemovitostech prokazatelně dokončených (kolaudovaných) **před 1. 1. 2023** (čl. 3.2 písm. a)); podpora jde jen na nový systém,
     ne na pozdější rozšíření nebo dokoupení baterie (kap. 3.2.3.2 písm. b)). Na dům postavený teď tedy nárok není ani po kolaudaci.
     NZÚ Light podporuje jen domy kolaudované před 1. 7. 2013 (viz dotace-nzu). FVE proto plaťte z vlastních zdrojů nebo
@@ -279,10 +271,15 @@ stav: rozpracovano
 | Dodatečně po kolaudaci | FVE nebyla v projektu | bez povolení do 100 kW; připojení stejně; změna místa připojení/jističe → žádost |
 
 ## Otevřené otázky
-- **Požární bezpečnost FVE bez povolení od 1. 1. 2027:** příloha č. 1 odst. 1 písm. f) SZ dál chce splnění „právního předpisu
-  upravujícího požadavky na bezpečnou instalaci výroben elektřiny“, ale vyhláška 114/2023 Sb. zaniká a norma ČSN právní předpis
-  není. Jak to budou stavební úřady vykládat, ověřeno není (pravděpodobně odkazem na § 23 odst. 3 písm. r) EZ a ČSN P 73 0847).
-  Text normy je placený a nečetli jsme ho. *Co s tím:* ve smlouvě chtějte provedení podle ČSN P 73 0847 a doklad o něm.
+- **Používá se ještě vyhláška 114/2023 Sb.?** Zákon 215/2026 Sb. ji k 1. 1. 2027 zrušil (čl. LXXXIV bod 16). Jeho čl. II bod 53
+  ale říká, že se do účinnosti nového nařízení vlády, nejdéle do 31. 12. 2027, postupuje podle prováděcích předpisů „zrušených
+  tímto zákonem“, a žádný z nich nevyjímá. Ustanovení míří hlavně na vyhlášky ke stavebnímu zákonu, kdežto tato vyhláška
+  prováděla energetický zákon; výklad jsme nenašli. Příloha č. 1 odst. 1 písm. f) SZ přitom dál chce splnění „právního předpisu
+  upravujícího požadavky na bezpečnou instalaci výroben elektřiny“, a norma ČSN právní předpis není. Text ČSN P 73 0847 je
+  placený a nečetli jsme ho. *Co s tím:* ve smlouvě chtějte splnění normy i požadavků vyhlášky (bod 6) a doklad o tom.
+- **FVE rozestavěná svépomocí před 1. 1. 2027:** jako drobnou stavbu (bod 26) ji šlo do konce roku 2026 stavět svépomocí se
+  stavebním dozorem. Přechodné ustanovení k § 159 zákon 215/2026 Sb. nemá. *Co s tím:* dokončení zadejte stavebnímu podnikateli,
+  nebo se zeptejte stavebního úřadu.
 - **FVE v projektu novostavby:** zákon neříká, zda FVE v projektu vždy podléhá povolení spolu s domem, ani jak se písm. f)
   (úpravy „existující“ stavby) použije u rozestavěného domu. *Co s tím:* zeptejte se stavebního úřadu, než podáte žádost.
 - **Oznámení podle § 28 odst. 5 EZ u EG.D:** web distributora tuto cestu k 28. 12. 2026 nezmiňuje. *Co s tím:* dotaz na
@@ -295,4 +292,4 @@ stav: rozpracovano
 - **DPH u FVE od jiného dodavatele než zhotovitele domu:** není jisté, zda jde o „stavební nebo montážní práce spojené
   s výstavbou“ s 12 %; záleží na smlouvě a zařazení prací. *Co s tím:* o závazné posouzení sazby lze požádat Generální
   finanční ředitelství (§ 47a–47b ZDPH).
-- **Ceny baterií a revizí v roce 2026:** bez ověřeného zdroje, vyžádejte si nabídky.
+- **Ceny baterií a revizí:** bez ověřeného zdroje, vyžádejte si nabídky.

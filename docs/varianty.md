@@ -110,8 +110,8 @@ Stavebník staví sám (s rodinou, známými, najatými řemeslníky bez smlouvy
 - [Smlouva o dílo se zhotovitelem stavby](../kroky/smlouva-o-dilo.md): Místo jedné smlouvy o dílo smlouva se stavbyvedoucím, kupní smlouvy na materiál a dílčí smlouvy o dílo s firmami.
 - [Financování stavby (hypotéka, stavební spoření, vlastní zdroje)](../kroky/financovani-stavby.md): Ověřit dopředu, zda banka svépomoc financuje a za jakých podmínek (rozpočet, kontroly, čerpání proti fakturám za materiál).
 - [Rozpočet stavby](../kroky/rozpocet-stavby.md): Rozpočet rozdělit na materiál (DPH 21 %) a práce firem (DPH 12 %); připočíst rezervu na delší dobu výstavby.
-- [Fotovoltaická elektrárna a baterie (volitelné)](../kroky/fotovoltaika.md): Od 1. 1. 2027 ji musí provést stavební podnikatel, ne svépomocí.
-- [Tepelné čerpadlo (volitelné)](../kroky/tepelne-cerpadlo.md): Od 1. 1. 2027 jako stavbu využívající OZE ne svépomocí (výklad: týká se i TČ); instalaci okruhu s chladivem vždy jen certifikovaná osoba.
+- [Fotovoltaická elektrárna a baterie (volitelné)](../kroky/fotovoltaika.md): Musí ji provést stavební podnikatel, ne svépomocí.
+- [Tepelné čerpadlo (volitelné)](../kroky/tepelne-cerpadlo.md): Jako stavbu využívající OZE ne svépomocí (výklad: týká se i TČ); instalaci okruhu s chladivem smí jen certifikovaná osoba.
 - [Zásobování vodou a odpadní vody – dokončení a doklady](../kroky/voda-a-odpadni-vody.md): Studnu a domovní ČOV (vodní díla) od 1. 1. 2027 ne svépomocí.
 
 **Zdroje:**
@@ -291,7 +291,7 @@ Vzduch–voda (venkovní jednotka), země–voda (vrty nebo plošný kolektor), 
 
 - [Žádosti a smlouvy o připojení k sítím (elektřina, voda, kanalizace, plyn)](../kroky/smlouvy-o-pripojeni.md): Příkon a hlavní jistič navrhnout s TČ (případně sazba pro TČ).
 - [Hydrogeologický průzkum (volitelné)](../kroky/hydrogeologicky-pruzkum.md): U vrtů a voda–voda je potřeba hydrogeologické posouzení; vrty vyžadují souhlas vodoprávního úřadu (§ 17 odst. 1 písm. g) vodního zákona).
-- [Dotace Nová zelená úsporám (volitelné)](../kroky/dotace-nzu.md): TČ bývá součástí podporovaného řešení novostavby; podmínky ověřit před podáním.
+- [Dotace Nová zelená úsporám (volitelné)](../kroky/dotace-nzu.md): Na TČ v novostavbě na zelené louce NZÚ nepřispívá (výjimka jen pro nový dům na místě odstraněné stavby).
 - [Průkaz energetické náročnosti budovy (PENB)](../kroky/penb.md): Typ a parametry TČ (SCOP) jsou vstupem do výpočtu PENB.
 - [Revize, zkoušky a měření technických zařízení](../kroky/revize-a-zkousky.md): Ke kolaudaci doložit výchozí revizi elektrického připojení TČ; mít po ruce protokol o uvedení do provozu.
 

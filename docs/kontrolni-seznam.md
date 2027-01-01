@@ -95,7 +95,7 @@ Kroky jsou seřazené po fázích a v nich v pořadí, v jakém na sebe navazuj�
 - [ ] **[Dokumentace pro povolení stavby (DPP)](../kroky/dokumentace-pro-povoleni-stavby.md)** – obvykle 2 měs.
   - Mít připraveno: Architektonická studie; Polohopisné a výškopisné zaměření pozemku; Zpráva o inženýrskogeologickém průzkumu; Protokol o stanovení radonového indexu pozemku; Hydrogeologický posudek; Vyjádření vlastníků technické infrastruktury; Smlouva o připojení; Dokumentace pro povolení stavby; Projektový PENB; Volba žumpy nebo domovní ČOV; Návrh hospodaření se srážkovou vodou; Předběžná informace stavebního úřadu
   - [ ] Získat: **Dokumentace pro povolení stavby** – Projektant (autorizovaná osoba) podle § 158 SZ a přílohy č. 1 vyhl. 131/2024 Sb.; vkládá se do EED přes Portál stavebníka
-  - [ ] Získat: **Závazná stanoviska dotčených orgánů** – Dotčené orgány (např. obecní úřad ORP – JES, HZS kraje, KHS, silniční správní úřad, památková péče)
+  - [ ] Získat: **Závazná stanoviska dotčených orgánů** – Dotčené orgány (např. obecní úřad ORP – JES, KHS, vodoprávní úřad, orgán státní správy lesů, památková péče)
 - [ ] **[Dokumentace pro provádění stavby (DPS)](../kroky/provadeci-dokumentace.md)** – *volitelné*, obvykle 2 měs.
   - Mít připraveno: Dokumentace pro povolení stavby; Ověřená dokumentace pro povolení stavby; Rozhodnutí o povolení záměru; Smlouva s projektantem; Zpráva o inženýrskogeologickém průzkumu; Protokol o stanovení radonového indexu pozemku; Hydrogeologický posudek; Projektový PENB
   - [ ] Získat: **Dokumentace pro provádění stavby** – Projektant (vodítko příloha č. 9 vyhl. 131/2024 Sb.)
@@ -140,13 +140,13 @@ Kroky jsou seřazené po fázích a v nich v pořadí, v jakém na sebe navazuj�
 - [ ] **[Souhlasy sousedů a dalších účastníků pro zrychlené řízení (volitelné)](../kroky/souhlasy-ucastniku-rizeni.md)** – *volitelné*, obvykle 21 dnů
   - Mít připraveno: Dokumentace pro povolení stavby
   - [ ] Získat: **Souhlasy účastníků řízení** – Účastníci řízení (vlastníci sousedních pozemků a staveb, obec, případně vlastník pozemku) – podepisují je sami
-- [ ] **[Závazná stanoviska a vyjádření dotčených orgánů](../kroky/zavazna-stanoviska-dotcenych-organu.md)** – obvykle 45 dnů, poplatky 0 Kč – 5 000 Kč
+- [ ] **[Závazná stanoviska a vyjádření dotčených orgánů](../kroky/zavazna-stanoviska-dotcenych-organu.md)** – obvykle 45 dnů, poplatky 0 Kč – 1 000 Kč
   - Mít připraveno: Dokumentace pro povolení stavby; Předběžná informace stavebního úřadu
-  - [ ] Získat: **Závazná stanoviska dotčených orgánů** – Dotčené orgány (např. obecní úřad ORP – JES, HZS kraje, KHS, silniční správní úřad, památková péče)
+  - [ ] Získat: **Závazná stanoviska dotčených orgánů** – Dotčené orgány (např. obecní úřad ORP – JES, KHS, vodoprávní úřad, orgán státní správy lesů, památková péče)
   - [ ] Získat: **Rozhodnutí o povolení záměru** – Stavební úřad (od 1. 1. 2028 územní pracoviště úřadu rozvoje území kraje)
 - [ ] **[Podání žádosti o povolení stavby](../kroky/zadost-o-povoleni-stavby.md)** – obvykle 3 dny, poplatky 5 000 Kč
   - Mít připraveno: Dokumentace pro povolení stavby; Vyjádření vlastníků technické infrastruktury; Souhlasy účastníků řízení; Výsledek ověření územního plánu; Povolení k nakládání s vodami
-  - [ ] Získat: **Žádost o povolení záměru** – Stavebník (nebo projektant na základě plné moci); podává se na formuláři, od 1. 1. 2027 elektronicky přes Portál stavebníka
+  - [ ] Získat: **Žádost o povolení záměru** – Stavebník (nebo projektant na základě plné moci); podává se na formuláři, s dokumentací jen elektronicky, typicky přes Portál stavebníka
 - [ ] **[Řízení o povolení stavby (vyrozumění, námitky, posouzení)](../kroky/povolovaci-rizeni.md)** – obvykle 30 dnů
   - Mít připraveno: Žádost o povolení záměru
   - [ ] Získat: **Podklady pro rozhodnutí** – Stavební úřad (vyrozumění o zahájení řízení, vypořádání námitek); námitky podávají účastníci
@@ -185,7 +185,7 @@ Kroky jsou seřazené po fázích a v nich v pořadí, v jakém na sebe navazuj�
 - [ ] **[Předání a zařízení staveniště](../kroky/zarizeni-staveniste.md)** – obvykle 10 dnů
   - Mít připraveno: Oznámení zahájení stavby; Štítek o povolení stavby; Stavební deník; Vyjádření vlastníků technické infrastruktury
   - [ ] Získat: **Předané staveniště** – Stavebník předává, zhotovitel přejímá (zápis ve stavebním deníku)
-- [ ] **[Připojení k distribuční soustavě elektřiny](../kroky/pripojka-elektro.md)** – obvykle 4 měs., poplatky 15 750 Kč – 24 640 Kč
+- [ ] **[Připojení k distribuční soustavě elektřiny](../kroky/pripojka-elektro.md)** – obvykle 4 měs., poplatky 20 000 Kč – 25 600 Kč
   - Mít připraveno: Smlouva o připojení; Předané staveniště
   - [ ] Získat: **Přípojka elektřiny a elektroměr** – Distributor elektřiny (přípojka NN, osazení elektroměru); přívod do domu a rozvaděč zajišťuje stavebník
   - [ ] Získat: **Revizní zprávy a protokoly o zkouškách** – Revizní technik s příslušným oprávněním (elektro, plyn, spalinová cesta), zhotovitel (tlakové zkoušky, vodotěsnost)

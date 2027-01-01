@@ -150,7 +150,7 @@ lhuty:
     url: "https://e-sbirka.gov.cz/sb/2021/283"
 
   - co: "Závazné stanovisko / vyjádření dotčeného orgánu"
-    lhuta: "30 dnů od doručení žádosti nebo od vyžádání stavebním úřadem; od 1. 1. 2027 nelze prodloužit; po marném uplynutí platí souhlasné stanovisko bez podmínek (fikce)"
+    lhuta: "30 dnů od doručení žádosti nebo od vyžádání stavebním úřadem; nelze prodloužit; po marném uplynutí platí souhlasné stanovisko bez podmínek (fikce)"
     kdo: "dotčený orgán"
     krok: zavazna-stanoviska-dotcenych-organu
     paragraf: "§ 178 odst. 1 a 3 SZ"
@@ -163,7 +163,7 @@ lhuty:
     krok: zavazna-stanoviska-dotcenych-organu
     paragraf: "§ 5 zákona 148/2023 Sb."
     url: "https://e-sbirka.gov.cz/sb/2023/148"
-    poznamka: "Platí v roce 2027 do 31. 12. 2027 (stanoviska obstarává stavebník jako dosud). Vztah k 30denní lhůtě § 178 SZ primární text výslovně neřeší (otevřená otázka v kroku)."
+    poznamka: "Platí v roce 2027 do 31. 12. 2027 (stanoviska obstarává stavebník jako dosud). Vztah k 30denní lhůtě § 178 SZ primární text výslovně neřeší (otevřená otázka v kroku). Voda a les se podle MMR řeší samostatným vyjádřením mimo JES."
 
   - co: "Platnost jednotného environmentálního stanoviska (JES) a koordinovaného závazného stanoviska"
     lhuta: "5 let"
@@ -341,12 +341,12 @@ lhuty:
     url: "https://e-sbirka.gov.cz/sb/2021/283"
 
   - co: "Rozhodnutí o povolení záměru ve zrychleném řízení (první úkon)"
-    lhuta: "30 dnů (§ 196); po marném uplynutí od 1. 1. 2027 se záměr považuje za povolený dnem uplynutí lhůty"
+    lhuta: "30 dnů, ve zvlášť složitých případech prodloužitelné až o 30 dnů (§ 196); po marném uplynutí se záměr považuje za povolený dnem uplynutí lhůty"
     kdo: "stavební úřad"
     krok: souhlasy-ucastniku-rizeni
     paragraf: "§ 196, § 212, § 212a SZ"
     url: "https://e-sbirka.gov.cz/sb/2021/283"
-    poznamka: "Zrychlené řízení vyžaduje souhlasy všech účastníků, obec s územním plánem, ne záměr EIA. Povolení uplynutím lhůty je novinka od 1. 1. 2027 (novela 215/2026 Sb., čl. I bod 473)."
+    poznamka: "Zrychlené řízení vyžaduje souhlasy všech účastníků, obec s územním plánem, ne záměr EIA."
 
   - co: "Osvědčení o povolení záměru uplynutím lhůty – vydání a zveřejnění na úřední desce"
     lhuta: "vydání do 15 dnů; zveřejnění na 15 dnů"
@@ -354,7 +354,6 @@ lhuty:
     krok: povoleni-zameru
     paragraf: "§ 212a SZ"
     url: "https://e-sbirka.gov.cz/sb/2021/283"
-    poznamka: "Od 1. 1. 2027 (čl. I bod 473 novely 215/2026 Sb.)."
 
   - co: "Podnět účastníka po zveřejnění osvědčení o povolení uplynutím lhůty"
     lhuta: "15 dnů od zveřejnění"
@@ -392,10 +391,10 @@ lhuty:
     krok: povoleni-zameru
     paragraf: "§ 195a, § 195b, § 311 odst. 4 SZ"
     url: "https://e-sbirka.gov.cz/sb/2021/283"
-    poznamka: "Lhůta 3 měsíce podle novely 215/2026 Sb. (použije se až od 31. dne účinnosti, čl. II bod 40); 2 měsíce u zrychleného řízení uvádí text kroku odděleně, rozpor mezi nimi se v kroku nevysvětluje."
+    poznamka: "Obecně zahájení do 3 měsíců, pro povolení jako první úkon platí kratší zvláštní lhůta 2 měsíce (§ 311 odst. 4). Lhůty § 195a a 195b se použijí až po 30 dnech od 1. 1. 2027 (čl. II bod 40), do té doby lhůty správního řádu (§ 96, § 100)."
 
   - co: "Platnost povolení záměru"
-    lhuta: "2 roky od právní moci; úřad může v odůvodněných případech stanovit delší dobu, nejvýše 7 let; zahájením stavby v době platnosti se platnost prodlužuje na 10 let od právní moci"
+    lhuta: "2 roky od právní moci; úřad může v odůvodněných případech stanovit delší dobu, nejvýše 7 let; zahájením stavby v době platnosti se platnost prodlužuje na 10 let od právní moci povolení nebo rozhodnutí o prodloužení"
     kdo: "stavebník (hlídá)"
     krok: povoleni-zameru
     paragraf: "§ 198 odst. 1 SZ"
@@ -421,9 +420,9 @@ lhuty:
     lhuta: "v jednoduchých věcech bezodkladně, jinak do 60 dnů; ve zvlášť složitých případech do 3 měsíců"
     kdo: "vodoprávní úřad"
     krok: povoleni-nakladani-s-vodami
-    paragraf: "§ 115 odst. 9 VZ (do 31. 12. 2026 odst. 10)"
+    paragraf: "§ 115 odst. 9 VZ"
     url: "https://e-sbirka.gov.cz/sb/2001/254"
-    poznamka: "Délka lhůty je jiná než u povolení záměru (30 dnů); jde o samostatné řízení u vodoprávního úřadu. Od 1. 1. 2027 domovní ČOV do 50 EO s CE se vypouštění povoluje povolením záměru."
+    poznamka: "Délka lhůty je jiná než u povolení záměru (30 dnů); jde o samostatné řízení u vodoprávního úřadu. U domovní ČOV do 50 EO s CE se vypouštění povoluje povolením záměru."
 
   - co: "Povolení k vypouštění odpadních vod z ČOV nad 50 EO nebo bez CE – doba platnosti"
     lhuta: "nejvýše 10 let"
@@ -431,7 +430,7 @@ lhuty:
     krok: povoleni-domovni-cov
     paragraf: "§ 9 odst. 2 VZ"
     url: "https://e-sbirka.gov.cz/sb/2001/254"
-    poznamka: "Pro domovní ČOV do 50 EO s CE od 1. 1. 2027 desetiletý limit neplatí."
+    poznamka: "Pro domovní ČOV do 50 EO s CE desetiletý limit neplatí."
 
   - co: "Oznámení převodu povolení k nakládání s vodami novým vlastníkem domu"
     lhuta: "do 2 měsíců"

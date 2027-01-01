@@ -26,22 +26,22 @@ zavisi_na:
 zdroje:
   - nazev: "Zákon č. 165/2012 Sb., o podporovaných zdrojích energie – energie okolního prostředí a geotermální energie jako obnovitelné zdroje"
     url: https://e-sbirka.gov.cz/sb/2012/165
-    paragraf: "§ 2 písm. a), k)"
+    paragraf: "§ 2 odst. 1 písm. a), odst. 2 písm. k)"
   - nazev: "Zákon č. 283/2021 Sb., stavební zákon – stavby pro výrobu energie z OZE do 100 kW (drobná stavba), jednoduchá stavba do 250 kW"
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "příloha č. 1 odst. 1 písm. a) bod 26; příloha č. 2 odst. 1 písm. k)"
-  - nazev: "Zákon č. 283/2021 Sb. – svépomoc u drobných a jednoduchých staveb; od 1. 1. 2027 s výjimkou staveb využívajících OZE (znění podle 215/2026 Sb.)"
+  - nazev: "Zákon č. 283/2021 Sb. – svépomoc u drobných a jednoduchých staveb s výjimkou staveb využívajících OZE a staveb vodních děl"
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 159 odst. 1 a 2"
   - nazev: "Zákon č. 254/2001 Sb., vodní zákon – souhlas vodoprávního úřadu k vrtům pro využívání energetického potenciálu podzemních vod bez odběru vody"
     url: https://e-sbirka.gov.cz/sb/2001/254
-    paragraf: "§ 17 odst. 1 písm. g), i), odst. 2, 3, 6; § 17a"
-  - nazev: "Zákon č. 254/2001 Sb. – povolení k nakládání s vodami (odběr podzemní vody – voda–voda)"
+    paragraf: "§ 17 odst. 1 písm. g), i), odst. 2, 3, 4, 6, 7; § 17a"
+  - nazev: "Zákon č. 254/2001 Sb. – povolení k nakládání s vodami (čerpání podzemní vody a její vypouštění zpět za účelem získání tepelné energie – voda–voda)"
     url: https://e-sbirka.gov.cz/sb/2001/254
-    paragraf: "§ 8 odst. 1 písm. b) a odst. 3"
-  - nazev: "Zákon č. 215/2026 Sb. – novela vodního zákona (čl. XLVII bod 8: souhlas podle § 17 jako vyjádření k záměru povolovanému podle stavebního zákona)"
+    paragraf: "§ 8 odst. 1 písm. d) a odst. 3 písm. e); § 55 odst. 1 písm. g), j) a odst. 3"
+  - nazev: "Zákon č. 215/2026 Sb. – přechodná ustanovení: KHS postupuje do vzniku úřadů rozvoje území krajů podle dosavadního § 77 zákona 258/2000 Sb.; zánik obecních stavebních úřadů"
     url: https://e-sbirka.gov.cz/sb/2026/215
-    paragraf: "čl. XLVII body 8 a 9"
+    paragraf: "čl. XLI bod 3; čl. II body 9 a 10"
   - nazev: "Zákon č. 254/2001 Sb. – žádost o souhlas na formuláři stanoveném vyhláškou; provedení zařízení podle § 17 bez souhlasu je přestupek"
     url: https://e-sbirka.gov.cz/sb/2001/254
     paragraf: "§ 115b odst. 1; § 116 odst. 1 písm. e)"
@@ -56,13 +56,10 @@ zdroje:
     paragraf: "část A (projektování, umisťování, povolování, EIA, závěr), příloha Rozsah prací hydrogeologa"
   - nazev: "Zákon č. 100/2001 Sb., o posuzování vlivů na životní prostředí – hlubinné geotermální vrty (příloha č. 1 body 14 a 15)"
     url: https://e-sbirka.gov.cz/sb/2001/100
-    paragraf: "příloha č. 1 body 14 a 15 (znění k 19. 12. 2026 i k 1. 1. 2027 shodné)"
+    paragraf: "příloha č. 1 body 14 a 15"
   - nazev: "Vyhláška č. 369/2004 Sb., o projektování, provádění a vyhodnocování geologických prací – evidenční list místo projektu"
     url: https://e-sbirka.gov.cz/sb/2004/369
     paragraf: "§ 4 odst. 11"
-  - nazev: "Ústavní zákon č. 1/1993 Sb., Ústava ČR – lhůta prezidenta pro vrácení zákona"
-    url: https://e-sbirka.gov.cz/sb/1993/1
-    paragraf: "čl. 50 odst. 1"
   - nazev: "Zákon č. 62/1988 Sb., o geologických pracích – oprávnění, projekt, evidence, oznámení obci"
     url: https://e-sbirka.gov.cz/sb/1988/62
     paragraf: "§ 2 odst. 1 písm. d), e), § 3 odst. 1, § 6 odst. 1 a 3, § 7 odst. 1, § 9a odst. 3, § 12"
@@ -80,7 +77,7 @@ zdroje:
     paragraf: "§ 2 písm. c), e), § 4 odst. 5, § 10"
   - nazev: "Nařízení (EU) 2024/573 o fluorovaných skleníkových plynech – kontrola těsnosti, zákaz uvádění na trh TČ s F-plyny podle přílohy IV"
     url: https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32024R0573
-    paragraf: "čl. 5 odst. 1, čl. 11 odst. 1; příloha IV body 8 a 9"
+    paragraf: "čl. 5 odst. 1, čl. 11 odst. 1; příloha IV body 8 b) až d), 9 b) a d)"
   - nazev: "Poslanecká sněmovna – sněmovní tisk 14 (10. období): novela zákona 73/2012 Sb. k nařízením EU 2024/573 a 2024/590"
     url: https://www.psp.cz/sqw/historie.sqw?o=10&t=14
     paragraf: ""
@@ -92,7 +89,7 @@ zdroje:
     paragraf: "příloha"
   - nazev: "Zákon č. 258/2000 Sb., o ochraně veřejného zdraví – povinnosti provozovatele zdroje hluku, chráněný venkovní prostor staveb"
     url: https://e-sbirka.gov.cz/sb/2000/258
-    paragraf: "§ 30 odst. 1 a 3; § 77 odst. 4 a 5 (posouzení záměru RD a zdroje hluku KHS, znění do 31. 12. 2026)"
+    paragraf: "§ 30 odst. 1 a 3; § 77 odst. 1, 3 a 4; § 77 odst. 4 ve znění do 31. 12. 2026 (posouzení záměru RD a zdroje hluku KHS, používá se přechodně dál)"
   - nazev: "SFŽP – Závazné pokyny NZÚ Rodinné domy (zvýhodněný úvěr, 1. aktualizace od 24. 6. 2026): oblast C jen pro domy kolaudované před 1. 1. 2023, C.1 jen výměna zdroje"
     url: https://novazelenausporam.cz/files/documents/storage/2026/06/25/1782380387_NZU26_RD_uver_1.aktualizace_2026-06-24.pdf
     paragraf: "čl. 3.2 písm. a), čl. 3.2.1 písm. a), kap. 3.2.1.1 (TCV+ 350 000 Kč, TCK+ 400 000 Kč)"
@@ -102,7 +99,7 @@ zdroje:
   - nazev: "Nařízení vlády č. 272/2011 Sb., o ochraně zdraví před nepříznivými účinky hluku a vibrací – hygienické limity hluku ve venkovním prostoru"
     url: https://e-sbirka.gov.cz/sb/2011/272
     paragraf: "§ 12 odst. 1 a 3; příloha č. 3 část A"
-  - nazev: "Zákon č. 634/2004 Sb., o správních poplatcích – sazebník neobsahuje žádnou položku podle vodního zákona (znění k 19. 12. 2026 i k 1. 1. 2027)"
+  - nazev: "Zákon č. 634/2004 Sb., o správních poplatcích – sazebník neobsahuje žádnou položku podle vodního zákona"
     url: https://e-sbirka.gov.cz/sb/2004/634
     paragraf: "příloha – sazebník"
   - nazev: "Nařízení vlády č. 190/2022 Sb. – výchozí revize elektrického zařízení"
@@ -111,6 +108,9 @@ zdroje:
   - nazev: "Vyhláška č. 16/2016 Sb. – charakter odběru T4 (vytápění tepelným čerpadlem) a změna charakteru odběru"
     url: https://e-sbirka.gov.cz/sb/2016/16
     paragraf: "§ 4 odst. 1 písm. c), příloha č. 3 bod 4"
+  - nazev: "ERÚ – Cenový výměr č. 12/2026, ceny za související službu v elektroenergetice odběratelům ze sítí nízkého napětí (ERV 14/2026, účinnost 1. 1. 2027) – sazba D 57d a podmínky jejího přiznání"
+    url: https://eru.gov.cz/energeticky-regulacni-vestnik-142026
+    paragraf: "sazba D 57d, podmínky (2), (6), (7) a (10)"
   - nazev: "MŽP – metodické podklady k tepelným čerpadlům (vrty typu A bez odběru vody, souhlas § 17 vodního zákona) – odpověď MŽP"
     url: https://mzp.gov.cz/system/files/2024-11/MZP-2020-130-471_odpoved_200610.pdf
     paragraf: ""
@@ -118,19 +118,13 @@ zdroje:
     url: https://www.bosch-homecomfort.com/cz/cs/rodinne-domy-a-byty/rady-a-informace/rady-a-tipy-tepelna-cerpadla/tepelne-cerpadlo-cena/
     paragraf: ""
 planovane_zmeny:
-  - popis: "Zákon o ochraně veřejného zdraví od 1. 1. 2027 (215/2026 Sb. čl. XL body 4–7): orgán ochrany veřejného zdraví není dotčeným orgánem v řízeních podle stavebního zákona a ruší se povinnost nechat záměr RD a stavby zdroje hluku posoudit KHS z hlediska hluku (dosavadní § 77 odst. 4). Do vzniku úřadů rozvoje území krajů (1. 1. 2028) ale KHS postupují podle dosavadního § 77 (čl. XLI bod 3). Limity hluku (§ 30 a NV 272/2011) se nemění."
-    ucinnost: "2027-01-01"
+  - popis: "Od 1. 1. 2028 končí přechodné posuzování hluku krajskou hygienickou stanicí podle dosavadního § 77 zákona č. 258/2000 Sb. (čl. XLI bod 3 zákona 215/2026 Sb.). Ochranu před hlukem posoudí stavební úřad sám v řízení o povolení domu; tím bude územní pracoviště úřadu rozvoje území kraje (čl. II body 9 a 10). Limity hluku se nemění."
+    ucinnost: "2028-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
-  - popis: "Novela vodního zákona 215/2026 Sb. (čl. XLVII body 8, 9) od 1. 1. 2027 mění § 17 odst. 4 a 7 – je-li záměr povolován podle stavebního zákona, vydává se souhlas vodoprávního úřadu jako vyjádření, které je podkladem rozhodnutí podle SZ. Samotný § 17 odst. 1 písm. g) (vrty bez odběru vody) se nemění."
-    ucinnost: "2027-01-01"
-    zdroj: https://e-sbirka.gov.cz/sb/2026/215
-  - popis: "Od 1. 1. 2027 nelze drobné a jednoduché stavby využívající OZE provádět svépomocí (§ 159 odst. 2 písm. a), b) SZ ve znění 215/2026 Sb.). V platném znění do 31. 12. 2026 se výjimka z odst. 2 písm. a) týká jen bodů 11, 12, 25 a písm. f) přílohy č. 1, OZE (bod 26) mezi nimi není. Zda samostatnou stavbou OZE je i TČ jako součást technického zařízení RD, viz otevřené otázky."
-    ucinnost: "2027-01-01"
-    zdroj: https://e-sbirka.gov.cz/sb/2021/283
-  - popis: "Novela zákona č. 73/2012 Sb. k nařízení EU 2024/573 (sněmovní tisk 14): Sněmovna ji schválila 15. 12. 2026, prezident podepsal 21. 12. 2026. K 30. 12. 2026 nebyla vyhlášena, číslo proto neznáme. Účinnost 15. dnem po vyhlášení (čl. VI), tedy v lednu 2027 nebo později. Povinnost certifikované osoby výslovně zahrne i alternativy F-plynů včetně přírodních chladiv, např. propanu (nové znění § 10 odst. 1), a technik musí mít obnovovací školení nebo přezkoušení (§ 9a). Podle textu postoupeného Senátu (tisk 14/4); změny navržené Senátem (tisk 14/5) se těchto ustanovení věcně netýkají."
+  - popis: "Novela zákona č. 73/2012 Sb. k nařízení EU 2024/573 (sněmovní tisk 14): prezident ji podepsal 21. 12. 2026, k 2. 1. 2027 nebyla vyhlášena, číslo ani datum účinnosti proto neznáme (účinnost 15. dnem po vyhlášení, čl. VI). Povinnost certifikované osoby výslovně zahrne i alternativy F-plynů včetně přírodních chladiv, např. propanu (nové znění § 10 odst. 1), a technik musí mít obnovovací školení nebo přezkoušení (§ 9a). Podle textu postoupeného Senátu (tisk 14/4); změny navržené Senátem (tisk 14/5) se těchto ustanovení věcně netýkají."
     zdroj: https://www.psp.cz/sqw/historie.sqw?o=10&t=14
-  - popis: "Nařízení (EU) 2024/573, čl. 11 a příloha IV: od 1. 1. 2027 zákaz uvádění na trh samostatných (monoblokových) TČ do 12 kW s F-plyny o GWP ≥ 150 (bod 8 b), samostatných TČ 12–50 kW s GWP ≥ 150 (bod 8 d) a dělených (split) TČ vzduch–voda do 12 kW s GWP ≥ 150 (bod 9 b); výjimka, kde to vyžadují bezpečnostní požadavky v místě provozu. Od 1. 1. 2032 samostatná TČ do 12 kW bez F-plynů vůbec (bod 8 c), od 1. 1. 2035 dělené systémy do 12 kW (bod 9 d). Zákaz se týká uvádění na trh, ne provozu již instalovaných zařízení; díly pro opravu a servis jsou povoleny (čl. 11 odst. 1)."
-    ucinnost: "2027-01-01"
+  - popis: "Nařízení (EU) 2024/573, příloha IV: od 1. 1. 2032 se nesmějí uvádět na trh samostatná (monobloková) TČ do 12 kW s jakýmikoli F-plyny (bod 8 c), od 1. 1. 2035 ani dělené systémy do 12 kW (bod 9 d). Výjimka platí, kde F-plyn vyžadují bezpečnostní požadavky v místě provozu."
+    ucinnost: "2032-01-01"
     zdroj: https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32024R0573
 doba:
   min: 7
@@ -169,7 +163,7 @@ naklady:
     min: 87000
     max: 250000
     volitelne: true
-    poznamka: Souhrnně za vrty podle Boschu; cenu za metr 2026 se nepodařilo ověřit. Správní poplatek za souhlas podle § 17 vodního zákona se neplatí – sazebník zákona 634/2004 Sb. (znění k 19. 12. 2026 i k 1. 1. 2027) neobsahuje žádnou položku podle vodního zákona a vodní zákon sám správní poplatek nestanoví (prohledán celý text).
+    poznamka: Souhrnně za vrty podle Boschu; aktuální cenu za metr se nepodařilo ověřit. Správní poplatek za souhlas podle § 17 vodního zákona se neplatí – sazebník zákona 634/2004 Sb. neobsahuje žádnou položku podle vodního zákona a vodní zákon sám správní poplatek nestanoví (prohledán celý text).
     zdroj: https://www.bosch-homecomfort.com/cz/cs/rodinne-domy-a-byty/rady-a-informace/rady-a-tipy-tepelna-cerpadla/tepelne-cerpadlo-cena/
 stav: rozpracovano
 ---
@@ -177,19 +171,25 @@ stav: rozpracovano
 ## Shrnutí rozhodnutí
 1. **Typ čerpadla určuje povolování.** Vzduch–voda: žádné samostatné povolení vodoprávního úřadu, jen projekt a hluk/umístění.
    Země–voda s vrty: souhlas vodoprávního úřadu + geologické práce. Plošný kolektor: bez vodního zákona, jen pozemek a odstupy.
-   Voda–voda: odběr podzemní vody, povolení nakládání s vodami (krok povoleni-nakladani-s-vodami) – u RD je nejnáročnější.
-2. **TČ jako OZE:** energie okolního prostředí a geotermální energie jsou obnovitelné zdroje (§ 2 písm. a), k) zák. 165/2012).
+   Voda–voda: čerpání a vracení podzemní vody, povolení k nakládání s vodami (krok povoleni-nakladani-s-vodami) – u RD je nejnáročnější.
+2. **TČ jako OZE:** energie okolního prostředí a geotermální energie jsou obnovitelné zdroje (§ 2 odst. 1 písm. a) a odst. 2 písm. k) zák. 165/2012).
    Stavba pro výrobu energie z OZE do 100 kW je drobná stavba (příl. 1 odst. 1 písm. a) bod 26 SZ). U novostavby se TČ
    standardně řeší v projektu vytápění v dokumentaci domu; vrty a studna jsou samostatná témata.
-3. **Svépomoc:** od 1. 1. 2027 nelze stavby využívající OZE provádět svépomocí (§ 159 odst. 2 SZ). Instalaci chladivového okruhu navíc smí
+3. **Svépomoc ne:** stavby využívající OZE ani stavby vodních děl (studny pro voda–voda) nelze provádět svépomocí, musí je
+   provést stavební podnikatel se stavbyvedoucím (§ 159 odst. 1 a 2 SZ). Zda to platí i pro TČ, které je jen součástí domu
+   stavěného svépomocí, viz otevřené otázky. Instalaci chladivového okruhu navíc smí
    provést jen certifikovaná osoba (zák. 73/2012 Sb. § 4 odst. 5); elektrickou část a revizi dělá osoba s odbornou způsobilostí.
 
 ## Postup
 ### A. V přípravě
 1. Dimenzovat TČ podle tepelné ztráty (PENB / energetické hodnocení v projektu), zvolit typ, nízkoteplotní topný systém, zásobník TV.
 2. **Elektro:** TČ spadá do charakteru odběru T4 (příl. č. 3 bod 4 vyhl. 16/2016); příkon a jistič uvést už v žádosti o připojení
-   (krok smlouvy-o-pripojeni). Pozdější změna jističe / charakteru odběru = nová žádost podle § 4 odst. 1 písm. c). Sazbu a produkt D 57d
-   řeší dodavatel (neověřeno).
+   (krok smlouvy-o-pripojeni). Pozdější změna jističe / charakteru odběru = nová žádost podle § 4 odst. 1 písm. c).
+   **Sazba D 57d** (nízký tarif nejméně 20 hodin denně, cenový výměr ERÚ č. 12/2026 pro rok 2027): systém vytápění s TČ
+   včetně případného akumulačního ohřevu vody musí mít příkon aspoň 40 % příkonu odpovídajícího hlavnímu jističi; když ho nemá,
+   stačí doložit, že výkon odpovídá tepelným ztrátám domu nebo pokryje aspoň 80 % potřeby na vytápění podle PENB. Ostatní
+   topné spotřebiče (např. bivalentní patrona) musí být ve vysokém tarifu blokované, kompresor TČ ne (podmínky (6), (7), (10)).
+   Zbytečně velký jistič tedy může přiznání sazby ztížit.
 3. **Vrty (země–voda):**
    - Ověřit geologii a ochranná pásma (hydrogeologický průzkum, vodní zdroje, záplavové území). Podle MŽP metodiky jsou vrty bez odběru
      vody „typ A“; v ochranném pásmu vodního zdroje nebo záplavovém území se souhlas může nahrazovat povolením podle § 14.
@@ -201,7 +201,7 @@ stav: rozpracovano
      správce povodí (pro potřeby domácností se u písm. g) nevyžaduje) (§ 17a odst. 2). Vodoprávní úřad může požadovat vyjádření odborně
      způsobilé osoby (§ 17 odst. 1 písm. g)), v ochranném pásmu lázní je povinné (§ 17 odst. 2). Může stanovit podmínky a dobu (odst. 3).
      Žádost se podává na formuláři (§ 115b odst. 1 VZ), který od 1. 1. 2025 stanoví příloha č. 7 vyhl. 429/2024 Sb. (§ 8);
-     dřívější vyhl. 183/2018 Sb. je zrušena (§ 16), v e-Sbírce se k 1. 1. 2027 nemění.
+     dřívější vyhl. 183/2018 Sb. je zrušena (§ 16).
      **K formuláři se přikládá:** situace širších vztahů (1 : 10 000 až 1 : 50 000), kopie katastrální mapy se zákresem vrtu,
      dokumentace vrtu s odborným posouzením vlivu na odtokové poměry, mohou-li být dotčeny, vyjádření správce vodního toku, je-li
      dotčen tok, a plná moc při zastoupení. Vyjádření hydrogeologa je povinnou přílohou **jen v ochranném pásmu podle
@@ -226,7 +226,7 @@ stav: rozpracovano
      funkčně odtěsněn (obvykle injektáž termosměsí v celém profilu vrtu).
    - **EIA:** příloha č. 1 zák. 100/2001 Sb. uvádí hlubinné geotermální vrty s hloubkou od 400 m (bod 14) a ostatní hlubinné vrty
      s výjimkou vrtů, jejichž realizací nemůže dojít k propojení hydrogeologických horizontů nebo výraznému ovlivnění
-     hydrogeologických poměrů (bod 15); znění k 19. 12. 2026 a k 1. 1. 2027 je shodné. Běžné vrty pro RD (desítky až ~200 m)
+     hydrogeologických poměrů (bod 15). Běžné vrty pro RD (desítky až ~200 m)
      s funkčním těsněním do bodu 14 nespadají a výjimku z bodu 15 má doložit návrh těsnění hydrogeologem. Příručka MŽP uvádí jiné
      hranice (50–200 m ve ZCHÚ, nad 200 m vždy) – podle aktuálního textu zákona jsou zastaralé.
    - **Varianta průzkumný vrt:** vrt lze nejdřív vyhloubit jako průzkumný vrt (geologické práce podle schváleného projektu, § 6
@@ -246,33 +246,36 @@ stav: rozpracovano
      k ohlášení se přikládá i souhlas vodoprávního úřadu jako povolení podle zvláštního předpisu (§ 11 odst. 1 písm. k) vyhl. 104/1988).
      Ohlašuje vrtná firma, stavebník si má ověřit, že oprávnění má. Geologická dokumentace vrtů pro TČ se podle § 11 písm. b) vyhl.
      368/2004 Sb. nepořizuje, pokud ji projekt nevyžaduje; zapisuje se jen nečekaný přítok vody nebo jiné podstatné zjištění.
-     § 3 zák. 61/1988 a § 10–13 vyhl. 104/1988 se k 1. 1. 2027 nemění (porovnáno znění k 19. 12. 2026 a 1. 1. 2027 v e-Sbírce).
    - **Poplatek:** souhlas vodoprávního úřadu podle § 17 není zpoplatněn – sazebník zák. 634/2004 Sb. nemá žádnou položku podle
-     vodního zákona (znění k 19. 12. 2026 i k 1. 1. 2027).
-   - **Od 1. 1. 2027:** je-li záměr povolován podle stavebního zákona, vydává vodoprávní úřad souhlas jako vyjádření (podklad
-     rozhodnutí) – § 17 odst. 4 ve znění 215/2026 Sb.
-4. **Voda–voda (studny):** odběr podzemní vody vyžaduje povolení k nakládání s vodami (§ 8 odst. 1 písm. b)), s výjimkami v § 8 odst. 3;
-   řešit s krokem povoleni-nakladani-s-vodami a hydrogeologickým průzkumem (vydatnost, jakost, vsakování / vypouštění).
+     vodního zákona.
+   - **Forma souhlasu:** jsou-li vrty součástí záměru povolovaného podle stavebního zákona (typicky v projektu domu), vydá
+     vodoprávní úřad souhlas jako vyjádření, které je podkladem pro rozhodnutí o povolení (§ 17 odst. 4). Když se vrty
+     stavebním zákonem nepovolují, jde o samostatný souhlas. Hrozí-li zhoršení stavu podzemních vod, nelze záměr bez
+     výjimky podle § 23a odst. 8 povolit ani provést (§ 17 odst. 6 a 7).
+4. **Voda–voda (studny):** čerpání podzemní vody a její vypouštění zpět za účelem získání tepelné energie vyžaduje povolení
+   k nakládání s vodami (§ 8 odst. 1 písm. d)); studny jsou vodní díla (§ 55 odst. 1 písm. j)). Výjimka z povolení
+   platí jen pro využití bez odběru nebo čerpání vody (§ 8 odst. 3 písm. e)). Řešit s krokem povoleni-nakladani-s-vodami a hydrogeologickým průzkumem (vydatnost, jakost, vsakování / vypouštění).
 5. **Vzduch–voda:** umístění venkovní jednotky (odstupy, hluk vůči sousedům) zahrnout do dokumentace. Provozovatel zdroje hluku musí
    zajistit, aby hluk nepřekračoval hygienické limity (§ 30 odst. 1 zák. 258/2000 Sb.). Posuzuje se v chráněném venkovním prostoru staveb,
    tj. do 2 m před fasádou sousedního (i vlastního) rodinného domu (§ 30 odst. 3). Limit pro stacionární zdroj je 50 dB přes den
    (LAeq,8h, nejhlučnějších 8 souvislých hodin) a 40 dB v noci (LAeq,1h, nejhlučnější hodina, korekce −10 dB); při tónové složce,
    kterou venkovní jednotky TČ často mají, o dalších 5 dB méně, tedy 45 / 35 dB (§ 12 odst. 1 a 3, příloha č. 3 část A NV 272/2011 Sb.).
    Akustický výpočet obvykle zpracuje projektant podle hladiny akustického výkonu z technického listu.
-   **Posouzení hygienou (KHS):** do 31. 12. 2026 musí žadatel o povolení záměru rodinného domu (i stavby zdroje hluku) před podáním
-   žádosti zajistit, aby záměr z hlediska ochrany před hlukem posoudila krajská hygienická stanice; jinak to zajistí stavební úřad po
-   podání žádosti (§ 77 odst. 4 zák. 258/2000 Sb., znění k 20. 12. 2026). Od 1. 1. 2027 hygiena v řízeních podle stavebního zákona
-   není dotčeným orgánem a odstavec se ruší (215/2026 Sb. čl. XL body 4 a 7), krajské hygienické stanice ale do vzniku úřadů rozvoje
-   území krajů (1. 1. 2028) postupují podle dosavadního § 77 (čl. XLI bod 3). V roce 2027 tedy podle textu zákona posouzení hluku KHS
-   u RD dál běží, od 2028 hluk posuzuje stavební úřad sám. V území zatíženém nadlimitním hlukem předkládá stavebník měření nebo
-   hlukovou studii (§ 77 odst. 5, od 2027 odst. 3). Venkovní jednotka TČ je typický zdroj hluku, proto do dokumentace patří
+   **Posouzení hygienou (KHS):** v roce 2027 dál platí, že záměr rodinného domu (i stavby zdroje hluku) musí z hlediska ochrany
+   před hlukem posoudit krajská hygienická stanice. Zajistí to žadatel před podáním žádosti, jinak stavební úřad po jejím podání.
+   Nový § 77 zák. 258/2000 Sb. už toto posouzení nezná a hygiena podle něj v řízení podle stavebního zákona není dotčeným
+   orgánem; krajské hygienické stanice ale do vzniku úřadů rozvoje území krajů (1. 1. 2028) postupují podle dosavadního znění,
+   tedy i podle jeho odst. 4 (čl. XLI bod 3 zák. 215/2026 Sb.). V území zatíženém nadlimitním hlukem předkládá stavebník měření nebo
+   hlukovou studii a návrh opatření (§ 77 odst. 3). Venkovní jednotka TČ je typický zdroj hluku, proto do dokumentace patří
    akustické posouzení vůči sousedním domům; KHS Středočeského kraje bez typu a umístění venkovní jednotky a výpočtu hluku
    závazné stanovisko nevydá (pokyny KHS STČ, 2022). Viz krok zavazna-stanoviska-dotcenych-organu. Domněnka o souladu stavební úpravy OZE s charakterem území (§ 144a odst. 3 SZ) se týká stavebních úprav.
 6. Smlouva s instalační firmou: certifikát pro F-plyny, TČ s manuálem v češtině, protokol o uvedení do provozu, servis.
-   **Chladivo:** od 1. 1. 2027 se nesmí uvádět na trh monoblokové TČ do 50 kW ani dělená TČ vzduch–voda do 12 kW s F-plyny o GWP ≥ 150
-   (nařízení 2024/573, příl. IV body 8 b), d) a 9 b)). Při objednávce po 1. 1. 2027 proto počítat s přírodním chladivem (např. propan R290)
-   nebo chladivem s GWP pod 150. Zákaz se týká uvádění na trh, zařízení uvedené na trh dřív lze ještě prodat a instalovat (čl. 11 odst. 1),
-   to je dobré ověřit u dodavatele.
+   **Chladivo:** nesmí se uvádět na trh monoblokové TČ do 50 kW ani dělená TČ vzduch–voda do 12 kW s F-plyny o GWP ≥ 150
+   (nařízení 2024/573, příl. IV body 8 b), d) a 9 b)). Výjimka je jen tam, kde F-plyn vyžadují
+   bezpečnostní požadavky v místě provozu. Počítejte proto s přírodním chladivem (např. propan R290) nebo chladivem s GWP pod 150.
+   Zákaz se netýká provozu ani zařízení, která výrobce nebo dovozce uvedl na trh do 31. 12. 2026: ta lze ještě doprodat
+   a instalovat, od 1. 1. 2028 jen s dokladem o dřívějším uvedení na trh (čl. 11 odst. 1). U skladového kusu s chladivem R32 si
+   nechte datum uvedení na trh potvrdit písemně. Díly pro opravy jsou povolené dál.
 
 ### B. Při stavbě
 7. Vrty a zemní práce provést před finálním terénem a komunikacemi; základ pod venkovní jednotku, prostupy, chráničky, kondenzát.
@@ -311,13 +314,14 @@ stav: rozpracovano
   písemně potvrdit, která oznámení podá; v pochybnostech rozhoduje MŽP (§ 2 odst. 6). Báňský režim u vrtů nad 30 m je
   jednoznačný (§ 3 písm. f) zák. 61/1988 Sb.).
 - **TČ v novostavbě a stavební zákon:** zákon výslovně neříká, zda je TČ jako součást technického zařízení domu „stavbou
-  využívající OZE“ podle § 159 odst. 2 SZ (zákaz svépomoci od 1. 1. 2027) a podle přílohy č. 1 bodu 26. Metodický pokyn MMR
+  využívající OZE“ podle § 159 odst. 2 SZ (zákaz svépomoci) a podle přílohy č. 1 bodu 26. Metodický pokyn MMR
   „Umístění, povolení a užívání tepelných čerpadel“ (červen 2023) známe jen z citace v příručce MŽP a jeho verzi pro
-  SZ 283/2021 jsme k 20. 12. 2026 nenašli. *Co s tím:* TČ zahrňte do dokumentace domu a montáž zadejte firmě.
+  SZ 283/2021 jsme nenašli. *Co s tím:* TČ zahrňte do dokumentace domu a montáž zadejte firmě.
 - **Certifikace techniků:** novela zákona č. 73/2012 Sb. ([tisk 14](https://www.psp.cz/sqw/historie.sqw?o=10&t=14)) je od
-  21. 12. 2026 podepsaná, ale k 30. 12. 2026 nevyhlášená. Neznáme její číslo ani přesnou účinnost a obsah (§ 9a, § 10)
+  21. 12. 2026 podepsaná, ale k 2. 1. 2027 nevyhlášená. Neznáme její číslo ani přesnou účinnost a obsah (§ 9a, § 10)
   máme jen z tisků 14/4 a 14/5. *Co s tím:* certifikát chtějte už teď i u čerpadla na propan (viz bod 13).
 - **Posouzení hluku hygienou:** pokyny známe jen od KHS Středočeského kraje (2022). Zda ostatní stanice postupují stejně a zda
-  k § 77 odst. 4 existuje jednotná metodika, jsme k 21. 12. 2026 nezjistili. *Co s tím:* na požadované podklady se zeptejte
+  k dosavadnímu § 77 odst. 4 existuje jednotná metodika, jsme nezjistili. Přechodné ustanovení (čl. XLI bod 3) navíc mluví
+  o „těchto řízeních a postupech“; že se vztahuje i na žádosti podané až v roce 2027, je náš výklad. *Co s tím:* na požadované podklady se zeptejte
   své KHS dřív, než projektant umístí venkovní jednotku.
-- Cena vrtů za metr 2026 nedohledána. Bosch neuvádí, zda ceny jsou s DPH.
+- Aktuální cena vrtů za metr nedohledána. Bosch neuvádí, zda ceny jsou s DPH.

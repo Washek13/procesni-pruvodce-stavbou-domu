@@ -37,6 +37,12 @@ zdroje:
   - nazev: Zákon č. 283/2021 Sb. – přípojky do 100 m jako drobné stavby, jinak jednoduché; studny a ČOV do 50 EO jako jednoduché stavby
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "příloha č. 1 odst. 1 písm. a) bod 32; příloha č. 2 odst. 1 písm. g), o), p)"
+  - nazev: Zákon č. 283/2021 Sb. – svépomoc u drobných a jednoduchých staveb (přípojky ano, vodní díla ne)
+    url: https://e-sbirka.gov.cz/sb/2021/283
+    paragraf: "§ 159 odst. 1 a 2"
+  - nazev: Zákon č. 254/2001 Sb. – co je a co není vodní dílo
+    url: https://e-sbirka.gov.cz/sb/2001/254
+    paragraf: "§ 55 odst. 1 písm. c), j) a odst. 3"
   - nazev: Vyhláška č. 31/1995 Sb. – zaměření podzemních vedení před zakrytím
     url: https://e-sbirka.gov.cz/sb/1995/31
     paragraf: "§ 13 odst. 3"
@@ -52,10 +58,7 @@ zdroje:
   - nazev: Zákon č. 565/1990 Sb., o místních poplatcích – poplatek za užívání veřejného prostranství (výkopové práce)
     url: https://e-sbirka.gov.cz/sb/1990/565
     paragraf: "§ 4 odst. 1 a 4, § 14 odst. 1"
-planovane_zmeny:
-  - popis: "Novela 215/2026 Sb.: stavby vodních děl nelze od 1. 1. 2027 provádět svépomocí (nové znění § 159 odst. 2 písm. b). Týká se studny a ČOV (vodní díla podle § 55 odst. 1 písm. c) a j) vodního zákona); vodovodní a kanalizační přípojka ani bezodtoková jímka vodním dílem nejsou (§ 3 odst. 1 a 2 zák. 274/2001 Sb., § 55 odst. 3 vodního zákona). U vsakovacího objektu viz Otevřené otázky."
-    ucinnost: "2027-01-01"
-    zdroj: https://e-sbirka.gov.cz/sb/2026/215
+planovane_zmeny: []
 doba:
   min: 14
   obvykle: 30
@@ -69,7 +72,7 @@ naklady:
     min: 30000
     max: 100000
     volitelne: true
-    poznamka: Hrubý odhad podle délky a typu povrchu; přesný ceník 2026 jsem nenašel. Odbočení na řadu
+    poznamka: Hrubý odhad podle délky a typu povrchu; přesný aktuální ceník jsem nenašel. Odbočení na řadu
       hradí vlastník vodovodu (§ 8 odst. 5 zák. 274/2001 Sb.).
     zdroj: https://www.nejremeslnici.cz/blog/kolik-stoji-stavba-domu-cena-za-jednotlive-casti-stavby/
   - polozka: Kanalizační přípojka (do 10–15 m, vč. revizní šachty)
@@ -107,12 +110,16 @@ stav: overeno
    Opravy a údržbu přípojek ve veřejném prostranství zajišťuje provozovatel (§ 3 odst. 7).
 3. Provést přípojky, zkoušky (tlaková u vody, vodotěsnost u kanalizace), kontrolu provozovatelem
    a geodetické zaměření před zásypem (§ 13 odst. 3 vyhl. 31/1995 Sb.).
+   **Svépomoc:** přípojku lze stavět svépomocí se stavebním dozorem, protože jde o drobnou nebo jednoduchou stavbu a není vodním
+   dílem (§ 159 odst. 2 SZ); napojení na řad nebo stoku se řídí podmínkami provozovatele. Studna a domovní ČOV jsou vodní díla
+   a svépomocí je stavět nelze (§ 55 odst. 1 písm. c) a j) vodního zákona). Žumpa vodním dílem není (§ 55 odst. 3), vsakovací
+   objekt rozebírá krok [navrh-vsakovani](navrh-vsakovani.md).
 4. Provozovatel osadí vodoměr (§ 28 odst. 1 vyhl. 428/2001 Sb.); s vlastníkem nebo provozovatelem se uzavírá
    písemná smlouva o dodávce vody, resp. o odvádění odpadních vod (§ 8 odst. 6, náležitosti odst. 16 a 17).
 
 ## Výkop v silnici, místní komunikaci nebo chodníku
 Povolení zvláštního užívání je potřeba, když stavební práce v komunikaci **nepodléhají povolení záměru**
-(§ 25 odst. 6 písm. c) bod 3 zák. 13/1997 Sb.; k 1. 1. 2027 beze změny):
+(§ 25 odst. 6 písm. c) bod 3 zák. 13/1997 Sb.):
 
 | Situace | Povolení zvláštního užívání pro samotný výkop |
 |---|---|

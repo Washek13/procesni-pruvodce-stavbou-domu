@@ -139,9 +139,9 @@ rozhodnuti:
           - krok: rozpocet-stavby
             text: Rozpočet rozdělit na materiál (DPH 21 %) a práce firem (DPH 12 %); připočíst rezervu na delší dobu výstavby.
           - krok: fotovoltaika
-            text: Od 1. 1. 2027 ji musí provést stavební podnikatel, ne svépomocí.
+            text: Musí ji provést stavební podnikatel, ne svépomocí.
           - krok: tepelne-cerpadlo
-            text: "Od 1. 1. 2027 jako stavbu využívající OZE ne svépomocí (výklad: týká se i TČ); instalaci okruhu s chladivem vždy jen certifikovaná osoba."
+            text: "Jako stavbu využívající OZE ne svépomocí (výklad: týká se i TČ); instalaci okruhu s chladivem smí jen certifikovaná osoba."
           - krok: voda-a-odpadni-vody
             text: Studnu a domovní ČOV (vodní díla) od 1. 1. 2027 ne svépomocí.
         zdroje:
@@ -331,7 +331,7 @@ rozhodnuti:
           - krok: hydrogeologicky-pruzkum
             text: U vrtů a voda–voda je potřeba hydrogeologické posouzení; vrty vyžadují souhlas vodoprávního úřadu (§ 17 odst. 1 písm. g) vodního zákona).
           - krok: dotace-nzu
-            text: TČ bývá součástí podporovaného řešení novostavby; podmínky ověřit před podáním.
+            text: "Na TČ v novostavbě na zelené louce NZÚ nepřispívá (výjimka jen pro nový dům na místě odstraněné stavby)."
           - krok: penb
             text: Typ a parametry TČ (SCOP) jsou vstupem do výpočtu PENB.
           - krok: revize-a-zkousky

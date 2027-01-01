@@ -461,12 +461,16 @@ ukoly:
   - predbezna-informace
   - souhlasy-ucastniku-rizeni
   priorita: 70
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-21T08:13Z
   schvaleni: ano
   od: '2027-01-01'
   beh: vcelka-20270101T2305
   prevzato: 2027-01-01T23:06Z
+  hotovo: 2027-01-01T23:15Z
+  vysledek: '4 kroky přepsány na stav 2027. Opraveno: voda a les mimo JES, v památkové zóně jen vyjádření, sazebník
+    nemá poplatek za stanoviska DO. Pro u20261221-08: stanoviska-a-souvisejici-povoleni tvrdí, že veřejné zájmy
+    posuzuje úřad podle § 1b už od 2027, u RD platí až od 1. 1. 2028 (čl. II bod 35).'
 - id: u20261221-05
   typ: sprava
   nazev: 'Přepis na stav po 1. 1. 2027: povolení – žádost a řízení'
@@ -484,12 +488,16 @@ ukoly:
   - zmena-povoleni
   - povolovaci-rizeni
   priorita: 70
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-21T08:13Z
   schvaleni: ano
   od: '2027-01-01'
   beh: vcelka-20270101T2305
   prevzato: 2027-01-01T23:06Z
+  hotovo: 2027-01-01T23:15Z
+  vysledek: '4 kroky přepsány na stav 2027. Opraveno: lhůtu § 196 lze prodloužit i u RD, 10letá platnost běží i
+    od prodloužení, poplatek za změnu 2 000-2 500 Kč, elektronické podání. Otevřené: § 212a bez štítku a počátku
+    platnosti, lhůta uplynulá v roce 2026.'
 - id: u20261221-06
   typ: sprava
   nazev: 'Přepis na stav po 1. 1. 2027: realizace – technika a přípojky'
@@ -509,12 +517,16 @@ ukoly:
   - pripojka-elektro
   - pripojky-vody-a-kanalizace
   priorita: 70
-  stav: probiha
+  stav: hotovo
   zalozeno: 2026-12-21T08:13Z
   schvaleni: ano
   od: '2027-01-01'
   beh: vcelka-20270101T2305
   prevzato: 2027-01-01T23:06Z
+  hotovo: 2027-01-01T23:15Z
+  vysledek: '5 kroků přepsáno na stav 2027. Opraveno: přípojka NN nad 50 m jde za žadatelem i v zastavitelném území
+    (§ 45/2 a 3 EZ), podíl 800 Kč/A. Otevřené: vyhl. 114/2023 v roce 2027, potvrzení fúze GasNet a Gas Distribution,
+    připojovací podmínky EG.D 2027.'
 - id: u20261221-07
   typ: sprava
   nazev: 'Přepis na stav po 1. 1. 2027: realizace – stavba'

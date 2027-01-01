@@ -180,8 +180,8 @@ dokumenty:
     poznamka: "Poskytne se do 30 dnů"
     zdroj: "kroky predbezna-informace, overeni-uzemniho-planu"
   zavazna-stanoviska:
-    vydava: "Dotčené orgány (např. obecní úřad ORP – JES, HZS kraje, KHS, silniční správní úřad, památková péče)"
-    platnost: "Zákonná doba platnosti v krocích uvedena není; lhůta pro vydání 30 dnů, jinak fikce souhlasu bez podmínek (§ 178 odst. 1); souhlas s odnětím ze ZPF pozbývá platnosti po 3 letech, nestal-li se podkladem řízení (§ 10 odst. 7)"
+    vydava: "Dotčené orgány (např. obecní úřad ORP – JES, KHS, vodoprávní úřad, orgán státní správy lesů, památková péče)"
+    platnost: "JES a koordinované závazné stanovisko 5 let, u ostatních doba v krocích uvedena není; lhůta pro vydání 30 dnů, jinak až na výjimky fikce souhlasu bez podmínek (§ 178); souhlas s odnětím ze ZPF pozbývá platnosti po 3 letech, nestal-li se podkladem řízení (§ 10 odst. 7)"
     poznamka: "Chybějící stanoviska si po podání žádosti může vyžádat stavební úřad sám, řízení se tím prodlouží; od 1. 1. 2028 vykonává pravomoc dotčených orgánů stavební úřad (§ 1b)"
     zdroj: "kroky zavazna-stanoviska-dotcenych-organu, proverka-rizik-pozemku"
   souhlasy-ucastniku:
@@ -192,7 +192,7 @@ dokumenty:
   povoleni-vody:
     vydava: "Vodoprávní úřad obce s rozšířenou působností (§ 104 odst. 2 písm. c), § 106 VZ)"
     platnost: "Povolení k nakládání pozbývá platnosti, nenabude-li do 3 let od jeho právní moci právní moci povolení záměru (§ 9 odst. 9 VZ); povolení k vypouštění z ČOV nejvýše 10 let (§ 9 odst. 2 VZ)"
-    poznamka: "ČOV do 50 EO s CE: od 1. 1. 2027 se vypouštění povoluje povolením záměru bez časového omezení a bez samostatného rozhodnutí"
+    poznamka: "ČOV do 50 EO s CE: vypouštění se povoluje povolením záměru bez časového omezení a bez samostatného rozhodnutí"
     zdroj: "kroky povoleni-nakladani-s-vodami, voda-a-odpadni-vody"
   povoleni-vypousteni:
     vydava: "Vodoprávní úřad obce s rozšířenou působností (jen ČOV bez výrobku CE nebo nad 50 EO)"
@@ -204,7 +204,7 @@ dokumenty:
     poznamka: "Potřeba i pro jednu domácnost; formulář příloha č. 2 vyhl. 429/2024 Sb."
     zdroj: "krok povoleni-studny"
   zadost-o-povoleni:
-    vydava: "Stavebník (nebo projektant na základě plné moci); podává se na formuláři, od 1. 1. 2027 elektronicky přes Portál stavebníka"
+    vydava: "Stavebník (nebo projektant na základě plné moci); podává se na formuláři, s dokumentací jen elektronicky, typicky přes Portál stavebníka"
     platnost: "—"
     poznamka: "Správní poplatek 5 000 Kč za RD (položka 18 bod 1 písm. a)); bez dokumentace úřad žádost odloží"
     zdroj: "krok zadost-o-povoleni-stavby"
@@ -216,7 +216,7 @@ dokumenty:
   povoleni-zameru:
     vydava: "Stavební úřad (od 1. 1. 2028 územní pracoviště úřadu rozvoje území kraje)"
     platnost: "2 roky od právní moci (úřad může stanovit až 7 let); zahájením stavby v době platnosti se prodlužuje na 10 let od právní moci; prodloužení lze žádat i opakovaně, vždy nejvýše o 2 roky (§ 198)"
-    poznamka: "Odvolání do 15 dnů; u jednoduché stavby úřad rozhoduje do 30 dnů; od 1. 1. 2027 při nečinnosti osvědčení o povolení uplynutím lhůty (§ 212a)"
+    poznamka: "Odvolání do 15 dnů; u jednoduché stavby úřad rozhoduje do 30 dnů; nerozhodne-li v zákonné lhůtě ve zrychleném řízení, vydá osvědčení o povolení uplynutím lhůty (§ 212a)"
     zdroj: "kroky povoleni-zameru, oznameni-zahajeni-stavby"
   overena-dpp:
     vydava: "Stavební úřad (oznámení o ověření dokumentace po právní moci povolení, uložení v EED)"
@@ -225,7 +225,7 @@ dokumenty:
   stitek:
     vydava: "Stavební úřad (zasílá po právní moci spolu s oznámením o ověření dokumentace, § 197 odst. 3)"
     platnost: "Vyvěšuje se u vstupu na staveniště do dokončení stavby, popř. do kolaudačního rozhodnutí"
-    poznamka: "Při prodloužení platnosti povolení dostane stavebník nový štítek (§ 199)"
+    poznamka: "Při přechodu povolení (např. prodeji pozemku) vydá úřad novému stavebníkovi na žádost nový štítek (§ 199 odst. 2)"
     zdroj: "kroky oznameni-zahajeni-stavby, povoleni-zameru"
   zmena-povoleni:
     vydava: "Úřad, který stavbu povolil (stavební úřad)"

@@ -8,7 +8,7 @@ popis: >
   jsou vodní díla (§ 55 odst. 1 vodního zákona). Jejich stavbu povoluje stavební úřad, obvykle
   spolu s domem jako soubor staveb. Odběr podzemní vody ze studny a vypouštění odpadních vod
   z ČOV jsou nakládání s vodami (§ 8 vodního zákona). Povolení k nim vydává zvlášť vodoprávní
-  úřad obce s rozšířenou působností. Výjimka platí od 1. 1. 2027: u domovní ČOV do 50 EO
+  úřad obce s rozšířenou působností. Výjimka: u domovní ČOV do 50 EO
   s výrobkem s označením CE se vypouštění považuje za povolené už povolením záměru
   (§ 9 odst. 10). Žumpa, přípojky a vsakování srážkové vody povolení k nakládání nepotřebují.
 vstupy:
@@ -25,7 +25,7 @@ zdroje:
     paragraf: "§ 8 odst. 1, 3 a 5"
   - nazev: Zákon č. 254/2001 Sb. – doba platnosti, vazba na povolení záměru, ČOV do 50 EO s CE
     url: https://e-sbirka.gov.cz/sb/2001/254
-    paragraf: "§ 9 odst. 1, 2, 9, 10, 11; § 9a"
+    paragraf: "§ 9 odst. 1, 2, 9, 10 a 11; § 9a"
   - nazev: Zákon č. 254/2001 Sb. – vypouštění do podzemních vod, emisní limity, měření
     url: https://e-sbirka.gov.cz/sb/2001/254
     paragraf: "§ 38 odst. 5, 6, 8, 9, 15"
@@ -35,16 +35,16 @@ zdroje:
   - nazev: Zákon č. 254/2001 Sb. – příslušnost vodoprávních a stavebních úřadů, vyjádření k záměru
     url: https://e-sbirka.gov.cz/sb/2001/254
     paragraf: "§ 104, § 106, § 107a, § 115 odst. 9 a 13, § 115b"
-  - nazev: Zákon č. 215/2026 Sb. – čl. XLVII (změna vodního zákona), čl. XLVIII, čl. LXXXV (účinnost)
+  - nazev: Zákon č. 215/2026 Sb. – běžící řízení, úřady v roce 2027 a od 1. 1. 2028
     url: https://e-sbirka.gov.cz/sb/2026/215
-    paragraf: "čl. XLVII body 2–6, 15, 29, 36–39, 44, 50"
+    paragraf: "čl. II body 9, 10, 35 a 55; čl. XLVIII body 1, 3 a 4; čl. LVIII"
   - nazev: Zákon č. 283/2021 Sb., stavební zákon – studna a ČOV do 50 EO jako jednoduché stavby
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "příloha č. 2 odst. 1 písm. o), p); odst. 3 písm. e)"
-  - nazev: Zákon č. 283/2021 Sb. – příslušnost stavebních úřadů (2028), integrace dotčených orgánů, svépomoc
+  - nazev: Zákon č. 283/2021 Sb. – příslušnost stavebních úřadů (od 2028), projektová dokumentace, zákaz svépomoci
     url: https://e-sbirka.gov.cz/sb/2021/283
-    paragraf: "§ 1b, § 34, § 156 odst. 2, § 159 odst. 2 písm. b)"
-  - nazev: Zákon č. 283/2021 Sb. ve znění do 31. 12. 2026 – obecní stavební úřad ORP pro vodní díla (užije se v roce 2027)
+    paragraf: "§ 34, § 156 odst. 2, § 159 odst. 2 písm. b)"
+  - nazev: Zákon č. 283/2021 Sb. ve znění do 31. 12. 2026 – obecní stavební úřad ORP pro vodní díla (používá se do 31. 12. 2027)
     url: https://e-sbirka.gov.cz/sb/2021/283
     paragraf: "§ 34a odst. 2"
   - nazev: Vyhláška č. 429/2024 Sb., o formulářích žádostí předkládaných vodoprávnímu úřadu
@@ -58,7 +58,7 @@ zdroje:
     paragraf: "§ 2, § 3; příloha č. 1"
   - nazev: Zákon č. 634/2004 Sb., o správních poplatcích – povolení stavby
     url: https://e-sbirka.gov.cz/sb/2004/634
-    paragraf: "příloha, položka 18 bod 1 písm. a), poznámka 4"
+    paragraf: "příloha, položka 18 bod 1 písm. a), poznámka 4, Osvobození"
   - nazev: "MMR – odpověď č. j. MMR-36008/2026-31 (20. 5. 2026): příslušnost k povolení RD s domovní ČOV"
     url: https://www.mmr.gov.cz/getmedia/a19566bb-f6d9-4c99-8dce-6a269c6288ba/MMR-36008-2026-31-ze-dne-20-5-2026.pdf.aspx?ext=.pdf
     paragraf: "§ 34a odst. 2 SZ"
@@ -72,18 +72,15 @@ zdroje:
     url: https://novystavebnizakon.gov.cz/media/bikddige/metodicke-sdeleni-k-ucinnosti-a-prechodnym-ustanovenim.pdf
     paragraf: "čl. II bod 35"
 planovane_zmeny:
-  - popis: "Od 1. 1. 2027 se domovní ČOV do 50 EO s výrobkem s CE považuje vypouštění za povolené dnem právní moci povolení záměru (nový § 9 odst. 10 a 11 VZ). Neplatí pro ni desetiletý limit. Odpadá povinnost měření (§ 38 odst. 15). Vlastník musí nechat první technickou revizi provést do 6 měsíců od zprovoznění, pak každé 2 roky, a výsledek předat vodoprávnímu úřadu do 30 pracovních dnů (§ 59 odst. 1 písm. l)."
-    ucinnost: "2027-01-01"
-    zdroj: https://e-sbirka.gov.cz/sb/2026/215
-  - popis: "Od 1. 1. 2027 vydává vodoprávní úřad k záměru podle stavebního zákona místo závazného stanoviska vyjádření (§ 104 odst. 4 VZ; čl. XLVII body 38 a 39). Stavební úřady už nejsou vodoprávními úřady (body 36, 37, 44). Ruší se možnost podat žádost podle vodního zákona přes portál stavebníka (§ 115 odst. 20, bod 50)."
-    ucinnost: "2027-01-01"
-    zdroj: https://e-sbirka.gov.cz/sb/2026/215
-  - popis: "Vsakování srážkové vody a její akumulace s využitím nebo řízeným odváděním do kanalizace nevyžadují povolení k nakládání s vodami (§ 8 odst. 3 písm. i), j) VZ). Odvádění srážkových a odpadních vod do kanalizace není nakládáním s vodami (§ 8 odst. 5). Jde o čl. XLVII body 3 a 4, účinné prvním dnem měsíce po vyhlášení (čl. LXXXV písm. a). Ve znění k 18. 12. 2026 jsou ustanovení obsažena, ve znění k 30. 11. 2026 ne."
-    ucinnost: "2026-12-01"
-    zdroj: https://e-sbirka.gov.cz/sb/2026/215
-  - popis: "Od 1. 1. 2028 povoluje stavbu vodního díla pro RD územní pracoviště úřadu rozvoje území kraje (§ 34 SZ; čl. II body 9 a 10 zák. 215/2026 Sb.). V roce 2027 ji povoluje obecní stavební úřad obce s rozšířenou působností (§ 34a odst. 2 SZ ve znění do 31. 12. 2026, čl. II bod 35). Vodní zákon zůstává k 1. 1. 2028 beze změny (porovnáno znění k 1. 1. 2027 a 1. 1. 2028), povolení k nakládání proto dál vydává vodoprávní úřad ORP (§ 106 odst. 1)."
+  - popis: "Od 1. 1. 2028 povoluje stavbu vodního díla pro RD územní pracoviště úřadu rozvoje území kraje (§ 34 SZ; čl. II body 9 a 10 zák. 215/2026 Sb.), do té doby obecní stavební úřad obce s rozšířenou působností. Vodní zákon se k 1. 1. 2028 nemění (znění k 1. 1. 2027 a 1. 1. 2028 jsou shodná), povolení k nakládání proto dál vydává vodoprávní úřad ORP (§ 106 odst. 1)."
     ucinnost: "2028-01-01"
     zdroj: https://e-sbirka.gov.cz/sb/2026/215
+  - popis: "Novela nařízení vlády č. 57/2016 Sb. (schválená usnesením vlády č. 749 z 9. 11. 2026, k 2. 1. 2027 nevyhlášená; účinnost 15. dnem po vyhlášení). Podle poslední zveřejněné verze zruší přílohu č. 2 s klasifikací výrobků CE, sníží limit N-NH4+ do 10 EO na 15 mg/l, zavede limity pro septik s dalším stupněm čištění 10–50 EO a mikrobiologické limity při vypouštění na povrch terénu se vznikem aerosolu. Konečné znění není zveřejněno."
+    ucinnost: ""
+    zdroj: https://odok.gov.cz/portal/veklep/material/KORNDJZGXARG/
+  - popis: "Nařízení vlády podle § 38 odst. 15 vodního zákona (výčet a klasifikace výrobků CE a jejich minimální účinnost) k 2. 1. 2027 nevyšlo."
+    ucinnost: ""
+    zdroj: https://e-sbirka.gov.cz/sb/2001/254
 doba:
   min: 1
   obvykle: 7
@@ -130,7 +127,10 @@ s vodami**, i pro jednu domácnost (§ 8 odst. 1 písm. b) bod 1 VZ). Větev má
 
 ## Větev E/F – domovní ČOV
 Čistírna je vodní dílo a do 50 EO jednoduchá stavba. Rozhoduje, zda je její podstatnou součástí výrobek s CE:
-- **do 50 EO s CE:** od 1. 1. 2027 je vypouštění povolené povolením záměru (§ 9 odst. 10 VZ),
+- **do 50 EO s CE:** vypouštění je povolené dnem právní moci povolení záměru, bez desetiletého limitu (§ 9 odst. 10 VZ).
+  K žádosti o povolení záměru se navíc přikládá vyjádření správce toku nebo hydrogeologa (§ 9 odst. 11 VZ). Měřit
+  vypouštěné vody není třeba (§ 38 odst. 15 VZ), povinná je ale technická revize do 6 měsíců od zprovoznění a pak každé
+  2 roky (§ 59 odst. 1 písm. l) VZ),
 - **ostatní:** samostatné povolení vodoprávního úřadu nejvýše na 10 let (§ 9 odst. 2 VZ).
 
 Větev má vlastní kroky:
@@ -145,11 +145,11 @@ Větev má vlastní kroky:
   tehdy, když není k dispozici kanalizace a čištění s vypouštěním je technicky neproveditelné
   (§ 5 odst. 3 věta třetí VZ). Provedení a vývoz řeší krok [provedeni-zumpy](provedeni-zumpy.md).
 - Odvádění odpadních i srážkových vod do kanalizace k tomu určené není nakládáním s vodami
-  (§ 8 odst. 5 VZ, od 1. 12. 2026). Přípojky nejsou vodní díla (§ 3 odst. 1 a 2 zák.
+  (§ 8 odst. 5 VZ). Přípojky nejsou vodní díla (§ 3 odst. 1 a 2 zák.
   č. 274/2001 Sb.).
 
 ## Srážková voda
-Vsakování srážkové vody ani její akumulace a využití nevyžadují od 1. 12. 2026 povolení
+Vsakování srážkové vody ani její akumulace a využití nevyžadují povolení
 k nakládání (§ 8 odst. 3 písm. i), j) VZ). Řešení hospodaření se srážkovými vodami
 podle § 5 odst. 3 VZ a § 140 odst. 3 písm. c) SZ musí být v dokumentaci, jinak nelze stavbu
 povolit. Postup popisují kroky [pruzkum-vsakovani](pruzkum-vsakovani.md), [navrh-vsakovani](navrh-vsakovani.md)
@@ -160,47 +160,39 @@ a [provedeni-vsakovani](provedeni-vsakovani.md).
   staveb se vybírá polovina součtu sazeb (poznámka 4). Například RD + studna + ČOV, tedy tři
   jednoduché stavby, vyjdou na 7 500 Kč. Tento výpočet je odvozen z textu, praxi úřadů
   je třeba ověřit.
-- Za povolení k nakládání s vodami sazebník (příloha zák. č. 634/2004 Sb., znění k 1. 1. 2027)
+- Za povolení k nakládání s vodami sazebník (příloha zák. č. 634/2004 Sb.)
   žádnou položku neobsahuje.
-- Od 1. 1. 2027 je osvobozeno povolení záměru, o němž stavební úřad nerozhodne ve lhůtě
-  (položka 18, Osvobození, čl. LVII bod 7 zák. 215/2026 Sb.), v řízeních zahájených po 1. 1. 2027 (čl. LVIII).
+- Nerozhodne-li stavební úřad o žádosti o povolení záměru ve lhůtě, poplatek se neplatí (položka 18, Osvobození). Platí to
+  jen v řízeních zahájených od 1. 1. 2027 (čl. LVIII zák. č. 215/2026 Sb.).
 
 ## Další pravidla
-- Od 1. 1. 2027 nelze vodní díla provádět svépomocí (§ 159 odst. 2 písm. b) SZ). Studnu
+- Vodní díla nelze provádět svépomocí (§ 159 odst. 2 písm. b) SZ). Studnu
   a ČOV musí provést stavební podnikatel.
 - Lhůta vodoprávního úřadu: v jednoduchých věcech rozhodne bezodkladně, jinak do 60 dnů,
-  ve zvlášť složitých případech do 3 měsíců (§ 115 odst. 9 VZ, do 31. 12. 2026 odst. 10).
-- Řízení o nakládání, které podle nové úpravy povolení nevyžaduje (vsak srážkové vody),
-  vodoprávní úřad zastaví usnesením (čl. XLVIII bod 4 zák. 215/2026 Sb.).
+  ve zvlášť složitých případech do 3 měsíců (§ 115 odst. 9 VZ).
 
-## Dořešené otázky (ověřeno 18. 12. 2026)
-- **Vodoprávní úřad od 2028:** podle odůvodnění komplexního pozměňovacího návrhu (sněmovní tisk
-  67/11) vodoprávní úřad „neopouští svou odbornou roli“. Místo závazného stanoviska vydává
-  vyjádření jako odborný podklad pro rozhodnutí stavebního úřadu (k § 17 a § 104 VZ). Na
-  stavební úřad přechází jen výslovně vyjmenovaná rozhodování o vodních dílech (§ 13, 47, 55,
-  56, 59, 59a, 62 VZ). Povolení k nakládání s vodami mezi ně nepatří. Zůstává samostatným
-  rozhodnutím vodoprávního úřadu ORP a je podmínkou vykonatelnosti povolení záměru vodního díla
-  (§ 9 odst. 9 VZ).
-- **Příslušnost v roce 2027:** MMR v metodickém sdělení z 30. 11. 2026 vykládá čl. II bod 35
-  tak, že do vzniku úřadů rozvoje území krajů vykonávají působnost dosavadní krajské a obecní
-  stavební úřady a dotčené orgány podle dosavadních předpisů, a to i v nových řízeních. RD se
-  studnou nebo ČOV podaný jako jeden záměr (soubor staveb) proto povoluje obecní stavební úřad
-  ORP. Při samostatných žádostech povoluje ČOV (studnu) ORP a dům obecní stavební úřad podle
-  vyhl. č. 130/2024 Sb. (§ 34a odst. 2 SZ; odpověď MMR č. j. MMR-36008/2026-31 z 20. 5. 2026).
-- **ČOV s CE a § 9 odst. 10 VZ:** rozhoduje, zda je podstatnou součástí ČOV výrobek označovaný
-  CE podle zákona č. 22/1997 Sb. (poznámka 71 k § 9 odst. 10 VZ). Nařízení vlády podle § 38
-  odst. 15 VZ k tomu potřeba není. To nařízení (výčet a klasifikace výrobků CE a minimální
-  účinnost) se týká jen osvobození od povinnosti měřit vypouštěné vody (§ 38 odst. 6 a 15).
-  Nové NV k 18. 12. 2026 nevyšlo. Dosavadní klasifikace je v příloze č. 2 NV č. 57/2016 Sb.
-  (§ 1 odst. 2, § 3 odst. 6). NV se stále odvolává na zrušený § 15a, ale nebylo zrušeno.
-  Prakticky se proto dál použije jako měřítko účinnosti.
+## Podrobnosti k příslušnosti
+- **Kdo povoluje v roce 2027:** do vzniku úřadů rozvoje území krajů povolují stavby dosavadní obecní stavební úřady,
+  a to i v řízeních zahájených v roce 2027 (čl. II bod 35 a metodické sdělení MMR z 30. 11. 2026). RD se studnou nebo ČOV
+  podaný jako jeden záměr (soubor staveb) povoluje obecní stavební úřad ORP. Při samostatných žádostech povoluje ČOV
+  (studnu) úřad ORP a dům obecní stavební úřad podle vyhl. č. 130/2024 Sb. (§ 34a odst. 2 SZ ve znění do 31. 12. 2026;
+  odpověď MMR č. j. MMR-36008/2026-31). Vyhláška je zrušená, ale do konce roku 2027 se podle ní postupuje (čl. II bod 55).
+- **Role vodoprávního úřadu:** k záměru podle stavebního zákona vydává vyjádření, ne závazné stanovisko. Na stavební úřad
+  přešla jen vyjmenovaná rozhodování o vodních dílech (§ 13, 47, 55, 56, 59, 59a a 62 VZ). Povolení
+  k nakládání s vodami mezi ně nepatří, s výjimkou ČOV do 50 EO s CE.
+- **Co je ČOV s CE:** rozhoduje, zda je podstatnou součástí ČOV výrobek označovaný CE podle zákona č. 22/1997 Sb.
+  (poznámka 71 k § 9 odst. 10 VZ). Nařízení vlády podle § 38 odst. 15 VZ, které zatím nevyšlo, se týká jen osvobození od
+  měření vypouštěných vod. Dosavadní klasifikace v příloze č. 2 NV č. 57/2016 Sb. se váže na ohlášení podle § 15a VZ, který
+  už v zákoně není; prakticky poslouží jako měřítko účinnosti.
 
-## Sledovat
-- Vydání nařízení vlády podle § 38 odst. 15 VZ (nahradí klasifikaci v příloze č. 2 NV
-  č. 57/2016 Sb.).
-- Vyhlášení novely NV č. 57/2016 Sb. (schválena usnesením vlády č. 749 z 9. 11. 2026, účinnost 15. dnem
-  po vyhlášení). Podle poslední zveřejněné verze (eKLEP https://odok.gov.cz/portal/veklep/material/KORNDJZGXARG/, načteno 21. 12. 2026)
-  zruší přílohu č. 2 s klasifikací výrobků CE, sníží limit N-NH4+ do 10 EO na 15 mg/l, zavede vlastní
-  limity pro septik s dalším stupněm čištění 10–50 EO a mikrobiologické limity při vypouštění na povrch
-  terénu se vznikem aerosolu (od 1. 1. 2027). Konečné znění po úpravách vlády není zveřejněno.
-- Výpočet poplatku za soubor staveb (poznámka 4 položky 18) v praxi úřadů.
+## Přechodně (řízení zahájená do 31. 12. 2026)
+- Neskončená řízení se dokončí podle platného znění vodního zákona (čl. XLVIII bod 1 zák. č. 215/2026 Sb.), do konce roku
+  2027 u dosavadních úřadů (bod 3).
+- Řízení o nakládání, které povolení nevyžaduje (vsakování nebo akumulace srážkové vody), vodoprávní úřad zastaví
+  usnesením, proti kterému se nelze odvolat (čl. XLVIII bod 4).
+
+## Otevřené otázky
+- Zda vodoprávní úřad podle čl. XLVIII bodu 4 zastaví i běžící řízení o vypouštění z ČOV do 50 EO s CE, text neříká výslovně.
+  Vypouštění je u ní povolené až právní mocí povolení záměru. Žádost proto neberte zpět, dokud si postup neověříte
+  u vodoprávního úřadu. Další otázky k ČOV jsou v kroku [povoleni-domovni-cov](povoleni-domovni-cov.md).
+- Výpočet poplatku za soubor staveb (poznámka 4 položky 18) je odvozen z textu, praxe úřadů není ověřená.
